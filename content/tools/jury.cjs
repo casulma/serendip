@@ -3,6 +3,8 @@
 //   node content/tools/jury.cjs reveal <lot> <juror>   → after the blind answers are saved, prints each
 //                                                         question with its key, its choices and the juror's answer
 //   node content/tools/jury.cjs check <lot> <juror>    → checks the juror's final file
+//   node content/tools/jury.cjs full <lot>             → for the selector: every question with its answer and choices
+//   node content/tools/jury.cjs checksel <lot>         → checks the selector's file (<lot>.3.json)
 const fs = require("fs");
 const path = require("path");
 
@@ -86,7 +88,21 @@ if (cmd === "blind") {
   }
   console.log(bad ? `ERREURS ${bad}` : `OK — ${qs.length} questions jugées`);
   process.exit(bad ? 1 : 0);
+} else if (cmd === "full") {
+  for (const q of candidates()) console.log(`${q.id}\t${q.question} → ${q.answer} | ${q.choices.join(" / ")} | ${q.explanation}`);
+} else if (cmd === "checksel") {
+  const qs = candidates();
+  const v = JSON.parse(fs.readFileSync(path.join(ROOT, "jury", `${lot}.3.json`), "utf8"));
+  const want = Math.round(qs.length * 0.15);
+  const weak = Object.keys(v.weak ?? {});
+  let bad = 0;
+  const unknown = weak.filter((id) => !qs.some((q) => q.id === id));
+  if (unknown.length) (bad++, console.log(`ERREUR : ids inconnus (${unknown.slice(0, 3).join(", ")})`));
+  if (weak.length !== want) (bad++, console.log(`ERREUR : ${weak.length} questions désignées, il en faut exactement ${want} (15 % de ${qs.length})`));
+  if (weak.some((id) => !String(v.weak[id] ?? "").trim())) (bad++, console.log("ERREUR : chaque question désignée a besoin d'un motif"));
+  console.log(bad ? `ERREURS ${bad}` : `OK — ${weak.length} questions désignées sur ${qs.length}`);
+  process.exit(bad ? 1 : 0);
 } else if (require.main === module) {
-  console.error("usage : jury.cjs blind|reveal|check <lot> [juré]");
+  console.error("usage : jury.cjs blind|reveal|check|full|checksel <lot> [juré]");
   process.exit(2);
 }

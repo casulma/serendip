@@ -1,0 +1,2124 @@
+{
+  "category": "arts-litterature",
+  "questions": [
+    {
+      "id": "arts-litterature-b001",
+      "difficulty": 1,
+      "question": "Comment s'appelle le petit chien d'Obélix ?",
+      "answer": "Idéfix",
+      "accept": [],
+      "choices": [
+        "Milou",
+        "Rantanplan",
+        "Bill"
+      ],
+      "explanation": "Son nom a été choisi grâce à un concours organisé auprès des lecteurs du journal Pilote.",
+      "wikipedia": "Idéfix"
+    },
+    {
+      "id": "arts-litterature-b002",
+      "difficulty": 1,
+      "question": "Quel druide prépare la potion magique dans le village d'Astérix ?",
+      "answer": "Panoramix",
+      "accept": [],
+      "choices": [
+        "Assurancetourix",
+        "Abraracourcix",
+        "Agecanonix"
+      ],
+      "explanation": "Il cueille son gui avec une serpe d'or, et sa potion se boit aussi bien que sa recette reste secrète.",
+      "wikipedia": "Panoramix"
+    },
+    {
+      "id": "arts-litterature-b003",
+      "difficulty": 1,
+      "question": "Dans quoi Obélix est-il tombé quand il était petit ?",
+      "answer": "potion magique",
+      "accept": [
+        "marmite",
+        "marmite de potion magique",
+        "la marmite",
+        "chaudron"
+      ],
+      "choices": [
+        "un tonneau de cervoise",
+        "un puits",
+        "la mer"
+      ],
+      "explanation": "Les effets de la potion étant permanents chez lui, le druide lui en refuse la moindre gorgée.",
+      "wikipedia": "Obélix"
+    },
+    {
+      "id": "arts-litterature-b004",
+      "difficulty": 2,
+      "question": "Quel dessinateur a créé Astérix avec le scénariste René Goscinny ?",
+      "answer": "Uderzo",
+      "accept": [
+        "Albert Uderzo"
+      ],
+      "choices": [
+        "Hergé",
+        "Franquin",
+        "Morris"
+      ],
+      "explanation": "Après la mort de Goscinny en 1977, Albert Uderzo a continué seul la série, textes et dessins.",
+      "wikipedia": "Albert Uderzo"
+    },
+    {
+      "id": "arts-litterature-b005",
+      "difficulty": 1,
+      "question": "Quel métier exerce Tintin ?",
+      "answer": "reporter",
+      "accept": [
+        "journaliste"
+      ],
+      "choices": [
+        "détective",
+        "policier",
+        "explorateur"
+      ],
+      "explanation": "Ce journaliste globe-trotter est apparu en 1929 dans Le Petit Vingtième, un supplément belge pour la jeunesse.",
+      "wikipedia": "Tintin"
+    },
+    {
+      "id": "arts-litterature-b006",
+      "difficulty": 1,
+      "question": "Complétez le juron du capitaine Haddock : « Mille millions de mille… » ?",
+      "answer": "sabords",
+      "accept": [
+        "sabord"
+      ],
+      "choices": [
+        "tonnerres",
+        "pirates",
+        "moules"
+      ],
+      "explanation": "Un sabord est une ouverture dans la coque d'un navire, par laquelle passait le fût des canons.",
+      "wikipedia": "Capitaine Haddock"
+    },
+    {
+      "id": "arts-litterature-b007",
+      "difficulty": 2,
+      "question": "Quel professeur dur d'oreille invente la fusée qui emmène Tintin sur la Lune ?",
+      "answer": "Tournesol",
+      "accept": [
+        "Tryphon Tournesol",
+        "professeur Tournesol"
+      ],
+      "choices": [
+        "Nimbus",
+        "Mortimer",
+        "Champignac"
+      ],
+      "explanation": "Hergé s'est inspiré du physicien suisse Auguste Piccard, qu'il croisait dans les rues de Bruxelles.",
+      "wikipedia": "Tryphon Tournesol"
+    },
+    {
+      "id": "arts-litterature-b008",
+      "difficulty": 1,
+      "question": "Quel dessinateur belge est le créateur de Tintin ?",
+      "answer": "Hergé",
+      "accept": [
+        "Georges Remi"
+      ],
+      "choices": [
+        "Franquin",
+        "Peyo",
+        "Morris"
+      ],
+      "explanation": "Son pseudonyme vient de ses initiales inversées : R. G., pour Georges Remi.",
+      "wikipedia": "Hergé"
+    },
+    {
+      "id": "arts-litterature-b009",
+      "difficulty": 1,
+      "question": "Comment s'appelle le cheval de Lucky Luke ?",
+      "answer": "Jolly Jumper",
+      "accept": [
+        "Jolly"
+      ],
+      "choices": [
+        "Petit Tonnerre",
+        "Tornado",
+        "Rantanplan"
+      ],
+      "explanation": "Ce cheval blanc est présenté comme le plus rapide de l'Ouest, et il parle au lecteur.",
+      "wikipedia": "Jolly Jumper"
+    },
+    {
+      "id": "arts-litterature-b010",
+      "difficulty": 1,
+      "question": "Combien de frères Dalton poursuivent Lucky Luke ?",
+      "answer": "quatre",
+      "accept": [
+        "4"
+      ],
+      "choices": [
+        "trois",
+        "cinq",
+        "deux"
+      ],
+      "explanation": "Du plus petit au plus grand : Joe, Jack, William et Averell.",
+      "wikipedia": "Les Dalton (Lucky Luke)"
+    },
+    {
+      "id": "arts-litterature-b011",
+      "difficulty": 2,
+      "question": "Quel chien de Lucky Luke est réputé le plus bête de l'Ouest ?",
+      "answer": "Rantanplan",
+      "accept": [
+        "Ran-Tan-Plan",
+        "Ran Tan Plan"
+      ],
+      "choices": [
+        "Idéfix",
+        "Milou",
+        "Rintintin"
+      ],
+      "explanation": "Son nom parodie celui de Rintintin, le chien héros de cinéma et de télévision.",
+      "wikipedia": "Rantanplan"
+    },
+    {
+      "id": "arts-litterature-b012",
+      "difficulty": 1,
+      "question": "Quel héros de BD, roi de la gaffe, s'exclame « M'enfin ! » ?",
+      "answer": "Gaston Lagaffe",
+      "accept": [
+        "Gaston",
+        "Lagaffe"
+      ],
+      "choices": [
+        "Achille Talon",
+        "Titeuf",
+        "Spirou"
+      ],
+      "explanation": "Gaston est apparu en 1957 dans le journal Spirou, d'abord sans aucune explication sur sa présence.",
+      "wikipedia": "Gaston Lagaffe"
+    },
+    {
+      "id": "arts-litterature-b013",
+      "difficulty": 2,
+      "question": "Quel dessinateur belge a créé Gaston Lagaffe et le Marsupilami ?",
+      "answer": "Franquin",
+      "accept": [
+        "André Franquin"
+      ],
+      "choices": [
+        "Hergé",
+        "Peyo",
+        "Uderzo"
+      ],
+      "explanation": "Franquin a aussi dessiné les aventures de Spirou et Fantasio pendant plus de vingt ans.",
+      "wikipedia": "André Franquin"
+    },
+    {
+      "id": "arts-litterature-b014",
+      "difficulty": 1,
+      "question": "Quel cri pousse le Marsupilami ?",
+      "answer": "Houba",
+      "accept": [
+        "Houba houba",
+        "Houba houba hop"
+      ],
+      "choices": [
+        "Youpi",
+        "Tchô",
+        "Waf"
+      ],
+      "explanation": "Sa queue interminable lui sert à la fois de ressort, de lasso et de poing.",
+      "wikipedia": "Marsupilami"
+    },
+    {
+      "id": "arts-litterature-b015",
+      "difficulty": 1,
+      "question": "Quel sorcier rêve d'attraper les Schtroumpfs ?",
+      "answer": "Gargamel",
+      "accept": [],
+      "choices": [
+        "Azraël",
+        "Grossbouf",
+        "Merlin"
+      ],
+      "explanation": "Son chat, presque aussi méchant que lui, s'appelle Azraël.",
+      "wikipedia": "Gargamel"
+    },
+    {
+      "id": "arts-litterature-b016",
+      "difficulty": 1,
+      "question": "Dans quoi habitent les Schtroumpfs ?",
+      "answer": "champignons",
+      "accept": [
+        "champignon",
+        "des champignons",
+        "maisons champignons"
+      ],
+      "choices": [
+        "des arbres creux",
+        "des terriers",
+        "des citrouilles"
+      ],
+      "explanation": "Les Schtroumpfs sont d'abord apparus comme personnages secondaires dans la série Johan et Pirlouit.",
+      "wikipedia": "Les Schtroumpfs"
+    },
+    {
+      "id": "arts-litterature-b017",
+      "difficulty": 1,
+      "question": "De quelle couleur est le bonnet du Grand Schtroumpf ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "blanc",
+        "bleu",
+        "jaune"
+      ],
+      "explanation": "Avec ses 542 ans, il est de loin le plus âgé du village, ce qui explique sa barbe blanche.",
+      "wikipedia": "Grand Schtroumpf"
+    },
+    {
+      "id": "arts-litterature-b018",
+      "difficulty": 2,
+      "question": "Quel dessinateur belge a créé les Schtroumpfs ?",
+      "answer": "Peyo",
+      "accept": [
+        "Pierre Culliford"
+      ],
+      "choices": [
+        "Hergé",
+        "Franquin",
+        "Roba"
+      ],
+      "explanation": "Le mot « schtroumpf » lui serait venu à table, en demandant le sel à son ami Franquin.",
+      "wikipedia": "Peyo"
+    },
+    {
+      "id": "arts-litterature-b019",
+      "difficulty": 2,
+      "question": "De quelle race est le chien Bill, dans la BD « Boule et Bill » ?",
+      "answer": "cocker",
+      "accept": [
+        "cocker anglais",
+        "cocker spaniel"
+      ],
+      "choices": [
+        "teckel",
+        "basset",
+        "caniche"
+      ],
+      "explanation": "La famille compte aussi une tortue, prénommée Caroline.",
+      "wikipedia": "Boule et Bill"
+    },
+    {
+      "id": "arts-litterature-b020",
+      "difficulty": 2,
+      "question": "Quel héros de BD porte un costume rouge de groom ?",
+      "answer": "Spirou",
+      "accept": [],
+      "choices": [
+        "Fantasio",
+        "Tintin",
+        "Gaston Lagaffe"
+      ],
+      "explanation": "Son nom signifie « écureuil » en wallon, et c'est justement un écureuil, Spip, qui l'accompagne.",
+      "wikipedia": "Spirou"
+    },
+    {
+      "id": "arts-litterature-b021",
+      "difficulty": 1,
+      "question": "Quel jeune héros de BD à la mèche blonde a été créé par Zep ?",
+      "answer": "Titeuf",
+      "accept": [],
+      "choices": [
+        "Cédric",
+        "Kid Paddle",
+        "Le Petit Spirou"
+      ],
+      "explanation": "Le dessinateur suisse Zep a choisi son pseudonyme en hommage au groupe Led Zeppelin.",
+      "wikipedia": "Titeuf"
+    },
+    {
+      "id": "arts-litterature-b022",
+      "difficulty": 2,
+      "question": "Quel dessinateur belge est le père du personnage « Le Chat » ?",
+      "answer": "Geluck",
+      "accept": [
+        "Philippe Geluck"
+      ],
+      "choices": [
+        "Franquin",
+        "Gotlib",
+        "Cabu"
+      ],
+      "explanation": "Le Chat est né en 1983 dans les pages du quotidien belge Le Soir.",
+      "wikipedia": "Le Chat (bande dessinée)"
+    },
+    {
+      "id": "arts-litterature-b023",
+      "difficulty": 1,
+      "question": "De quelle région française vient Bécassine ?",
+      "answer": "Bretagne",
+      "accept": [],
+      "choices": [
+        "Normandie",
+        "Alsace",
+        "Auvergne"
+      ],
+      "explanation": "Née en 1905, elle est l'une des toutes premières héroïnes de la bande dessinée française.",
+      "wikipedia": "Bécassine"
+    },
+    {
+      "id": "arts-litterature-b024",
+      "difficulty": 2,
+      "question": "Quel vizir de BD veut devenir « calife à la place du calife » ?",
+      "answer": "Iznogoud",
+      "accept": [],
+      "choices": [
+        "Aladdin",
+        "Jafar",
+        "Haroun"
+      ],
+      "explanation": "Son nom est un jeu de mots sur l'anglais « he's no good » : il n'est bon à rien.",
+      "wikipedia": "Iznogoud"
+    },
+    {
+      "id": "arts-litterature-b025",
+      "difficulty": 2,
+      "question": "Quel métier exerce Corto Maltese, le héros de Hugo Pratt ?",
+      "answer": "marin",
+      "accept": [
+        "capitaine",
+        "navigateur"
+      ],
+      "choices": [
+        "détective",
+        "pilote d'avion",
+        "journaliste"
+      ],
+      "explanation": "Corto Maltese est né à Malte, ce qui explique son nom.",
+      "wikipedia": "Corto Maltese"
+    },
+    {
+      "id": "arts-litterature-b026",
+      "difficulty": 2,
+      "question": "Quel sport pratique Michel Vaillant, héros de BD créé par Jean Graton ?",
+      "answer": "course automobile",
+      "accept": [
+        "sport automobile",
+        "automobile",
+        "Formule 1",
+        "F1",
+        "pilote automobile",
+        "pilote de course"
+      ],
+      "choices": [
+        "cyclisme",
+        "football",
+        "boxe"
+      ],
+      "explanation": "De vrais pilotes, comme Jacky Ickx ou Alain Prost, apparaissent dans ses albums.",
+      "wikipedia": "Michel Vaillant"
+    },
+    {
+      "id": "arts-litterature-b027",
+      "difficulty": 2,
+      "question": "Quelle ville de Charente accueille chaque année un grand festival de bande dessinée ?",
+      "answer": "Angoulême",
+      "accept": [
+        "Angouleme"
+      ],
+      "choices": [
+        "Cognac",
+        "La Rochelle",
+        "Poitiers"
+      ],
+      "explanation": "Les prix remis au festival s'appellent les Fauves, du nom de sa mascotte dessinée par Lewis Trondheim.",
+      "wikipedia": "Festival international de la bande dessinée d'Angoulême"
+    },
+    {
+      "id": "arts-litterature-b028",
+      "difficulty": 1,
+      "question": "Dans une BD, comment appelle-t-on l'espace où sont écrites les paroles des personnages ?",
+      "answer": "bulle",
+      "accept": [
+        "bulles",
+        "phylactère"
+      ],
+      "choices": [
+        "case",
+        "planche",
+        "nuage"
+      ],
+      "explanation": "Son nom savant est le phylactère, un mot nettement moins facile à placer.",
+      "wikipedia": "Phylactère"
+    },
+    {
+      "id": "arts-litterature-b029",
+      "difficulty": 2,
+      "question": "Quel art est surnommé le « neuvième art » ?",
+      "answer": "bande dessinée",
+      "accept": [
+        "BD",
+        "la bande dessinée"
+      ],
+      "choices": [
+        "cinéma",
+        "photographie",
+        "télévision"
+      ],
+      "explanation": "Le cinéma, lui, est le septième art.",
+      "wikipedia": "Bande dessinée"
+    },
+    {
+      "id": "arts-litterature-b030",
+      "difficulty": 3,
+      "question": "Quel nombre, écrit en chiffres romains, sert de nom à un célèbre héros de BD amnésique ?",
+      "answer": "XIII",
+      "accept": [
+        "13",
+        "treize"
+      ],
+      "choices": [
+        "VII",
+        "XX",
+        "IX"
+      ],
+      "explanation": "Ce nombre est tatoué sur sa clavicule, seul indice dont il dispose pour retrouver son identité.",
+      "wikipedia": "XIII (bande dessinée)"
+    },
+    {
+      "id": "arts-litterature-b031",
+      "difficulty": 1,
+      "question": "Quel chien de BD dort sur le toit de sa niche ?",
+      "answer": "Snoopy",
+      "accept": [],
+      "choices": [
+        "Pluto",
+        "Rantanplan",
+        "Bill"
+      ],
+      "explanation": "Snoopy est un beagle, et son meilleur ami est un petit oiseau jaune nommé Woodstock.",
+      "wikipedia": "Snoopy"
+    },
+    {
+      "id": "arts-litterature-b032",
+      "difficulty": 2,
+      "question": "Quel petit garçon malchanceux est le maître de Snoopy ?",
+      "answer": "Charlie Brown",
+      "accept": [
+        "Charlie"
+      ],
+      "choices": [
+        "Linus",
+        "Calvin",
+        "Dennis"
+      ],
+      "explanation": "Charles Schulz a dessiné lui-même tous les épisodes de Peanuts pendant près de cinquante ans.",
+      "wikipedia": "Charlie Brown"
+    },
+    {
+      "id": "arts-litterature-b033",
+      "difficulty": 1,
+      "question": "Quel plat italien le chat Garfield adore-t-il ?",
+      "answer": "lasagnes",
+      "accept": [
+        "lasagne"
+      ],
+      "choices": [
+        "pizza",
+        "spaghettis",
+        "raviolis"
+      ],
+      "explanation": "Garfield partage sa maison avec son maître Jon et un chien pas très malin, Odie.",
+      "wikipedia": "Garfield"
+    },
+    {
+      "id": "arts-litterature-b034",
+      "difficulty": 2,
+      "question": "Quel jour de la semaine le chat Garfield déteste-t-il ?",
+      "answer": "lundi",
+      "accept": [],
+      "choices": [
+        "dimanche",
+        "vendredi",
+        "mercredi"
+      ],
+      "explanation": "Curieux pour un chat qui ne travaille pas et passe ses journées à dormir et à manger.",
+      "wikipedia": "Garfield (comic strip)"
+    },
+    {
+      "id": "arts-litterature-b035",
+      "difficulty": 1,
+      "question": "Quel légume donne sa force à Popeye ?",
+      "answer": "épinards",
+      "accept": [
+        "épinard"
+      ],
+      "choices": [
+        "brocolis",
+        "petits pois",
+        "carottes"
+      ],
+      "explanation": "La fiancée de ce marin à la pipe s'appelle Olive, et son rival Brutus.",
+      "wikipedia": "Popeye"
+    },
+    {
+      "id": "arts-litterature-b036",
+      "difficulty": 1,
+      "question": "Quel canard richissime est l'oncle de Donald ?",
+      "answer": "Picsou",
+      "accept": [
+        "Balthazar Picsou",
+        "oncle Picsou"
+      ],
+      "choices": [
+        "Gontran",
+        "Géo Trouvetou",
+        "Flairsou"
+      ],
+      "explanation": "Il garde précieusement son « sou fétiche », la toute première pièce qu'il a gagnée.",
+      "wikipedia": "Balthazar Picsou"
+    },
+    {
+      "id": "arts-litterature-b037",
+      "difficulty": 1,
+      "question": "Complétez le trio des neveux de Donald : Riri, Fifi et… ?",
+      "answer": "Loulou",
+      "accept": [],
+      "choices": [
+        "Lili",
+        "Zaza",
+        "Toutou"
+      ],
+      "explanation": "On les distingue à la couleur de leur casquette : rouge, bleue ou verte.",
+      "wikipedia": "Riri, Fifi et Loulou"
+    },
+    {
+      "id": "arts-litterature-b038",
+      "difficulty": 2,
+      "question": "Dans la BD « Calvin et Hobbes », quel animal est Hobbes ?",
+      "answer": "tigre",
+      "accept": [
+        "tigre en peluche"
+      ],
+      "choices": [
+        "ours",
+        "lion",
+        "chat"
+      ],
+      "explanation": "Les deux héros portent les noms d'un théologien et d'un philosophe : Jean Calvin et Thomas Hobbes.",
+      "wikipedia": "Calvin et Hobbes"
+    },
+    {
+      "id": "arts-litterature-b039",
+      "difficulty": 2,
+      "question": "Quel animal est Petit Tonnerre, le fidèle compagnon du jeune Sioux Yakari ?",
+      "answer": "cheval",
+      "accept": [
+        "poney",
+        "mustang"
+      ],
+      "choices": [
+        "bison",
+        "aigle",
+        "loup"
+      ],
+      "explanation": "Yakari a un don précieux : il comprend et parle le langage des animaux.",
+      "wikipedia": "Yakari"
+    },
+    {
+      "id": "arts-litterature-b040",
+      "difficulty": 2,
+      "question": "Quel scénariste d'Astérix a aussi écrit « Le Petit Nicolas » ?",
+      "answer": "Goscinny",
+      "accept": [
+        "René Goscinny"
+      ],
+      "choices": [
+        "Uderzo",
+        "Sempé",
+        "Hergé"
+      ],
+      "explanation": "René Goscinny a également écrit Lucky Luke et Iznogoud, et dirigé le journal Pilote.",
+      "wikipedia": "René Goscinny"
+    },
+    {
+      "id": "arts-litterature-b041",
+      "difficulty": 2,
+      "question": "Quel dessinateur a illustré « Le Petit Nicolas » ?",
+      "answer": "Sempé",
+      "accept": [
+        "Jean-Jacques Sempé"
+      ],
+      "choices": [
+        "Uderzo",
+        "Cabu",
+        "Plantu"
+      ],
+      "explanation": "Sempé a aussi signé plus d'une centaine de couvertures du magazine américain The New Yorker.",
+      "wikipedia": "Jean-Jacques Sempé"
+    },
+    {
+      "id": "arts-litterature-b042",
+      "difficulty": 1,
+      "question": "Quelle héroïne de livres pour enfants va « à la plage » ou « à la ferme » ?",
+      "answer": "Martine",
+      "accept": [],
+      "choices": [
+        "Caroline",
+        "Bécassine",
+        "Heidi"
+      ],
+      "explanation": "Son petit chien s'appelle Patapouf, et la série compte soixante albums.",
+      "wikipedia": "Martine (série de livres)"
+    },
+    {
+      "id": "arts-litterature-b043",
+      "difficulty": 1,
+      "question": "Quel animal est Babar ?",
+      "answer": "éléphant",
+      "accept": [
+        "un éléphant"
+      ],
+      "choices": [
+        "ours",
+        "hippopotame",
+        "singe"
+      ],
+      "explanation": "Le roi Babar est reconnaissable à son costume vert et à sa couronne.",
+      "wikipedia": "Babar"
+    },
+    {
+      "id": "arts-litterature-b044",
+      "difficulty": 2,
+      "question": "Quel métier exerce Oui-Oui au Pays des jouets ?",
+      "answer": "chauffeur de taxi",
+      "accept": [
+        "taxi",
+        "chauffeur",
+        "conducteur de taxi"
+      ],
+      "choices": [
+        "facteur",
+        "gendarme",
+        "épicier"
+      ],
+      "explanation": "Ce pantin de bois doit son nom à sa tête montée sur ressort, qui dodeline sans cesse.",
+      "wikipedia": "Oui-Oui"
+    },
+    {
+      "id": "arts-litterature-b045",
+      "difficulty": 1,
+      "question": "Dans « Le Club des Cinq », quel animal est Dagobert ?",
+      "answer": "chien",
+      "accept": [
+        "un chien"
+      ],
+      "choices": [
+        "perroquet",
+        "chat",
+        "poney"
+      ],
+      "explanation": "Dans la version originale anglaise, ce chien s'appelle Timmy.",
+      "wikipedia": "Le Club des cinq"
+    },
+    {
+      "id": "arts-litterature-b046",
+      "difficulty": 2,
+      "question": "Quelle comtesse a écrit « Les Malheurs de Sophie » ?",
+      "answer": "Ségur",
+      "accept": [
+        "comtesse de Ségur",
+        "Sophie de Ségur",
+        "Sophie Rostopchine"
+      ],
+      "choices": [
+        "Sévigné",
+        "Pompadour",
+        "Barry"
+      ],
+      "explanation": "Née en Russie, elle n'a commencé à écrire qu'à plus de cinquante ans, pour ses petits-enfants.",
+      "wikipedia": "Comtesse de Ségur"
+    },
+    {
+      "id": "arts-litterature-b047",
+      "difficulty": 1,
+      "question": "Quelle partie du visage de Pinocchio s'allonge quand il ment ?",
+      "answer": "nez",
+      "accept": [
+        "le nez"
+      ],
+      "choices": [
+        "oreilles",
+        "menton",
+        "langue"
+      ],
+      "explanation": "Dans le roman d'origine, Pinocchio est taillé dans une bûche qui parle, rit et pleure.",
+      "wikipedia": "Pinocchio"
+    },
+    {
+      "id": "arts-litterature-b048",
+      "difficulty": 2,
+      "question": "Dans quel pays a été écrit le roman « Les Aventures de Pinocchio » ?",
+      "answer": "Italie",
+      "accept": [],
+      "choices": [
+        "France",
+        "Allemagne",
+        "Espagne"
+      ],
+      "explanation": "Son auteur, Carlo Collodi, l'a d'abord publié en feuilleton dans un journal pour enfants.",
+      "wikipedia": "Les Aventures de Pinocchio"
+    },
+    {
+      "id": "arts-litterature-b049",
+      "difficulty": 1,
+      "question": "Quel animal toujours en retard Alice suit-elle jusqu'au pays des merveilles ?",
+      "answer": "lapin blanc",
+      "accept": [
+        "lapin",
+        "un lapin"
+      ],
+      "choices": [
+        "chat",
+        "lièvre",
+        "souris"
+      ],
+      "explanation": "Il court en regardant sa montre à gousset, qu'il sort de la poche de son gilet.",
+      "wikipedia": "Les Aventures d'Alice au pays des merveilles"
+    },
+    {
+      "id": "arts-litterature-b050",
+      "difficulty": 2,
+      "question": "Quel écrivain anglais a imaginé « Alice au pays des merveilles » ?",
+      "answer": "Lewis Carroll",
+      "accept": [
+        "Carroll"
+      ],
+      "choices": [
+        "Charles Dickens",
+        "Roald Dahl",
+        "J. M. Barrie"
+      ],
+      "explanation": "Sous son vrai nom, Charles Dodgson, il enseignait les mathématiques à l'université d'Oxford.",
+      "wikipedia": "Lewis Carroll"
+    },
+    {
+      "id": "arts-litterature-b051",
+      "difficulty": 1,
+      "question": "Quelle petite fée accompagne Peter Pan ?",
+      "answer": "Clochette",
+      "accept": [
+        "fée Clochette",
+        "Tinker Bell"
+      ],
+      "choices": [
+        "Wendy",
+        "Carabosse",
+        "Morgane"
+      ],
+      "explanation": "Au théâtre, elle n'était à l'origine qu'un point lumineux accompagné d'un tintement de clochettes.",
+      "wikipedia": "Fée Clochette"
+    },
+    {
+      "id": "arts-litterature-b052",
+      "difficulty": 1,
+      "question": "Quel animal a avalé la main du capitaine Crochet ?",
+      "answer": "crocodile",
+      "accept": [
+        "un crocodile"
+      ],
+      "choices": [
+        "requin",
+        "baleine",
+        "tigre"
+      ],
+      "explanation": "Ce crocodile a aussi avalé un réveil, dont le tic-tac prévient le capitaine de son arrivée.",
+      "wikipedia": "Capitaine Crochet"
+    },
+    {
+      "id": "arts-litterature-b053",
+      "difficulty": 1,
+      "question": "Dans « Le Livre de la jungle », quel animal est Bagheera ?",
+      "answer": "panthère noire",
+      "accept": [
+        "panthère"
+      ],
+      "choices": [
+        "tigre",
+        "ours",
+        "loup"
+      ],
+      "explanation": "Le tigre de l'histoire, c'est Shere Khan, l'ennemi juré de Mowgli.",
+      "wikipedia": "Bagheera"
+    },
+    {
+      "id": "arts-litterature-b054",
+      "difficulty": 2,
+      "question": "Quel écrivain britannique a écrit « Le Livre de la jungle » ?",
+      "answer": "Kipling",
+      "accept": [
+        "Rudyard Kipling"
+      ],
+      "choices": [
+        "Stevenson",
+        "Dickens",
+        "Conan Doyle"
+      ],
+      "explanation": "Né en Inde, à Bombay, il a reçu le prix Nobel de littérature en 1907.",
+      "wikipedia": "Rudyard Kipling"
+    },
+    {
+      "id": "arts-litterature-b055",
+      "difficulty": 1,
+      "question": "Dans quel pays vit Heidi, la petite fille des montagnes ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Autriche",
+        "Allemagne",
+        "Norvège"
+      ],
+      "explanation": "Le roman a été écrit par une Suisse, Johanna Spyri, en 1880.",
+      "wikipedia": "Heidi"
+    },
+    {
+      "id": "arts-litterature-b056",
+      "difficulty": 2,
+      "question": "De quel pays vient Fifi Brindacier, la fillette aux nattes rousses ?",
+      "answer": "Suède",
+      "accept": [],
+      "choices": [
+        "Norvège",
+        "Danemark",
+        "Allemagne"
+      ],
+      "explanation": "Fifi est si forte qu'elle peut soulever son cheval à bout de bras.",
+      "wikipedia": "Fifi Brindacier"
+    },
+    {
+      "id": "arts-litterature-b057",
+      "difficulty": 1,
+      "question": "Grâce à quel objet la nounou Mary Poppins vole-t-elle dans les airs ?",
+      "answer": "parapluie",
+      "accept": [
+        "un parapluie",
+        "ombrelle"
+      ],
+      "choices": [
+        "balai",
+        "tapis",
+        "chapeau"
+      ],
+      "explanation": "Avant le film de Disney, Mary Poppins est l'héroïne de romans de la Britannique Pamela Travers.",
+      "wikipedia": "Mary Poppins"
+    },
+    {
+      "id": "arts-litterature-b058",
+      "difficulty": 1,
+      "question": "Dans « Charlie et la Chocolaterie », de quelle couleur est le ticket gagnant ?",
+      "answer": "or",
+      "accept": [
+        "doré",
+        "d'or",
+        "jaune"
+      ],
+      "choices": [
+        "argent",
+        "rouge",
+        "vert"
+      ],
+      "explanation": "Seuls cinq tickets d'or sont cachés dans les tablettes de chocolat Wonka du monde entier.",
+      "wikipedia": "Charlie et la Chocolaterie"
+    },
+    {
+      "id": "arts-litterature-b059",
+      "difficulty": 2,
+      "question": "Quel écrivain a imaginé « Charlie et la Chocolaterie » ?",
+      "answer": "Roald Dahl",
+      "accept": [
+        "Dahl"
+      ],
+      "choices": [
+        "Lewis Carroll",
+        "J. K. Rowling",
+        "Tim Burton"
+      ],
+      "explanation": "Avant d'écrire pour les enfants, ce Britannique a été pilote de chasse pendant la Seconde Guerre mondiale.",
+      "wikipedia": "Roald Dahl"
+    },
+    {
+      "id": "arts-litterature-b060",
+      "difficulty": 1,
+      "question": "Quel aliment Winnie l'ourson adore-t-il par-dessus tout ?",
+      "answer": "miel",
+      "accept": [
+        "le miel"
+      ],
+      "choices": [
+        "confiture",
+        "chocolat",
+        "noisettes"
+      ],
+      "explanation": "Winnie doit son nom à une ourse du zoo de Londres, baptisée d'après la ville canadienne de Winnipeg.",
+      "wikipedia": "Winnie l'ourson"
+    },
+    {
+      "id": "arts-litterature-b061",
+      "difficulty": 3,
+      "question": "De quel pays d'Amérique du Sud vient l'ours Paddington ?",
+      "answer": "Pérou",
+      "accept": [],
+      "choices": [
+        "Brésil",
+        "Argentine",
+        "Colombie"
+      ],
+      "explanation": "Il doit son nom à la gare de Londres où une famille le trouve, assis sur sa valise.",
+      "wikipedia": "Ours Paddington"
+    },
+    {
+      "id": "arts-litterature-b062",
+      "difficulty": 1,
+      "question": "Quelles sont les deux couleurs du pull rayé du héros de « Où est Charlie ? » ?",
+      "answer": "rouge et blanc",
+      "accept": [
+        "blanc et rouge",
+        "rouge blanc"
+      ],
+      "choices": [
+        "bleu et blanc",
+        "jaune et noir",
+        "rouge et noir"
+      ],
+      "explanation": "Le personnage change de prénom selon les pays : il s'appelle Wally au Royaume-Uni et Waldo aux États-Unis.",
+      "wikipedia": "Où est Charlie ?"
+    },
+    {
+      "id": "arts-litterature-b063",
+      "difficulty": 2,
+      "question": "Le long de quel fleuve américain Tom Sawyer vit-il ses aventures ?",
+      "answer": "Mississippi",
+      "accept": [
+        "le Mississippi"
+      ],
+      "choices": [
+        "Colorado",
+        "Missouri",
+        "Hudson"
+      ],
+      "explanation": "Mark Twain connaissait bien ce fleuve : il y avait été pilote de bateau à vapeur.",
+      "wikipedia": "Les Aventures de Tom Sawyer"
+    },
+    {
+      "id": "arts-litterature-b064",
+      "difficulty": 1,
+      "question": "Quelle fête le Grinch veut-il voler ?",
+      "answer": "Noël",
+      "accept": [],
+      "choices": [
+        "Halloween",
+        "Pâques",
+        "Nouvel An"
+      ],
+      "explanation": "Ce grincheux vert et poilu a été inventé en 1957 par l'auteur américain Dr. Seuss.",
+      "wikipedia": "Le Grincheux qui voulait gâcher Noël"
+    },
+    {
+      "id": "arts-litterature-b065",
+      "difficulty": 2,
+      "question": "Sur le dos de quel oiseau Nils Holgersson traverse-t-il la Suède ?",
+      "answer": "oie",
+      "accept": [
+        "jars",
+        "une oie",
+        "oie sauvage"
+      ],
+      "choices": [
+        "cigogne",
+        "cygne",
+        "aigle"
+      ],
+      "explanation": "Le livre était au départ une commande : un manuel de géographie pour les écoliers suédois.",
+      "wikipedia": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède"
+    },
+    {
+      "id": "arts-litterature-b066",
+      "difficulty": 3,
+      "question": "Quel animal est Geronimo Stilton, héros de nombreux romans pour enfants ?",
+      "answer": "souris",
+      "accept": [
+        "une souris",
+        "rat"
+      ],
+      "choices": [
+        "chat",
+        "lapin",
+        "ours"
+      ],
+      "explanation": "Il dirige un journal, L'Écho du rongeur, et son nom de famille est celui d'un fromage anglais.",
+      "wikipedia": "Geronimo Stilton"
+    },
+    {
+      "id": "arts-litterature-b067",
+      "difficulty": 1,
+      "question": "Quel capitaine commande le sous-marin Nautilus ?",
+      "answer": "Nemo",
+      "accept": [
+        "capitaine Nemo"
+      ],
+      "choices": [
+        "Haddock",
+        "Achab",
+        "Crochet"
+      ],
+      "explanation": "Nemo signifie « personne » en latin.",
+      "wikipedia": "Capitaine Nemo"
+    },
+    {
+      "id": "arts-litterature-b068",
+      "difficulty": 1,
+      "question": "En combien de jours Phileas Fogg parie-t-il de faire le tour du monde ?",
+      "answer": "80",
+      "accept": [
+        "quatre-vingts",
+        "quatre-vingt",
+        "80 jours"
+      ],
+      "choices": [
+        "100",
+        "60",
+        "90"
+      ],
+      "explanation": "Il gagne son pari grâce au décalage horaire : en voyageant vers l'est, il a gagné un jour.",
+      "wikipedia": "Le Tour du monde en quatre-vingts jours"
+    },
+    {
+      "id": "arts-litterature-b069",
+      "difficulty": 1,
+      "question": "Complétez ce titre de Jules Verne : « Voyage au centre de la… » ?",
+      "answer": "Terre",
+      "accept": [
+        "la Terre"
+      ],
+      "choices": [
+        "Lune",
+        "mer",
+        "jungle"
+      ],
+      "explanation": "Les héros y descendent par le cratère d'un volcan d'Islande et ressortent par le Stromboli, en Italie.",
+      "wikipedia": "Voyage au centre de la Terre"
+    },
+    {
+      "id": "arts-litterature-b070",
+      "difficulty": 1,
+      "question": "Quelle forme a la cicatrice de Harry Potter ?",
+      "answer": "éclair",
+      "accept": [
+        "un éclair"
+      ],
+      "choices": [
+        "étoile",
+        "croix",
+        "lune"
+      ],
+      "explanation": "Elle lui a été laissée sur le front par le sortilège du mage noir Voldemort.",
+      "wikipedia": "Harry Potter (personnage)"
+    },
+    {
+      "id": "arts-litterature-b071",
+      "difficulty": 1,
+      "question": "Quel sport les élèves de Poudlard pratiquent-ils sur des balais volants ?",
+      "answer": "Quidditch",
+      "accept": [],
+      "choices": [
+        "Polo",
+        "Balai-ball",
+        "Cricket"
+      ],
+      "explanation": "Attraper la petite balle dorée, le Vif d'or, rapporte 150 points et met fin au match.",
+      "wikipedia": "Quidditch"
+    },
+    {
+      "id": "arts-litterature-b072",
+      "difficulty": 2,
+      "question": "Combien de tomes compte la saga Harry Potter ?",
+      "answer": "sept",
+      "accept": [
+        "7"
+      ],
+      "choices": [
+        "cinq",
+        "six",
+        "huit"
+      ],
+      "explanation": "Un tome par année d'études à l'école des sorciers de Poudlard.",
+      "wikipedia": "Harry Potter"
+    },
+    {
+      "id": "arts-litterature-b073",
+      "difficulty": 1,
+      "question": "Quelle romancière britannique a écrit Harry Potter ?",
+      "answer": "J. K. Rowling",
+      "accept": [
+        "Rowling",
+        "JK Rowling",
+        "Joanne Rowling"
+      ],
+      "choices": [
+        "Agatha Christie",
+        "Stephenie Meyer",
+        "Suzanne Collins"
+      ],
+      "explanation": "Son éditeur craignait que les garçons ne boudent un livre écrit par une femme, d'où les simples initiales.",
+      "wikipedia": "J. K. Rowling"
+    },
+    {
+      "id": "arts-litterature-b074",
+      "difficulty": 2,
+      "question": "Quel écrivain britannique a écrit « Le Seigneur des anneaux » ?",
+      "answer": "Tolkien",
+      "accept": [
+        "J. R. R. Tolkien",
+        "JRR Tolkien"
+      ],
+      "choices": [
+        "C. S. Lewis",
+        "George R. R. Martin",
+        "J. K. Rowling"
+      ],
+      "explanation": "Professeur à Oxford, Tolkien a inventé des langues entières pour les peuples de son univers.",
+      "wikipedia": "J. R. R. Tolkien"
+    },
+    {
+      "id": "arts-litterature-b075",
+      "difficulty": 1,
+      "question": "Quelle créature du « Seigneur des anneaux » appelle l'anneau « mon précieux » ?",
+      "answer": "Gollum",
+      "accept": [],
+      "choices": [
+        "Gandalf",
+        "Sauron",
+        "Frodon"
+      ],
+      "explanation": "Avant que l'anneau ne le transforme, il s'appelait Sméagol.",
+      "wikipedia": "Gollum"
+    },
+    {
+      "id": "arts-litterature-b076",
+      "difficulty": 2,
+      "question": "Quel magicien du « Seigneur des anneaux » est d'abord « le Gris », puis « le Blanc » ?",
+      "answer": "Gandalf",
+      "accept": [],
+      "choices": [
+        "Saroumane",
+        "Merlin",
+        "Dumbledore"
+      ],
+      "explanation": "On le reconnaît à son chapeau pointu, à son bâton et à sa longue barbe.",
+      "wikipedia": "Gandalf"
+    },
+    {
+      "id": "arts-litterature-b077",
+      "difficulty": 2,
+      "question": "Comment s'appelle le hobbit héros du roman « Le Hobbit » ?",
+      "answer": "Bilbo",
+      "accept": [
+        "Bilbon",
+        "Bilbo Bessac",
+        "Bilbon Sacquet"
+      ],
+      "choices": [
+        "Frodon",
+        "Sam",
+        "Pippin"
+      ],
+      "explanation": "C'est lui qui trouve l'anneau, bien avant de le léguer à son jeune cousin Frodon.",
+      "wikipedia": "Bilbo le Hobbit"
+    },
+    {
+      "id": "arts-litterature-b078",
+      "difficulty": 2,
+      "question": "Par quel meuble les enfants entrent-ils dans le monde de Narnia ?",
+      "answer": "armoire",
+      "accept": [
+        "une armoire",
+        "penderie",
+        "garde-robe"
+      ],
+      "choices": [
+        "miroir",
+        "coffre",
+        "horloge"
+      ],
+      "explanation": "Le lion Aslan règne sur ce monde où les animaux parlent.",
+      "wikipedia": "Le Lion, la Sorcière blanche et l'Armoire magique"
+    },
+    {
+      "id": "arts-litterature-b079",
+      "difficulty": 2,
+      "question": "Quelle est la devise de la maison Stark dans « Le Trône de fer » ?",
+      "answer": "L'hiver vient",
+      "accept": [
+        "Winter is coming",
+        "L'hiver arrive"
+      ],
+      "choices": [
+        "Le Nord se souvient",
+        "Feu et sang",
+        "La nuit est sombre"
+      ],
+      "explanation": "La saga de George R. R. Martin a inspiré la série télévisée Game of Thrones.",
+      "wikipedia": "Le Trône de fer"
+    },
+    {
+      "id": "arts-litterature-b080",
+      "difficulty": 1,
+      "question": "Dans la saga « Twilight », quelle créature est Edward Cullen ?",
+      "answer": "vampire",
+      "accept": [
+        "un vampire"
+      ],
+      "choices": [
+        "loup-garou",
+        "sorcier",
+        "fantôme"
+      ],
+      "explanation": "Particularité des vampires de Twilight : au soleil, leur peau scintille.",
+      "wikipedia": "Twilight"
+    },
+    {
+      "id": "arts-litterature-b081",
+      "difficulty": 2,
+      "question": "Quelle arme l'héroïne de « Hunger Games », Katniss, manie-t-elle à la perfection ?",
+      "answer": "arc",
+      "accept": [
+        "arc et flèches",
+        "un arc"
+      ],
+      "choices": [
+        "épée",
+        "arbalète",
+        "lance"
+      ],
+      "explanation": "Katniss se porte volontaire pour les jeux afin de prendre la place de sa petite sœur.",
+      "wikipedia": "Hunger Games"
+    },
+    {
+      "id": "arts-litterature-b082",
+      "difficulty": 3,
+      "question": "De quel dieu grec le jeune Percy Jackson est-il le fils ?",
+      "answer": "Poséidon",
+      "accept": [
+        "Poseidon"
+      ],
+      "choices": [
+        "Zeus",
+        "Hadès",
+        "Apollon"
+      ],
+      "explanation": "Percy est le diminutif de Persée, le héros grec qui a tranché la tête de Méduse.",
+      "wikipedia": "Percy Jackson"
+    },
+    {
+      "id": "arts-litterature-b083",
+      "difficulty": 1,
+      "question": "Quel docteur est le fidèle ami de Sherlock Holmes ?",
+      "answer": "Watson",
+      "accept": [
+        "docteur Watson",
+        "John Watson"
+      ],
+      "choices": [
+        "Moriarty",
+        "Jekyll",
+        "Hastings"
+      ],
+      "explanation": "C'est lui le narrateur de presque toutes les enquêtes du détective.",
+      "wikipedia": "Docteur Watson"
+    },
+    {
+      "id": "arts-litterature-b084",
+      "difficulty": 2,
+      "question": "Dans quelle rue de Londres habite Sherlock Holmes ?",
+      "answer": "Baker Street",
+      "accept": [
+        "Baker"
+      ],
+      "choices": [
+        "Downing Street",
+        "Oxford Street",
+        "Abbey Road"
+      ],
+      "explanation": "L'adresse exacte, le 221B, n'existait pas à l'époque où les romans ont été écrits.",
+      "wikipedia": "221B Baker Street"
+    },
+    {
+      "id": "arts-litterature-b085",
+      "difficulty": 2,
+      "question": "De quel instrument de musique joue Sherlock Holmes ?",
+      "answer": "violon",
+      "accept": [
+        "le violon"
+      ],
+      "choices": [
+        "piano",
+        "flûte",
+        "violoncelle"
+      ],
+      "explanation": "Le détective possède même un stradivarius.",
+      "wikipedia": "Sherlock Holmes"
+    },
+    {
+      "id": "arts-litterature-b086",
+      "difficulty": 2,
+      "question": "Quel écrivain britannique a créé Sherlock Holmes ?",
+      "answer": "Conan Doyle",
+      "accept": [
+        "Arthur Conan Doyle",
+        "Doyle"
+      ],
+      "choices": [
+        "Agatha Christie",
+        "Dickens",
+        "Stevenson"
+      ],
+      "explanation": "Lassé de son héros, il l'a fait mourir dans une chute d'eau, avant de devoir le ressusciter.",
+      "wikipedia": "Arthur Conan Doyle"
+    },
+    {
+      "id": "arts-litterature-b087",
+      "difficulty": 1,
+      "question": "Quelle romancière britannique est surnommée « la reine du crime » ?",
+      "answer": "Agatha Christie",
+      "accept": [
+        "Christie"
+      ],
+      "choices": [
+        "Mary Higgins Clark",
+        "J. K. Rowling",
+        "Jane Austen"
+      ],
+      "explanation": "En 1926, elle a elle-même disparu pendant onze jours, un mystère jamais vraiment éclairci.",
+      "wikipedia": "Agatha Christie"
+    },
+    {
+      "id": "arts-litterature-b088",
+      "difficulty": 2,
+      "question": "De quelle nationalité est le détective Hercule Poirot ?",
+      "answer": "belge",
+      "accept": [
+        "Belge",
+        "Belgique"
+      ],
+      "choices": [
+        "français",
+        "suisse",
+        "anglais"
+      ],
+      "explanation": "Il s'agace d'être sans cesse pris pour un Français.",
+      "wikipedia": "Hercule Poirot"
+    },
+    {
+      "id": "arts-litterature-b089",
+      "difficulty": 1,
+      "question": "Dans quel train de luxe Hercule Poirot enquête-t-il sur un crime célèbre ?",
+      "answer": "Orient-Express",
+      "accept": [
+        "Orient Express",
+        "l'Orient-Express"
+      ],
+      "choices": [
+        "Transsibérien",
+        "Train bleu",
+        "Eurostar"
+      ],
+      "explanation": "Dans le roman, le train est bloqué par la neige, ce qui empêche le coupable de s'enfuir.",
+      "wikipedia": "Le Crime de l'Orient-Express"
+    },
+    {
+      "id": "arts-litterature-b090",
+      "difficulty": 2,
+      "question": "Quelle vieille demoiselle anglaise résout des enquêtes chez Agatha Christie ?",
+      "answer": "Miss Marple",
+      "accept": [
+        "Marple",
+        "Jane Marple"
+      ],
+      "choices": [
+        "Miss Daisy",
+        "Miss Moneypenny",
+        "Mary Poppins"
+      ],
+      "explanation": "Elle mène l'enquête sans quitter son tricot ni son petit village de St. Mary Mead.",
+      "wikipedia": "Miss Marple"
+    },
+    {
+      "id": "arts-litterature-b091",
+      "difficulty": 1,
+      "question": "Quel héros de roman est surnommé « le gentleman cambrioleur » ?",
+      "answer": "Arsène Lupin",
+      "accept": [
+        "Lupin"
+      ],
+      "choices": [
+        "Fantômas",
+        "Rouletabille",
+        "Robin des Bois"
+      ],
+      "explanation": "Son créateur, Maurice Leblanc, a situé son trésor dans l'aiguille creuse d'Étretat.",
+      "wikipedia": "Arsène Lupin"
+    },
+    {
+      "id": "arts-litterature-b092",
+      "difficulty": 2,
+      "question": "Quel commissaire fumeur de pipe est le héros des romans de Georges Simenon ?",
+      "answer": "Maigret",
+      "accept": [
+        "Jules Maigret",
+        "commissaire Maigret"
+      ],
+      "choices": [
+        "Navarro",
+        "Moulin",
+        "San-Antonio"
+      ],
+      "explanation": "Son bureau se trouve à Paris, au 36, quai des Orfèvres.",
+      "wikipedia": "Commissaire Maigret"
+    },
+    {
+      "id": "arts-litterature-b093",
+      "difficulty": 3,
+      "question": "De quel pays le romancier Georges Simenon, père de Maigret, est-il originaire ?",
+      "answer": "Belgique",
+      "accept": [],
+      "choices": [
+        "France",
+        "Suisse",
+        "Canada"
+      ],
+      "explanation": "Né à Liège, il a écrit près de deux cents romans sous son nom.",
+      "wikipedia": "Georges Simenon"
+    },
+    {
+      "id": "arts-litterature-b094",
+      "difficulty": 2,
+      "question": "De quelle couleur est la chambre du célèbre « Mystère » de Gaston Leroux ?",
+      "answer": "jaune",
+      "accept": [],
+      "choices": [
+        "rouge",
+        "verte",
+        "noire"
+      ],
+      "explanation": "L'enquête est menée par un jeune reporter, Joseph Rouletabille.",
+      "wikipedia": "Le Mystère de la chambre jaune"
+    },
+    {
+      "id": "arts-litterature-b095",
+      "difficulty": 1,
+      "question": "Quel agent secret britannique a été créé par le romancier Ian Fleming ?",
+      "answer": "James Bond",
+      "accept": [
+        "Bond",
+        "007"
+      ],
+      "choices": [
+        "Sherlock Holmes",
+        "Jason Bourne",
+        "OSS 117"
+      ],
+      "explanation": "Fleming a emprunté le nom de son héros à l'auteur d'un guide sur les oiseaux des Antilles.",
+      "wikipedia": "James Bond"
+    },
+    {
+      "id": "arts-litterature-b096",
+      "difficulty": 2,
+      "question": "Quel romancier américain a écrit « Da Vinci Code » ?",
+      "answer": "Dan Brown",
+      "accept": [
+        "Brown"
+      ],
+      "choices": [
+        "Stephen King",
+        "Harlan Coben",
+        "John Grisham"
+      ],
+      "explanation": "L'intrigue s'ouvre à Paris, par un meurtre commis au musée du Louvre.",
+      "wikipedia": "Da Vinci Code"
+    },
+    {
+      "id": "arts-litterature-b097",
+      "difficulty": 3,
+      "question": "Quelle romancière américaine était surnommée « la reine du suspense » ?",
+      "answer": "Mary Higgins Clark",
+      "accept": [
+        "Higgins Clark"
+      ],
+      "choices": [
+        "Agatha Christie",
+        "Patricia Cornwell",
+        "Danielle Steel"
+      ],
+      "explanation": "Son premier grand succès, La Maison du guet, date de 1975.",
+      "wikipedia": "Mary Higgins Clark"
+    },
+    {
+      "id": "arts-litterature-b098",
+      "difficulty": 1,
+      "question": "Quel romancier américain, auteur de « Shining » et « Misery », est le maître de l'horreur ?",
+      "answer": "Stephen King",
+      "accept": [
+        "King"
+      ],
+      "choices": [
+        "Dan Brown",
+        "Edgar Allan Poe",
+        "Alfred Hitchcock"
+      ],
+      "explanation": "Sa femme a repêché dans la poubelle le manuscrit de Carrie, son tout premier roman publié.",
+      "wikipedia": "Stephen King"
+    },
+    {
+      "id": "arts-litterature-b099",
+      "difficulty": 1,
+      "question": "Dans le roman « Ça » de Stephen King, de quel personnage de cirque le monstre prend-il l'apparence ?",
+      "answer": "clown",
+      "accept": [
+        "un clown"
+      ],
+      "choices": [
+        "magicien",
+        "dompteur",
+        "acrobate"
+      ],
+      "explanation": "Ce clown maléfique se fait appeler Grippe-Sou.",
+      "wikipedia": "Ça (roman)"
+    },
+    {
+      "id": "arts-litterature-b100",
+      "difficulty": 2,
+      "question": "De quelle région de Roumanie le comte Dracula est-il originaire ?",
+      "answer": "Transylvanie",
+      "accept": [],
+      "choices": [
+        "Bavière",
+        "Sibérie",
+        "Toscane"
+      ],
+      "explanation": "L'auteur du roman, l'Irlandais Bram Stoker, n'a jamais mis les pieds en Roumanie.",
+      "wikipedia": "Dracula"
+    },
+    {
+      "id": "arts-litterature-b101",
+      "difficulty": 3,
+      "question": "Dans le roman de Mary Shelley, Frankenstein est le nom de qui ?",
+      "answer": "savant",
+      "accept": [
+        "le savant",
+        "docteur",
+        "le docteur",
+        "créateur",
+        "scientifique",
+        "médecin",
+        "étudiant",
+        "Victor"
+      ],
+      "choices": [
+        "le monstre",
+        "le majordome",
+        "le bourreau"
+      ],
+      "explanation": "La créature, elle, ne porte aucun nom dans le livre.",
+      "wikipedia": "Frankenstein ou le Prométhée moderne"
+    },
+    {
+      "id": "arts-litterature-b102",
+      "difficulty": 2,
+      "question": "Dans le roman « 1984 », qui « vous regarde » ?",
+      "answer": "Big Brother",
+      "accept": [],
+      "choices": [
+        "Dark Vador",
+        "le Président",
+        "Terminator"
+      ],
+      "explanation": "L'auteur, George Orwell, a écrit ce roman en 1948 et en aurait inversé les deux derniers chiffres.",
+      "wikipedia": "1984 (roman)"
+    },
+    {
+      "id": "arts-litterature-b103",
+      "difficulty": 2,
+      "question": "Que brûlent les pompiers dans le roman « Fahrenheit 451 » ?",
+      "answer": "livres",
+      "accept": [
+        "des livres",
+        "les livres"
+      ],
+      "choices": [
+        "des maisons",
+        "des forêts",
+        "des tableaux"
+      ],
+      "explanation": "Le titre évoque la température à laquelle le papier s'enflammerait.",
+      "wikipedia": "Fahrenheit 451"
+    },
+    {
+      "id": "arts-litterature-b104",
+      "difficulty": 2,
+      "question": "De quelle planète viennent les envahisseurs dans « La Guerre des mondes » ?",
+      "answer": "Mars",
+      "accept": [],
+      "choices": [
+        "Vénus",
+        "Jupiter",
+        "Saturne"
+      ],
+      "explanation": "En 1938, son adaptation à la radio par Orson Welles a fait croire à certains auditeurs à une vraie invasion.",
+      "wikipedia": "La Guerre des mondes"
+    },
+    {
+      "id": "arts-litterature-b105",
+      "difficulty": 3,
+      "question": "Dans quel pays a été écrit le roman « La Planète des singes » ?",
+      "answer": "France",
+      "accept": [],
+      "choices": [
+        "États-Unis",
+        "Royaume-Uni",
+        "Canada"
+      ],
+      "explanation": "Son auteur, Pierre Boulle, a aussi écrit Le Pont de la rivière Kwaï.",
+      "wikipedia": "La Planète des singes"
+    },
+    {
+      "id": "arts-litterature-b106",
+      "difficulty": 2,
+      "question": "À quelles machines l'écrivain Isaac Asimov a-t-il consacré ses plus célèbres nouvelles ?",
+      "answer": "robots",
+      "accept": [
+        "robot",
+        "les robots"
+      ],
+      "choices": [
+        "fusées",
+        "sous-marins",
+        "ordinateurs"
+      ],
+      "explanation": "Il a imaginé trois lois que tout robot doit respecter, la première étant de ne jamais blesser un humain.",
+      "wikipedia": "Isaac Asimov"
+    },
+    {
+      "id": "arts-litterature-b107",
+      "difficulty": 2,
+      "question": "Quels animaux géants vivent sous le sable de la planète Dune ?",
+      "answer": "vers",
+      "accept": [
+        "ver",
+        "vers géants",
+        "vers des sables",
+        "vers de sable"
+      ],
+      "choices": [
+        "scorpions",
+        "serpents",
+        "fourmis"
+      ],
+      "explanation": "Les habitants du désert, les Fremen, savent les chevaucher.",
+      "wikipedia": "Dune (roman)"
+    },
+    {
+      "id": "arts-litterature-b108",
+      "difficulty": 1,
+      "question": "De quel pays viennent les mangas ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "Chine",
+        "Corée du Sud",
+        "Thaïlande"
+      ],
+      "explanation": "La France est l'un des pays où l'on lit le plus de mangas en dehors du Japon.",
+      "wikipedia": "Manga"
+    },
+    {
+      "id": "arts-litterature-b109",
+      "difficulty": 2,
+      "question": "Dans quel sens lit-on les pages d'un manga japonais ?",
+      "answer": "droite à gauche",
+      "accept": [
+        "de droite à gauche",
+        "de la droite vers la gauche"
+      ],
+      "choices": [
+        "gauche à droite",
+        "bas en haut",
+        "haut en bas"
+      ],
+      "explanation": "On commence donc par ce qui serait, pour nous, la dernière page du livre.",
+      "wikipedia": "Manga"
+    },
+    {
+      "id": "arts-litterature-b110",
+      "difficulty": 1,
+      "question": "Comment s'appelle le héros du manga « Dragon Ball » ?",
+      "answer": "Son Goku",
+      "accept": [
+        "Goku",
+        "Sangoku",
+        "Songoku",
+        "Son Gokû",
+        "Sangoku"
+      ],
+      "choices": [
+        "Naruto",
+        "Vegeta",
+        "Luffy"
+      ],
+      "explanation": "Enfant, il possède une queue de singe, clin d'œil au Roi Singe d'une vieille légende chinoise.",
+      "wikipedia": "Son Goku (Dragon Ball)"
+    },
+    {
+      "id": "arts-litterature-b111",
+      "difficulty": 2,
+      "question": "Dans le manga « One Piece », quel couvre-chef porte le héros Luffy ?",
+      "answer": "chapeau de paille",
+      "accept": [
+        "chapeau",
+        "un chapeau de paille"
+      ],
+      "choices": [
+        "bandana",
+        "casquette",
+        "tricorne"
+      ],
+      "explanation": "One Piece est le manga le plus vendu au monde.",
+      "wikipedia": "One Piece"
+    },
+    {
+      "id": "arts-litterature-b112",
+      "difficulty": 2,
+      "question": "Dans le manga qui porte son nom, qu'est Naruto ?",
+      "answer": "ninja",
+      "accept": [
+        "un ninja"
+      ],
+      "choices": [
+        "samouraï",
+        "pirate",
+        "sumo"
+      ],
+      "explanation": "Son nom désigne aussi une rondelle de pâte de poisson ornée d'une spirale, servie dans les ramen.",
+      "wikipedia": "Naruto"
+    },
+    {
+      "id": "arts-litterature-b113",
+      "difficulty": 1,
+      "question": "Quel sport pratique le héros du manga « Captain Tsubasa », alias « Olive et Tom » ?",
+      "answer": "football",
+      "accept": [
+        "foot"
+      ],
+      "choices": [
+        "basket-ball",
+        "tennis",
+        "baseball"
+      ],
+      "explanation": "De grands joueurs comme Zinédine Zidane ont raconté avoir été marqués par ce dessin animé.",
+      "wikipedia": "Captain Tsubasa"
+    },
+    {
+      "id": "arts-litterature-b114",
+      "difficulty": 2,
+      "question": "De quelle planète Superman est-il originaire ?",
+      "answer": "Krypton",
+      "accept": [],
+      "choices": [
+        "Mars",
+        "Vulcain",
+        "Saturne"
+      ],
+      "explanation": "Un fragment de sa planète natale, la kryptonite, est la seule chose capable de l'affaiblir.",
+      "wikipedia": "Superman"
+    },
+    {
+      "id": "arts-litterature-b115",
+      "difficulty": 2,
+      "question": "Quel métier exerce Clark Kent, alias Superman ?",
+      "answer": "journaliste",
+      "accept": [
+        "reporter"
+      ],
+      "choices": [
+        "photographe",
+        "avocat",
+        "policier"
+      ],
+      "explanation": "Il travaille au Daily Planet, où une simple paire de lunettes suffit à le rendre méconnaissable.",
+      "wikipedia": "Clark Kent"
+    },
+    {
+      "id": "arts-litterature-b116",
+      "difficulty": 1,
+      "question": "Dans quelle ville Batman combat-il le crime ?",
+      "answer": "Gotham City",
+      "accept": [
+        "Gotham"
+      ],
+      "choices": [
+        "Metropolis",
+        "New York",
+        "Chicago"
+      ],
+      "explanation": "Gotham est aussi un vieux surnom de New York.",
+      "wikipedia": "Gotham City"
+    },
+    {
+      "id": "arts-litterature-b117",
+      "difficulty": 2,
+      "question": "Comment s'appelle le majordome de Batman ?",
+      "answer": "Alfred",
+      "accept": [
+        "Alfred Pennyworth"
+      ],
+      "choices": [
+        "Nestor",
+        "Jarvis",
+        "Robin"
+      ],
+      "explanation": "Il est l'un des très rares à savoir que Batman est en réalité le milliardaire Bruce Wayne.",
+      "wikipedia": "Alfred Pennyworth"
+    },
+    {
+      "id": "arts-litterature-b118",
+      "difficulty": 1,
+      "question": "Quel ennemi de Batman a un visage de clown ?",
+      "answer": "Joker",
+      "accept": [
+        "le Joker"
+      ],
+      "choices": [
+        "Pingouin",
+        "Double-Face",
+        "Bouffon vert"
+      ],
+      "explanation": "Il est apparu dès 1940, dans le tout premier numéro du magazine Batman.",
+      "wikipedia": "Joker (comics)"
+    },
+    {
+      "id": "arts-litterature-b119",
+      "difficulty": 1,
+      "question": "Quel animal a mordu Peter Parker avant qu'il ne devienne un super-héros ?",
+      "answer": "araignée",
+      "accept": [
+        "une araignée"
+      ],
+      "choices": [
+        "chauve-souris",
+        "serpent",
+        "scorpion"
+      ],
+      "explanation": "Peter Parker est élevé par son oncle Ben et sa tante May.",
+      "wikipedia": "Spider-Man"
+    },
+    {
+      "id": "arts-litterature-b120",
+      "difficulty": 1,
+      "question": "De quelle couleur devient Bruce Banner quand il se transforme en Hulk ?",
+      "answer": "vert",
+      "accept": [
+        "verte"
+      ],
+      "choices": [
+        "rouge",
+        "bleu",
+        "gris"
+      ],
+      "explanation": "Dans sa toute première aventure, en 1962, Hulk était gris.",
+      "wikipedia": "Hulk"
+    },
+    {
+      "id": "arts-litterature-b121",
+      "difficulty": 1,
+      "question": "Quelle arme Captain America porte-t-il au bras ?",
+      "answer": "bouclier",
+      "accept": [
+        "un bouclier"
+      ],
+      "choices": [
+        "marteau",
+        "épée",
+        "arc"
+      ],
+      "explanation": "Son tout premier numéro, en 1941, le montrait donnant un coup de poing à Hitler.",
+      "wikipedia": "Captain America"
+    },
+    {
+      "id": "arts-litterature-b122",
+      "difficulty": 1,
+      "question": "Quelle arme le super-héros Thor manie-t-il ?",
+      "answer": "marteau",
+      "accept": [
+        "un marteau",
+        "Mjöllnir",
+        "Mjolnir"
+      ],
+      "choices": [
+        "hache",
+        "bouclier",
+        "trident"
+      ],
+      "explanation": "Le personnage s'inspire du dieu du tonnerre de la mythologie nordique.",
+      "wikipedia": "Thor (comics)"
+    },
+    {
+      "id": "arts-litterature-b123",
+      "difficulty": 2,
+      "question": "Quel milliardaire se cache sous l'armure d'Iron Man ?",
+      "answer": "Tony Stark",
+      "accept": [
+        "Stark",
+        "Anthony Stark"
+      ],
+      "choices": [
+        "Bruce Wayne",
+        "Clark Kent",
+        "Peter Parker"
+      ],
+      "explanation": "Bruce Wayne, l'autre milliardaire des comics, est Batman.",
+      "wikipedia": "Iron Man"
+    },
+    {
+      "id": "arts-litterature-b124",
+      "difficulty": 2,
+      "question": "Quel handicap a le super-héros Daredevil ?",
+      "answer": "aveugle",
+      "accept": [
+        "cécité",
+        "il est aveugle",
+        "non-voyant"
+      ],
+      "choices": [
+        "sourd",
+        "muet",
+        "paralysé"
+      ],
+      "explanation": "Dans la vie civile, Daredevil est avocat à New York.",
+      "wikipedia": "Daredevil"
+    },
+    {
+      "id": "arts-litterature-b125",
+      "difficulty": 2,
+      "question": "Quel scénariste américain a cocréé Spider-Man, Hulk et les X-Men ?",
+      "answer": "Stan Lee",
+      "accept": [
+        "Lee"
+      ],
+      "choices": [
+        "Walt Disney",
+        "Steven Spielberg",
+        "George Lucas"
+      ],
+      "explanation": "Il s'amusait à faire une courte apparition dans presque tous les films tirés de ses personnages.",
+      "wikipedia": "Stan Lee"
+    },
+    {
+      "id": "arts-litterature-b126",
+      "difficulty": 2,
+      "question": "Quel éditeur de comics publie Spider-Man, les X-Men et les Avengers ?",
+      "answer": "Marvel",
+      "accept": [
+        "Marvel Comics"
+      ],
+      "choices": [
+        "DC Comics",
+        "Disney",
+        "Dargaud"
+      ],
+      "explanation": "Son grand rival, DC Comics, publie Superman, Batman et Wonder Woman.",
+      "wikipedia": "Marvel Comics"
+    },
+    {
+      "id": "arts-litterature-b127",
+      "difficulty": 2,
+      "question": "Quel mutant des X-Men possède des griffes en métal rétractables ?",
+      "answer": "Wolverine",
+      "accept": [
+        "Serval",
+        "Logan"
+      ],
+      "choices": [
+        "Cyclope",
+        "Magnéto",
+        "Dents-de-sabre"
+      ],
+      "explanation": "Dans les premières traductions françaises, il s'appelait Serval.",
+      "wikipedia": "Wolverine"
+    },
+    {
+      "id": "arts-litterature-b128",
+      "difficulty": 1,
+      "question": "Quels animaux ont élevé Tarzan dans la jungle ?",
+      "answer": "singes",
+      "accept": [
+        "des singes",
+        "grands singes",
+        "gorilles"
+      ],
+      "choices": [
+        "loups",
+        "lions",
+        "éléphants"
+      ],
+      "explanation": "Avant le cinéma, Tarzan est le héros d'un roman d'Edgar Rice Burroughs paru en 1912.",
+      "wikipedia": "Tarzan"
+    },
+    {
+      "id": "arts-litterature-b129",
+      "difficulty": 2,
+      "question": "Que signifie le mot « zorro » en espagnol ?",
+      "answer": "renard",
+      "accept": [
+        "le renard"
+      ],
+      "choices": [
+        "loup",
+        "justicier",
+        "masque"
+      ],
+      "explanation": "Le justicier masqué est né en 1919 dans un roman-feuilleton américain.",
+      "wikipedia": "Zorro"
+    },
+    {
+      "id": "arts-litterature-b130",
+      "difficulty": 1,
+      "question": "Complétez le titre de ce best-seller : « Cinquante nuances de… » ?",
+      "answer": "Grey",
+      "accept": [
+        "gris"
+      ],
+      "choices": [
+        "Rose",
+        "Black",
+        "Blue"
+      ],
+      "explanation": "Grey est le nom de famille du héros, Christian.",
+      "wikipedia": "Cinquante nuances de Grey"
+    },
+    {
+      "id": "arts-litterature-b131",
+      "difficulty": 3,
+      "question": "Quel romancier français a écrit « Et si c'était vrai… » ?",
+      "answer": "Marc Levy",
+      "accept": [
+        "Levy",
+        "Lévy"
+      ],
+      "choices": [
+        "Guillaume Musso",
+        "Michel Bussi",
+        "Bernard Werber"
+      ],
+      "explanation": "Ce premier roman a été adapté au cinéma à Hollywood, avec Reese Witherspoon.",
+      "wikipedia": "Marc Levy"
+    }
+  ]
+}

@@ -1,0 +1,1521 @@
+{
+  "category": "nature",
+  "questions": [
+    {
+      "id": "nature-a001",
+      "difficulty": 1,
+      "question": "Quel animal est surnommé le roi des animaux ?",
+      "answer": "lion",
+      "accept": [],
+      "choices": [
+        "tigre",
+        "éléphant",
+        "ours"
+      ],
+      "explanation": "Le roi délègue beaucoup : ce sont surtout les lionnes qui chassent pour tout le groupe.",
+      "wikipedia": "Lion"
+    },
+    {
+      "id": "nature-a002",
+      "difficulty": 1,
+      "question": "Quel est l'animal terrestre le plus rapide du monde ?",
+      "answer": "guépard",
+      "accept": [],
+      "choices": [
+        "léopard",
+        "gazelle",
+        "lion"
+      ],
+      "explanation": "Il dépasse les 100 km/h, mais s'essouffle après quelques centaines de mètres de sprint.",
+      "wikipedia": "Guépard"
+    },
+    {
+      "id": "nature-a003",
+      "difficulty": 1,
+      "question": "Quel animal de la savane est le plus haut du monde grâce à son long cou ?",
+      "answer": "girafe",
+      "accept": [],
+      "choices": [
+        "autruche",
+        "éléphant",
+        "chameau"
+      ],
+      "explanation": "Son cou immense ne compte pourtant que sept vertèbres, exactement comme le nôtre.",
+      "wikipedia": "Girafe"
+    },
+    {
+      "id": "nature-a004",
+      "difficulty": 1,
+      "question": "Quel est le plus gros animal terrestre ?",
+      "answer": "éléphant",
+      "accept": [
+        "éléphant d'Afrique"
+      ],
+      "choices": [
+        "hippopotame",
+        "rhinocéros",
+        "girafe"
+      ],
+      "explanation": "Un éléphant d'Afrique peut peser plus de six tonnes, soit le poids de quatre ou cinq voitures.",
+      "wikipedia": "Éléphant"
+    },
+    {
+      "id": "nature-a005",
+      "difficulty": 1,
+      "question": "Quel cousin africain du cheval porte un pelage rayé noir et blanc ?",
+      "answer": "zèbre",
+      "accept": [],
+      "choices": [
+        "okapi",
+        "gnou",
+        "antilope"
+      ],
+      "explanation": "Aucun zèbre n'a exactement les mêmes rayures qu'un autre : c'est un peu son empreinte digitale.",
+      "wikipedia": "Zèbre"
+    },
+    {
+      "id": "nature-a006",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le cri du lion ?",
+      "answer": "rugissement",
+      "accept": [
+        "rugir",
+        "rugit",
+        "il rugit"
+      ],
+      "choices": [
+        "feulement",
+        "barrissement",
+        "hurlement"
+      ],
+      "explanation": "Un rugissement de lion peut s'entendre à plusieurs kilomètres à la ronde.",
+      "wikipedia": "Lion"
+    },
+    {
+      "id": "nature-a007",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le cri de l'éléphant ?",
+      "answer": "barrissement",
+      "accept": [
+        "barrir",
+        "barrit",
+        "il barrit",
+        "barrissement"
+      ],
+      "choices": [
+        "rugissement",
+        "brame",
+        "mugissement"
+      ],
+      "explanation": "Le rhinocéros partage ce cri avec lui : lui aussi barrit.",
+      "wikipedia": "Éléphant"
+    },
+    {
+      "id": "nature-a008",
+      "difficulty": 2,
+      "question": "Quel gros animal d'Afrique porte un nom qui signifie « cheval du fleuve » ?",
+      "answer": "hippopotame",
+      "accept": [],
+      "choices": [
+        "rhinocéros",
+        "crocodile",
+        "buffle"
+      ],
+      "explanation": "Malgré son air placide, l'hippopotame est l'un des animaux les plus dangereux d'Afrique.",
+      "wikipedia": "Hippopotame"
+    },
+    {
+      "id": "nature-a009",
+      "difficulty": 1,
+      "question": "Quel gros animal porte une ou deux cornes sur le nez ?",
+      "answer": "rhinocéros",
+      "accept": [],
+      "choices": [
+        "hippopotame",
+        "buffle",
+        "phacochère"
+      ],
+      "explanation": "Sa corne n'est pas en os : elle est faite de kératine, comme nos ongles et nos cheveux.",
+      "wikipedia": "Rhinocéros"
+    },
+    {
+      "id": "nature-a010",
+      "difficulty": 2,
+      "question": "Quel est le plus grand oiseau du monde ?",
+      "answer": "autruche",
+      "accept": [],
+      "choices": [
+        "émeu",
+        "condor",
+        "albatros"
+      ],
+      "explanation": "Trop lourde pour voler, l'autruche se rattrape à la course : elle peut atteindre 70 km/h.",
+      "wikipedia": "Autruche"
+    },
+    {
+      "id": "nature-a011",
+      "difficulty": 2,
+      "question": "Dans Le Roi lion, quel animal est Pumbaa ?",
+      "answer": "phacochère",
+      "accept": [],
+      "choices": [
+        "sanglier",
+        "cochon",
+        "hyène"
+      ],
+      "explanation": "Le phacochère se met souvent à genoux sur ses pattes avant pour brouter.",
+      "wikipedia": "Phacochère"
+    },
+    {
+      "id": "nature-a012",
+      "difficulty": 1,
+      "question": "Quel animal de la savane est célèbre pour son cri qui ressemble à un rire ?",
+      "answer": "hyène",
+      "accept": [],
+      "choices": [
+        "chacal",
+        "babouin",
+        "lycaon"
+      ],
+      "explanation": "Chez la hyène tachetée, ce sont les femelles qui commandent le clan.",
+      "wikipedia": "Hyène tachetée"
+    },
+    {
+      "id": "nature-a013",
+      "difficulty": 1,
+      "question": "Quel grand singe se frappe la poitrine avec les poings pour impressionner ?",
+      "answer": "gorille",
+      "accept": [],
+      "choices": [
+        "chimpanzé",
+        "orang-outan",
+        "babouin"
+      ],
+      "explanation": "Le mâle dominant est surnommé « dos argenté » à cause des poils gris qui lui poussent sur le dos.",
+      "wikipedia": "Gorille"
+    },
+    {
+      "id": "nature-a014",
+      "difficulty": 2,
+      "question": "Quel grand singe roux vit dans les forêts de Bornéo et de Sumatra ?",
+      "answer": "orang-outan",
+      "accept": [
+        "orang outan",
+        "orang-outang",
+        "orang outang"
+      ],
+      "choices": [
+        "gibbon",
+        "chimpanzé",
+        "gorille"
+      ],
+      "explanation": "Son nom vient du malais et signifie « homme de la forêt ».",
+      "wikipedia": "Orang-outan"
+    },
+    {
+      "id": "nature-a015",
+      "difficulty": 1,
+      "question": "De quelle plante le panda géant se nourrit-il presque exclusivement ?",
+      "answer": "bambou",
+      "accept": [
+        "bambous"
+      ],
+      "choices": [
+        "eucalyptus",
+        "canne à sucre",
+        "riz"
+      ],
+      "explanation": "Le panda passe une bonne partie de ses journées à mâcher : il lui faut des kilos de bambou chaque jour.",
+      "wikipedia": "Panda géant"
+    },
+    {
+      "id": "nature-a016",
+      "difficulty": 2,
+      "question": "De quel arbre le koala mange-t-il les feuilles ?",
+      "answer": "eucalyptus",
+      "accept": [],
+      "choices": [
+        "bambou",
+        "acacia",
+        "baobab"
+      ],
+      "explanation": "Le koala dort une vingtaine d'heures par jour, le temps de digérer ces feuilles peu nourrissantes.",
+      "wikipedia": "Koala"
+    },
+    {
+      "id": "nature-a017",
+      "difficulty": 1,
+      "question": "Quel animal australien se déplace en sautant, son petit dans une poche ?",
+      "answer": "kangourou",
+      "accept": [],
+      "choices": [
+        "koala",
+        "émeu",
+        "dingo"
+      ],
+      "explanation": "À la naissance, le petit kangourou ne mesure que deux centimètres environ.",
+      "wikipedia": "Kangourou"
+    },
+    {
+      "id": "nature-a018",
+      "difficulty": 2,
+      "question": "Quel rongeur est un emblème officiel du Canada ?",
+      "answer": "castor",
+      "accept": [],
+      "choices": [
+        "marmotte",
+        "écureuil",
+        "raton laveur"
+      ],
+      "explanation": "C'est le commerce de sa fourrure qui a fait du castor un symbole du pays.",
+      "wikipedia": "Castor du Canada"
+    },
+    {
+      "id": "nature-a019",
+      "difficulty": 2,
+      "question": "Quel oiseau est l'emblème des États-Unis ?",
+      "answer": "aigle",
+      "accept": [
+        "pygargue",
+        "pygargue à tête blanche",
+        "aigle à tête blanche",
+        "aigle chauve"
+      ],
+      "choices": [
+        "faucon",
+        "condor",
+        "dindon"
+      ],
+      "explanation": "Il s'agit précisément du pygargue à tête blanche, un rapace pêcheur d'Amérique du Nord.",
+      "wikipedia": "Pygargue à tête blanche"
+    },
+    {
+      "id": "nature-a020",
+      "difficulty": 1,
+      "question": "Quel animal noir et blanc figure sur le logo du WWF ?",
+      "answer": "panda",
+      "accept": [
+        "panda géant"
+      ],
+      "choices": [
+        "manchot",
+        "zèbre",
+        "orque"
+      ],
+      "explanation": "Le logo s'inspire de Chi-Chi, une femelle panda arrivée au zoo de Londres en 1961.",
+      "wikipedia": "Fonds mondial pour la nature"
+    },
+    {
+      "id": "nature-a021",
+      "difficulty": 1,
+      "question": "Quel est le plus gros animal du monde ?",
+      "answer": "baleine bleue",
+      "accept": [
+        "baleine",
+        "rorqual bleu"
+      ],
+      "choices": [
+        "cachalot",
+        "éléphant",
+        "requin-baleine"
+      ],
+      "explanation": "Elle peut mesurer 30 mètres de long, et se nourrit pourtant de minuscules crevettes, le krill.",
+      "wikipedia": "Baleine bleue"
+    },
+    {
+      "id": "nature-a022",
+      "difficulty": 3,
+      "question": "Quel est le plus grand poisson du monde ?",
+      "answer": "requin-baleine",
+      "accept": [
+        "requin baleine"
+      ],
+      "choices": [
+        "requin blanc",
+        "baleine bleue",
+        "raie manta"
+      ],
+      "explanation": "Ce géant est inoffensif pour l'homme : il se nourrit surtout de plancton.",
+      "wikipedia": "Requin-baleine"
+    },
+    {
+      "id": "nature-a023",
+      "difficulty": 1,
+      "question": "Combien de bras possède une pieuvre ?",
+      "answer": "huit",
+      "accept": [
+        "8"
+      ],
+      "choices": [
+        "six",
+        "dix",
+        "douze"
+      ],
+      "explanation": "Son autre nom, le poulpe, vient d'un mot grec qui signifie « plusieurs pieds ».",
+      "wikipedia": "Pieuvre"
+    },
+    {
+      "id": "nature-a024",
+      "difficulty": 1,
+      "question": "Dans la série télévisée du même nom, quel animal est Flipper ?",
+      "answer": "dauphin",
+      "accept": [
+        "grand dauphin"
+      ],
+      "choices": [
+        "phoque",
+        "orque",
+        "otarie"
+      ],
+      "explanation": "Le rôle de Flipper était tenu par plusieurs dauphins différents.",
+      "wikipedia": "Flipper le dauphin"
+    },
+    {
+      "id": "nature-a025",
+      "difficulty": 2,
+      "question": "Quel animal marin noir et blanc est aussi appelé épaulard ?",
+      "answer": "orque",
+      "accept": [],
+      "choices": [
+        "cachalot",
+        "marsouin",
+        "narval"
+      ],
+      "explanation": "Malgré son surnom de « baleine tueuse », l'orque appartient à la famille des dauphins.",
+      "wikipedia": "Orque"
+    },
+    {
+      "id": "nature-a026",
+      "difficulty": 1,
+      "question": "Quel animal marin à cinq branches porte le nom d'un astre ?",
+      "answer": "étoile de mer",
+      "accept": [
+        "étoile"
+      ],
+      "choices": [
+        "oursin",
+        "méduse",
+        "hippocampe"
+      ],
+      "explanation": "Si elle perd un bras, l'étoile de mer est capable de le faire repousser.",
+      "wikipedia": "Étoile de mer"
+    },
+    {
+      "id": "nature-a027",
+      "difficulty": 3,
+      "question": "Chez quel petit poisson est-ce le mâle qui porte les œufs ?",
+      "answer": "hippocampe",
+      "accept": [
+        "cheval de mer"
+      ],
+      "choices": [
+        "poisson-clown",
+        "saumon",
+        "requin"
+      ],
+      "explanation": "La femelle dépose ses œufs dans une poche sur le ventre du mâle, qui « accouche » ensuite des petits.",
+      "wikipedia": "Hippocampe (poisson)"
+    },
+    {
+      "id": "nature-a028",
+      "difficulty": 1,
+      "question": "Dans Le Monde de Nemo, quel poisson est Nemo ?",
+      "answer": "poisson-clown",
+      "accept": [
+        "poisson clown"
+      ],
+      "choices": [
+        "poisson rouge",
+        "poisson-chat",
+        "poisson-lune"
+      ],
+      "explanation": "Dans la nature, le poisson-clown vit à l'abri entre les tentacules d'une anémone de mer.",
+      "wikipedia": "Poisson-clown"
+    },
+    {
+      "id": "nature-a029",
+      "difficulty": 1,
+      "question": "Quel crustacé à pinces est connu pour marcher de côté ?",
+      "answer": "crabe",
+      "accept": [],
+      "choices": [
+        "homard",
+        "crevette",
+        "langouste"
+      ],
+      "explanation": "Le mot « cancer » vient du nom latin du crabe.",
+      "wikipedia": "Crabe"
+    },
+    {
+      "id": "nature-a030",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le petit du cerf et de la biche ?",
+      "answer": "faon",
+      "accept": [],
+      "choices": [
+        "marcassin",
+        "chevreau",
+        "cabri"
+      ],
+      "explanation": "Le pelage tacheté de blanc du faon l'aide à se fondre dans le sous-bois.",
+      "wikipedia": "Cerf élaphe"
+    },
+    {
+      "id": "nature-a031",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le petit du sanglier ?",
+      "answer": "marcassin",
+      "accept": [],
+      "choices": [
+        "porcelet",
+        "faon",
+        "goret"
+      ],
+      "explanation": "Le marcassin naît avec un pelage rayé, qui lui vaut parfois le surnom de « pyjama ».",
+      "wikipedia": "Sanglier"
+    },
+    {
+      "id": "nature-a032",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le petit de l'ours ?",
+      "answer": "ourson",
+      "accept": [],
+      "choices": [
+        "oursin",
+        "ourset",
+        "louveteau"
+      ],
+      "explanation": "L'oursin, lui, n'a rien à voir : son nom vient d'un vieux mot qui désignait le hérisson.",
+      "wikipedia": "Ours"
+    },
+    {
+      "id": "nature-a033",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le petit du loup ?",
+      "answer": "louveteau",
+      "accept": [],
+      "choices": [
+        "renardeau",
+        "louvet",
+        "chiot"
+      ],
+      "explanation": "Chez les scouts, on appelle aussi « louveteaux » les plus jeunes garçons.",
+      "wikipedia": "Loup"
+    },
+    {
+      "id": "nature-a034",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le petit du renard ?",
+      "answer": "renardeau",
+      "accept": [],
+      "choices": [
+        "renardon",
+        "louveteau",
+        "goupillon"
+      ],
+      "explanation": "Les renardeaux naissent au printemps, au fond d'un terrier.",
+      "wikipedia": "Renard roux"
+    },
+    {
+      "id": "nature-a035",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on la femelle du sanglier ?",
+      "answer": "laie",
+      "accept": [],
+      "choices": [
+        "truie",
+        "hase",
+        "biche"
+      ],
+      "explanation": "Le même mot désigne aussi un chemin tracé dans une forêt.",
+      "wikipedia": "Sanglier"
+    },
+    {
+      "id": "nature-a036",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la femelle du cerf ?",
+      "answer": "biche",
+      "accept": [],
+      "choices": [
+        "chevrette",
+        "laie",
+        "daine"
+      ],
+      "explanation": "Contrairement au cerf, la biche ne porte pas de bois sur la tête.",
+      "wikipedia": "Cerf élaphe"
+    },
+    {
+      "id": "nature-a037",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le cri du cerf à la saison des amours ?",
+      "answer": "brame",
+      "accept": [
+        "bramer",
+        "brâme",
+        "il brame"
+      ],
+      "choices": [
+        "barrissement",
+        "mugissement",
+        "hennissement"
+      ],
+      "explanation": "Chaque automne, des promeneurs vont en forêt à la tombée du jour pour écouter le brame.",
+      "wikipedia": "Brame"
+    },
+    {
+      "id": "nature-a038",
+      "difficulty": 3,
+      "question": "De quelle couleur est la peau de l'ours polaire, sous sa fourrure ?",
+      "answer": "noire",
+      "accept": [
+        "noir"
+      ],
+      "choices": [
+        "blanche",
+        "rose",
+        "grise"
+      ],
+      "explanation": "Ses poils ne sont pas vraiment blancs non plus : ils sont translucides.",
+      "wikipedia": "Ours blanc"
+    },
+    {
+      "id": "nature-a039",
+      "difficulty": 2,
+      "question": "Quel oiseau de l'Antarctique, souvent confondu avec le pingouin, ne sait pas voler ?",
+      "answer": "manchot",
+      "accept": [
+        "manchot empereur"
+      ],
+      "choices": [
+        "albatros",
+        "cormoran",
+        "macareux"
+      ],
+      "explanation": "Le vrai pingouin, lui, vit dans l'hémisphère Nord et vole parfaitement.",
+      "wikipedia": "Manchot"
+    },
+    {
+      "id": "nature-a040",
+      "difficulty": 2,
+      "question": "Quel mammifère marin moustachu porte deux longues défenses ?",
+      "answer": "morse",
+      "accept": [],
+      "choices": [
+        "phoque",
+        "otarie",
+        "éléphant de mer"
+      ],
+      "explanation": "Le morse se sert de ses défenses pour se hisser sur la glace.",
+      "wikipedia": "Morse (animal)"
+    },
+    {
+      "id": "nature-a041",
+      "difficulty": 3,
+      "question": "Quel animal de l'Arctique est surnommé la licorne des mers ?",
+      "answer": "narval",
+      "accept": [],
+      "choices": [
+        "espadon",
+        "béluga",
+        "dugong"
+      ],
+      "explanation": "Sa « corne » torsadée est en réalité une dent, qui peut dépasser deux mètres.",
+      "wikipedia": "Narval"
+    },
+    {
+      "id": "nature-a042",
+      "difficulty": 1,
+      "question": "Quel animal tire le traîneau du père Noël ?",
+      "answer": "renne",
+      "accept": [
+        "rennes"
+      ],
+      "choices": [
+        "élan",
+        "cerf",
+        "chien"
+      ],
+      "explanation": "Chez le renne, la femelle porte des bois elle aussi, ce qui est unique chez les cervidés.",
+      "wikipedia": "Renne"
+    },
+    {
+      "id": "nature-a043",
+      "difficulty": 2,
+      "question": "Quel est le plus grand félin du monde ?",
+      "answer": "tigre",
+      "accept": [
+        "tigre de Sibérie"
+      ],
+      "choices": [
+        "lion",
+        "jaguar",
+        "léopard"
+      ],
+      "explanation": "Contrairement à la plupart des félins, le tigre aime l'eau et nage très bien.",
+      "wikipedia": "Tigre"
+    },
+    {
+      "id": "nature-a044",
+      "difficulty": 2,
+      "question": "Dans Le Livre de la jungle, quel félin est Bagheera ?",
+      "answer": "panthère",
+      "accept": [
+        "panthère noire",
+        "léopard"
+      ],
+      "choices": [
+        "tigre",
+        "jaguar",
+        "puma"
+      ],
+      "explanation": "Une panthère noire est un léopard dont le pelage est entièrement sombre.",
+      "wikipedia": "Bagheera"
+    },
+    {
+      "id": "nature-a045",
+      "difficulty": 1,
+      "question": "Quel reptile est célèbre pour changer de couleur ?",
+      "answer": "caméléon",
+      "accept": [],
+      "choices": [
+        "iguane",
+        "gecko",
+        "salamandre"
+      ],
+      "explanation": "Ses yeux bougent indépendamment l'un de l'autre, et sa langue jaillit pour attraper les insectes.",
+      "wikipedia": "Caméléon"
+    },
+    {
+      "id": "nature-a046",
+      "difficulty": 2,
+      "question": "Quel animal d'Amérique du Sud, suspendu aux branches, est réputé pour sa lenteur ?",
+      "answer": "paresseux",
+      "accept": [
+        "aï"
+      ],
+      "choices": [
+        "koala",
+        "tatou",
+        "tapir"
+      ],
+      "explanation": "Il bouge si peu que des algues poussent dans son pelage et lui donnent un reflet vert.",
+      "wikipedia": "Paresseux"
+    },
+    {
+      "id": "nature-a047",
+      "difficulty": 2,
+      "question": "Quel oiseau tropical est reconnaissable à son énorme bec coloré ?",
+      "answer": "toucan",
+      "accept": [],
+      "choices": [
+        "perroquet",
+        "pélican",
+        "colibri"
+      ],
+      "explanation": "Son bec a l'air lourd mais il est creux et très léger.",
+      "wikipedia": "Toucan"
+    },
+    {
+      "id": "nature-a048",
+      "difficulty": 1,
+      "question": "Quel oiseau tropical est réputé pour répéter les mots qu'on lui apprend ?",
+      "answer": "perroquet",
+      "accept": [],
+      "choices": [
+        "toucan",
+        "colibri",
+        "paon"
+      ],
+      "explanation": "Certains perroquets peuvent vivre plus de cinquante ans.",
+      "wikipedia": "Perroquet"
+    },
+    {
+      "id": "nature-a049",
+      "difficulty": 2,
+      "question": "Quel est le plus petit oiseau du monde ?",
+      "answer": "colibri",
+      "accept": [
+        "oiseau-mouche",
+        "oiseau mouche",
+        "colibri d'Elena"
+      ],
+      "choices": [
+        "roitelet",
+        "moineau",
+        "mésange"
+      ],
+      "explanation": "Le colibri est aussi le seul oiseau capable de voler en marche arrière.",
+      "wikipedia": "Colibri"
+    },
+    {
+      "id": "nature-a050",
+      "difficulty": 2,
+      "question": "Quel serpent se dresse et déploie son capuchon devant les charmeurs de serpents ?",
+      "answer": "cobra",
+      "accept": [
+        "naja",
+        "cobra royal"
+      ],
+      "choices": [
+        "vipère",
+        "python",
+        "boa"
+      ],
+      "explanation": "Le serpent est sourd à la musique : il suit surtout les mouvements de la flûte.",
+      "wikipedia": "Cobra"
+    },
+    {
+      "id": "nature-a051",
+      "difficulty": 3,
+      "question": "Quel est le plus grand félin du continent américain ?",
+      "answer": "jaguar",
+      "accept": [],
+      "choices": [
+        "puma",
+        "léopard",
+        "guépard"
+      ],
+      "explanation": "Le jaguar est le troisième plus grand félin du monde, derrière le tigre et le lion.",
+      "wikipedia": "Jaguar"
+    },
+    {
+      "id": "nature-a052",
+      "difficulty": 2,
+      "question": "Quel singe est considéré comme le plus proche cousin de l'homme ?",
+      "answer": "chimpanzé",
+      "accept": [
+        "bonobo"
+      ],
+      "choices": [
+        "gorille",
+        "orang-outan",
+        "macaque"
+      ],
+      "explanation": "Nous partageons environ 98 % de notre ADN avec le chimpanzé.",
+      "wikipedia": "Chimpanzé"
+    },
+    {
+      "id": "nature-a053",
+      "difficulty": 1,
+      "question": "Combien de bosses possède un dromadaire ?",
+      "answer": "une",
+      "accept": [
+        "1",
+        "une seule",
+        "un"
+      ],
+      "choices": [
+        "deux",
+        "trois",
+        "aucune"
+      ],
+      "explanation": "Sa bosse ne contient pas d'eau : c'est une réserve de graisse.",
+      "wikipedia": "Dromadaire"
+    },
+    {
+      "id": "nature-a054",
+      "difficulty": 3,
+      "question": "Quel petit renard du désert possède de très grandes oreilles ?",
+      "answer": "fennec",
+      "accept": [
+        "renard des sables"
+      ],
+      "choices": [
+        "chacal",
+        "coyote",
+        "suricate"
+      ],
+      "explanation": "Ses grandes oreilles lui servent à évacuer la chaleur.",
+      "wikipedia": "Fennec"
+    },
+    {
+      "id": "nature-a055",
+      "difficulty": 3,
+      "question": "Dans Le Roi lion, quel animal est Timon ?",
+      "answer": "suricate",
+      "accept": [],
+      "choices": [
+        "mangouste",
+        "lémurien",
+        "marmotte"
+      ],
+      "explanation": "Les suricates montent la garde à tour de rôle, dressés sur leurs pattes arrière.",
+      "wikipedia": "Suricate"
+    },
+    {
+      "id": "nature-a056",
+      "difficulty": 3,
+      "question": "Quel rapace est l'oiseau le plus rapide du monde ?",
+      "answer": "faucon pèlerin",
+      "accept": [
+        "faucon"
+      ],
+      "choices": [
+        "aigle royal",
+        "martinet",
+        "hirondelle"
+      ],
+      "explanation": "Quand il pique sur une proie, le faucon pèlerin peut dépasser 300 km/h.",
+      "wikipedia": "Faucon pèlerin"
+    },
+    {
+      "id": "nature-a057",
+      "difficulty": 1,
+      "question": "Quel reptile à carapace peut vivre plus de cent ans ?",
+      "answer": "tortue",
+      "accept": [
+        "tortue géante"
+      ],
+      "choices": [
+        "crocodile",
+        "iguane",
+        "caméléon"
+      ],
+      "explanation": "Les tortues existaient déjà au temps des dinosaures.",
+      "wikipedia": "Tortue"
+    },
+    {
+      "id": "nature-a058",
+      "difficulty": 3,
+      "question": "Quel est le plus grand lézard du monde ?",
+      "answer": "dragon de Komodo",
+      "accept": [
+        "varan de Komodo",
+        "varan",
+        "komodo"
+      ],
+      "choices": [
+        "iguane",
+        "caméléon",
+        "gecko"
+      ],
+      "explanation": "Il vit sur quelques îles d'Indonésie et peut dépasser deux mètres de long.",
+      "wikipedia": "Dragon de Komodo"
+    },
+    {
+      "id": "nature-a059",
+      "difficulty": 3,
+      "question": "Combien de cœurs possède une pieuvre ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "deux",
+        "un",
+        "huit"
+      ],
+      "explanation": "Autre bizarrerie : son sang est bleu.",
+      "wikipedia": "Pieuvre"
+    },
+    {
+      "id": "nature-a060",
+      "difficulty": 3,
+      "question": "Quel mammifère australien à bec de canard pond des œufs ?",
+      "answer": "ornithorynque",
+      "accept": [],
+      "choices": [
+        "kangourou",
+        "wombat",
+        "castor"
+      ],
+      "explanation": "Le mâle possède un aiguillon venimeux sur les pattes arrière.",
+      "wikipedia": "Ornithorynque"
+    },
+    {
+      "id": "nature-a061",
+      "difficulty": 1,
+      "question": "Quel mammifère volant dort la tête en bas ?",
+      "answer": "chauve-souris",
+      "accept": [
+        "chauve souris"
+      ],
+      "choices": [
+        "écureuil volant",
+        "loir",
+        "hibou"
+      ],
+      "explanation": "Pour se diriger dans le noir, elle émet des ultrasons et écoute leur écho.",
+      "wikipedia": "Chiroptera"
+    },
+    {
+      "id": "nature-a062",
+      "difficulty": 2,
+      "question": "Quel rongeur des Alpes siffle pour prévenir les autres du danger ?",
+      "answer": "marmotte",
+      "accept": [],
+      "choices": [
+        "castor",
+        "écureuil",
+        "chamois"
+      ],
+      "explanation": "La marmotte hiberne environ six mois par an au fond de son terrier.",
+      "wikipedia": "Marmotte"
+    },
+    {
+      "id": "nature-a063",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un animal qui ne mange que des végétaux ?",
+      "answer": "herbivore",
+      "accept": [],
+      "choices": [
+        "carnivore",
+        "omnivore",
+        "insectivore"
+      ],
+      "explanation": "Les plus gros animaux terrestres, éléphants, rhinocéros et hippopotames, sont tous herbivores.",
+      "wikipedia": "Herbivore"
+    },
+    {
+      "id": "nature-a064",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un animal qui mange de tout, comme l'ours ou l'homme ?",
+      "answer": "omnivore",
+      "accept": [],
+      "choices": [
+        "carnivore",
+        "herbivore",
+        "gourmand"
+      ],
+      "explanation": "Le mot vient du latin omnis, « tout », et vorare, « dévorer ».",
+      "wikipedia": "Omnivore"
+    },
+    {
+      "id": "nature-a065",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un animal qui se nourrit de cadavres ?",
+      "answer": "charognard",
+      "accept": [
+        "nécrophage"
+      ],
+      "choices": [
+        "prédateur",
+        "parasite",
+        "carnassier"
+      ],
+      "explanation": "Les charognards jouent le rôle d'éboueurs de la nature.",
+      "wikipedia": "Charognard"
+    },
+    {
+      "id": "nature-a066",
+      "difficulty": 1,
+      "question": "Quel animal complète l'expression « verser des larmes de… » ?",
+      "answer": "crocodile",
+      "accept": [],
+      "choices": [
+        "serpent",
+        "clown",
+        "joie"
+      ],
+      "explanation": "On croyait autrefois que le crocodile pleurait pour attirer ses proies.",
+      "wikipedia": "Larmes de crocodile"
+    },
+    {
+      "id": "nature-a067",
+      "difficulty": 1,
+      "question": "Selon l'idée reçue, quel oiseau enfouit sa tête dans le sable quand il a peur ?",
+      "answer": "autruche",
+      "accept": [],
+      "choices": [
+        "émeu",
+        "dindon",
+        "flamant rose"
+      ],
+      "explanation": "En réalité, elle ne le fait jamais : elle baisse simplement la tête au ras du sol.",
+      "wikipedia": "Autruche"
+    },
+    {
+      "id": "nature-a068",
+      "difficulty": 1,
+      "question": "Quel grand oiseau des lagunes doit sa couleur aux crevettes qu'il mange ?",
+      "answer": "flamant rose",
+      "accept": [
+        "flamant"
+      ],
+      "choices": [
+        "ibis",
+        "héron",
+        "cigogne"
+      ],
+      "explanation": "À la naissance, le poussin du flamant est gris.",
+      "wikipedia": "Flamant rose"
+    },
+    {
+      "id": "nature-a069",
+      "difficulty": 3,
+      "question": "Quel oiseau marin possède la plus grande envergure du monde ?",
+      "answer": "albatros",
+      "accept": [
+        "albatros hurleur"
+      ],
+      "choices": [
+        "condor",
+        "pélican",
+        "goéland"
+      ],
+      "explanation": "Ses ailes déployées peuvent dépasser trois mètres d'un bout à l'autre.",
+      "wikipedia": "Albatros hurleur"
+    },
+    {
+      "id": "nature-a070",
+      "difficulty": 2,
+      "question": "Quel oiseau pêcheur possède une grande poche sous le bec ?",
+      "answer": "pélican",
+      "accept": [],
+      "choices": [
+        "cormoran",
+        "héron",
+        "toucan"
+      ],
+      "explanation": "Cette poche lui sert d'épuisette pour attraper les poissons.",
+      "wikipedia": "Pélican"
+    },
+    {
+      "id": "nature-a071",
+      "difficulty": 2,
+      "question": "Quel rapace au cou déplumé se nourrit de cadavres ?",
+      "answer": "vautour",
+      "accept": [
+        "condor"
+      ],
+      "choices": [
+        "aigle",
+        "buse",
+        "faucon"
+      ],
+      "explanation": "Son cou nu lui évite de se salir les plumes quand il plonge la tête dans une carcasse.",
+      "wikipedia": "Vautour"
+    },
+    {
+      "id": "nature-a072",
+      "difficulty": 1,
+      "question": "Quel animal porte un dard venimeux au bout de la queue ?",
+      "answer": "scorpion",
+      "accept": [],
+      "choices": [
+        "mygale",
+        "tarentule",
+        "lézard"
+      ],
+      "explanation": "Le scorpion n'est pas un insecte mais un cousin des araignées, avec huit pattes.",
+      "wikipedia": "Scorpion"
+    },
+    {
+      "id": "nature-a073",
+      "difficulty": 1,
+      "question": "Quel animal marin gélatineux est redouté des baigneurs pour ses piqûres ?",
+      "answer": "méduse",
+      "accept": [],
+      "choices": [
+        "anémone de mer",
+        "pieuvre",
+        "raie"
+      ],
+      "explanation": "La méduse est composée d'eau à plus de 95 % et n'a ni cerveau ni cœur.",
+      "wikipedia": "Méduse (animal)"
+    },
+    {
+      "id": "nature-a074",
+      "difficulty": 2,
+      "question": "Quel requin est la vedette du film Les Dents de la mer ?",
+      "answer": "requin blanc",
+      "accept": [
+        "grand requin blanc",
+        "grand blanc"
+      ],
+      "choices": [
+        "requin-tigre",
+        "requin-marteau",
+        "requin bleu"
+      ],
+      "explanation": "Le film de Steven Spielberg a donné au grand requin blanc une réputation de mangeur d'hommes.",
+      "wikipedia": "Grand requin blanc"
+    },
+    {
+      "id": "nature-a075",
+      "difficulty": 3,
+      "question": "Quel mammifère marin casse les coquillages sur son ventre à l'aide d'une pierre ?",
+      "answer": "loutre de mer",
+      "accept": [
+        "loutre"
+      ],
+      "choices": [
+        "phoque",
+        "castor",
+        "otarie"
+      ],
+      "explanation": "Les loutres de mer dorment en flottant sur le dos.",
+      "wikipedia": "Loutre de mer"
+    },
+    {
+      "id": "nature-a076",
+      "difficulty": 2,
+      "question": "Quel rongeur est couvert de longs piquants noirs et blancs ?",
+      "answer": "porc-épic",
+      "accept": [
+        "porc épic",
+        "porc-epic"
+      ],
+      "choices": [
+        "hérisson",
+        "ragondin",
+        "castor"
+      ],
+      "explanation": "Contrairement à la légende, le porc-épic ne peut pas lancer ses piquants.",
+      "wikipedia": "Porc-épic"
+    },
+    {
+      "id": "nature-a077",
+      "difficulty": 3,
+      "question": "Quel grand cervidé est appelé orignal au Canada ?",
+      "answer": "élan",
+      "accept": [],
+      "choices": [
+        "renne",
+        "cerf",
+        "bison"
+      ],
+      "explanation": "C'est le plus grand des cervidés : ses bois aplatis ressemblent à des pelles.",
+      "wikipedia": "Élan"
+    },
+    {
+      "id": "nature-a078",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un groupe de loups ?",
+      "answer": "meute",
+      "accept": [],
+      "choices": [
+        "horde",
+        "troupeau",
+        "harde"
+      ],
+      "explanation": "La meute est une famille, généralement menée par un couple.",
+      "wikipedia": "Loup"
+    },
+    {
+      "id": "nature-a079",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un groupe de poissons qui nagent ensemble ?",
+      "answer": "banc",
+      "accept": [],
+      "choices": [
+        "essaim",
+        "troupeau",
+        "colonie"
+      ],
+      "explanation": "Se serrer les uns contre les autres permet de dérouter les prédateurs.",
+      "wikipedia": "Banc de poissons"
+    },
+    {
+      "id": "nature-a080",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on l'abri que le castor construit sur l'eau ?",
+      "answer": "hutte",
+      "accept": [],
+      "choices": [
+        "terrier",
+        "tanière",
+        "nid"
+      ],
+      "explanation": "L'entrée de la hutte se trouve sous l'eau, à l'abri des prédateurs.",
+      "wikipedia": "Castor (genre)"
+    },
+    {
+      "id": "nature-a081",
+      "difficulty": 2,
+      "question": "Quel oiseau de l'île Maurice, incapable de voler, a disparu au XVIIe siècle ?",
+      "answer": "dodo",
+      "accept": [
+        "dronte"
+      ],
+      "choices": [
+        "kiwi",
+        "émeu",
+        "moa"
+      ],
+      "explanation": "Le dodo apparaît dans Alice au pays des merveilles.",
+      "wikipedia": "Dodo (oiseau)"
+    },
+    {
+      "id": "nature-a082",
+      "difficulty": 1,
+      "question": "Quel célèbre dinosaure carnivore est surnommé le T. rex ?",
+      "answer": "tyrannosaure",
+      "accept": [
+        "tyrannosaurus",
+        "tyrannosaurus rex",
+        "tyrannosaure rex"
+      ],
+      "choices": [
+        "vélociraptor",
+        "diplodocus",
+        "tricératops"
+      ],
+      "explanation": "Ses bras étaient minuscules par rapport à son corps.",
+      "wikipedia": "Tyrannosaurus"
+    },
+    {
+      "id": "nature-a083",
+      "difficulty": 2,
+      "question": "Dans le célèbre roman de Herman Melville, quel animal est Moby Dick ?",
+      "answer": "baleine",
+      "accept": [
+        "cachalot",
+        "baleine blanche",
+        "cachalot blanc"
+      ],
+      "choices": [
+        "requin",
+        "orque",
+        "pieuvre"
+      ],
+      "explanation": "Moby Dick est précisément un cachalot blanc, traqué par le capitaine Achab.",
+      "wikipedia": "Moby Dick"
+    },
+    {
+      "id": "nature-a084",
+      "difficulty": 1,
+      "question": "À quelle classe d'animaux appartient le dauphin ?",
+      "answer": "mammifères",
+      "accept": [
+        "mammifère",
+        "mammifères marins"
+      ],
+      "choices": [
+        "poissons",
+        "reptiles",
+        "amphibiens"
+      ],
+      "explanation": "Comme nous, le dauphin respire de l'air et allaite ses petits.",
+      "wikipedia": "Dauphin"
+    },
+    {
+      "id": "nature-a085",
+      "difficulty": 1,
+      "question": "Quel animal des Andes est connu pour cracher quand il est agacé ?",
+      "answer": "lama",
+      "accept": [],
+      "choices": [
+        "chameau",
+        "mouton",
+        "âne"
+      ],
+      "explanation": "Le lama est un cousin du chameau, mais sans bosse.",
+      "wikipedia": "Lama (animal)"
+    },
+    {
+      "id": "nature-a086",
+      "difficulty": 2,
+      "question": "Quel grand rapace est l'oiseau emblématique de la cordillère des Andes ?",
+      "answer": "condor",
+      "accept": [
+        "condor des Andes"
+      ],
+      "choices": [
+        "aigle",
+        "faucon",
+        "albatros"
+      ],
+      "explanation": "Avec plus de trois mètres d'envergure, c'est l'un des plus grands oiseaux volants.",
+      "wikipedia": "Condor des Andes"
+    },
+    {
+      "id": "nature-a087",
+      "difficulty": 2,
+      "question": "Quel gros bovin sauvage était chassé par les Indiens des plaines d'Amérique ?",
+      "answer": "bison",
+      "accept": [
+        "bison d'Amérique"
+      ],
+      "choices": [
+        "buffle",
+        "yack",
+        "élan"
+      ],
+      "explanation": "Buffalo Bill doit son surnom aux milliers de bisons qu'il a abattus.",
+      "wikipedia": "Bison d'Amérique du Nord"
+    },
+    {
+      "id": "nature-a088",
+      "difficulty": 2,
+      "question": "Dans le dessin animé, quel animal poursuit sans cesse Bip Bip ?",
+      "answer": "coyote",
+      "accept": [],
+      "choices": [
+        "loup",
+        "renard",
+        "chacal"
+      ],
+      "explanation": "Bip Bip est lui aussi un vrai animal : le grand géocoucou, un oiseau coureur.",
+      "wikipedia": "Bip Bip et Coyote"
+    },
+    {
+      "id": "nature-a089",
+      "difficulty": 2,
+      "question": "Quel animal masqué d'Amérique du Nord semble laver sa nourriture avant de la manger ?",
+      "answer": "raton laveur",
+      "accept": [
+        "raton-laveur"
+      ],
+      "choices": [
+        "blaireau",
+        "castor",
+        "loutre"
+      ],
+      "explanation": "Son masque noir autour des yeux lui donne un air de petit bandit.",
+      "wikipedia": "Raton laveur"
+    },
+    {
+      "id": "nature-a090",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on les mammifères à poche comme le kangourou ?",
+      "answer": "marsupiaux",
+      "accept": [
+        "marsupial"
+      ],
+      "choices": [
+        "rongeurs",
+        "primates",
+        "ruminants"
+      ],
+      "explanation": "Le koala et le wombat sont aussi des marsupiaux.",
+      "wikipedia": "Marsupialia"
+    },
+    {
+      "id": "nature-a091",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le changement de peau du serpent ?",
+      "answer": "mue",
+      "accept": [],
+      "choices": [
+        "métamorphose",
+        "éclosion",
+        "hibernation"
+      ],
+      "explanation": "Le serpent abandonne sa vieille peau d'une seule pièce, comme une chaussette retournée.",
+      "wikipedia": "Mue"
+    },
+    {
+      "id": "nature-a092",
+      "difficulty": 2,
+      "question": "Quel mammifère couvert d'écailles a été soupçonné au début de la pandémie de Covid-19 ?",
+      "answer": "pangolin",
+      "accept": [],
+      "choices": [
+        "tatou",
+        "hérisson",
+        "varan"
+      ],
+      "explanation": "En cas de danger, le pangolin se roule en boule.",
+      "wikipedia": "Pangolin"
+    },
+    {
+      "id": "nature-a093",
+      "difficulty": 2,
+      "question": "Quel poisson possède un long rostre en forme d'épée ?",
+      "answer": "espadon",
+      "accept": [],
+      "choices": [
+        "requin-marteau",
+        "barracuda",
+        "thon"
+      ],
+      "explanation": "Son nom vient de l'italien spadone, « grande épée ».",
+      "wikipedia": "Espadon"
+    },
+    {
+      "id": "nature-a094",
+      "difficulty": 1,
+      "question": "Quel coquillage est connu pour fabriquer des perles ?",
+      "answer": "huître",
+      "accept": [
+        "huitre",
+        "huître perlière"
+      ],
+      "choices": [
+        "moule",
+        "palourde",
+        "bulot"
+      ],
+      "explanation": "La perle se forme couche après couche autour d'un corps étranger entré dans la coquille.",
+      "wikipedia": "Perle"
+    },
+    {
+      "id": "nature-a095",
+      "difficulty": 3,
+      "question": "Quel crustacé s'abrite dans la coquille vide d'un autre animal ?",
+      "answer": "bernard-l'ermite",
+      "accept": [
+        "bernard l'ermite",
+        "bernard-l'hermite",
+        "bernard l'hermite",
+        "pagure"
+      ],
+      "choices": [
+        "crabe",
+        "crevette",
+        "homard"
+      ],
+      "explanation": "Quand il grandit, il doit déménager dans une coquille plus grande.",
+      "wikipedia": "Paguroidea"
+    },
+    {
+      "id": "nature-a096",
+      "difficulty": 2,
+      "question": "Quel félin d'Europe porte des pinceaux de poils au bout des oreilles ?",
+      "answer": "lynx",
+      "accept": [],
+      "choices": [
+        "chat sauvage",
+        "puma",
+        "guépard"
+      ],
+      "explanation": "Le lynx vit encore en France, notamment dans le massif du Jura.",
+      "wikipedia": "Lynx boréal"
+    },
+    {
+      "id": "nature-a097",
+      "difficulty": 3,
+      "question": "Quel animal appelait-on « goupil » au Moyen Âge ?",
+      "answer": "renard",
+      "accept": [],
+      "choices": [
+        "loup",
+        "blaireau",
+        "lièvre"
+      ],
+      "explanation": "Le Roman de Renart a eu tant de succès que le prénom du héros a remplacé le mot goupil.",
+      "wikipedia": "Roman de Renart"
+    },
+    {
+      "id": "nature-a098",
+      "difficulty": 2,
+      "question": "Quel animal est la proie favorite de l'ours polaire ?",
+      "answer": "phoque",
+      "accept": [
+        "phoques"
+      ],
+      "choices": [
+        "manchot",
+        "saumon",
+        "morse"
+      ],
+      "explanation": "Il ne croise jamais de manchots : ceux-ci vivent à l'autre bout de la planète.",
+      "wikipedia": "Ours blanc"
+    },
+    {
+      "id": "nature-a099",
+      "difficulty": 1,
+      "question": "Quel animal complète l'expression « malin comme un… » ?",
+      "answer": "singe",
+      "accept": [],
+      "choices": [
+        "renard",
+        "chat",
+        "âne"
+      ],
+      "explanation": "Certains singes se servent d'outils, par exemple de pierres pour casser des noix.",
+      "wikipedia": "Singe"
+    }
+  ]
+}

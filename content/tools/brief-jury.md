@@ -79,6 +79,6 @@ Sois aussi sévère qu'un producteur de jeu télé : une question où le public 
 node /home/user/serendip/content/tools/jury.cjs check <lot> <juré>
 ```
 
-Corrige jusqu'à « OK ». N'écris que tes deux fichiers ; ne modifie rien d'autre et ne fais pas de commit.
+Corrige jusqu'à « OK ». N'écris que tes deux fichiers ; ne modifie rien d'autre et ne fais pas de commit. Si tu as besoin de fichiers temporaires, mets-les dans ton propre dossier `/tmp/claude-0/s/966676747385/scratchpad/jury/<lot>.<juré>/` : d'autres jurés travaillent en même temps.
 
 Compte rendu final, en 8 lignes au plus : nombre de questions jugées ; nombre par flag ; moyenne de tes estimations `cash` ; nombre de réponses à l'aveugle qui différaient, avec les 3 cas les plus intéressants ; ton impression d'ensemble sur le lot (ton « jeu télé » respecté ou non).

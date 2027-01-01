@@ -1,0 +1,3187 @@
+{
+  "category": "langue",
+  "questions": [
+    {
+      "id": "langue-a001",
+      "difficulty": 1,
+      "question": "À quel animal donne-t-on sa langue quand on renonce à deviner ?",
+      "answer": "chat",
+      "accept": [],
+      "choices": [
+        "chien",
+        "perroquet",
+        "loup"
+      ],
+      "explanation": "Donner sa langue au chat, c'est s'avouer incapable de trouver la solution et demander la réponse.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a002",
+      "difficulty": 1,
+      "question": "Que font les souris quand le chat n'est pas là, selon le proverbe ?",
+      "answer": "elles dansent",
+      "accept": [
+        "dansent",
+        "danser",
+        "danse",
+        "dansent"
+      ],
+      "choices": [
+        "elles s'amusent",
+        "elles chantent",
+        "elles dorment"
+      ],
+      "explanation": "Le proverbe dit que, sans surveillance, chacun en profite : quand le chat n'est pas là, les souris dansent.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a003",
+      "difficulty": 1,
+      "question": "De quel animal ne faut-il pas vendre la peau avant de l'avoir tué ?",
+      "answer": "ours",
+      "accept": [],
+      "choices": [
+        "loup",
+        "renard",
+        "lion"
+      ],
+      "explanation": "Dans la fable de La Fontaine, deux compagnons vendent d'avance la peau d'un ours… qui est encore bien vivant.",
+      "wikipedia": "L'Ours et les Deux Compagnons"
+    },
+    {
+      "id": "langue-a004",
+      "difficulty": 1,
+      "question": "Quel animal « pose »-t-on à quelqu'un quand on ne vient pas au rendez-vous ?",
+      "answer": "lapin",
+      "accept": [],
+      "choices": [
+        "lièvre",
+        "pigeon",
+        "canard"
+      ],
+      "explanation": "Poser un lapin, c'est ne pas venir à un rendez-vous ; autrefois, c'était aussi partir sans payer.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a005",
+      "difficulty": 1,
+      "question": "De quel animal « voit-on la queue » quand on parle de lui, selon le proverbe ?",
+      "answer": "loup",
+      "accept": [],
+      "choices": [
+        "renard",
+        "diable",
+        "chat"
+      ],
+      "explanation": "On le dit quand une personne arrive pile au moment où l'on parlait d'elle.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a006",
+      "difficulty": 1,
+      "question": "Quel animal est réputé avoir une mémoire qui n'oublie rien ?",
+      "answer": "éléphant",
+      "accept": [],
+      "choices": [
+        "dauphin",
+        "cheval",
+        "chien"
+      ],
+      "explanation": "Avoir une mémoire d'éléphant, c'est avoir une mémoire exceptionnelle… et parfois être un peu rancunier.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a007",
+      "difficulty": 1,
+      "question": "Quel reptile verse des larmes hypocrites, selon l'expression ?",
+      "answer": "crocodile",
+      "accept": [],
+      "choices": [
+        "serpent",
+        "lézard",
+        "tortue"
+      ],
+      "explanation": "Une vieille légende voulait que le crocodile pleure pour attirer ses proies, ou en les dévorant.",
+      "wikipedia": "Larmes de crocodile"
+    },
+    {
+      "id": "langue-a008",
+      "difficulty": 1,
+      "question": "Quel oiseau donne son nom à un très grand froid : « un froid de… » ?",
+      "answer": "canard",
+      "accept": [],
+      "choices": [
+        "pingouin",
+        "oie",
+        "corbeau"
+      ],
+      "explanation": "L'expression vient de la chasse au canard, qui se pratique en hiver, par grand froid.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a009",
+      "difficulty": 1,
+      "question": "De quel oiseau de basse-cour a-t-on « la chair » quand on frissonne ?",
+      "answer": "poule",
+      "accept": [],
+      "choices": [
+        "oie",
+        "canard",
+        "dinde"
+      ],
+      "explanation": "Avoir la chair de poule, c'est avoir la peau hérissée par le froid ou la peur, comme celle d'une volaille plumée.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a010",
+      "difficulty": 1,
+      "question": "Que devront avoir les poules le jour où l'impossible arrivera ?",
+      "answer": "dents",
+      "accept": [
+        "des dents"
+      ],
+      "choices": [
+        "cornes",
+        "oreilles",
+        "moustaches"
+      ],
+      "explanation": "« Quand les poules auront des dents » est une façon imagée de dire « jamais ».",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a011",
+      "difficulty": 1,
+      "question": "Que met-on « avant les bœufs » quand on fait les choses dans le désordre ?",
+      "answer": "charrue",
+      "accept": [],
+      "choices": [
+        "charrette",
+        "foin",
+        "ferme"
+      ],
+      "explanation": "Mettre la charrue avant les bœufs, c'est faire les choses dans le mauvais sens.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a012",
+      "difficulty": 1,
+      "question": "Comment finit le proverbe « Qui vole un œuf vole un… » ?",
+      "answer": "bœuf",
+      "accept": [
+        "boeuf"
+      ],
+      "choices": [
+        "veau",
+        "poulet",
+        "trésor"
+      ],
+      "explanation": "Le proverbe prévient qu'un petit voleur deviendra grand : il joue sur la rime entre œuf et bœuf.",
+      "wikipedia": "Proverbe"
+    },
+    {
+      "id": "langue-a013",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « passer du coq à… » ?",
+      "answer": "âne",
+      "accept": [
+        "l'âne",
+        "ane"
+      ],
+      "choices": [
+        "poule",
+        "oie",
+        "cheval"
+      ],
+      "explanation": "Passer du coq à l'âne, c'est changer brusquement de sujet dans une conversation.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a014",
+      "difficulty": 1,
+      "question": "Dans quoi le poisson de l'expression est-il parfaitement à son aise ?",
+      "answer": "eau",
+      "accept": [
+        "l'eau",
+        "dans l'eau"
+      ],
+      "choices": [
+        "bocal",
+        "mer",
+        "rivière"
+      ],
+      "explanation": "Être comme un poisson dans l'eau, c'est se sentir parfaitement à l'aise là où l'on est.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a015",
+      "difficulty": 2,
+      "question": "Quel animal « noie »-t-on quand on embrouille tout pour éviter de répondre ?",
+      "answer": "poisson",
+      "accept": [],
+      "choices": [
+        "chat",
+        "canard",
+        "crapaud"
+      ],
+      "explanation": "Noyer le poisson, c'est créer la confusion pour esquiver une question gênante.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a016",
+      "difficulty": 1,
+      "question": "Quel insecte des cuisines donne son nom à un coup de déprime ?",
+      "answer": "cafard",
+      "accept": [],
+      "choices": [
+        "mouche",
+        "fourmi",
+        "mite"
+      ],
+      "explanation": "Avoir le cafard, c'est avoir des idées noires.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a017",
+      "difficulty": 1,
+      "question": "Par quoi faut-il prendre le taureau pour affronter un problème de face ?",
+      "answer": "cornes",
+      "accept": [
+        "les cornes",
+        "par les cornes"
+      ],
+      "choices": [
+        "oreilles",
+        "queue",
+        "pattes"
+      ],
+      "explanation": "Prendre le taureau par les cornes, c'est s'attaquer à une difficulté avec détermination.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a018",
+      "difficulty": 1,
+      "question": "À quels animaux « revient »-on quand on reprend le sujet de la conversation ?",
+      "answer": "moutons",
+      "accept": [
+        "mouton",
+        "nos moutons"
+      ],
+      "choices": [
+        "oignons",
+        "chèvres",
+        "brebis"
+      ],
+      "explanation": "« Revenons à nos moutons » vient d'une farce du Moyen Âge, La Farce de Maître Pathelin.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a019",
+      "difficulty": 1,
+      "question": "Quel oiseau « ne fait pas le printemps », selon le proverbe ?",
+      "answer": "hirondelle",
+      "accept": [
+        "une hirondelle"
+      ],
+      "choices": [
+        "cigogne",
+        "coucou",
+        "alouette"
+      ],
+      "explanation": "Le proverbe rappelle qu'un seul signe ne suffit pas pour tirer une conclusion.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a020",
+      "difficulty": 2,
+      "question": "À quel moment de la journée est-on « entre chien et loup » ?",
+      "answer": "crépuscule",
+      "accept": [
+        "tombée de la nuit",
+        "à la tombée de la nuit",
+        "soir",
+        "tombée du jour",
+        "le soir",
+        "au crépuscule",
+        "brunante"
+      ],
+      "choices": [
+        "midi",
+        "minuit",
+        "pleine nuit"
+      ],
+      "explanation": "C'est l'heure où la lumière baisse tant qu'on ne distinguerait plus un chien d'un loup.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a021",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « bavard comme une… » ?",
+      "answer": "pie",
+      "accept": [],
+      "choices": [
+        "perruche",
+        "poule",
+        "oie"
+      ],
+      "explanation": "La pie, très bruyante, est devenue le symbole des bavards : on dit aussi « jacasser comme une pie ».",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a022",
+      "difficulty": 1,
+      "question": "Quel animal est le symbole de la ruse dans « rusé comme un… » ?",
+      "answer": "renard",
+      "accept": [],
+      "choices": [
+        "singe",
+        "loup",
+        "serpent"
+      ],
+      "explanation": "Être rusé comme un renard, c'est être très malin ; on dit aussi d'une personne habile que c'est un fin renard.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a023",
+      "difficulty": 1,
+      "question": "Quel poisson est réputé « muet » dans une expression ?",
+      "answer": "carpe",
+      "accept": [],
+      "choices": [
+        "truite",
+        "sardine",
+        "saumon"
+      ],
+      "explanation": "Être muet comme une carpe, c'est ne pas dire un mot.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a024",
+      "difficulty": 1,
+      "question": "Comme quels poissons est-on « serrés » dans un métro bondé ?",
+      "answer": "sardines",
+      "accept": [
+        "sardine",
+        "des sardines"
+      ],
+      "choices": [
+        "anchois",
+        "harengs",
+        "thons"
+      ],
+      "explanation": "L'image vient des sardines rangées bien serrées dans leur boîte de conserve.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a025",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « myope comme une… » ?",
+      "answer": "taupe",
+      "accept": [],
+      "choices": [
+        "chauve-souris",
+        "chouette",
+        "souris"
+      ],
+      "explanation": "La taupe, qui vit sous terre, a de tout petits yeux : être myope comme une taupe, c'est très mal voir.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a026",
+      "difficulty": 2,
+      "question": "Comme quel gros animal marin rit-on quand on rit très fort ?",
+      "answer": "baleine",
+      "accept": [],
+      "choices": [
+        "otarie",
+        "phoque",
+        "morse"
+      ],
+      "explanation": "Rire comme une baleine, c'est rire à gorge déployée, la bouche grande ouverte.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a027",
+      "difficulty": 2,
+      "question": "Avec la monnaie de quel animal paie-t-on quand on ne paie pas vraiment ?",
+      "answer": "singe",
+      "accept": [],
+      "choices": [
+        "âne",
+        "perroquet",
+        "pigeon"
+      ],
+      "explanation": "Sous Saint Louis, les montreurs de singes pouvaient payer le péage d'un pont de Paris en faisant faire un tour à leur animal.",
+      "wikipedia": "Payer en monnaie de singe"
+    },
+    {
+      "id": "langue-a028",
+      "difficulty": 1,
+      "question": "Quel félin a-t-on « l'œil » quand on a une vue perçante ?",
+      "answer": "lynx",
+      "accept": [],
+      "choices": [
+        "chat",
+        "tigre",
+        "panthère"
+      ],
+      "explanation": "Avoir un œil de lynx, c'est avoir une très bonne vue.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a029",
+      "difficulty": 2,
+      "question": "Quel animal « de Panurge » suit bêtement ce que font les autres ?",
+      "answer": "mouton",
+      "accept": [],
+      "choices": [
+        "âne",
+        "oie",
+        "chien"
+      ],
+      "explanation": "Chez Rabelais, Panurge jette un mouton à la mer… et tout le troupeau saute derrière lui.",
+      "wikipedia": "Mouton de Panurge (locution)"
+    },
+    {
+      "id": "langue-a030",
+      "difficulty": 2,
+      "question": "Sur quels animaux « monte »-t-on quand on se met en colère ?",
+      "answer": "grands chevaux",
+      "accept": [
+        "chevaux",
+        "ses grands chevaux",
+        "cheval"
+      ],
+      "choices": [
+        "grands éléphants",
+        "grands taureaux",
+        "grands chameaux"
+      ],
+      "explanation": "Monter sur ses grands chevaux, c'est s'emporter et le prendre de haut.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a031",
+      "difficulty": 1,
+      "question": "De quel oiseau pratique-t-on la « politique » quand on refuse de voir un danger ?",
+      "answer": "autruche",
+      "accept": [],
+      "choices": [
+        "pigeon",
+        "dindon",
+        "flamant rose"
+      ],
+      "explanation": "En réalité, l'autruche ne cache pas sa tête dans le sable : c'est une légende.",
+      "wikipedia": "Politique de l'autruche"
+    },
+    {
+      "id": "langue-a032",
+      "difficulty": 1,
+      "question": "Quel insecte « met »-on à l'oreille de quelqu'un pour éveiller ses soupçons ?",
+      "answer": "puce",
+      "accept": [],
+      "choices": [
+        "mouche",
+        "abeille",
+        "moustique"
+      ],
+      "explanation": "Mettre la puce à l'oreille, c'est éveiller les soupçons de quelqu'un.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a033",
+      "difficulty": 2,
+      "question": "Comment finit l'expression « être le dindon de la… » ?",
+      "answer": "farce",
+      "accept": [
+        "la farce"
+      ],
+      "choices": [
+        "fête",
+        "foire",
+        "basse-cour"
+      ],
+      "explanation": "Être le dindon de la farce, c'est être la victime d'une tromperie, celui dont tout le monde se moque.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a034",
+      "difficulty": 2,
+      "question": "Quel légume faut-il « ménager » en même temps que la chèvre ?",
+      "answer": "chou",
+      "accept": [
+        "le chou"
+      ],
+      "choices": [
+        "carotte",
+        "salade",
+        "navet"
+      ],
+      "explanation": "Ménager la chèvre et le chou, c'est éviter de prendre parti pour ne fâcher personne.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a035",
+      "difficulty": 1,
+      "question": "Quel poisson se cache « sous roche » quand une affaire semble louche ?",
+      "answer": "anguille",
+      "accept": [],
+      "choices": [
+        "truite",
+        "carpe",
+        "murène"
+      ],
+      "explanation": "« Il y a anguille sous roche » : on soupçonne que quelque chose est caché.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a036",
+      "difficulty": 2,
+      "question": "Quels animaux ne faut-il pas « courir deux à la fois », selon le proverbe ?",
+      "answer": "lièvres",
+      "accept": [
+        "lièvre",
+        "deux lièvres"
+      ],
+      "choices": [
+        "lapins",
+        "chevaux",
+        "renards"
+      ],
+      "explanation": "Le proverbe conseille de ne pas poursuivre deux buts en même temps, au risque de n'en atteindre aucun.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a037",
+      "difficulty": 1,
+      "question": "D'où « tire »-t-on les vers quand on fait parler quelqu'un ?",
+      "answer": "nez",
+      "accept": [
+        "du nez"
+      ],
+      "choices": [
+        "pomme",
+        "bec",
+        "sac"
+      ],
+      "explanation": "Tirer les vers du nez, c'est faire avouer à quelqu'un ce qu'il voulait garder pour lui.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a038",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « nu comme un… » ?",
+      "answer": "ver",
+      "accept": [],
+      "choices": [
+        "œuf",
+        "poisson",
+        "singe"
+      ],
+      "explanation": "Être nu comme un ver, c'est être entièrement nu.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a039",
+      "difficulty": 2,
+      "question": "Quel animal dit-on « émissaire » quand il paie pour les fautes des autres ?",
+      "answer": "bouc",
+      "accept": [],
+      "choices": [
+        "agneau",
+        "mouton",
+        "pigeon"
+      ],
+      "explanation": "L'expression vient d'un rite de la Bible : un bouc, chargé des péchés du peuple, était chassé dans le désert.",
+      "wikipedia": "Bouc émissaire"
+    },
+    {
+      "id": "langue-a040",
+      "difficulty": 2,
+      "question": "Quel oiseau blanc « la bave du crapaud » n'atteint-elle pas, selon le proverbe ?",
+      "answer": "colombe",
+      "accept": [
+        "la blanche colombe",
+        "blanche colombe"
+      ],
+      "choices": [
+        "cygne",
+        "mouette",
+        "cigogne"
+      ],
+      "explanation": "Le proverbe dit que les calomnies ne peuvent pas salir une personne irréprochable.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a041",
+      "difficulty": 2,
+      "question": "Comment finit l'expression « avoir une araignée au… » ?",
+      "answer": "plafond",
+      "accept": [
+        "au plafond"
+      ],
+      "choices": [
+        "grenier",
+        "mur",
+        "lustre"
+      ],
+      "explanation": "Avoir une araignée au plafond, c'est être un peu fou.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a042",
+      "difficulty": 1,
+      "question": "Quel insecte « prend »-on quand on se vexe pour un rien ?",
+      "answer": "mouche",
+      "accept": [
+        "la mouche"
+      ],
+      "choices": [
+        "guêpe",
+        "abeille",
+        "fourmi"
+      ],
+      "explanation": "Prendre la mouche, c'est se fâcher brusquement, souvent pour peu de chose.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a043",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « il pleut comme vache qui… » ?",
+      "answer": "pisse",
+      "accept": [],
+      "choices": [
+        "pleure",
+        "rit",
+        "boit"
+      ],
+      "explanation": "Familière mais très imagée, l'expression signifie qu'il pleut à verse.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a044",
+      "difficulty": 2,
+      "question": "Comme quelle « vache » étrangère parle-t-on quand on parle très mal le français ?",
+      "answer": "vache espagnole",
+      "accept": [
+        "espagnole",
+        "une vache espagnole"
+      ],
+      "choices": [
+        "vache suisse",
+        "vache anglaise",
+        "vache hollandaise"
+      ],
+      "explanation": "Parler français comme une vache espagnole, c'est le parler très mal.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a045",
+      "difficulty": 1,
+      "question": "Dans quel magasin un éléphant fait-il des dégâts, selon l'expression ?",
+      "answer": "magasin de porcelaine",
+      "accept": [
+        "porcelaine",
+        "de porcelaine"
+      ],
+      "choices": [
+        "magasin de jouets",
+        "magasin de meubles",
+        "magasin de chaussures"
+      ],
+      "explanation": "On le dit d'une personne maladroite, qui intervient sans aucune délicatesse dans une affaire fragile.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a046",
+      "difficulty": 2,
+      "question": "Quel poisson « frit » donne son nom à un regard d'amoureux ridicule ?",
+      "answer": "merlan",
+      "accept": [],
+      "choices": [
+        "hareng",
+        "gardon",
+        "goujon"
+      ],
+      "explanation": "Faire des yeux de merlan frit, c'est lever les yeux au ciel d'un air pâmé.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a047",
+      "difficulty": 2,
+      "question": "Quel animal « peigne »-t-on quand on perd son temps à ne rien faire d'utile ?",
+      "answer": "girafe",
+      "accept": [
+        "la girafe"
+      ],
+      "choices": [
+        "lion",
+        "mouton",
+        "zèbre"
+      ],
+      "explanation": "Peigner la girafe, c'est faire un travail long et parfaitement inutile… ou ne rien faire du tout.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a048",
+      "difficulty": 2,
+      "question": "À quels oiseaux est destiné le « miroir » qui désigne un piège séduisant ?",
+      "answer": "alouettes",
+      "accept": [
+        "alouette",
+        "aux alouettes"
+      ],
+      "choices": [
+        "pies",
+        "hirondelles",
+        "moineaux"
+      ],
+      "explanation": "Le miroir aux alouettes était un vrai piège de chasse : ses reflets attiraient les oiseaux.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a049",
+      "difficulty": 2,
+      "question": "Quelle eau le « chat échaudé » craint-il, selon le proverbe ?",
+      "answer": "eau froide",
+      "accept": [
+        "froide",
+        "l'eau froide"
+      ],
+      "choices": [
+        "eau chaude",
+        "eau bouillante",
+        "eau salée"
+      ],
+      "explanation": "Le proverbe signifie qu'après une mauvaise expérience, on se méfie même de ce qui est sans danger.",
+      "wikipedia": "Proverbe"
+    },
+    {
+      "id": "langue-a050",
+      "difficulty": 3,
+      "question": "Quels oiseaux mange-t-on « faute de grives », selon le proverbe ?",
+      "answer": "merles",
+      "accept": [
+        "merle",
+        "des merles"
+      ],
+      "choices": [
+        "moineaux",
+        "pigeons",
+        "cailles"
+      ],
+      "explanation": "Le proverbe invite à se contenter de ce que l'on a quand on ne peut pas avoir mieux.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a051",
+      "difficulty": 3,
+      "question": "Quels serpents « avale »-t-on quand on subit des affronts sans protester ?",
+      "answer": "couleuvres",
+      "accept": [
+        "couleuvre",
+        "des couleuvres"
+      ],
+      "choices": [
+        "vipères",
+        "boas",
+        "anguilles"
+      ],
+      "explanation": "Avaler des couleuvres, c'est supporter des humiliations sans rien dire, ou croire n'importe quoi.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a052",
+      "difficulty": 2,
+      "question": "À quels animaux ne faut-il pas « donner de la confiture », selon l'expression ?",
+      "answer": "cochons",
+      "accept": [
+        "cochon",
+        "aux cochons",
+        "porcs"
+      ],
+      "choices": [
+        "chiens",
+        "ânes",
+        "oies"
+      ],
+      "explanation": "Donner de la confiture aux cochons, c'est offrir quelque chose de bon à qui ne saura pas l'apprécier.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a053",
+      "difficulty": 2,
+      "question": "Quel petit oiseau est le symbole de la gaieté dans « gai comme un… » ?",
+      "answer": "pinson",
+      "accept": [],
+      "choices": [
+        "moineau",
+        "rossignol",
+        "merle"
+      ],
+      "explanation": "Le pinson doit sa réputation à son chant joyeux.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a054",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « doux comme un… » ?",
+      "answer": "agneau",
+      "accept": [],
+      "choices": [
+        "chaton",
+        "lapin",
+        "poussin"
+      ],
+      "explanation": "L'agneau est depuis toujours le symbole de la douceur et de l'innocence.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a055",
+      "difficulty": 2,
+      "question": "En quelle matière sont les « chiens » qui se regardent avec hostilité ?",
+      "answer": "faïence",
+      "accept": [
+        "en faïence"
+      ],
+      "choices": [
+        "porcelaine",
+        "bronze",
+        "plâtre"
+      ],
+      "explanation": "Se regarder en chiens de faïence, c'est se dévisager froidement, sans un mot, comme deux statuettes face à face.",
+      "wikipedia": "Liste d'idiotismes animaliers en français"
+    },
+    {
+      "id": "langue-a056",
+      "difficulty": 2,
+      "question": "Quel oiseau donne son nom au « chant » qui désigne la dernière œuvre d'un artiste ?",
+      "answer": "cygne",
+      "accept": [],
+      "choices": [
+        "rossignol",
+        "coq",
+        "merle"
+      ],
+      "explanation": "Selon une légende antique, le cygne chanterait merveilleusement juste avant de mourir.",
+      "wikipedia": "Chant du cygne"
+    },
+    {
+      "id": "langue-a057",
+      "difficulty": 1,
+      "question": "Quel animal « de Troie » désigne un piège introduit chez l'adversaire ?",
+      "answer": "cheval",
+      "accept": [],
+      "choices": [
+        "taureau",
+        "lion",
+        "âne"
+      ],
+      "explanation": "Dans la légende, les Grecs entrent dans Troie cachés dans un grand cheval de bois offert en cadeau.",
+      "wikipedia": "Cheval de Troie"
+    },
+    {
+      "id": "langue-a058",
+      "difficulty": 1,
+      "question": "Dans quels fruits « tombe »-t-on quand on s'évanouit ?",
+      "answer": "pommes",
+      "accept": [
+        "pomme",
+        "les pommes",
+        "dans les pommes"
+      ],
+      "choices": [
+        "poires",
+        "prunes",
+        "fraises"
+      ],
+      "explanation": "Tomber dans les pommes, c'est perdre connaissance.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a059",
+      "difficulty": 1,
+      "question": "Quels légumes verts « raconte »-t-on quand on dit des mensonges ?",
+      "answer": "salades",
+      "accept": [
+        "salade",
+        "des salades"
+      ],
+      "choices": [
+        "épinards",
+        "poireaux",
+        "haricots"
+      ],
+      "explanation": "Raconter des salades, c'est raconter des histoires, des mensonges.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a060",
+      "difficulty": 1,
+      "question": "Dans quels légumes « met »-on du beurre quand on améliore ses revenus ?",
+      "answer": "épinards",
+      "accept": [
+        "épinard",
+        "les épinards"
+      ],
+      "choices": [
+        "haricots",
+        "carottes",
+        "petits pois"
+      ],
+      "explanation": "Mettre du beurre dans les épinards, c'est améliorer son ordinaire.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a061",
+      "difficulty": 1,
+      "question": "De quel légume a-t-on « le cœur » quand on tombe amoureux trop facilement ?",
+      "answer": "artichaut",
+      "accept": [],
+      "choices": [
+        "laitue",
+        "chou",
+        "céleri"
+      ],
+      "explanation": "Comme l'artichaut qui donne une feuille à chacun, le cœur d'artichaut tombe amoureux très souvent.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a062",
+      "difficulty": 1,
+      "question": "Quels légumes « sont cuits » quand tout est perdu ?",
+      "answer": "carottes",
+      "accept": [
+        "carotte",
+        "les carottes"
+      ],
+      "choices": [
+        "navets",
+        "haricots",
+        "poireaux"
+      ],
+      "explanation": "« Les carottes sont cuites » a servi de message codé à Radio Londres pendant la Seconde Guerre mondiale.",
+      "wikipedia": "Les carottes sont cuites (expression)"
+    },
+    {
+      "id": "langue-a063",
+      "difficulty": 1,
+      "question": "Quel fruit « coupe »-t-on en deux pour trouver un compromis ?",
+      "answer": "poire",
+      "accept": [
+        "la poire"
+      ],
+      "choices": [
+        "pomme",
+        "orange",
+        "melon"
+      ],
+      "explanation": "Couper la poire en deux, c'est faire chacun un pas vers l'autre.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a064",
+      "difficulty": 1,
+      "question": "De quels légumes est-ce « la fin » quand tout est fichu ?",
+      "answer": "haricots",
+      "accept": [
+        "haricot",
+        "des haricots"
+      ],
+      "choices": [
+        "carottes",
+        "petits pois",
+        "lentilles"
+      ],
+      "explanation": "« C'est la fin des haricots » : quand il ne reste même plus de haricots à manger, c'est que tout est perdu.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a065",
+      "difficulty": 2,
+      "question": "D'où « tire »-t-on les marrons quand on profite du travail d'un autre ?",
+      "answer": "feu",
+      "accept": [
+        "du feu"
+      ],
+      "choices": [
+        "four",
+        "sac",
+        "panier"
+      ],
+      "explanation": "Dans une fable de La Fontaine, le chat se brûle les pattes à sortir les marrons que le singe mange.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a066",
+      "difficulty": 1,
+      "question": "Dans quoi « met »-on les pieds quand on commet une gaffe ?",
+      "answer": "plat",
+      "accept": [
+        "dans le plat",
+        "le plat"
+      ],
+      "choices": [
+        "tapis",
+        "seau",
+        "potage"
+      ],
+      "explanation": "Mettre les pieds dans le plat, c'est aborder maladroitement un sujet gênant.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a067",
+      "difficulty": 1,
+      "question": "Dans quoi n'est-on « pas » quand on ne se sent pas bien ?",
+      "answer": "assiette",
+      "accept": [
+        "son assiette",
+        "dans son assiette"
+      ],
+      "choices": [
+        "élément",
+        "verre",
+        "lit"
+      ],
+      "explanation": "À l'origine, l'assiette désignait la façon d'être assis, en particulier à cheval : rien à voir avec la vaisselle.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a068",
+      "difficulty": 1,
+      "question": "Que « casse »-t-on sur le dos de quelqu'un quand on dit du mal de lui ?",
+      "answer": "sucre",
+      "accept": [
+        "du sucre"
+      ],
+      "choices": [
+        "bois",
+        "œufs",
+        "noix"
+      ],
+      "explanation": "Casser du sucre sur le dos de quelqu'un, c'est dire du mal de lui en son absence.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a069",
+      "difficulty": 1,
+      "question": "Dans quoi « roule »-t-on quelqu'un quand on le trompe ?",
+      "answer": "farine",
+      "accept": [
+        "la farine",
+        "dans la farine"
+      ],
+      "choices": [
+        "boue",
+        "sucre",
+        "beurre"
+      ],
+      "explanation": "Rouler quelqu'un dans la farine, c'est le duper.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a070",
+      "difficulty": 1,
+      "question": "Que met-on « dans son vin » quand on modère ses exigences ?",
+      "answer": "eau",
+      "accept": [
+        "de l'eau"
+      ],
+      "choices": [
+        "sucre",
+        "glace",
+        "miel"
+      ],
+      "explanation": "Mettre de l'eau dans son vin, c'est se montrer moins exigeant, plus conciliant.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a071",
+      "difficulty": 1,
+      "question": "Qu'a-t-on « sur la planche » quand on a beaucoup de travail ?",
+      "answer": "pain",
+      "accept": [
+        "du pain"
+      ],
+      "choices": [
+        "bois",
+        "beurre",
+        "viande"
+      ],
+      "explanation": "Avoir du pain sur la planche, c'est avoir beaucoup de travail devant soi.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a072",
+      "difficulty": 2,
+      "question": "Comment finit l'expression « être soupe au… » ?",
+      "answer": "lait",
+      "accept": [
+        "au lait"
+      ],
+      "choices": [
+        "chou",
+        "vin",
+        "pistou"
+      ],
+      "explanation": "Comme le lait qui déborde d'un coup de la casserole, la personne soupe au lait s'emporte très vite.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a073",
+      "difficulty": 1,
+      "question": "Quel fruit pose-t-on « sur le gâteau » pour la touche finale ?",
+      "answer": "cerise",
+      "accept": [
+        "la cerise"
+      ],
+      "choices": [
+        "fraise",
+        "framboise",
+        "pomme"
+      ],
+      "explanation": "La cerise sur le gâteau, c'est le petit détail qui vient parfaire le tout.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a074",
+      "difficulty": 1,
+      "question": "Quel légume « fait »-on quand on attend longtemps debout ?",
+      "answer": "poireau",
+      "accept": [
+        "le poireau"
+      ],
+      "choices": [
+        "navet",
+        "asperge",
+        "radis"
+      ],
+      "explanation": "Faire le poireau, ou poireauter, c'est attendre longtemps, planté sur place.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a075",
+      "difficulty": 2,
+      "question": "Quels fruits « sucre »-t-on quand on a les mains qui tremblent ?",
+      "answer": "fraises",
+      "accept": [
+        "fraise",
+        "les fraises"
+      ],
+      "choices": [
+        "framboises",
+        "cerises",
+        "pamplemousses"
+      ],
+      "explanation": "L'expression imite le geste de secouer le sucrier au-dessus des fraises.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a076",
+      "difficulty": 1,
+      "question": "Comme quel fruit « presse »-t-on quelqu'un quand on l'exploite au maximum ?",
+      "answer": "citron",
+      "accept": [
+        "un citron"
+      ],
+      "choices": [
+        "orange",
+        "pamplemousse",
+        "raisin"
+      ],
+      "explanation": "Presser quelqu'un comme un citron, c'est en tirer tout ce que l'on peut.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a077",
+      "difficulty": 2,
+      "question": "De quelle couleur est le « chou » que l'on fait quand on échoue ?",
+      "answer": "blanc",
+      "accept": [],
+      "choices": [
+        "vert",
+        "rouge",
+        "noir"
+      ],
+      "explanation": "Faire chou blanc, c'est échouer, revenir bredouille.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a078",
+      "difficulty": 1,
+      "question": "Dans quoi « met »-on la main quand on participe soi-même au travail ?",
+      "answer": "pâte",
+      "accept": [
+        "la pâte",
+        "à la pâte"
+      ],
+      "choices": [
+        "farine",
+        "terre",
+        "soupe"
+      ],
+      "explanation": "Mettre la main à la pâte, c'est participer soi-même au travail, comme le boulanger qui pétrit.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a079",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « avoir les yeux plus gros que le… » ?",
+      "answer": "ventre",
+      "accept": [
+        "le ventre"
+      ],
+      "choices": [
+        "estomac",
+        "assiette",
+        "frigo"
+      ],
+      "explanation": "On le dit de quelqu'un qui se sert plus qu'il ne pourra manger.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a080",
+      "difficulty": 2,
+      "question": "Pour quels fruits travaille-t-on quand on travaille pour rien ?",
+      "answer": "prunes",
+      "accept": [
+        "prune",
+        "des prunes"
+      ],
+      "choices": [
+        "cerises",
+        "figues",
+        "pommes"
+      ],
+      "explanation": "« Pour des prunes » veut dire « pour rien ».",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a081",
+      "difficulty": 1,
+      "question": "Quelles fleurs trouve-t-on dans le « pot » quand on découvre un secret ?",
+      "answer": "roses",
+      "accept": [
+        "rose",
+        "aux roses"
+      ],
+      "choices": [
+        "violettes",
+        "tulipes",
+        "marguerites"
+      ],
+      "explanation": "Découvrir le pot aux roses, c'est découvrir ce qui était tenu caché.",
+      "wikipedia": "Liste d'idiotismes botaniques en français"
+    },
+    {
+      "id": "langue-a082",
+      "difficulty": 1,
+      "question": "Que « coupe »-t-on sous le pied de quelqu'un quand on le devance ?",
+      "answer": "herbe",
+      "accept": [
+        "l'herbe"
+      ],
+      "choices": [
+        "route",
+        "corde",
+        "branche"
+      ],
+      "explanation": "Couper l'herbe sous le pied de quelqu'un, c'est le devancer et le priver d'un avantage.",
+      "wikipedia": "Liste d'idiotismes botaniques en français"
+    },
+    {
+      "id": "langue-a083",
+      "difficulty": 1,
+      "question": "À quoi « mène »-t-on quelqu'un quand on le dirige avec autorité ?",
+      "answer": "baguette",
+      "accept": [
+        "à la baguette",
+        "la baguette"
+      ],
+      "choices": [
+        "cravache",
+        "fouet",
+        "trique"
+      ],
+      "explanation": "Mener quelqu'un à la baguette, c'est le diriger avec beaucoup d'autorité.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a084",
+      "difficulty": 1,
+      "question": "Quelle pâtisserie « n'est-ce pas » quand c'est difficile ?",
+      "answer": "tarte",
+      "accept": [
+        "de la tarte",
+        "la tarte"
+      ],
+      "choices": [
+        "brioche",
+        "crêpe",
+        "galette"
+      ],
+      "explanation": "« Ce n'est pas de la tarte » : ce n'est pas facile.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a085",
+      "difficulty": 2,
+      "question": "Sur quel plat « tombe » un cheveu quand quelqu'un arrive au mauvais moment ?",
+      "answer": "soupe",
+      "accept": [
+        "la soupe"
+      ],
+      "choices": [
+        "salade",
+        "purée",
+        "omelette"
+      ],
+      "explanation": "Arriver comme un cheveu sur la soupe, c'est arriver au mauvais moment, de façon incongrue.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a086",
+      "difficulty": 2,
+      "question": "Comment finit l'expression « mi-figue, mi-… » ?",
+      "answer": "raisin",
+      "accept": [
+        "mi-raisin"
+      ],
+      "choices": [
+        "olive",
+        "datte",
+        "pruneau"
+      ],
+      "explanation": "Un air mi-figue mi-raisin est un air partagé, ni vraiment content ni vraiment fâché.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a087",
+      "difficulty": 1,
+      "question": "Quel condiment « monte au nez » quand la colère arrive ?",
+      "answer": "moutarde",
+      "accept": [
+        "la moutarde"
+      ],
+      "choices": [
+        "poivre",
+        "piment",
+        "vinaigre"
+      ],
+      "explanation": "« La moutarde me monte au nez » : je commence à m'énerver sérieusement.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a088",
+      "difficulty": 1,
+      "question": "Quel « grain » ajoute-t-on quand on se mêle d'une conversation ?",
+      "answer": "grain de sel",
+      "accept": [
+        "sel",
+        "son grain de sel",
+        "de sel"
+      ],
+      "choices": [
+        "grain de sable",
+        "grain de poivre",
+        "grain de riz"
+      ],
+      "explanation": "Mettre son grain de sel, c'est donner son avis sans y avoir été invité.",
+      "wikipedia": "Liste d'idiotismes gastronomiques en français"
+    },
+    {
+      "id": "langue-a089",
+      "difficulty": 1,
+      "question": "Quel fruit mangé chaque jour « éloigne le médecin », selon le proverbe ?",
+      "answer": "pomme",
+      "accept": [
+        "une pomme"
+      ],
+      "choices": [
+        "orange",
+        "banane",
+        "poire"
+      ],
+      "explanation": "Le proverbe vient de l'anglais : « An apple a day keeps the doctor away ».",
+      "wikipedia": "Une pomme par jour éloigne le médecin"
+    },
+    {
+      "id": "langue-a090",
+      "difficulty": 1,
+      "question": "Quel vêtement « retourne »-t-on quand on change de camp ?",
+      "answer": "veste",
+      "accept": [
+        "sa veste",
+        "la veste"
+      ],
+      "choices": [
+        "chemise",
+        "manteau",
+        "casquette"
+      ],
+      "explanation": "Retourner sa veste, c'est changer brusquement d'opinion ou de camp, par intérêt.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a091",
+      "difficulty": 1,
+      "question": "Que « trouve »-t-on à son pied quand on rencontre la personne idéale ?",
+      "answer": "chaussure",
+      "accept": [
+        "chaussure à son pied",
+        "une chaussure"
+      ],
+      "choices": [
+        "chaussette",
+        "pantoufle",
+        "botte"
+      ],
+      "explanation": "Trouver chaussure à son pied, c'est trouver la personne ou la chose qui convient parfaitement.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a092",
+      "difficulty": 2,
+      "question": "Dans quoi est-on quand on est très mal à l'aise : « dans ses petits… » ?",
+      "answer": "souliers",
+      "accept": [
+        "soulier",
+        "petits souliers"
+      ],
+      "choices": [
+        "papiers",
+        "chaussons",
+        "sabots"
+      ],
+      "explanation": "Être dans ses petits souliers, c'est être aussi gêné que dans des chaussures trop petites.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a093",
+      "difficulty": 1,
+      "question": "Que « se serre »-t-on quand on doit réduire ses dépenses ?",
+      "answer": "ceinture",
+      "accept": [
+        "la ceinture"
+      ],
+      "choices": [
+        "cravate",
+        "col",
+        "gilet"
+      ],
+      "explanation": "Se serrer la ceinture, c'est se priver.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a094",
+      "difficulty": 1,
+      "question": "Comme quel accessoire dit-on qu'un vêtement « va » quand il est parfaitement ajusté ?",
+      "answer": "gant",
+      "accept": [
+        "un gant"
+      ],
+      "choices": [
+        "chapeau",
+        "bas",
+        "foulard"
+      ],
+      "explanation": "Aller comme un gant, c'est convenir parfaitement.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a095",
+      "difficulty": 2,
+      "question": "Quel vêtement « mouille »-t-on quand on se donne beaucoup de mal ?",
+      "answer": "chemise",
+      "accept": [
+        "sa chemise",
+        "maillot",
+        "le maillot"
+      ],
+      "choices": [
+        "veste",
+        "pantalon",
+        "casquette"
+      ],
+      "explanation": "Mouiller sa chemise, c'est ne pas ménager ses efforts, au point de transpirer.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a096",
+      "difficulty": 2,
+      "question": "Que « porte »-t-on quand on est tenu pour responsable d'une faute ?",
+      "answer": "chapeau",
+      "accept": [
+        "le chapeau"
+      ],
+      "choices": [
+        "culotte",
+        "casquette",
+        "cravate"
+      ],
+      "explanation": "Porter le chapeau, c'est endosser la responsabilité d'une faute, souvent à la place d'un autre.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a097",
+      "difficulty": 1,
+      "question": "Qui « l'habit ne fait pas », selon le proverbe ?",
+      "answer": "moine",
+      "accept": [
+        "le moine"
+      ],
+      "choices": [
+        "prêtre",
+        "roi",
+        "soldat"
+      ],
+      "explanation": "Le proverbe rappelle qu'il ne faut pas juger les gens sur leur apparence.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a098",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « c'est une autre paire de… » ?",
+      "answer": "manches",
+      "accept": [
+        "manche"
+      ],
+      "choices": [
+        "chaussures",
+        "gants",
+        "bottes"
+      ],
+      "explanation": "« C'est une autre paire de manches » : c'est une tout autre affaire, bien plus difficile.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a099",
+      "difficulty": 1,
+      "question": "Où a-t-on « plus d'un tour » quand on est plein de ressources ?",
+      "answer": "sac",
+      "accept": [
+        "dans son sac",
+        "son sac"
+      ],
+      "choices": [
+        "chapeau",
+        "manche",
+        "poche"
+      ],
+      "explanation": "Avoir plus d'un tour dans son sac, c'est avoir toujours une astuce en réserve.",
+      "wikipedia": "Liste d'idiotismes vestimentaires en français"
+    },
+    {
+      "id": "langue-a100",
+      "difficulty": 1,
+      "question": "De quoi ne faut-il pas « se découvrir » en avril, selon le dicton ?",
+      "answer": "fil",
+      "accept": [
+        "d'un fil",
+        "un fil"
+      ],
+      "choices": [
+        "pull",
+        "manteau",
+        "bonnet"
+      ],
+      "explanation": "Le dicton continue ainsi : « En mai, fais ce qu'il te plaît ».",
+      "wikipedia": "Dictons météorologiques"
+    },
+    {
+      "id": "langue-a101",
+      "difficulty": 3,
+      "question": "Comment finit le dicton « Noël au balcon, Pâques au… » ?",
+      "answer": "tison",
+      "accept": [
+        "tisons",
+        "aux tisons"
+      ],
+      "choices": [
+        "salon",
+        "charbon",
+        "jardin"
+      ],
+      "explanation": "Le dicton prédit qu'un Noël doux annonce un printemps froid, passé près du feu.",
+      "wikipedia": "Dictons météorologiques"
+    },
+    {
+      "id": "langue-a102",
+      "difficulty": 2,
+      "question": "Que prend « tout bois » à la Sainte-Catherine, selon le dicton des jardiniers ?",
+      "answer": "racine",
+      "accept": [
+        "racines"
+      ],
+      "choices": [
+        "feu",
+        "vie",
+        "froid"
+      ],
+      "explanation": "La Sainte-Catherine tombe le 25 novembre, bonne période pour planter les arbres.",
+      "wikipedia": "Dictons météorologiques"
+    },
+    {
+      "id": "langue-a103",
+      "difficulty": 1,
+      "question": "En combien coupe-t-on « les cheveux » quand on complique tout ?",
+      "answer": "quatre",
+      "accept": [
+        "4",
+        "en quatre"
+      ],
+      "choices": [
+        "deux",
+        "trois",
+        "mille"
+      ],
+      "explanation": "Couper les cheveux en quatre, c'est se perdre dans les détails et chercher la complication.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a104",
+      "difficulty": 1,
+      "question": "Sur quel nombre « se met »-on quand on s'habille très élégamment ?",
+      "answer": "trente et un",
+      "accept": [
+        "31",
+        "trente-et-un",
+        "son trente et un"
+      ],
+      "choices": [
+        "trente-six",
+        "vingt et un",
+        "quarante"
+      ],
+      "explanation": "Se mettre sur son trente-et-un, c'est mettre ses plus beaux habits.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a105",
+      "difficulty": 1,
+      "question": "Combien de « coups » fait-on quand on enchaîne les bêtises ?",
+      "answer": "quatre cents",
+      "accept": [
+        "400",
+        "quatre-cents",
+        "quatre cent"
+      ],
+      "choices": [
+        "trente-six",
+        "mille",
+        "quarante"
+      ],
+      "explanation": "François Truffaut en a fait le titre de son premier long métrage, Les Quatre Cents Coups.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a106",
+      "difficulty": 1,
+      "question": "Que voit-on « trente-six » quand on reçoit un coup sur la tête ?",
+      "answer": "chandelles",
+      "accept": [
+        "chandelle",
+        "trente-six chandelles",
+        "36 chandelles"
+      ],
+      "choices": [
+        "étoiles",
+        "cloches",
+        "lunes"
+      ],
+      "explanation": "Voir trente-six chandelles, c'est être ébloui de points lumineux après un choc.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a107",
+      "difficulty": 1,
+      "question": "Dans quel « ciel » est-on quand on nage dans le bonheur ?",
+      "answer": "septième",
+      "accept": [
+        "7e",
+        "sept",
+        "septième ciel",
+        "7",
+        "le septième"
+      ],
+      "choices": [
+        "troisième",
+        "neuvième",
+        "dixième"
+      ],
+      "explanation": "Être au septième ciel, c'est éprouver un bonheur intense.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a108",
+      "difficulty": 1,
+      "question": "Comment finit le proverbe « Jamais deux sans… » ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "quatre",
+        "un",
+        "toi"
+      ],
+      "explanation": "Le proverbe dit que ce qui est arrivé deux fois arrivera sans doute une troisième.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a109",
+      "difficulty": 1,
+      "question": "À quelle heure « cherche »-t-on midi quand on complique tout ?",
+      "answer": "quatorze heures",
+      "accept": [
+        "14 heures",
+        "14h",
+        "14 h",
+        "quatorze",
+        "14",
+        "à quatorze heures"
+      ],
+      "choices": [
+        "treize heures",
+        "quinze heures",
+        "minuit"
+      ],
+      "explanation": "Chercher midi à quatorze heures, c'est compliquer inutilement une chose très simple.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a110",
+      "difficulty": 1,
+      "question": "Quel objet brisé apporte sept ans de malheur, selon la superstition ?",
+      "answer": "miroir",
+      "accept": [
+        "un miroir",
+        "glace"
+      ],
+      "choices": [
+        "verre",
+        "parapluie",
+        "assiette"
+      ],
+      "explanation": "La croyance remonte à l'Antiquité romaine.",
+      "wikipedia": "Sept ans de malheur"
+    },
+    {
+      "id": "langue-a111",
+      "difficulty": 1,
+      "question": "Comment finit le proverbe « Un tiens vaut mieux que deux tu l'… » ?",
+      "answer": "auras",
+      "accept": [
+        "tu l'auras"
+      ],
+      "choices": [
+        "as",
+        "espères",
+        "attends"
+      ],
+      "explanation": "C'est la morale d'une fable de La Fontaine, Le Petit Poisson et le Pêcheur.",
+      "wikipedia": "Le Petit Poisson et le Pêcheur"
+    },
+    {
+      "id": "langue-a112",
+      "difficulty": 1,
+      "question": "Que dit-on à quelqu'un, au nombre de quatre, quand on lui parle franchement ?",
+      "answer": "ses quatre vérités",
+      "accept": [
+        "vérités",
+        "quatre vérités",
+        "ses vérités"
+      ],
+      "choices": [
+        "ses quatre volontés",
+        "ses quatre secrets",
+        "ses quatre saisons"
+      ],
+      "explanation": "Dire à quelqu'un ses quatre vérités, c'est lui dire sans détour ce que l'on pense de lui.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a113",
+      "difficulty": 1,
+      "question": "À quoi est-on « tiré », au nombre de quatre, quand on est très bien habillé ?",
+      "answer": "quatre épingles",
+      "accept": [
+        "épingles",
+        "à quatre épingles",
+        "épingle"
+      ],
+      "choices": [
+        "quatre ficelles",
+        "quatre fils",
+        "quatre boutons"
+      ],
+      "explanation": "Être tiré à quatre épingles, c'est avoir une tenue très soignée.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a114",
+      "difficulty": 1,
+      "question": "Combien de coups fait-on « d'une pierre » quand on obtient un double résultat ?",
+      "answer": "deux",
+      "accept": [
+        "2",
+        "deux coups"
+      ],
+      "choices": [
+        "trois",
+        "quatre",
+        "cent"
+      ],
+      "explanation": "Faire d'une pierre deux coups, c'est tirer un double avantage d'une seule action.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a115",
+      "difficulty": 1,
+      "question": "Combien de pas fait-on quand on marche de long en large en attendant ?",
+      "answer": "cent",
+      "accept": [
+        "100",
+        "cent pas",
+        "les cent pas"
+      ],
+      "choices": [
+        "mille",
+        "dix",
+        "trente-six"
+      ],
+      "explanation": "Faire les cent pas, c'est aller et venir, souvent d'impatience.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a116",
+      "difficulty": 2,
+      "question": "Quel art surnomme-t-on « le neuvième art » ?",
+      "answer": "bande dessinée",
+      "accept": [
+        "BD",
+        "la BD",
+        "bandes dessinées"
+      ],
+      "choices": [
+        "photographie",
+        "télévision",
+        "jeu vidéo"
+      ],
+      "explanation": "Le cinéma est le septième art, et la bande dessinée le neuvième.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a117",
+      "difficulty": 2,
+      "question": "De quel « an » se moque-t-on quand on se désintéresse totalement d'une chose ?",
+      "answer": "an quarante",
+      "accept": [
+        "quarante",
+        "40",
+        "l'an quarante",
+        "an 40"
+      ],
+      "choices": [
+        "an mille",
+        "an deux mille",
+        "an quatorze"
+      ],
+      "explanation": "S'en moquer comme de l'an quarante, c'est s'en désintéresser complètement.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a118",
+      "difficulty": 1,
+      "question": "Quel nombre crie-t-on pour prévenir que « v'là les flics » ?",
+      "answer": "22",
+      "accept": [
+        "vingt-deux",
+        "vingt deux"
+      ],
+      "choices": [
+        "17",
+        "18",
+        "33"
+      ],
+      "explanation": "L'origine de ce cri d'alerte reste mystérieuse : plusieurs explications circulent.",
+      "wikipedia": "22, v'là les flics !"
+    },
+    {
+      "id": "langue-a119",
+      "difficulty": 1,
+      "question": "Quel nombre le médecin demande-t-il de dire quand il écoute les poumons ?",
+      "answer": "33",
+      "accept": [
+        "trente-trois",
+        "trente trois"
+      ],
+      "choices": [
+        "22",
+        "44",
+        "100"
+      ],
+      "explanation": "« Dites 33 ! » : prononcer ce nombre fait résonner la poitrine.",
+      "wikipedia": "Liste d'idiotismes numériques en français"
+    },
+    {
+      "id": "langue-a120",
+      "difficulty": 1,
+      "question": "De quelle couleur « voit-on la vie » quand on est très optimiste ?",
+      "answer": "rose",
+      "accept": [
+        "en rose"
+      ],
+      "choices": [
+        "bleu",
+        "vert",
+        "jaune"
+      ],
+      "explanation": "Voir la vie en rose, c'est ne considérer que le bon côté des choses.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a121",
+      "difficulty": 1,
+      "question": "De quelle couleur est une très grande peur, selon l'expression ?",
+      "answer": "bleue",
+      "accept": [
+        "bleu"
+      ],
+      "choices": [
+        "noire",
+        "blanche",
+        "verte"
+      ],
+      "explanation": "Une peur bleue est une peur terrible.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a122",
+      "difficulty": 1,
+      "question": "De quelle couleur est la main d'un bon jardinier ?",
+      "answer": "verte",
+      "accept": [
+        "vert"
+      ],
+      "choices": [
+        "brune",
+        "jaune",
+        "rose"
+      ],
+      "explanation": "Avoir la main verte, c'est être doué pour le jardinage.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a123",
+      "difficulty": 1,
+      "question": "De quelle couleur est la nuit quand on n'a pas dormi ?",
+      "answer": "blanche",
+      "accept": [
+        "blanc"
+      ],
+      "choices": [
+        "noire",
+        "grise",
+        "bleue"
+      ],
+      "explanation": "Passer une nuit blanche, c'est ne pas dormir de la nuit.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a124",
+      "difficulty": 1,
+      "question": "Quelle couleur « broie »-t-on quand on a le moral en berne ?",
+      "answer": "noir",
+      "accept": [
+        "du noir"
+      ],
+      "choices": [
+        "gris",
+        "bleu",
+        "rouge"
+      ],
+      "explanation": "Broyer du noir, c'est être déprimé.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a125",
+      "difficulty": 1,
+      "question": "De quelle couleur « voit »-on quand on se met très en colère ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "noir",
+        "vert",
+        "violet"
+      ],
+      "explanation": "Voir rouge, c'est se mettre très en colère.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a126",
+      "difficulty": 1,
+      "question": "De quelle couleur « rit »-on quand on rit à contrecœur ?",
+      "answer": "jaune",
+      "accept": [],
+      "choices": [
+        "vert",
+        "gris",
+        "noir"
+      ],
+      "explanation": "Rire jaune, c'est rire sans en avoir envie, pour cacher son dépit.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a127",
+      "difficulty": 1,
+      "question": "De quelle couleur est, dit-on, le sang des nobles ?",
+      "answer": "bleu",
+      "accept": [],
+      "choices": [
+        "rouge",
+        "or",
+        "violet"
+      ],
+      "explanation": "Les nobles, qui ne travaillaient pas au soleil, avaient la peau si claire qu'on voyait leurs veines bleues.",
+      "wikipedia": "Sang bleu"
+    },
+    {
+      "id": "langue-a128",
+      "difficulty": 2,
+      "question": "De quelle couleur est « l'éminence » qui conseille un puissant dans l'ombre ?",
+      "answer": "grise",
+      "accept": [
+        "gris"
+      ],
+      "choices": [
+        "noire",
+        "blanche",
+        "verte"
+      ],
+      "explanation": "La première « éminence grise » était le père Joseph, un moine vêtu de gris qui conseillait Richelieu.",
+      "wikipedia": "Éminence grise"
+    },
+    {
+      "id": "langue-a129",
+      "difficulty": 1,
+      "question": "Quel produit surnomme-t-on « l'or noir » ?",
+      "answer": "pétrole",
+      "accept": [
+        "le pétrole"
+      ],
+      "choices": [
+        "charbon",
+        "café",
+        "caviar"
+      ],
+      "explanation": "Le pétrole doit ce surnom à sa couleur et à la richesse qu'il apporte aux pays producteurs.",
+      "wikipedia": "Pétrole"
+    },
+    {
+      "id": "langue-a130",
+      "difficulty": 1,
+      "question": "Quelle monnaie surnomme-t-on « le billet vert » ?",
+      "answer": "dollar",
+      "accept": [
+        "le dollar",
+        "dollar américain"
+      ],
+      "choices": [
+        "euro",
+        "livre sterling",
+        "franc suisse"
+      ],
+      "explanation": "Le dollar est surnommé le billet vert parce qu'il est effectivement de couleur verte.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a131",
+      "difficulty": 2,
+      "question": "De quelle couleur est le fil d'une ruse « cousue » de façon trop visible ?",
+      "answer": "blanc",
+      "accept": [
+        "fil blanc"
+      ],
+      "choices": [
+        "rouge",
+        "noir",
+        "doré"
+      ],
+      "explanation": "Une histoire cousue de fil blanc est faite de grosses ficelles que tout le monde voit.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a132",
+      "difficulty": 2,
+      "question": "Comment finit l'expression « en voir des vertes et des pas… » ?",
+      "answer": "mûres",
+      "accept": [
+        "pas mûres",
+        "mures"
+      ],
+      "choices": [
+        "belles",
+        "roses",
+        "drôles"
+      ],
+      "explanation": "En voir des vertes et des pas mûres, c'est traverser des épreuves très difficiles.",
+      "wikipedia": "Liste d'idiotismes chromatiques en français"
+    },
+    {
+      "id": "langue-a133",
+      "difficulty": 1,
+      "question": "Comme quelle femme de la Bible pleure-t-on à chaudes larmes ?",
+      "answer": "Madeleine",
+      "accept": [
+        "Marie Madeleine",
+        "Marie-Madeleine",
+        "une Madeleine"
+      ],
+      "choices": [
+        "Ève",
+        "Marie",
+        "Judith"
+      ],
+      "explanation": "Pleurer comme une Madeleine fait allusion à Marie Madeleine, la pécheresse repentie des Évangiles.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a134",
+      "difficulty": 2,
+      "question": "Quel patriarche de la Bible est devenu le symbole du très grand âge ?",
+      "answer": "Mathusalem",
+      "accept": [],
+      "choices": [
+        "Noé",
+        "Abraham",
+        "Moïse"
+      ],
+      "explanation": "D'après la Bible, Mathusalem est le personnage qui a vécu le plus longtemps.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a135",
+      "difficulty": 2,
+      "question": "Où « nul n'est prophète », selon le proverbe ?",
+      "answer": "en son pays",
+      "accept": [
+        "son pays",
+        "pays",
+        "dans son pays"
+      ],
+      "choices": [
+        "en son temps",
+        "en son royaume",
+        "en sa maison"
+      ],
+      "explanation": "Le proverbe vient des Évangiles : on est rarement reconnu à sa juste valeur par ses proches.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a136",
+      "difficulty": 2,
+      "question": "Comment finit l'expression biblique « pauvre comme… » ?",
+      "answer": "Job",
+      "accept": [],
+      "choices": [
+        "Jonas",
+        "Abel",
+        "Noé"
+      ],
+      "explanation": "Dans la Bible, Job est un homme riche qui perd tous ses biens.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a137",
+      "difficulty": 2,
+      "question": "Quel gouverneur romain « s'en est lavé les mains » dans les Évangiles ?",
+      "answer": "Ponce Pilate",
+      "accept": [
+        "Pilate"
+      ],
+      "choices": [
+        "Hérode",
+        "César",
+        "Néron"
+      ],
+      "explanation": "En se lavant les mains devant la foule, Pilate a voulu montrer qu'il refusait la responsabilité de la mort de Jésus.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a138",
+      "difficulty": 1,
+      "question": "Que faut-il être sans péché pour « jeter le premier », selon l'Évangile ?",
+      "answer": "pierre",
+      "accept": [
+        "la pierre",
+        "la première pierre",
+        "première pierre"
+      ],
+      "choices": [
+        "regard",
+        "mot",
+        "blâme"
+      ],
+      "explanation": "« Que celui qui n'a jamais péché lui jette la première pierre », dit Jésus pour défendre une femme accusée.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a139",
+      "difficulty": 1,
+      "question": "Quel apôtre a donné son nom au baiser d'un traître ?",
+      "answer": "Judas",
+      "accept": [],
+      "choices": [
+        "Pierre",
+        "Thomas",
+        "Jean"
+      ],
+      "explanation": "Dans les Évangiles, Judas désigne Jésus aux soldats en l'embrassant.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a140",
+      "difficulty": 1,
+      "question": "Que récolte celui qui « sème le vent », selon le proverbe ?",
+      "answer": "tempête",
+      "accept": [
+        "la tempête"
+      ],
+      "choices": [
+        "pluie",
+        "orage",
+        "colère"
+      ],
+      "explanation": "Ce proverbe vient de la Bible, du livre du prophète Osée.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a141",
+      "difficulty": 2,
+      "question": "Comme quel saint est-on quand on ne croit que ce que l'on voit ?",
+      "answer": "saint Thomas",
+      "accept": [
+        "Thomas"
+      ],
+      "choices": [
+        "saint Pierre",
+        "saint Paul",
+        "saint Matthieu"
+      ],
+      "explanation": "Dans l'Évangile, l'apôtre Thomas refuse de croire à la résurrection de Jésus tant qu'il ne l'a pas vu.",
+      "wikipedia": "Expressions bibliques"
+    },
+    {
+      "id": "langue-a142",
+      "difficulty": 2,
+      "question": "Quelle « loi » résume-t-on par « œil pour œil, dent pour dent » ?",
+      "answer": "loi du talion",
+      "accept": [
+        "talion",
+        "le talion"
+      ],
+      "choices": [
+        "loi de la jungle",
+        "loi du plus fort",
+        "loi du silence"
+      ],
+      "explanation": "La loi du talion consiste à punir l'offense par une peine du même ordre.",
+      "wikipedia": "Loi du talion"
+    },
+    {
+      "id": "langue-a143",
+      "difficulty": 2,
+      "question": "Quelle « loi » veut que la tartine tombe toujours du côté beurré ?",
+      "answer": "loi de Murphy",
+      "accept": [
+        "Murphy",
+        "loi de l'emmerdement maximum"
+      ],
+      "choices": [
+        "loi de Newton",
+        "loi des séries",
+        "loi du talion"
+      ],
+      "explanation": "Elle porte le nom d'Edward Murphy, un ingénieur américain de l'aérospatiale.",
+      "wikipedia": "Loi de Murphy"
+    },
+    {
+      "id": "langue-a144",
+      "difficulty": 1,
+      "question": "Quel héros grec a donné son nom au « talon » qui désigne un point faible ?",
+      "answer": "Achille",
+      "accept": [],
+      "choices": [
+        "Hercule",
+        "Ulysse",
+        "Hector"
+      ],
+      "explanation": "Sa mère l'avait plongé dans le Styx pour le rendre invulnérable, en le tenant par le talon.",
+      "wikipedia": "Talon d'Achille"
+    },
+    {
+      "id": "langue-a145",
+      "difficulty": 1,
+      "question": "Quelle arme est suspendue au-dessus de la tête de Damoclès ?",
+      "answer": "épée",
+      "accept": [
+        "une épée"
+      ],
+      "choices": [
+        "hache",
+        "lance",
+        "poignard"
+      ],
+      "explanation": "L'épée n'était retenue que par un crin de cheval.",
+      "wikipedia": "Damoclès (mythologie)"
+    },
+    {
+      "id": "langue-a146",
+      "difficulty": 1,
+      "question": "Quel objet « de Pandore » ouvre-t-on quand on déclenche des catastrophes ?",
+      "answer": "boîte",
+      "accept": [
+        "la boîte",
+        "jarre",
+        "boite"
+      ],
+      "choices": [
+        "coffre",
+        "malle",
+        "porte"
+      ],
+      "explanation": "Dans le mythe grec, c'était en réalité une jarre ; au fond, il ne reste que l'espérance.",
+      "wikipedia": "Boîte de Pandore"
+    },
+    {
+      "id": "langue-a147",
+      "difficulty": 2,
+      "question": "Quel roi de l'Antiquité sert à dire « très riche » dans une expression ?",
+      "answer": "Crésus",
+      "accept": [],
+      "choices": [
+        "Midas",
+        "Salomon",
+        "César"
+      ],
+      "explanation": "Crésus, roi de Lydie, devait sa fortune à l'or du fleuve Pactole.",
+      "wikipedia": "Crésus"
+    },
+    {
+      "id": "langue-a148",
+      "difficulty": 2,
+      "question": "Dans les bras de quel dieu grec tombe-t-on quand on s'endort ?",
+      "answer": "Morphée",
+      "accept": [],
+      "choices": [
+        "Orphée",
+        "Apollon",
+        "Éros"
+      ],
+      "explanation": "Morphée est le dieu des rêves ; il a aussi donné son nom à la morphine.",
+      "wikipedia": "Morphée"
+    },
+    {
+      "id": "langue-a149",
+      "difficulty": 2,
+      "question": "Quelle princesse grecque a donné son nom au « fil » qui aide à retrouver son chemin ?",
+      "answer": "Ariane",
+      "accept": [],
+      "choices": [
+        "Pénélope",
+        "Hélène",
+        "Antigone"
+      ],
+      "explanation": "Grâce au fil d'Ariane, Thésée a pu ressortir du Labyrinthe après avoir tué le Minotaure.",
+      "wikipedia": "Fil d'Ariane"
+    },
+    {
+      "id": "langue-a150",
+      "difficulty": 2,
+      "question": "De la cuisse de quel dieu se croit-on sorti quand on est prétentieux ?",
+      "answer": "Jupiter",
+      "accept": [
+        "Zeus"
+      ],
+      "choices": [
+        "Mars",
+        "Neptune",
+        "Apollon"
+      ],
+      "explanation": "Dans le mythe, c'est le dieu Dionysos qui achève sa croissance cousu dans la cuisse de Zeus, le Jupiter des Romains.",
+      "wikipedia": "Dionysos"
+    },
+    {
+      "id": "langue-a151",
+      "difficulty": 3,
+      "question": "À quelles « calendes » renvoie-t-on ce que l'on ne fera jamais ?",
+      "answer": "grecques",
+      "accept": [
+        "calendes grecques",
+        "aux calendes grecques"
+      ],
+      "choices": [
+        "romaines",
+        "égyptiennes",
+        "latines"
+      ],
+      "explanation": "Les calendes étaient le premier jour du mois chez les Romains ; les Grecs, eux, n'en avaient pas.",
+      "wikipedia": "Calendes"
+    },
+    {
+      "id": "langue-a152",
+      "difficulty": 1,
+      "question": "Où mènent tous les chemins, selon le proverbe ?",
+      "answer": "Rome",
+      "accept": [
+        "à Rome"
+      ],
+      "choices": [
+        "Paris",
+        "Jérusalem",
+        "Compostelle"
+      ],
+      "explanation": "Au Moyen Âge, Rome était l'une des grandes destinations de pèlerinage.",
+      "wikipedia": "Tous les chemins mènent à Rome"
+    },
+    {
+      "id": "langue-a153",
+      "difficulty": 2,
+      "question": "Dans quel pays « bâtit »-on des châteaux quand on rêve de projets irréalisables ?",
+      "answer": "Espagne",
+      "accept": [
+        "en Espagne"
+      ],
+      "choices": [
+        "Écosse",
+        "Italie",
+        "Bavière"
+      ],
+      "explanation": "Bâtir des châteaux en Espagne, c'est faire des projets qui ne se réaliseront jamais.",
+      "wikipedia": "Château en Espagne"
+    },
+    {
+      "id": "langue-a154",
+      "difficulty": 1,
+      "question": "Quelle « poudre » prend-on quand on s'enfuit ?",
+      "answer": "poudre d'escampette",
+      "accept": [
+        "escampette",
+        "d'escampette"
+      ],
+      "choices": [
+        "poudre de perlimpinpin",
+        "poudre à canon",
+        "poudre d'or"
+      ],
+      "explanation": "Escampette vient d'un vieux verbe, « escamper », qui voulait dire s'enfuir.",
+      "wikipedia": "Poudre d'escampette"
+    },
+    {
+      "id": "langue-a155",
+      "difficulty": 2,
+      "question": "De quel personnage de théâtre est le « secret » que tout le monde connaît ?",
+      "answer": "Polichinelle",
+      "accept": [],
+      "choices": [
+        "Arlequin",
+        "Pierrot",
+        "Guignol"
+      ],
+      "explanation": "Polichinelle est un personnage de la commedia dell'arte, incapable de garder un secret.",
+      "wikipedia": "Secret de Polichinelle"
+    },
+    {
+      "id": "langue-a156",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la matinée où l'on reste tard au lit ?",
+      "answer": "grasse matinée",
+      "accept": [
+        "grasse",
+        "grasse mat",
+        "grasse matinee"
+      ],
+      "choices": [
+        "belle matinée",
+        "longue matinée",
+        "douce matinée"
+      ],
+      "explanation": "Faire la grasse matinée, c'est rester au lit bien après l'heure habituelle du lever.",
+      "wikipedia": "Grasse matinée"
+    },
+    {
+      "id": "langue-a157",
+      "difficulty": 1,
+      "question": "Quels doigts « se tourne »-t-on quand on ne fait rien ?",
+      "answer": "pouces",
+      "accept": [
+        "pouce",
+        "les pouces"
+      ],
+      "choices": [
+        "index",
+        "petits doigts",
+        "orteils"
+      ],
+      "explanation": "Se tourner les pouces, c'est rester oisif, les mains croisées.",
+      "wikipedia": "Se tourner les pouces"
+    },
+    {
+      "id": "langue-a158",
+      "difficulty": 1,
+      "question": "De quelle partie du bras vient « l'huile » qui désigne l'effort physique ?",
+      "answer": "coude",
+      "accept": [
+        "le coude"
+      ],
+      "choices": [
+        "poignet",
+        "épaule",
+        "main"
+      ],
+      "explanation": "L'huile de coude n'existe pas : c'est l'énergie qu'il faut dépenser pour frotter, poncer ou astiquer.",
+      "wikipedia": "Huile de coude"
+    },
+    {
+      "id": "langue-a159",
+      "difficulty": 1,
+      "question": "Où a-t-on « sur le bout » un mot que l'on n'arrive pas à retrouver ?",
+      "answer": "langue",
+      "accept": [
+        "la langue",
+        "sur le bout de la langue"
+      ],
+      "choices": [
+        "lèvres",
+        "doigts",
+        "nez"
+      ],
+      "explanation": "Le mot est là, tout près, mais il ne vient pas : presque tout le monde connaît cette sensation.",
+      "wikipedia": "Mot sur le bout de la langue"
+    },
+    {
+      "id": "langue-a160",
+      "difficulty": 1,
+      "question": "Quel aliment donne son nom à un œil « noir » après un coup ?",
+      "answer": "beurre",
+      "accept": [
+        "beurre noir",
+        "le beurre"
+      ],
+      "choices": [
+        "café",
+        "boudin",
+        "chocolat"
+      ],
+      "explanation": "L'œil au beurre noir est aussi appelé un cocard.",
+      "wikipedia": "Œil au beurre noir"
+    },
+    {
+      "id": "langue-a161",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « partir en lune de… » ?",
+      "answer": "miel",
+      "accept": [
+        "de miel"
+      ],
+      "choices": [
+        "noces",
+        "rêve",
+        "sucre"
+      ],
+      "explanation": "La lune de miel désigne le premier mois du mariage, réputé le plus doux.",
+      "wikipedia": "Lune de miel (expression)"
+    },
+    {
+      "id": "langue-a162",
+      "difficulty": 2,
+      "question": "Quel roi de France aurait dit « Paris vaut bien une messe » ?",
+      "answer": "Henri IV",
+      "accept": [
+        "Henri 4",
+        "Henri de Navarre",
+        "Henri quatre"
+      ],
+      "choices": [
+        "Louis XIV",
+        "François Ier",
+        "Henri III"
+      ],
+      "explanation": "Protestant, Henri IV s'est converti au catholicisme pour pouvoir régner sur la France.",
+      "wikipedia": "Paris vaut bien une messe"
+    },
+    {
+      "id": "langue-a163",
+      "difficulty": 1,
+      "question": "Que confirme l'exception, selon la formule ?",
+      "answer": "règle",
+      "accept": [
+        "la règle"
+      ],
+      "choices": [
+        "loi",
+        "norme",
+        "théorie"
+      ],
+      "explanation": "La formule vient du droit romain et se trouve déjà chez Cicéron.",
+      "wikipedia": "L'exception qui confirme la règle"
+    },
+    {
+      "id": "langue-a164",
+      "difficulty": 1,
+      "question": "Que justifie la fin, selon la formule ?",
+      "answer": "moyens",
+      "accept": [
+        "les moyens"
+      ],
+      "choices": [
+        "efforts",
+        "actes",
+        "sacrifices"
+      ],
+      "explanation": "On attribue souvent cette formule à Machiavel.",
+      "wikipedia": "La fin justifie les moyens"
+    },
+    {
+      "id": "langue-a165",
+      "difficulty": 1,
+      "question": "Que fait l'union, selon le proverbe ?",
+      "answer": "force",
+      "accept": [
+        "la force"
+      ],
+      "choices": [
+        "paix",
+        "victoire",
+        "joie"
+      ],
+      "explanation": "« L'union fait la force » est la devise de la Belgique.",
+      "wikipedia": "L'union fait la force"
+    },
+    {
+      "id": "langue-a166",
+      "difficulty": 1,
+      "question": "Que n'a pas l'argent, selon le proverbe ?",
+      "answer": "odeur",
+      "accept": [
+        "d'odeur",
+        "pas d'odeur"
+      ],
+      "choices": [
+        "âme",
+        "maître",
+        "ami"
+      ],
+      "explanation": "L'empereur romain Vespasien l'aurait dit après avoir créé un impôt sur l'urine.",
+      "wikipedia": "Pecunia non olet"
+    },
+    {
+      "id": "langue-a167",
+      "difficulty": 1,
+      "question": "Comment finit la formule « L'erreur est… » ?",
+      "answer": "humaine",
+      "accept": [
+        "humain"
+      ],
+      "choices": [
+        "permise",
+        "fatale",
+        "pardonnée"
+      ],
+      "explanation": "La formule latine complète ajoute : « persévérer est diabolique ».",
+      "wikipedia": "Errare humanum est, perseverare diabolicum"
+    },
+    {
+      "id": "langue-a168",
+      "difficulty": 2,
+      "question": "Comment finit la formule « Après moi, le… » ?",
+      "answer": "déluge",
+      "accept": [
+        "le déluge"
+      ],
+      "choices": [
+        "chaos",
+        "néant",
+        "désert"
+      ],
+      "explanation": "On attribue cette formule à Louis XV ou à sa favorite, madame de Pompadour.",
+      "wikipedia": "Après nous, le déluge (expression)"
+    },
+    {
+      "id": "langue-a169",
+      "difficulty": 1,
+      "question": "Qu'adoucit la musique, selon le proverbe ?",
+      "answer": "mœurs",
+      "accept": [
+        "les mœurs",
+        "moeurs",
+        "les moeurs"
+      ],
+      "choices": [
+        "cœurs",
+        "fauves",
+        "peines"
+      ],
+      "explanation": "L'idée remonte aux philosophes grecs Platon et Aristote.",
+      "wikipedia": "La musique adoucit les mœurs (proverbe)"
+    },
+    {
+      "id": "langue-a170",
+      "difficulty": 2,
+      "question": "Où se cache le diable, selon le proverbe ?",
+      "answer": "détails",
+      "accept": [
+        "dans les détails",
+        "les détails"
+      ],
+      "choices": [
+        "ténèbres",
+        "mensonges",
+        "miroirs"
+      ],
+      "explanation": "Le proverbe rappelle qu'un petit détail négligé peut tout faire échouer.",
+      "wikipedia": "Le diable est dans les détails"
+    },
+    {
+      "id": "langue-a171",
+      "difficulty": 1,
+      "question": "Comment finit l'expression « deux poids, deux… » ?",
+      "answer": "mesures",
+      "accept": [
+        "mesure",
+        "deux mesures"
+      ],
+      "choices": [
+        "balances",
+        "vitesses",
+        "justices"
+      ],
+      "explanation": "On le dit quand deux choses semblables ne sont pas jugées selon les mêmes règles.",
+      "wikipedia": "Deux poids, deux mesures"
+    },
+    {
+      "id": "langue-a172",
+      "difficulty": 1,
+      "question": "Quel « téléphone » déforme une nouvelle à force de la répéter ?",
+      "answer": "téléphone arabe",
+      "accept": [
+        "arabe"
+      ],
+      "choices": [
+        "téléphone rouge",
+        "téléphone rose",
+        "téléphone chinois"
+      ],
+      "explanation": "C'est aussi un jeu d'enfants : on se chuchote une phrase à l'oreille et on compare à l'arrivée.",
+      "wikipedia": "Téléphone arabe"
+    },
+    {
+      "id": "langue-a173",
+      "difficulty": 1,
+      "question": "Comment filer quand on part sans dire au revoir ?",
+      "answer": "à l'anglaise",
+      "accept": [
+        "anglaise",
+        "a l'anglaise"
+      ],
+      "choices": [
+        "à la française",
+        "à l'italienne",
+        "à l'indienne"
+      ],
+      "explanation": "Les Anglais, eux, disent « to take French leave » : partir à la française !",
+      "wikipedia": "Idiotisme"
+    },
+    {
+      "id": "langue-a174",
+      "difficulty": 1,
+      "question": "À quoi « prend »-on ses jambes quand on s'enfuit à toute vitesse ?",
+      "answer": "cou",
+      "accept": [
+        "à son cou",
+        "son cou"
+      ],
+      "choices": [
+        "dos",
+        "bras",
+        "ventre"
+      ],
+      "explanation": "Prendre ses jambes à son cou, c'est se sauver en courant.",
+      "wikipedia": "Idiotisme"
+    },
+    {
+      "id": "langue-a175",
+      "difficulty": 1,
+      "question": "Comment a-t-on le bras quand on a beaucoup d'influence ?",
+      "answer": "long",
+      "accept": [
+        "le bras long"
+      ],
+      "choices": [
+        "fort",
+        "large",
+        "lourd"
+      ],
+      "explanation": "Avoir le bras long, c'est avoir des relations et de l'influence.",
+      "wikipedia": "Idiotisme"
+    },
+    {
+      "id": "langue-a176",
+      "difficulty": 2,
+      "question": "Comment finit la morale « Rien ne sert de courir, il faut partir à… » ?",
+      "answer": "point",
+      "accept": [
+        "à point"
+      ],
+      "choices": [
+        "temps",
+        "l'heure",
+        "l'aube"
+      ],
+      "explanation": "C'est le premier vers du Lièvre et la Tortue, de La Fontaine.",
+      "wikipedia": "Le Lièvre et la Tortue (La Fontaine)"
+    },
+    {
+      "id": "langue-a177",
+      "difficulty": 1,
+      "question": "De qui a-t-on souvent besoin, selon la morale du Lion et du Rat ?",
+      "answer": "un plus petit que soi",
+      "accept": [
+        "plus petit que soi",
+        "plus petit",
+        "d'un plus petit que soi",
+        "un plus petit"
+      ],
+      "choices": [
+        "un plus fort que soi",
+        "un plus grand que soi",
+        "un plus sage que soi"
+      ],
+      "explanation": "Dans la fable, le petit rat délivre le lion en rongeant les mailles du filet.",
+      "wikipedia": "Le Lion et le Rat"
+    },
+    {
+      "id": "langue-a178",
+      "difficulty": 2,
+      "question": "Aux dépens de qui vit « tout flatteur », selon le renard de La Fontaine ?",
+      "answer": "celui qui l'écoute",
+      "accept": [
+        "de celui qui l'écoute",
+        "qui l'écoute",
+        "celui qui écoute"
+      ],
+      "choices": [
+        "celui qui le croit",
+        "celui qui le nourrit",
+        "celui qui l'admire"
+      ],
+      "explanation": "« Cette leçon vaut bien un fromage, sans doute », ajoute le renard au corbeau.",
+      "wikipedia": "Le Corbeau et le Renard"
+    },
+    {
+      "id": "langue-a179",
+      "difficulty": 1,
+      "question": "De qui la raison « est toujours la meilleure », selon La Fontaine ?",
+      "answer": "le plus fort",
+      "accept": [
+        "plus fort",
+        "du plus fort"
+      ],
+      "choices": [
+        "le plus sage",
+        "le plus riche",
+        "le plus malin"
+      ],
+      "explanation": "C'est la morale du Loup et l'Agneau : le loup dévore l'agneau sans autre forme de procès.",
+      "wikipedia": "Le Loup et l'Agneau"
+    },
+    {
+      "id": "langue-a180",
+      "difficulty": 1,
+      "question": "Qui « t'aidera » si tu t'aides toi-même, selon le proverbe ?",
+      "answer": "le ciel",
+      "accept": [
+        "ciel"
+      ],
+      "choices": [
+        "le roi",
+        "le voisin",
+        "le hasard"
+      ],
+      "explanation": "C'est la morale d'une fable de La Fontaine, Le Chartier embourbé.",
+      "wikipedia": "Le Chartier embourbé"
+    },
+    {
+      "id": "langue-a181",
+      "difficulty": 2,
+      "question": "Comment finit le proverbe « Tel est pris qui croyait… » ?",
+      "answer": "prendre",
+      "accept": [],
+      "choices": [
+        "gagner",
+        "fuir",
+        "tromper"
+      ],
+      "explanation": "C'est un vers de La Fontaine, dans la fable Le Rat et l'Huître.",
+      "wikipedia": "Le Rat et l'Huître"
+    },
+    {
+      "id": "langue-a182",
+      "difficulty": 2,
+      "question": "Comment finit la devise « À cœur vaillant, rien d'… » ?",
+      "answer": "impossible",
+      "accept": [
+        "d'impossible"
+      ],
+      "choices": [
+        "interdit",
+        "inutile",
+        "effrayant"
+      ],
+      "explanation": "C'était la devise de Jacques Cœur, grand marchand et argentier du roi Charles VII.",
+      "wikipedia": "Jacques Cœur"
+    },
+    {
+      "id": "langue-a183",
+      "difficulty": 2,
+      "question": "Quelle nationalité « impossible » n'a-t-il pas, selon le mot prêté à Napoléon ?",
+      "answer": "français",
+      "accept": [
+        "française"
+      ],
+      "choices": [
+        "anglais",
+        "gaulois",
+        "corse"
+      ],
+      "explanation": "Napoléon aurait écrit en 1813 : « Ce n'est pas possible, m'écrivez-vous ; cela n'est pas français. »",
+      "wikipedia": "Impossible n'est pas français"
+    },
+    {
+      "id": "langue-a184",
+      "difficulty": 1,
+      "question": "Que font les écrits quand « les paroles s'envolent » ?",
+      "answer": "ils restent",
+      "accept": [
+        "restent",
+        "rester",
+        "les écrits restent"
+      ],
+      "choices": [
+        "ils brûlent",
+        "ils s'effacent",
+        "ils voyagent"
+      ],
+      "explanation": "Le proverbe vient du latin : « Verba volant, scripta manent ».",
+      "wikipedia": "Verba volant, scripta manent"
+    },
+    {
+      "id": "langue-a185",
+      "difficulty": 1,
+      "question": "Que doit préparer celui qui veut la paix, selon l'adage ?",
+      "answer": "guerre",
+      "accept": [
+        "la guerre"
+      ],
+      "choices": [
+        "défense",
+        "victoire",
+        "avenir"
+      ],
+      "explanation": "L'adage vient du latin : « Si vis pacem, para bellum ».",
+      "wikipedia": "Si vis pacem, para bellum"
+    },
+    {
+      "id": "langue-a186",
+      "difficulty": 2,
+      "question": "Comment finit la formule romaine « Du pain et des… » ?",
+      "answer": "jeux",
+      "accept": [
+        "des jeux",
+        "jeux du cirque"
+      ],
+      "choices": [
+        "roses",
+        "fêtes",
+        "vins"
+      ],
+      "explanation": "Le poète latin Juvénal se moquait ainsi d'un peuple romain qui ne réclamait plus que cela.",
+      "wikipedia": "Panem et circenses"
+    },
+    {
+      "id": "langue-a187",
+      "difficulty": 1,
+      "question": "Que faut-il faire pour « mieux régner », selon l'adage ?",
+      "answer": "diviser",
+      "accept": [],
+      "choices": [
+        "écouter",
+        "punir",
+        "attendre"
+      ],
+      "explanation": "La stratégie consiste à semer la discorde chez ses adversaires pour les affaiblir.",
+      "wikipedia": "Diviser pour mieux régner"
+    },
+    {
+      "id": "langue-a188",
+      "difficulty": 1,
+      "question": "Que « nul n'est censé ignorer », selon l'adage ?",
+      "answer": "loi",
+      "accept": [
+        "la loi"
+      ],
+      "choices": [
+        "règle",
+        "vérité",
+        "politesse"
+      ],
+      "explanation": "L'adage signifie qu'on ne peut pas échapper à une règle en disant qu'on ne la connaissait pas.",
+      "wikipedia": "Nul n'est censé ignorer la loi"
+    },
+    {
+      "id": "langue-a189",
+      "difficulty": 2,
+      "question": "Comment finit la formule « Noblesse… » ?",
+      "answer": "oblige",
+      "accept": [],
+      "choices": [
+        "exige",
+        "commande",
+        "engage"
+      ],
+      "explanation": "La formule rappelle qu'un rang élevé donne des devoirs avant de donner des droits.",
+      "wikipedia": "Noblesse oblige"
+    },
+    {
+      "id": "langue-a190",
+      "difficulty": 1,
+      "question": "Pour qui est Dieu dans le proverbe « Chacun pour soi et Dieu pour… » ?",
+      "answer": "tous",
+      "accept": [
+        "pour tous"
+      ],
+      "choices": [
+        "moi",
+        "personne",
+        "les autres"
+      ],
+      "explanation": "Le proverbe résume l'égoïsme : chacun s'occupe de ses propres affaires.",
+      "wikipedia": "Proverbe"
+    },
+    {
+      "id": "langue-a191",
+      "difficulty": 1,
+      "question": "Comment finit la formule des vieux manuels d'histoire « Nos ancêtres les… » ?",
+      "answer": "Gaulois",
+      "accept": [
+        "les Gaulois"
+      ],
+      "choices": [
+        "Romains",
+        "Francs",
+        "Celtes"
+      ],
+      "explanation": "La formule vient des manuels de l'école de la Troisième République, notamment ceux d'Ernest Lavisse.",
+      "wikipedia": "Nos ancêtres les Gaulois"
+    },
+    {
+      "id": "langue-a192",
+      "difficulty": 2,
+      "question": "Qui faut-il « chercher » pour comprendre une affaire, selon la formule d'Alexandre Dumas ?",
+      "answer": "la femme",
+      "accept": [
+        "femme"
+      ],
+      "choices": [
+        "le coupable",
+        "le témoin",
+        "le mari"
+      ],
+      "explanation": "« Cherchez la femme ! » vient d'un roman d'Alexandre Dumas, Les Mohicans de Paris.",
+      "wikipedia": "Cherchez la femme"
+    },
+    {
+      "id": "langue-a193",
+      "difficulty": 2,
+      "question": "En quelle matière sont les pieds du « colosse » puissant mais fragile ?",
+      "answer": "argile",
+      "accept": [
+        "en argile",
+        "d'argile"
+      ],
+      "choices": [
+        "sable",
+        "plomb",
+        "verre"
+      ],
+      "explanation": "L'image vient de la Bible : une statue géante aux pieds d'argile, vue en rêve par le roi Nabuchodonosor.",
+      "wikipedia": "Colosse aux pieds d'argile"
+    },
+    {
+      "id": "langue-a194",
+      "difficulty": 1,
+      "question": "Quel objet est-il inutile de « réinventer », selon l'expression ?",
+      "answer": "roue",
+      "accept": [
+        "la roue"
+      ],
+      "choices": [
+        "poudre",
+        "eau chaude",
+        "fil à couper le beurre"
+      ],
+      "explanation": "Réinventer la roue, c'est refaire à grand-peine ce qui existe déjà.",
+      "wikipedia": "Réinventer la roue"
+    },
+    {
+      "id": "langue-a195",
+      "difficulty": 2,
+      "question": "De quelle ville des Vosges viennent les « images » qui désignent un cliché naïf ?",
+      "answer": "Épinal",
+      "accept": [
+        "Epinal"
+      ],
+      "choices": [
+        "Nancy",
+        "Colmar",
+        "Vittel"
+      ],
+      "explanation": "L'imagerie d'Épinal vendait dans toute la France des estampes populaires aux couleurs vives.",
+      "wikipedia": "Image d'Épinal"
+    },
+    {
+      "id": "langue-a196",
+      "difficulty": 2,
+      "question": "En quelle matière est la « tour » où s'enferme celui qui s'isole du monde ?",
+      "answer": "ivoire",
+      "accept": [
+        "en ivoire",
+        "d'ivoire"
+      ],
+      "choices": [
+        "verre",
+        "cristal",
+        "marbre"
+      ],
+      "explanation": "L'expression vient de la Bible, du Cantique des Cantiques.",
+      "wikipedia": "Tour d'ivoire"
+    },
+    {
+      "id": "langue-a197",
+      "difficulty": 1,
+      "question": "Quel phénomène d'orage donne son nom à un amour soudain ?",
+      "answer": "foudre",
+      "accept": [
+        "coup de foudre",
+        "la foudre"
+      ],
+      "choices": [
+        "éclair",
+        "tonnerre",
+        "tempête"
+      ],
+      "explanation": "Avoir le coup de foudre, c'est tomber amoureux au premier regard.",
+      "wikipedia": "Coup de foudre"
+    }
+  ]
+}
