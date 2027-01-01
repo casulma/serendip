@@ -200,7 +200,7 @@
         "anglais",
         "italien"
       ],
-      "explanation": "Le Brésil est le seul pays d'Amérique où le portugais est la langue officielle.",
+      "explanation": "Le Brésil est de très loin le plus grand pays de langue portugaise au monde, loin devant le Portugal.",
       "wikipedia": "Brésil"
     },
     {
@@ -217,7 +217,7 @@
         "Salvador"
       ],
       "explanation": "La statue du Corcovado est l'œuvre d'un sculpteur français, Paul Landowski.",
-      "wikipedia": "Christ Rédempteur (statue)"
+      "wikipedia": "Statue du Christ Rédempteur"
     },
     {
       "id": "geographie-c016",
@@ -232,7 +232,7 @@
         "São Paulo",
         "Salvador"
       ],
-      "explanation": "Inaugurée en 1960, la ville est sortie de terre en moins de quatre ans, et son plan rappelle la forme d'un avion.",
+      "explanation": "Sortie de terre au milieu de nulle part, la ville a été inaugurée en 1960 ; ses premiers bâtiments ont été construits en mille jours.",
       "wikipedia": "Brasilia"
     },
     {
@@ -355,22 +355,6 @@
     },
     {
       "id": "geographie-c025",
-      "difficulty": 1,
-      "question": "Quelle est la capitale de l'Égypte ?",
-      "answer": "Le Caire",
-      "accept": [
-        "Caire"
-      ],
-      "choices": [
-        "Alexandrie",
-        "Louxor",
-        "Gizeh"
-      ],
-      "explanation": "Son nom arabe signifie « la Victorieuse ».",
-      "wikipedia": "Le Caire"
-    },
-    {
-      "id": "geographie-c026",
       "difficulty": 2,
       "question": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
       "answer": "Suez",
@@ -386,7 +370,7 @@
       "wikipedia": "Canal de Suez"
     },
     {
-      "id": "geographie-c027",
+      "id": "geographie-c026",
       "difficulty": 2,
       "question": "Quel canal relie l'océan Atlantique à l'océan Pacifique ?",
       "answer": "Panama",
@@ -402,7 +386,7 @@
       "wikipedia": "Canal de Panama"
     },
     {
-      "id": "geographie-c028",
+      "id": "geographie-c027",
       "difficulty": 1,
       "question": "Au large de quel pays s'étend la Grande Barrière de corail ?",
       "answer": "Australie",
@@ -416,7 +400,7 @@
       "wikipedia": "Grande Barrière de corail"
     },
     {
-      "id": "geographie-c029",
+      "id": "geographie-c028",
       "difficulty": 1,
       "question": "Quel oiseau incapable de voler est l'emblème de la Nouvelle-Zélande ?",
       "answer": "kiwi",
@@ -430,7 +414,7 @@
       "wikipedia": "Apterygiformes"
     },
     {
-      "id": "geographie-c030",
+      "id": "geographie-c029",
       "difficulty": 3,
       "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
       "answer": "Wellington",
@@ -444,7 +428,7 @@
       "wikipedia": "Wellington"
     },
     {
-      "id": "geographie-c031",
+      "id": "geographie-c030",
       "difficulty": 1,
       "question": "Quel peuple de Nouvelle-Zélande a inventé le haka ?",
       "answer": "Maoris",
@@ -462,7 +446,7 @@
       "wikipedia": "Haka"
     },
     {
-      "id": "geographie-c032",
+      "id": "geographie-c031",
       "difficulty": 1,
       "question": "Comment appelle-t-on les premiers habitants de l'Australie ?",
       "answer": "Aborigènes",
@@ -474,11 +458,11 @@
         "Papous",
         "Pygmées"
       ],
-      "explanation": "Les Aborigènes vivent en Australie depuis plus de 40 000 ans.",
+      "explanation": "Les Aborigènes vivent en Australie depuis des dizaines de milliers d'années.",
       "wikipedia": "Aborigènes d'Australie"
     },
     {
-      "id": "geographie-c033",
+      "id": "geographie-c032",
       "difficulty": 1,
       "question": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
       "answer": "France",
@@ -492,7 +476,7 @@
       "wikipedia": "Statue de la Liberté"
     },
     {
-      "id": "geographie-c034",
+      "id": "geographie-c033",
       "difficulty": 1,
       "question": "Dans quelle ville américaine se trouve Hollywood ?",
       "answer": "Los Angeles",
@@ -506,7 +490,7 @@
       "wikipedia": "Los Angeles"
     },
     {
-      "id": "geographie-c035",
+      "id": "geographie-c034",
       "difficulty": 1,
       "question": "Dans quelle ville américaine se trouve le pont du Golden Gate ?",
       "answer": "San Francisco",
@@ -520,7 +504,7 @@
       "wikipedia": "Pont du Golden Gate"
     },
     {
-      "id": "geographie-c036",
+      "id": "geographie-c035",
       "difficulty": 1,
       "question": "Quelle ville du Nevada est la capitale mondiale des casinos ?",
       "answer": "Las Vegas",
@@ -534,7 +518,7 @@
       "wikipedia": "Las Vegas"
     },
     {
-      "id": "geographie-c037",
+      "id": "geographie-c036",
       "difficulty": 1,
       "question": "Dans quel État américain se trouve la ville de Miami ?",
       "answer": "Floride",
@@ -548,7 +532,7 @@
       "wikipedia": "Floride"
     },
     {
-      "id": "geographie-c038",
+      "id": "geographie-c037",
       "difficulty": 2,
       "question": "Quel est le plus grand État des États-Unis ?",
       "answer": "Alaska",
@@ -562,7 +546,7 @@
       "wikipedia": "Alaska"
     },
     {
-      "id": "geographie-c039",
+      "id": "geographie-c038",
       "difficulty": 2,
       "question": "Dans quel archipel du Pacifique se trouve la ville d'Honolulu ?",
       "answer": "Hawaï",
@@ -578,7 +562,7 @@
       "wikipedia": "Hawaï"
     },
     {
-      "id": "geographie-c040",
+      "id": "geographie-c039",
       "difficulty": 2,
       "question": "Quelle ville américaine est considérée comme le berceau du jazz ?",
       "answer": "La Nouvelle-Orléans",
@@ -595,7 +579,7 @@
       "wikipedia": "La Nouvelle-Orléans"
     },
     {
-      "id": "geographie-c041",
+      "id": "geographie-c040",
       "difficulty": 2,
       "question": "Sur quel mont américain sont sculptés les visages de quatre présidents ?",
       "answer": "mont Rushmore",
@@ -611,7 +595,7 @@
       "wikipedia": "Mont Rushmore"
     },
     {
-      "id": "geographie-c042",
+      "id": "geographie-c041",
       "difficulty": 1,
       "question": "Quelle rue de New York est le symbole de la finance mondiale ?",
       "answer": "Wall Street",
@@ -625,7 +609,7 @@
       "wikipedia": "Wall Street"
     },
     {
-      "id": "geographie-c043",
+      "id": "geographie-c042",
       "difficulty": 2,
       "question": "Quel grand fleuve traverse les États-Unis du nord au sud ?",
       "answer": "Mississippi",
@@ -639,7 +623,7 @@
       "wikipedia": "Mississippi (fleuve)"
     },
     {
-      "id": "geographie-c044",
+      "id": "geographie-c043",
       "difficulty": 3,
       "question": "Quel fleuve a creusé le Grand Canyon ?",
       "answer": "Colorado",
@@ -649,11 +633,11 @@
         "Rio Grande",
         "Missouri"
       ],
-      "explanation": "Colorado signifie « coloré » en espagnol, à cause de la teinte rouge de ses eaux.",
+      "explanation": "Le Grand Canyon est profond de 1 300 mètres en moyenne, et de plus de 1 600 mètres par endroits.",
       "wikipedia": "Grand Canyon"
     },
     {
-      "id": "geographie-c045",
+      "id": "geographie-c044",
       "difficulty": 1,
       "question": "Quelles chutes célèbres marquent la frontière entre le Canada et les États-Unis ?",
       "answer": "Niagara",
@@ -669,7 +653,7 @@
       "wikipedia": "Chutes du Niagara"
     },
     {
-      "id": "geographie-c046",
+      "id": "geographie-c045",
       "difficulty": 2,
       "question": "Quelle reine a donné son nom aux plus célèbres chutes d'Afrique ?",
       "answer": "Victoria",
@@ -681,11 +665,11 @@
         "Anne",
         "Marie"
       ],
-      "explanation": "L'explorateur Livingstone les a baptisées ainsi ; leur nom local signifie « la fumée qui gronde ».",
+      "explanation": "L'explorateur Livingstone les a baptisées ainsi ; leur nom local signifie « le tonnerre de fumée ».",
       "wikipedia": "Chutes Victoria"
     },
     {
-      "id": "geographie-c047",
+      "id": "geographie-c046",
       "difficulty": 2,
       "question": "Quelle est la plus grande île du monde ?",
       "answer": "Groenland",
@@ -695,11 +679,11 @@
         "Bornéo",
         "Islande"
       ],
-      "explanation": "Son nom signifie « terre verte », alors que la glace le recouvre presque entièrement.",
+      "explanation": "Son nom signifie « terre verte », alors que la glace recouvre environ les quatre cinquièmes de l'île.",
       "wikipedia": "Groenland"
     },
     {
-      "id": "geographie-c048",
+      "id": "geographie-c047",
       "difficulty": 2,
       "question": "Sur quelle grande île vivent les lémuriens ?",
       "answer": "Madagascar",
@@ -710,10 +694,10 @@
         "Bornéo"
       ],
       "explanation": "Le plus célèbre d'entre eux, le maki catta, se reconnaît à sa longue queue rayée noir et blanc.",
-      "wikipedia": "Lémurien"
+      "wikipedia": "Lemuriformes"
     },
     {
-      "id": "geographie-c049",
+      "id": "geographie-c048",
       "difficulty": 1,
       "question": "Quelle mer est si salée qu'on y flotte sans effort ?",
       "answer": "mer Morte",
@@ -729,7 +713,7 @@
       "wikipedia": "Mer Morte"
     },
     {
-      "id": "geographie-c050",
+      "id": "geographie-c049",
       "difficulty": 1,
       "question": "Quelle ville d'Arabie saoudite est le premier lieu saint de l'islam ?",
       "answer": "La Mecque",
@@ -745,7 +729,7 @@
       "wikipedia": "La Mecque"
     },
     {
-      "id": "geographie-c051",
+      "id": "geographie-c050",
       "difficulty": 1,
       "question": "Dans quelle ville se dresse la tour Burj Khalifa ?",
       "answer": "Dubaï",
@@ -761,7 +745,7 @@
       "wikipedia": "Burj Khalifa"
     },
     {
-      "id": "geographie-c052",
+      "id": "geographie-c051",
       "difficulty": 2,
       "question": "Quelle est la capitale du Maroc ?",
       "answer": "Rabat",
@@ -775,21 +759,7 @@
       "wikipedia": "Rabat"
     },
     {
-      "id": "geographie-c053",
-      "difficulty": 1,
-      "question": "Dans quel pays se trouve la ville de Casablanca ?",
-      "answer": "Maroc",
-      "accept": [],
-      "choices": [
-        "Espagne",
-        "Algérie",
-        "Tunisie"
-      ],
-      "explanation": "Casablanca veut dire « maison blanche » en espagnol.",
-      "wikipedia": "Casablanca"
-    },
-    {
-      "id": "geographie-c054",
+      "id": "geographie-c052",
       "difficulty": 2,
       "question": "Quelle ville marocaine est surnommée « la ville rouge » ?",
       "answer": "Marrakech",
@@ -803,7 +773,7 @@
       "wikipedia": "Marrakech"
     },
     {
-      "id": "geographie-c055",
+      "id": "geographie-c053",
       "difficulty": 1,
       "question": "Quelle est la capitale de l'Algérie ?",
       "answer": "Alger",
@@ -817,7 +787,7 @@
       "wikipedia": "Alger"
     },
     {
-      "id": "geographie-c056",
+      "id": "geographie-c054",
       "difficulty": 1,
       "question": "Quelle est la capitale de la Tunisie ?",
       "answer": "Tunis",
@@ -831,7 +801,7 @@
       "wikipedia": "Tunis"
     },
     {
-      "id": "geographie-c057",
+      "id": "geographie-c055",
       "difficulty": 1,
       "question": "Quelle est la capitale du Sénégal ?",
       "answer": "Dakar",
@@ -845,7 +815,7 @@
       "wikipedia": "Dakar"
     },
     {
-      "id": "geographie-c058",
+      "id": "geographie-c056",
       "difficulty": 2,
       "question": "Quel pays africain est surnommé « la nation arc-en-ciel » ?",
       "answer": "Afrique du Sud",
@@ -859,7 +829,7 @@
       "wikipedia": "Nation arc-en-ciel"
     },
     {
-      "id": "geographie-c059",
+      "id": "geographie-c057",
       "difficulty": 2,
       "question": "Quelle ville sud-africaine s'étend au pied de la montagne de la Table ?",
       "answer": "Le Cap",
@@ -876,7 +846,7 @@
       "wikipedia": "Montagne de la Table"
     },
     {
-      "id": "geographie-c060",
+      "id": "geographie-c058",
       "difficulty": 2,
       "question": "Quel cap d'Amérique du Sud est redouté des marins du tour du monde ?",
       "answer": "cap Horn",
@@ -892,21 +862,7 @@
       "wikipedia": "Cap Horn"
     },
     {
-      "id": "geographie-c061",
-      "difficulty": 1,
-      "question": "Sur quel continent coule le fleuve Congo ?",
-      "answer": "Afrique",
-      "accept": [],
-      "choices": [
-        "Amérique du Sud",
-        "Asie",
-        "Océanie"
-      ],
-      "explanation": "Le Congo est le deuxième fleuve du monde par son débit, après l'Amazone.",
-      "wikipedia": "Congo (fleuve)"
-    },
-    {
-      "id": "geographie-c062",
+      "id": "geographie-c059",
       "difficulty": 3,
       "question": "Dans quel pays se trouve la ville de Tombouctou ?",
       "answer": "Mali",
@@ -920,7 +876,7 @@
       "wikipedia": "Tombouctou"
     },
     {
-      "id": "geographie-c063",
+      "id": "geographie-c060",
       "difficulty": 3,
       "question": "Quel est le pays le plus peuplé d'Afrique ?",
       "answer": "Nigeria",
@@ -936,7 +892,7 @@
       "wikipedia": "Nigeria"
     },
     {
-      "id": "geographie-c064",
+      "id": "geographie-c061",
       "difficulty": 3,
       "question": "Quel est le plus grand pays d'Afrique par la superficie ?",
       "answer": "Algérie",
@@ -950,7 +906,7 @@
       "wikipedia": "Algérie"
     },
     {
-      "id": "geographie-c065",
+      "id": "geographie-c062",
       "difficulty": 1,
       "question": "Quelle ville égyptienne fondée par Alexandre le Grand porte son nom ?",
       "answer": "Alexandrie",
@@ -964,7 +920,7 @@
       "wikipedia": "Alexandrie"
     },
     {
-      "id": "geographie-c066",
+      "id": "geographie-c063",
       "difficulty": 1,
       "question": "Quelle statue à corps de lion garde les pyramides de Gizeh ?",
       "answer": "Sphinx",
@@ -980,7 +936,7 @@
       "wikipedia": "Sphinx de Gizeh"
     },
     {
-      "id": "geographie-c067",
+      "id": "geographie-c064",
       "difficulty": 2,
       "question": "Sur quelle île de l'océan Indien vivait le dodo, un oiseau aujourd'hui disparu ?",
       "answer": "Maurice",
@@ -992,25 +948,11 @@
         "Madagascar",
         "Seychelles"
       ],
-      "explanation": "Incapable de voler, le dodo a disparu moins d'un siècle après l'arrivée des Européens.",
+      "explanation": "Incapable de voler, le dodo a disparu à la fin du XVIIe siècle, peu après l'arrivée des Européens sur l'île.",
       "wikipedia": "Dodo (oiseau)"
     },
     {
-      "id": "geographie-c068",
-      "difficulty": 3,
-      "question": "Quel archipel de l'océan Indien a pour capitale Malé ?",
-      "answer": "Maldives",
-      "accept": [],
-      "choices": [
-        "Seychelles",
-        "Comores",
-        "Maurice"
-      ],
-      "explanation": "Les Maldives sont le pays le plus plat du monde : leur point culminant dépasse à peine 2 mètres.",
-      "wikipedia": "Maldives"
-    },
-    {
-      "id": "geographie-c069",
+      "id": "geographie-c065",
       "difficulty": 2,
       "question": "Quel pays est surnommé le « pays du Matin calme » ?",
       "answer": "Corée du Sud",
@@ -1022,25 +964,11 @@
         "Chine",
         "Viêt Nam"
       ],
-      "explanation": "Le surnom désignait déjà l'ancien royaume de Corée, avant sa division entre Nord et Sud.",
+      "explanation": "C'est une traduction poétique du nom de l'ancien royaume de Chosŏn, qui signifie littéralement « matin frais ».",
       "wikipedia": "Pays du Matin calme"
     },
     {
-      "id": "geographie-c070",
-      "difficulty": 1,
-      "question": "Quelle est la capitale de la Corée du Sud ?",
-      "answer": "Séoul",
-      "accept": [],
-      "choices": [
-        "Pyongyang",
-        "Busan",
-        "Tokyo"
-      ],
-      "explanation": "Séoul a accueilli les Jeux olympiques d'été en 1988.",
-      "wikipedia": "Séoul"
-    },
-    {
-      "id": "geographie-c071",
+      "id": "geographie-c066",
       "difficulty": 1,
       "question": "Quelle est la capitale de la Thaïlande ?",
       "answer": "Bangkok",
@@ -1054,7 +982,7 @@
       "wikipedia": "Bangkok"
     },
     {
-      "id": "geographie-c072",
+      "id": "geographie-c067",
       "difficulty": 3,
       "question": "Quel pays s'appelait autrefois le Siam ?",
       "answer": "Thaïlande",
@@ -1068,7 +996,7 @@
       "wikipedia": "Siam"
     },
     {
-      "id": "geographie-c073",
+      "id": "geographie-c068",
       "difficulty": 2,
       "question": "Quelle est la capitale du Viêt Nam ?",
       "answer": "Hanoï",
@@ -1084,7 +1012,7 @@
       "wikipedia": "Hanoï"
     },
     {
-      "id": "geographie-c074",
+      "id": "geographie-c069",
       "difficulty": 2,
       "question": "Dans quel pays se trouvent les temples d'Angkor ?",
       "answer": "Cambodge",
@@ -1098,7 +1026,7 @@
       "wikipedia": "Angkor"
     },
     {
-      "id": "geographie-c075",
+      "id": "geographie-c070",
       "difficulty": 2,
       "question": "Quelle est la capitale de l'Inde ?",
       "answer": "New Delhi",
@@ -1114,7 +1042,7 @@
       "wikipedia": "New Delhi"
     },
     {
-      "id": "geographie-c076",
+      "id": "geographie-c071",
       "difficulty": 1,
       "question": "Dans quelle ville indienne se trouvent les studios de Bollywood ?",
       "answer": "Bombay",
@@ -1130,7 +1058,7 @@
       "wikipedia": "Cinéma hindi"
     },
     {
-      "id": "geographie-c077",
+      "id": "geographie-c072",
       "difficulty": 1,
       "question": "Quel est le fleuve sacré des hindous ?",
       "answer": "Gange",
@@ -1144,7 +1072,7 @@
       "wikipedia": "Gange"
     },
     {
-      "id": "geographie-c078",
+      "id": "geographie-c073",
       "difficulty": 3,
       "question": "Quel pays s'appelait autrefois Ceylan ?",
       "answer": "Sri Lanka",
@@ -1158,7 +1086,7 @@
       "wikipedia": "Sri Lanka"
     },
     {
-      "id": "geographie-c079",
+      "id": "geographie-c074",
       "difficulty": 1,
       "question": "Dans quelle chaîne de montagnes se trouve l'Everest ?",
       "answer": "Himalaya",
@@ -1172,7 +1100,7 @@
       "wikipedia": "Himalaya"
     },
     {
-      "id": "geographie-c080",
+      "id": "geographie-c075",
       "difficulty": 3,
       "question": "Quelle est la capitale du Népal ?",
       "answer": "Katmandou",
@@ -1184,11 +1112,11 @@
         "New Delhi",
         "Dacca"
       ],
-      "explanation": "Dans les années 1960 et 1970, Katmandou était la destination rêvée des hippies.",
+      "explanation": "Dans les années 1960, Katmandou était la destination favorite des hippies.",
       "wikipedia": "Katmandou"
     },
     {
-      "id": "geographie-c081",
+      "id": "geographie-c076",
       "difficulty": 2,
       "question": "Quel pays a pour capitale Oulan-Bator ?",
       "answer": "Mongolie",
@@ -1202,7 +1130,7 @@
       "wikipedia": "Oulan-Bator"
     },
     {
-      "id": "geographie-c082",
+      "id": "geographie-c077",
       "difficulty": 3,
       "question": "Quel désert s'étend entre la Chine et la Mongolie ?",
       "answer": "Gobi",
@@ -1218,7 +1146,7 @@
       "wikipedia": "Désert de Gobi"
     },
     {
-      "id": "geographie-c083",
+      "id": "geographie-c078",
       "difficulty": 2,
       "question": "Quel palais de Pékin était autrefois réservé à l'empereur et à sa cour ?",
       "answer": "Cité interdite",
@@ -1232,25 +1160,7 @@
       "wikipedia": "Cité interdite"
     },
     {
-      "id": "geographie-c084",
-      "difficulty": 2,
-      "question": "De quelle couleur sont les cinq étoiles du drapeau chinois ?",
-      "answer": "jaune",
-      "accept": [
-        "or",
-        "doré",
-        "jaunes"
-      ],
-      "choices": [
-        "blanc",
-        "rouge",
-        "bleu"
-      ],
-      "explanation": "La grande étoile représente le Parti communiste chinois.",
-      "wikipedia": "Drapeau de la république populaire de Chine"
-    },
-    {
-      "id": "geographie-c085",
+      "id": "geographie-c079",
       "difficulty": 2,
       "question": "Quel pays a rendu Hong Kong à la Chine en 1997 ?",
       "answer": "Royaume-Uni",
@@ -1267,7 +1177,7 @@
       "wikipedia": "Rétrocession de Hong Kong à la Chine"
     },
     {
-      "id": "geographie-c086",
+      "id": "geographie-c080",
       "difficulty": 2,
       "question": "Quel volcan est le point culminant et le symbole du Japon ?",
       "answer": "mont Fuji",
@@ -1285,7 +1195,7 @@
       "wikipedia": "Mont Fuji"
     },
     {
-      "id": "geographie-c087",
+      "id": "geographie-c081",
       "difficulty": 2,
       "question": "Quelle est la monnaie du Japon ?",
       "answer": "yen",
@@ -1299,21 +1209,7 @@
       "wikipedia": "Yen"
     },
     {
-      "id": "geographie-c088",
-      "difficulty": 3,
-      "question": "Quel pays d'Asie est le plus grand archipel du monde ?",
-      "answer": "Indonésie",
-      "accept": [],
-      "choices": [
-        "Philippines",
-        "Japon",
-        "Maldives"
-      ],
-      "explanation": "L'Indonésie compte plus de 17 000 îles, dont Java, Sumatra et Bali.",
-      "wikipedia": "Indonésie"
-    },
-    {
-      "id": "geographie-c089",
+      "id": "geographie-c082",
       "difficulty": 2,
       "question": "Quelle île touristique d'Indonésie est surnommée « l'île des Dieux » ?",
       "answer": "Bali",
@@ -1327,7 +1223,7 @@
       "wikipedia": "Bali"
     },
     {
-      "id": "geographie-c090",
+      "id": "geographie-c083",
       "difficulty": 2,
       "question": "Quel petit pays d'Asie est à la fois une île, une ville et un État ?",
       "answer": "Singapour",
@@ -1341,7 +1237,7 @@
       "wikipedia": "Singapour"
     },
     {
-      "id": "geographie-c091",
+      "id": "geographie-c084",
       "difficulty": 1,
       "question": "Quel est le continent le plus vaste et le plus peuplé ?",
       "answer": "Asie",
@@ -1355,7 +1251,7 @@
       "wikipedia": "Asie"
     },
     {
-      "id": "geographie-c092",
+      "id": "geographie-c085",
       "difficulty": 2,
       "question": "Quelle est la capitale de la Turquie ?",
       "answer": "Ankara",
@@ -1369,7 +1265,7 @@
       "wikipedia": "Ankara"
     },
     {
-      "id": "geographie-c093",
+      "id": "geographie-c086",
       "difficulty": 1,
       "question": "Quel pays a pour capitale Kaboul ?",
       "answer": "Afghanistan",
@@ -1379,11 +1275,11 @@
         "Iran",
         "Irak"
       ],
-      "explanation": "Kaboul est perchée à environ 1 800 mètres d'altitude.",
+      "explanation": "Kaboul est perchée à près de 1 800 mètres d'altitude.",
       "wikipedia": "Kaboul"
     },
     {
-      "id": "geographie-c094",
+      "id": "geographie-c087",
       "difficulty": 2,
       "question": "Quel nom portait autrefois l'Iran ?",
       "answer": "Perse",
@@ -1397,7 +1293,7 @@
       "wikipedia": "Iran"
     },
     {
-      "id": "geographie-c095",
+      "id": "geographie-c088",
       "difficulty": 3,
       "question": "Dans quel pays se trouve la cité antique de Pétra ?",
       "answer": "Jordanie",
@@ -1407,11 +1303,11 @@
         "Syrie",
         "Liban"
       ],
-      "explanation": "Pétra sert de décor à la fin du film Indiana Jones et la Dernière Croisade.",
+      "explanation": "Ses monuments ont été taillés directement dans la roche ; Pétra veut d'ailleurs dire « rocher » en grec.",
       "wikipedia": "Pétra"
     },
     {
-      "id": "geographie-c096",
+      "id": "geographie-c089",
       "difficulty": 1,
       "question": "Quelle ville est sainte à la fois pour les juifs, les chrétiens et les musulmans ?",
       "answer": "Jérusalem",
@@ -1425,7 +1321,7 @@
       "wikipedia": "Jérusalem"
     },
     {
-      "id": "geographie-c097",
+      "id": "geographie-c090",
       "difficulty": 1,
       "question": "Quel pays a pour drapeau une étoile de David bleue sur fond blanc ?",
       "answer": "Israël",
@@ -1439,7 +1335,7 @@
       "wikipedia": "Drapeau d'Israël"
     },
     {
-      "id": "geographie-c098",
+      "id": "geographie-c091",
       "difficulty": 3,
       "question": "Quelle « mer » est en réalité le plus grand lac du monde ?",
       "answer": "mer Caspienne",
@@ -1451,11 +1347,11 @@
         "mer Noire",
         "mer d'Aral"
       ],
-      "explanation": "Malgré son nom de mer, elle n'a aucune ouverture sur l'océan.",
+      "explanation": "On l'appelle mer parce qu'elle est salée, mais elle est entièrement fermée, sans aucune ouverture sur l'océan.",
       "wikipedia": "Mer Caspienne"
     },
     {
-      "id": "geographie-c099",
+      "id": "geographie-c092",
       "difficulty": 3,
       "question": "Quel détroit sépare l'Asie de l'Amérique ?",
       "answer": "Béring",
@@ -1472,7 +1368,7 @@
       "wikipedia": "Détroit de Béring"
     },
     {
-      "id": "geographie-c100",
+      "id": "geographie-c093",
       "difficulty": 2,
       "question": "Quel navigateur a donné son nom au détroit situé à la pointe sud de l'Amérique ?",
       "answer": "Magellan",
@@ -1483,10 +1379,10 @@
         "James Cook"
       ],
       "explanation": "Magellan est mort aux Philippines : c'est son équipage qui a achevé le premier tour du monde.",
-      "wikipedia": "Détroit de Magellan"
+      "wikipedia": "Fernand de Magellan"
     },
     {
-      "id": "geographie-c101",
+      "id": "geographie-c094",
       "difficulty": 3,
       "question": "Quel navigateur italien a donné son prénom à l'Amérique ?",
       "answer": "Amerigo Vespucci",
@@ -1502,7 +1398,7 @@
       "wikipedia": "Amerigo Vespucci"
     },
     {
-      "id": "geographie-c102",
+      "id": "geographie-c095",
       "difficulty": 1,
       "question": "Quel pays se trouve juste au sud des États-Unis ?",
       "answer": "Mexique",
@@ -1516,7 +1412,7 @@
       "wikipedia": "Frontière entre les États-Unis et le Mexique"
     },
     {
-      "id": "geographie-c103",
+      "id": "geographie-c096",
       "difficulty": 1,
       "question": "Quelle est la capitale du Mexique ?",
       "answer": "Mexico",
@@ -1530,7 +1426,7 @@
       "wikipedia": "Mexico"
     },
     {
-      "id": "geographie-c104",
+      "id": "geographie-c097",
       "difficulty": 1,
       "question": "Quelle est la capitale de Cuba ?",
       "answer": "La Havane",
@@ -1542,11 +1438,11 @@
         "Varadero",
         "Kingston"
       ],
-      "explanation": "La ville a donné son nom au havane, le plus célèbre des cigares.",
+      "explanation": "Les cigares cubains sont appelés des « havanes », du nom de la ville.",
       "wikipedia": "La Havane"
     },
     {
-      "id": "geographie-c105",
+      "id": "geographie-c098",
       "difficulty": 1,
       "question": "De quelle île des Caraïbes Bob Marley et le reggae sont-ils originaires ?",
       "answer": "Jamaïque",
@@ -1560,7 +1456,7 @@
       "wikipedia": "Jamaïque"
     },
     {
-      "id": "geographie-c106",
+      "id": "geographie-c099",
       "difficulty": 1,
       "question": "À quel archipel associe-t-on le mystérieux « triangle » où disparaîtraient navires et avions ?",
       "answer": "Bermudes",
@@ -1574,7 +1470,7 @@
       "wikipedia": "Triangle des Bermudes"
     },
     {
-      "id": "geographie-c107",
+      "id": "geographie-c100",
       "difficulty": 2,
       "question": "Quelle chaîne de montagnes longe toute la côte ouest de l'Amérique du Sud ?",
       "answer": "Andes",
@@ -1586,11 +1482,11 @@
         "Himalaya",
         "Appalaches"
       ],
-      "explanation": "Avec plus de 7 000 kilomètres, c'est la plus longue chaîne de montagnes du monde.",
+      "explanation": "C'est la plus longue chaîne de montagnes du monde : elle traverse sept pays, du Venezuela au Chili.",
       "wikipedia": "Cordillère des Andes"
     },
     {
-      "id": "geographie-c108",
+      "id": "geographie-c101",
       "difficulty": 2,
       "question": "Quel pays d'Amérique du Sud s'étire tout en longueur au bord du Pacifique ?",
       "answer": "Chili",
@@ -1600,11 +1496,11 @@
         "Argentine",
         "Équateur"
       ],
-      "explanation": "Le Chili s'étire sur plus de 4 000 kilomètres du nord au sud.",
+      "explanation": "Le Chili est une mince bande de terre qui court sur plus de 4 000 kilomètres du nord au sud.",
       "wikipedia": "Chili"
     },
     {
-      "id": "geographie-c109",
+      "id": "geographie-c102",
       "difficulty": 2,
       "question": "Quelle est la capitale de l'Argentine ?",
       "answer": "Buenos Aires",
@@ -1614,11 +1510,11 @@
         "Montevideo",
         "Lima"
       ],
-      "explanation": "C'est à Buenos Aires qu'est né le tango.",
+      "explanation": "Buenos Aires est la capitale mondiale du tango.",
       "wikipedia": "Buenos Aires"
     },
     {
-      "id": "geographie-c110",
+      "id": "geographie-c103",
       "difficulty": 2,
       "question": "Quel astre figure au centre du drapeau de l'Argentine ?",
       "answer": "soleil",
@@ -1632,7 +1528,7 @@
       "wikipedia": "Drapeau de l'Argentine"
     },
     {
-      "id": "geographie-c111",
+      "id": "geographie-c104",
       "difficulty": 2,
       "question": "Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire ?",
       "answer": "Équateur",
@@ -1646,7 +1542,7 @@
       "wikipedia": "Équateur (pays)"
     },
     {
-      "id": "geographie-c112",
+      "id": "geographie-c105",
       "difficulty": 1,
       "question": "Quel pays d'Amérique du Sud doit son nom à Simón Bolívar ?",
       "answer": "Bolivie",
@@ -1660,21 +1556,7 @@
       "wikipedia": "Bolivie"
     },
     {
-      "id": "geographie-c113",
-      "difficulty": 2,
-      "question": "Quelle est la capitale du Pérou ?",
-      "answer": "Lima",
-      "accept": [],
-      "choices": [
-        "Cuzco",
-        "Quito",
-        "Bogota"
-      ],
-      "explanation": "Lima a été fondée en 1535 par le conquistador espagnol Francisco Pizarro.",
-      "wikipedia": "Lima"
-    },
-    {
-      "id": "geographie-c114",
+      "id": "geographie-c106",
       "difficulty": 2,
       "question": "Quel grand lac est perché dans les Andes, entre le Pérou et la Bolivie ?",
       "answer": "Titicaca",
@@ -1690,7 +1572,7 @@
       "wikipedia": "Lac Titicaca"
     },
     {
-      "id": "geographie-c115",
+      "id": "geographie-c107",
       "difficulty": 2,
       "question": "Sur quelle île du Pacifique se dressent les statues géantes appelées moaï ?",
       "answer": "île de Pâques",
@@ -1707,21 +1589,7 @@
       "wikipedia": "Île de Pâques"
     },
     {
-      "id": "geographie-c116",
-      "difficulty": 1,
-      "question": "Sur quel continent se trouve le pôle Sud ?",
-      "answer": "Antarctique",
-      "accept": [],
-      "choices": [
-        "Arctique",
-        "Océanie",
-        "Amérique du Sud"
-      ],
-      "explanation": "L'Antarctique est le continent le plus froid, le plus sec et le plus venteux.",
-      "wikipedia": "Antarctique"
-    },
-    {
-      "id": "geographie-c117",
+      "id": "geographie-c108",
       "difficulty": 1,
       "question": "Quel océan sépare l'Amérique de l'Europe et de l'Afrique ?",
       "answer": "Atlantique",
@@ -1733,11 +1601,11 @@
         "Indien",
         "Arctique"
       ],
-      "explanation": "Son nom vient du titan Atlas, de la mythologie grecque.",
+      "explanation": "Son nom viendrait du titan Atlas, de la mythologie grecque.",
       "wikipedia": "Océan Atlantique"
     },
     {
-      "id": "geographie-c118",
+      "id": "geographie-c109",
       "difficulty": 1,
       "question": "Quel océan entoure le pôle Nord ?",
       "answer": "Arctique",
@@ -1754,7 +1622,7 @@
       "wikipedia": "Océan Arctique"
     },
     {
-      "id": "geographie-c119",
+      "id": "geographie-c110",
       "difficulty": 1,
       "question": "Dans quelle ville australienne se trouve un célèbre opéra aux toits en forme de voiles ?",
       "answer": "Sydney",
