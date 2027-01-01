@@ -1,17 +1,23 @@
 # Serendip
 
-Appli mobile personnelle de culture générale façon *Questions pour un champion*, 100 % hors ligne : on tape sa réponse, et les questions ratées reviennent plus tard avec le badge « ↻ À revoir ». Spécification : `docs/fonctionnel.md`.
+Appli mobile personnelle de culture générale, dans l'esprit des jeux télévisés, 100 % hors ligne. Pour chaque question on choisit de répondre en **Cash** (on tape la réponse), en **Carré** (4 propositions) ou en **Duo** (2 propositions). Les questions ratées reviennent plus tard, marquées « À revoir ». Spécification : `docs/fonctionnel.md`.
 
-- `content/` : la banque de questions (`content/questions/*.json`), sa vérification contre Wikipédia et l'assemblage du pack.
+- `content/` : la banque de questions et sa chaîne de fabrication.
 - `app/` : l'appli Expo (React Native), Android d'abord.
 
 ## Questions
 
-Rédigées par Claude selon `docs/charte-questions.md`. Chaque question cite un article Wikipédia FR ; un script vérifie que la réponse (ou une variante acceptée) figure dans l'article, et seules les questions vérifiées entrent dans le pack.
+Règles de rédaction : `docs/charte-questions.md`. La fabrication se fait en quatre temps :
+
+1. **Rédaction** par lots thématiques (`content/tools/lots.json`) dans `content/candidates/`, selon `content/tools/brief-redacteur.md`.
+2. **Contrôles** de chaque lot : format (`node content/tools/validate.cjs <lot>`) et Wikipédia (`node content/tools/wikicheck.cjs <lot>`).
+3. **Jury à l'aveugle** : deux jurés par lot répondent sans voir la réponse, puis estiment la part du public qui trouverait (`content/tools/brief-jury.md`, verdicts dans `content/jury/`).
+4. **Sélection** : seules les questions que le jury valide entrent dans `content/questions/`, avec le niveau qu'il a mesuré.
 
 ```bash
 pnpm install
-pnpm --filter @serendip/content all     # vérifie (out/report-questions.md) puis construit out/pack.json
+pnpm --filter @serendip/content select   # candidates + jury → content/questions/ (rapport : out/report-selection.md)
+pnpm --filter @serendip/content all      # vérifie contre Wikipédia puis construit out/pack.json
 ```
 
 ## Appli

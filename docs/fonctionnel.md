@@ -1,32 +1,40 @@
 # Serendip — spécification fonctionnelle
 
-Quiz de culture générale façon *Questions pour un champion*, 100 % hors ligne.
+Quiz de culture générale dans l'esprit des jeux télévisés, 100 % hors ligne. Des questions plus ou moins dures, mais toujours possibles.
 
 ## Contenu
-- Banque de questions rédigées par Claude selon `docs/charte-questions.md`, en 12 catégories, 3 niveaux (Facile, Moyen, Expert).
-- Chaque question cite un article Wikipédia FR ; seules les questions dont la réponse figure dans l'article sont embarquées (vérification automatique, `pnpm --filter @serendip/content verify`).
-- Pas de dates de naissance, rien d'éphémère.
+- Banque de questions en 12 thèmes et 3 niveaux : Facile, Moyen, Corsé. Règles de rédaction : `docs/charte-questions.md`.
+- Chaque question est rédigée par Claude, jugée à l'aveugle par deux jurés indépendants, puis vérifiée contre l'article Wikipédia FR qu'elle cite.
+- Rien d'éphémère : pas d'actualité, pas de records en cours.
 
-## Partie
-- 5, 10 ou 20 questions (10 par défaut), catégories prises à tour de rôle pour varier.
-- On **tape la réponse**. Sont acceptés : majuscules/accents/ponctuation, articles (« la Joconde »), petites fautes de frappe sur les mots longs, nom de famille seul (« Einstein »), chiffres en lettres, variantes prévues. Les nombres doivent être exacts.
-- « Voir 4 propositions » : QCM de secours, la bonne réponse rapporte 1 point au lieu de 2 et la question passe à revoir.
-- « Je passe » : compte comme une erreur.
-- Correction immédiate : bonne réponse, explication qui apprend quelque chose, lien vers l'article.
-- « J'avais bon » : si le correcteur refuse une réponse juste, on la compte juste.
-- Score en fin de partie et récapitulatif.
+## Une partie
+- 5, 10, 15 ou 20 questions (10 par défaut).
+- **Partie rapide** : les thèmes activés dans les réglages, pris à tour de rôle. **Thème** : un seul thème, choisi sur l'accueil. **Révision** : seulement les questions à revoir.
+- Pour chaque question, on choisit comment répondre :
+  - **Cash** : on tape la réponse, 3 points. Sont pardonnés les majuscules, accents et articles, les petites fautes de frappe sur les mots longs, le nom de famille seul, les chiffres en lettres. Les nombres doivent être exacts.
+  - **Carré** : 4 propositions, 2 points.
+  - **Duo** : 2 propositions (la bonne et la plus tentante), 1 point.
+  - On peut descendre de Cash à Carré, puis de Carré à Duo, jamais remonter. « Je passe » vaut zéro.
+- Un réglage permet d'ouvrir chaque question directement en Cash ou en Carré.
+- Correction immédiate : bonne réponse, une phrase d'explication, lien vers l'article Wikipédia.
+- « J'avais bon » : si le correcteur refuse une réponse tapée qui était juste, on la compte juste.
+- Fin de partie : score sur 3 points par question, nombre de bonnes réponses par mode, récapitulatif.
+- Quitter en cours de partie demande confirmation ; la partie abandonnée n'est pas comptée, ses réponses le sont.
 
 ## Questions à revoir
-- Une question ratée, passée ou trouvée seulement grâce aux 4 propositions passe **à revoir**.
-- À partir du lendemain, elle revient dans les parties suivantes (jusqu'à 30 % d'une partie) avec le badge **↻ À revoir**.
-- Trouvée en tapant la réponse : elle sort des questions à revoir (« Rattrapée ! »).
-- L'accueil affiche le nombre de questions à revoir et propose « Revoir mes erreurs maintenant » (toutes, sans attendre le lendemain).
+- Une question ratée, passée, ou trouvée en Carré ou en Duo passe **à revoir**.
+- À partir du lendemain, elle revient dans les parties suivantes (30 % d'une partie au plus), avec le badge **À revoir**.
+- Trouvée en Cash, elle sort des questions à revoir.
+- L'accueil affiche leur nombre et permet de les réviser tout de suite.
 
-## Stats
-Réponses, taux de réussite, questions à revoir, part de la banque découverte ; réussite et avancement par catégorie.
+## Progrès
+Parties jouées, taux de réussite, série de jours consécutifs, questions sues ; réussite par mode de réponse et par thème.
 
 ## Réglages
-Questions par partie, niveaux, catégories (avec le nombre de questions correspondantes), explication du fonctionnement, crédits.
+Nombre de questions, niveaux, mode de réponse par défaut, thèmes de la partie rapide, règles du jeu, effacement de la progression.
 
 ## Interface
-Français, mode sombre, une couleur et un pictogramme par catégorie.
+Français, thèmes clair et sombre, une couleur et un pictogramme par thème, retour haptique sur les réponses.
+
+## Mise à jour de la banque
+Au lancement, si la banque embarquée a changé, elle remplace l'ancienne. La progression est conservée pour les questions qui existent encore.
