@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { addDays, dayKey, formatDay } from "../src/domain/dates";
 import { acceptedForms, canonical, checkAnswer, editDistance } from "../src/domain/answer";
-import { composeGame, points, roundRobin } from "../src/domain/session";
+import { composeGame, isMastered, layoutChoices, points, roundRobin, streak } from "../src/domain/session";
 
 describe("dates", () => {
   it("uses local calendar days", () => {
@@ -69,7 +69,23 @@ describe("game composition", () => {
     expect(short.sort()).toEqual(["f0", "f1", "p0", "p1", "p2"]);
   });
 
-  it("scores typed answers above hinted ones", () => {
-    expect([points(true, false), points(true, true), points(false, false)]).toEqual([2, 1, 0]);
+  it("scores Cash above Carré above Duo, and nothing for a miss", () => {
+    expect([points("cash", true), points("carre", true), points("duo", true), points("pass", false), points("cash", false)]).toEqual([3, 2, 1, 0, 0]);
+    expect([isMastered("cash", true), isMastered("carre", true), isMastered("cash", false)]).toEqual([true, false, false]);
+  });
+
+  it("keeps the right answer and the most tempting wrong one in Duo, in Carré order", () => {
+    const { carre, duo } = layoutChoices("Rome", ["Milan", "Naples", "Venise"], seq(5));
+    expect([...carre].sort()).toEqual(["Milan", "Naples", "Rome", "Venise"]);
+    expect([...duo].sort()).toEqual(["Milan", "Rome"]);
+    expect(duo).toEqual(carre.filter((c) => duo.includes(c)));
+  });
+
+  it("counts a streak of days ending today or yesterday", () => {
+    const prev = (d: string) => addDays(d, -1);
+    expect(streak(["2027-01-03", "2027-01-02", "2027-01-01"], "2027-01-03", prev)).toBe(3);
+    expect(streak(["2027-01-02", "2027-01-01"], "2027-01-03", prev)).toBe(2);
+    expect(streak(["2027-01-01"], "2027-01-03", prev)).toBe(0);
+    expect(streak([], "2027-01-03", prev)).toBe(0);
   });
 });

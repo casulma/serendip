@@ -1,0 +1,1771 @@
+{
+  "category": "geographie",
+  "questions": [
+    {
+      "id": "geographie-c001",
+      "difficulty": 1,
+      "question": "Quelle est la capitale du Japon ?",
+      "answer": "Tokyo",
+      "accept": [],
+      "choices": [
+        "Kyoto",
+        "Osaka",
+        "Pékin"
+      ],
+      "explanation": "Tokyo s'appelait Edo jusqu'en 1868 ; son nom actuel signifie « capitale de l'Est ».",
+      "wikipedia": "Tokyo"
+    },
+    {
+      "id": "geographie-c002",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+      "answer": "Égypte",
+      "accept": [],
+      "choices": [
+        "Mexique",
+        "Maroc",
+        "Soudan"
+      ],
+      "explanation": "La pyramide de Khéops est la seule des Sept Merveilles du monde antique encore debout.",
+      "wikipedia": "Pyramide de Khéops"
+    },
+    {
+      "id": "geographie-c003",
+      "difficulty": 1,
+      "question": "Quel est le plus grand océan du monde ?",
+      "answer": "Pacifique",
+      "accept": [
+        "océan Pacifique"
+      ],
+      "choices": [
+        "Atlantique",
+        "Indien",
+        "Arctique"
+      ],
+      "explanation": "C'est Magellan qui l'a baptisé ainsi, parce qu'il y avait trouvé des eaux calmes.",
+      "wikipedia": "Océan Pacifique"
+    },
+    {
+      "id": "geographie-c004",
+      "difficulty": 1,
+      "question": "Quel est le plus haut sommet du monde ?",
+      "answer": "Everest",
+      "accept": [
+        "mont Everest"
+      ],
+      "choices": [
+        "K2",
+        "Kilimandjaro",
+        "Mont Blanc"
+      ],
+      "explanation": "Le sommet a été atteint pour la première fois en 1953 par Edmund Hillary et le sherpa Tensing Norgay.",
+      "wikipedia": "Everest"
+    },
+    {
+      "id": "geographie-c005",
+      "difficulty": 1,
+      "question": "Quel est le plus grand désert chaud du monde ?",
+      "answer": "Sahara",
+      "accept": [],
+      "choices": [
+        "Gobi",
+        "Kalahari",
+        "Atacama"
+      ],
+      "explanation": "Les dunes de sable ne couvrent qu'une petite partie du Sahara, surtout fait de plateaux rocheux et de cailloux.",
+      "wikipedia": "Sahara"
+    },
+    {
+      "id": "geographie-c006",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouve la Grande Muraille ?",
+      "answer": "Chine",
+      "accept": [],
+      "choices": [
+        "Japon",
+        "Mongolie",
+        "Inde"
+      ],
+      "explanation": "Contrairement à une idée reçue, la Grande Muraille n'est pas visible à l'œil nu depuis la Lune.",
+      "wikipedia": "Grande Muraille"
+    },
+    {
+      "id": "geographie-c007",
+      "difficulty": 1,
+      "question": "Quelle ville américaine est surnommée « la Grosse Pomme » ?",
+      "answer": "New York",
+      "accept": [],
+      "choices": [
+        "Los Angeles",
+        "Chicago",
+        "Boston"
+      ],
+      "explanation": "La ville s'est d'abord appelée La Nouvelle-Amsterdam, du temps où elle appartenait aux Hollandais.",
+      "wikipedia": "New York"
+    },
+    {
+      "id": "geographie-c008",
+      "difficulty": 1,
+      "question": "De quel arbre vient la feuille rouge du drapeau du Canada ?",
+      "answer": "érable",
+      "accept": [
+        "feuille d'érable"
+      ],
+      "choices": [
+        "chêne",
+        "platane",
+        "marronnier"
+      ],
+      "explanation": "La feuille d'érable du drapeau a onze pointes, et ce drapeau ne date que de 1965.",
+      "wikipedia": "Drapeau du Canada"
+    },
+    {
+      "id": "geographie-c009",
+      "difficulty": 2,
+      "question": "Quelle est la capitale du Canada ?",
+      "answer": "Ottawa",
+      "accept": [],
+      "choices": [
+        "Toronto",
+        "Montréal",
+        "Vancouver"
+      ],
+      "explanation": "C'est la reine Victoria qui a choisi Ottawa, en 1857, pour départager les villes rivales.",
+      "wikipedia": "Ottawa"
+    },
+    {
+      "id": "geographie-c010",
+      "difficulty": 3,
+      "question": "Quelle est la capitale de l'Australie ?",
+      "answer": "Canberra",
+      "accept": [],
+      "choices": [
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "explanation": "Canberra a été construite exprès pour départager Sydney et Melbourne, qui voulaient toutes deux être capitale.",
+      "wikipedia": "Canberra"
+    },
+    {
+      "id": "geographie-c011",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouve le Taj Mahal ?",
+      "answer": "Inde",
+      "accept": [],
+      "choices": [
+        "Pakistan",
+        "Thaïlande",
+        "Népal"
+      ],
+      "explanation": "Le Taj Mahal est un tombeau : un empereur l'a fait bâtir en mémoire de son épouse.",
+      "wikipedia": "Taj Mahal"
+    },
+    {
+      "id": "geographie-c012",
+      "difficulty": 2,
+      "question": "Dans quel pays se trouve le Machu Picchu ?",
+      "answer": "Pérou",
+      "accept": [],
+      "choices": [
+        "Mexique",
+        "Bolivie",
+        "Chili"
+      ],
+      "explanation": "Perchée à plus de 2 400 mètres d'altitude, la cité inca est restée ignorée du monde jusqu'en 1911.",
+      "wikipedia": "Machu Picchu"
+    },
+    {
+      "id": "geographie-c013",
+      "difficulty": 1,
+      "question": "Quelle est la capitale des États-Unis ?",
+      "answer": "Washington",
+      "accept": [],
+      "choices": [
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "explanation": "La ville ne fait partie d'aucun État : elle forme à elle seule le district de Columbia.",
+      "wikipedia": "Washington (district de Columbia)"
+    },
+    {
+      "id": "geographie-c014",
+      "difficulty": 1,
+      "question": "Quelle langue parle-t-on au Brésil ?",
+      "answer": "portugais",
+      "accept": [],
+      "choices": [
+        "espagnol",
+        "anglais",
+        "italien"
+      ],
+      "explanation": "Le Brésil est le seul pays d'Amérique où le portugais est la langue officielle.",
+      "wikipedia": "Brésil"
+    },
+    {
+      "id": "geographie-c015",
+      "difficulty": 1,
+      "question": "Dans quelle ville brésilienne se dresse la statue du Christ Rédempteur ?",
+      "answer": "Rio de Janeiro",
+      "accept": [
+        "Rio"
+      ],
+      "choices": [
+        "São Paulo",
+        "Brasilia",
+        "Salvador"
+      ],
+      "explanation": "La statue du Corcovado est l'œuvre d'un sculpteur français, Paul Landowski.",
+      "wikipedia": "Christ Rédempteur (statue)"
+    },
+    {
+      "id": "geographie-c016",
+      "difficulty": 2,
+      "question": "Quelle est la capitale du Brésil ?",
+      "answer": "Brasilia",
+      "accept": [
+        "Brasília"
+      ],
+      "choices": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador"
+      ],
+      "explanation": "Inaugurée en 1960, la ville est sortie de terre en moins de quatre ans, et son plan rappelle la forme d'un avion.",
+      "wikipedia": "Brasilia"
+    },
+    {
+      "id": "geographie-c017",
+      "difficulty": 1,
+      "question": "Quel fleuve traverse l'Égypte ?",
+      "answer": "Nil",
+      "accept": [],
+      "choices": [
+        "Tigre",
+        "Euphrate",
+        "Niger"
+      ],
+      "explanation": "Selon l'historien grec Hérodote, l'Égypte est « un don du Nil ».",
+      "wikipedia": "Nil"
+    },
+    {
+      "id": "geographie-c018",
+      "difficulty": 1,
+      "question": "Quel fleuve géant traverse la plus grande forêt tropicale du monde ?",
+      "answer": "Amazone",
+      "accept": [],
+      "choices": [
+        "Congo",
+        "Orénoque",
+        "Mississippi"
+      ],
+      "explanation": "L'Amazone est de très loin le fleuve le plus puissant du monde par son débit.",
+      "wikipedia": "Amazone (fleuve)"
+    },
+    {
+      "id": "geographie-c019",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de la Chine ?",
+      "answer": "Pékin",
+      "accept": [
+        "Beijing"
+      ],
+      "choices": [
+        "Shanghai",
+        "Hong Kong",
+        "Canton"
+      ],
+      "explanation": "Pékin signifie « capitale du Nord » en chinois.",
+      "wikipedia": "Pékin"
+    },
+    {
+      "id": "geographie-c020",
+      "difficulty": 2,
+      "question": "Quel pays africain a pour capitale Nairobi ?",
+      "answer": "Kenya",
+      "accept": [],
+      "choices": [
+        "Tanzanie",
+        "Ouganda",
+        "Éthiopie"
+      ],
+      "explanation": "Le pays doit son nom au mont Kenya, deuxième plus haut sommet d'Afrique.",
+      "wikipedia": "Kenya"
+    },
+    {
+      "id": "geographie-c021",
+      "difficulty": 2,
+      "question": "Quel est le plus haut sommet d'Afrique ?",
+      "answer": "Kilimandjaro",
+      "accept": [],
+      "choices": [
+        "mont Kenya",
+        "mont Cameroun",
+        "Toubkal"
+      ],
+      "explanation": "Situé en Tanzanie, tout près de l'équateur, il porte pourtant des neiges à son sommet.",
+      "wikipedia": "Kilimandjaro"
+    },
+    {
+      "id": "geographie-c022",
+      "difficulty": 1,
+      "question": "Combien d'étoiles compte le drapeau des États-Unis ?",
+      "answer": "50",
+      "accept": [
+        "cinquante"
+      ],
+      "choices": [
+        "52",
+        "51",
+        "48"
+      ],
+      "explanation": "Une étoile par État ; les treize bandes rappellent les treize colonies d'origine.",
+      "wikipedia": "Drapeau des États-Unis"
+    },
+    {
+      "id": "geographie-c023",
+      "difficulty": 1,
+      "question": "Quel pays a pour drapeau un disque rouge sur fond blanc ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "Corée du Sud",
+        "Chine",
+        "Bangladesh"
+      ],
+      "explanation": "Le disque rouge représente le soleil : le Japon est le « pays du Soleil-Levant ».",
+      "wikipedia": "Drapeau du Japon"
+    },
+    {
+      "id": "geographie-c024",
+      "difficulty": 2,
+      "question": "Quel arbre figure sur le drapeau du Liban ?",
+      "answer": "cèdre",
+      "accept": [
+        "cèdre du Liban"
+      ],
+      "choices": [
+        "olivier",
+        "palmier",
+        "cyprès"
+      ],
+      "explanation": "Le cèdre du Liban est cité à de nombreuses reprises dans la Bible.",
+      "wikipedia": "Drapeau du Liban"
+    },
+    {
+      "id": "geographie-c025",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de l'Égypte ?",
+      "answer": "Le Caire",
+      "accept": [
+        "Caire"
+      ],
+      "choices": [
+        "Alexandrie",
+        "Louxor",
+        "Gizeh"
+      ],
+      "explanation": "Son nom arabe signifie « la Victorieuse ».",
+      "wikipedia": "Le Caire"
+    },
+    {
+      "id": "geographie-c026",
+      "difficulty": 2,
+      "question": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+      "answer": "Suez",
+      "accept": [
+        "canal de Suez"
+      ],
+      "choices": [
+        "Panama",
+        "Corinthe",
+        "Bosphore"
+      ],
+      "explanation": "Le canal a été percé sous la direction du Français Ferdinand de Lesseps et inauguré en 1869.",
+      "wikipedia": "Canal de Suez"
+    },
+    {
+      "id": "geographie-c027",
+      "difficulty": 2,
+      "question": "Quel canal relie l'océan Atlantique à l'océan Pacifique ?",
+      "answer": "Panama",
+      "accept": [
+        "canal de Panama"
+      ],
+      "choices": [
+        "Suez",
+        "Corinthe",
+        "Kiel"
+      ],
+      "explanation": "Commencé par les Français, le canal a été terminé par les Américains et ouvert en 1914.",
+      "wikipedia": "Canal de Panama"
+    },
+    {
+      "id": "geographie-c028",
+      "difficulty": 1,
+      "question": "Au large de quel pays s'étend la Grande Barrière de corail ?",
+      "answer": "Australie",
+      "accept": [],
+      "choices": [
+        "Nouvelle-Zélande",
+        "Indonésie",
+        "Mexique"
+      ],
+      "explanation": "C'est la plus grande structure bâtie par des êtres vivants, visible depuis l'espace.",
+      "wikipedia": "Grande Barrière de corail"
+    },
+    {
+      "id": "geographie-c029",
+      "difficulty": 1,
+      "question": "Quel oiseau incapable de voler est l'emblème de la Nouvelle-Zélande ?",
+      "answer": "kiwi",
+      "accept": [],
+      "choices": [
+        "émeu",
+        "autruche",
+        "manchot"
+      ],
+      "explanation": "Les Néo-Zélandais se surnomment eux-mêmes les « Kiwis ».",
+      "wikipedia": "Apterygiformes"
+    },
+    {
+      "id": "geographie-c030",
+      "difficulty": 3,
+      "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+      "answer": "Wellington",
+      "accept": [],
+      "choices": [
+        "Auckland",
+        "Sydney",
+        "Christchurch"
+      ],
+      "explanation": "La ville porte le nom du duc de Wellington, le vainqueur de Napoléon à Waterloo.",
+      "wikipedia": "Wellington"
+    },
+    {
+      "id": "geographie-c031",
+      "difficulty": 1,
+      "question": "Quel peuple de Nouvelle-Zélande a inventé le haka ?",
+      "answer": "Maoris",
+      "accept": [
+        "Maori",
+        "Māoris",
+        "Māori"
+      ],
+      "choices": [
+        "Aborigènes",
+        "Papous",
+        "Kanaks"
+      ],
+      "explanation": "Le haka a été rendu célèbre par les All Blacks, l'équipe de rugby néo-zélandaise.",
+      "wikipedia": "Haka"
+    },
+    {
+      "id": "geographie-c032",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les premiers habitants de l'Australie ?",
+      "answer": "Aborigènes",
+      "accept": [
+        "Aborigènes d'Australie"
+      ],
+      "choices": [
+        "Maoris",
+        "Papous",
+        "Pygmées"
+      ],
+      "explanation": "Les Aborigènes vivent en Australie depuis plus de 40 000 ans.",
+      "wikipedia": "Aborigènes d'Australie"
+    },
+    {
+      "id": "geographie-c033",
+      "difficulty": 1,
+      "question": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+      "answer": "France",
+      "accept": [],
+      "choices": [
+        "Royaume-Uni",
+        "Espagne",
+        "Italie"
+      ],
+      "explanation": "La statue a traversé l'Atlantique en pièces détachées, avant d'être remontée à New York.",
+      "wikipedia": "Statue de la Liberté"
+    },
+    {
+      "id": "geographie-c034",
+      "difficulty": 1,
+      "question": "Dans quelle ville américaine se trouve Hollywood ?",
+      "answer": "Los Angeles",
+      "accept": [],
+      "choices": [
+        "San Francisco",
+        "Las Vegas",
+        "Miami"
+      ],
+      "explanation": "Son nom espagnol signifie « les Anges ».",
+      "wikipedia": "Los Angeles"
+    },
+    {
+      "id": "geographie-c035",
+      "difficulty": 1,
+      "question": "Dans quelle ville américaine se trouve le pont du Golden Gate ?",
+      "answer": "San Francisco",
+      "accept": [],
+      "choices": [
+        "Los Angeles",
+        "New York",
+        "Seattle"
+      ],
+      "explanation": "Le pont n'est pas doré mais orange : une couleur qui reste visible dans le brouillard.",
+      "wikipedia": "Pont du Golden Gate"
+    },
+    {
+      "id": "geographie-c036",
+      "difficulty": 1,
+      "question": "Quelle ville du Nevada est la capitale mondiale des casinos ?",
+      "answer": "Las Vegas",
+      "accept": [],
+      "choices": [
+        "Reno",
+        "Atlantic City",
+        "Los Angeles"
+      ],
+      "explanation": "Las Vegas est née en plein désert ; son nom signifie pourtant « les prairies » en espagnol.",
+      "wikipedia": "Las Vegas"
+    },
+    {
+      "id": "geographie-c037",
+      "difficulty": 1,
+      "question": "Dans quel État américain se trouve la ville de Miami ?",
+      "answer": "Floride",
+      "accept": [],
+      "choices": [
+        "Californie",
+        "Texas",
+        "Louisiane"
+      ],
+      "explanation": "La Floride est surnommée le « Sunshine State », l'État ensoleillé.",
+      "wikipedia": "Floride"
+    },
+    {
+      "id": "geographie-c038",
+      "difficulty": 2,
+      "question": "Quel est le plus grand État des États-Unis ?",
+      "answer": "Alaska",
+      "accept": [],
+      "choices": [
+        "Texas",
+        "Californie",
+        "Montana"
+      ],
+      "explanation": "Les États-Unis ont acheté l'Alaska à la Russie en 1867, pour 7,2 millions de dollars.",
+      "wikipedia": "Alaska"
+    },
+    {
+      "id": "geographie-c039",
+      "difficulty": 2,
+      "question": "Dans quel archipel du Pacifique se trouve la ville d'Honolulu ?",
+      "answer": "Hawaï",
+      "accept": [
+        "Hawaii"
+      ],
+      "choices": [
+        "Polynésie française",
+        "Fidji",
+        "Galápagos"
+      ],
+      "explanation": "Hawaï est le cinquantième et dernier État à avoir rejoint les États-Unis, en 1959.",
+      "wikipedia": "Hawaï"
+    },
+    {
+      "id": "geographie-c040",
+      "difficulty": 2,
+      "question": "Quelle ville américaine est considérée comme le berceau du jazz ?",
+      "answer": "La Nouvelle-Orléans",
+      "accept": [
+        "Nouvelle-Orléans",
+        "New Orleans"
+      ],
+      "choices": [
+        "Memphis",
+        "Chicago",
+        "Nashville"
+      ],
+      "explanation": "Fondée par des Français, la ville a été nommée en l'honneur du duc d'Orléans, alors régent.",
+      "wikipedia": "La Nouvelle-Orléans"
+    },
+    {
+      "id": "geographie-c041",
+      "difficulty": 2,
+      "question": "Sur quel mont américain sont sculptés les visages de quatre présidents ?",
+      "answer": "mont Rushmore",
+      "accept": [
+        "Rushmore"
+      ],
+      "choices": [
+        "mont McKinley",
+        "mont Washington",
+        "mont Whitney"
+      ],
+      "explanation": "Les quatre présidents sculptés sont Washington, Jefferson, Theodore Roosevelt et Lincoln.",
+      "wikipedia": "Mont Rushmore"
+    },
+    {
+      "id": "geographie-c042",
+      "difficulty": 1,
+      "question": "Quelle rue de New York est le symbole de la finance mondiale ?",
+      "answer": "Wall Street",
+      "accept": [],
+      "choices": [
+        "Broadway",
+        "Cinquième Avenue",
+        "Times Square"
+      ],
+      "explanation": "Wall Street signifie « rue du Mur » : un mur y protégeait autrefois les colons hollandais.",
+      "wikipedia": "Wall Street"
+    },
+    {
+      "id": "geographie-c043",
+      "difficulty": 2,
+      "question": "Quel grand fleuve traverse les États-Unis du nord au sud ?",
+      "answer": "Mississippi",
+      "accept": [],
+      "choices": [
+        "Missouri",
+        "Colorado",
+        "Hudson"
+      ],
+      "explanation": "Son nom signifie « grand fleuve » dans une langue amérindienne.",
+      "wikipedia": "Mississippi (fleuve)"
+    },
+    {
+      "id": "geographie-c044",
+      "difficulty": 3,
+      "question": "Quel fleuve a creusé le Grand Canyon ?",
+      "answer": "Colorado",
+      "accept": [],
+      "choices": [
+        "Mississippi",
+        "Rio Grande",
+        "Missouri"
+      ],
+      "explanation": "Colorado signifie « coloré » en espagnol, à cause de la teinte rouge de ses eaux.",
+      "wikipedia": "Grand Canyon"
+    },
+    {
+      "id": "geographie-c045",
+      "difficulty": 1,
+      "question": "Quelles chutes célèbres marquent la frontière entre le Canada et les États-Unis ?",
+      "answer": "Niagara",
+      "accept": [
+        "chutes du Niagara"
+      ],
+      "choices": [
+        "Victoria",
+        "Iguazú",
+        "Yosemite"
+      ],
+      "explanation": "Il y a en fait trois chutes ; la plus grande, le « Fer à cheval », est du côté canadien.",
+      "wikipedia": "Chutes du Niagara"
+    },
+    {
+      "id": "geographie-c046",
+      "difficulty": 2,
+      "question": "Quelle reine a donné son nom aux plus célèbres chutes d'Afrique ?",
+      "answer": "Victoria",
+      "accept": [
+        "reine Victoria"
+      ],
+      "choices": [
+        "Élisabeth",
+        "Anne",
+        "Marie"
+      ],
+      "explanation": "L'explorateur Livingstone les a baptisées ainsi ; leur nom local signifie « la fumée qui gronde ».",
+      "wikipedia": "Chutes Victoria"
+    },
+    {
+      "id": "geographie-c047",
+      "difficulty": 2,
+      "question": "Quelle est la plus grande île du monde ?",
+      "answer": "Groenland",
+      "accept": [],
+      "choices": [
+        "Madagascar",
+        "Bornéo",
+        "Islande"
+      ],
+      "explanation": "Son nom signifie « terre verte », alors que la glace le recouvre presque entièrement.",
+      "wikipedia": "Groenland"
+    },
+    {
+      "id": "geographie-c048",
+      "difficulty": 2,
+      "question": "Sur quelle grande île vivent les lémuriens ?",
+      "answer": "Madagascar",
+      "accept": [],
+      "choices": [
+        "La Réunion",
+        "Sri Lanka",
+        "Bornéo"
+      ],
+      "explanation": "Le plus célèbre d'entre eux, le maki catta, se reconnaît à sa longue queue rayée noir et blanc.",
+      "wikipedia": "Lémurien"
+    },
+    {
+      "id": "geographie-c049",
+      "difficulty": 1,
+      "question": "Quelle mer est si salée qu'on y flotte sans effort ?",
+      "answer": "mer Morte",
+      "accept": [
+        "Morte"
+      ],
+      "choices": [
+        "mer Rouge",
+        "mer Noire",
+        "mer Caspienne"
+      ],
+      "explanation": "Ses rives sont le point le plus bas des terres émergées, à plus de 400 mètres sous le niveau de la mer.",
+      "wikipedia": "Mer Morte"
+    },
+    {
+      "id": "geographie-c050",
+      "difficulty": 1,
+      "question": "Quelle ville d'Arabie saoudite est le premier lieu saint de l'islam ?",
+      "answer": "La Mecque",
+      "accept": [
+        "Mecque"
+      ],
+      "choices": [
+        "Médine",
+        "Jérusalem",
+        "Riyad"
+      ],
+      "explanation": "Tout musulman qui en a les moyens doit s'y rendre en pèlerinage au moins une fois dans sa vie.",
+      "wikipedia": "La Mecque"
+    },
+    {
+      "id": "geographie-c051",
+      "difficulty": 1,
+      "question": "Dans quelle ville se dresse la tour Burj Khalifa ?",
+      "answer": "Dubaï",
+      "accept": [
+        "Dubai"
+      ],
+      "choices": [
+        "Abou Dabi",
+        "Doha",
+        "Riyad"
+      ],
+      "explanation": "Haute de 828 mètres, la tour est deux fois et demie plus haute que la tour Eiffel.",
+      "wikipedia": "Burj Khalifa"
+    },
+    {
+      "id": "geographie-c052",
+      "difficulty": 2,
+      "question": "Quelle est la capitale du Maroc ?",
+      "answer": "Rabat",
+      "accept": [],
+      "choices": [
+        "Casablanca",
+        "Marrakech",
+        "Fès"
+      ],
+      "explanation": "Rabat est l'une des quatre « villes impériales » du Maroc, avec Fès, Marrakech et Meknès.",
+      "wikipedia": "Rabat"
+    },
+    {
+      "id": "geographie-c053",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouve la ville de Casablanca ?",
+      "answer": "Maroc",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Algérie",
+        "Tunisie"
+      ],
+      "explanation": "Casablanca veut dire « maison blanche » en espagnol.",
+      "wikipedia": "Casablanca"
+    },
+    {
+      "id": "geographie-c054",
+      "difficulty": 2,
+      "question": "Quelle ville marocaine est surnommée « la ville rouge » ?",
+      "answer": "Marrakech",
+      "accept": [],
+      "choices": [
+        "Casablanca",
+        "Fès",
+        "Agadir"
+      ],
+      "explanation": "C'est Marrakech qui a donné son nom au Maroc.",
+      "wikipedia": "Marrakech"
+    },
+    {
+      "id": "geographie-c055",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de l'Algérie ?",
+      "answer": "Alger",
+      "accept": [],
+      "choices": [
+        "Oran",
+        "Constantine",
+        "Tunis"
+      ],
+      "explanation": "On la surnomme « Alger la Blanche », pour la couleur de ses façades.",
+      "wikipedia": "Alger"
+    },
+    {
+      "id": "geographie-c056",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de la Tunisie ?",
+      "answer": "Tunis",
+      "accept": [],
+      "choices": [
+        "Sfax",
+        "Sousse",
+        "Djerba"
+      ],
+      "explanation": "Les ruines de l'antique Carthage se trouvent dans la banlieue de Tunis.",
+      "wikipedia": "Tunis"
+    },
+    {
+      "id": "geographie-c057",
+      "difficulty": 1,
+      "question": "Quelle est la capitale du Sénégal ?",
+      "answer": "Dakar",
+      "accept": [],
+      "choices": [
+        "Abidjan",
+        "Bamako",
+        "Saint-Louis"
+      ],
+      "explanation": "Dakar occupe la presqu'île du Cap-Vert, le point le plus à l'ouest de l'Afrique continentale.",
+      "wikipedia": "Dakar"
+    },
+    {
+      "id": "geographie-c058",
+      "difficulty": 2,
+      "question": "Quel pays africain est surnommé « la nation arc-en-ciel » ?",
+      "answer": "Afrique du Sud",
+      "accept": [],
+      "choices": [
+        "Kenya",
+        "Nigeria",
+        "Sénégal"
+      ],
+      "explanation": "L'expression vient de l'archevêque Desmond Tutu, prix Nobel de la paix.",
+      "wikipedia": "Nation arc-en-ciel"
+    },
+    {
+      "id": "geographie-c059",
+      "difficulty": 2,
+      "question": "Quelle ville sud-africaine s'étend au pied de la montagne de la Table ?",
+      "answer": "Le Cap",
+      "accept": [
+        "Cap",
+        "Cape Town"
+      ],
+      "choices": [
+        "Johannesburg",
+        "Durban",
+        "Pretoria"
+      ],
+      "explanation": "La montagne doit son nom à son sommet tout plat, souvent coiffé d'un nuage appelé « la nappe ».",
+      "wikipedia": "Montagne de la Table"
+    },
+    {
+      "id": "geographie-c060",
+      "difficulty": 2,
+      "question": "Quel cap d'Amérique du Sud est redouté des marins du tour du monde ?",
+      "answer": "cap Horn",
+      "accept": [
+        "Horn"
+      ],
+      "choices": [
+        "cap de Bonne-Espérance",
+        "cap Vert",
+        "cap Nord"
+      ],
+      "explanation": "Il doit son nom à la ville néerlandaise de Hoorn, d'où venait le navigateur qui l'a franchi le premier.",
+      "wikipedia": "Cap Horn"
+    },
+    {
+      "id": "geographie-c061",
+      "difficulty": 1,
+      "question": "Sur quel continent coule le fleuve Congo ?",
+      "answer": "Afrique",
+      "accept": [],
+      "choices": [
+        "Amérique du Sud",
+        "Asie",
+        "Océanie"
+      ],
+      "explanation": "Le Congo est le deuxième fleuve du monde par son débit, après l'Amazone.",
+      "wikipedia": "Congo (fleuve)"
+    },
+    {
+      "id": "geographie-c062",
+      "difficulty": 3,
+      "question": "Dans quel pays se trouve la ville de Tombouctou ?",
+      "answer": "Mali",
+      "accept": [],
+      "choices": [
+        "Niger",
+        "Mauritanie",
+        "Tchad"
+      ],
+      "explanation": "Tombouctou est surnommée « la ville aux 333 saints ».",
+      "wikipedia": "Tombouctou"
+    },
+    {
+      "id": "geographie-c063",
+      "difficulty": 3,
+      "question": "Quel est le pays le plus peuplé d'Afrique ?",
+      "answer": "Nigeria",
+      "accept": [
+        "Nigéria"
+      ],
+      "choices": [
+        "Égypte",
+        "Afrique du Sud",
+        "Éthiopie"
+      ],
+      "explanation": "Sa plus grande ville, Lagos, est l'une des plus peuplées d'Afrique.",
+      "wikipedia": "Nigeria"
+    },
+    {
+      "id": "geographie-c064",
+      "difficulty": 3,
+      "question": "Quel est le plus grand pays d'Afrique par la superficie ?",
+      "answer": "Algérie",
+      "accept": [],
+      "choices": [
+        "Soudan",
+        "Libye",
+        "Égypte"
+      ],
+      "explanation": "L'Algérie est devenue le plus grand pays d'Afrique en 2011, quand le Soudan s'est divisé en deux.",
+      "wikipedia": "Algérie"
+    },
+    {
+      "id": "geographie-c065",
+      "difficulty": 1,
+      "question": "Quelle ville égyptienne fondée par Alexandre le Grand porte son nom ?",
+      "answer": "Alexandrie",
+      "accept": [],
+      "choices": [
+        "Louxor",
+        "Assouan",
+        "Suez"
+      ],
+      "explanation": "Son phare était l'une des Sept Merveilles du monde antique.",
+      "wikipedia": "Alexandrie"
+    },
+    {
+      "id": "geographie-c066",
+      "difficulty": 1,
+      "question": "Quelle statue à corps de lion garde les pyramides de Gizeh ?",
+      "answer": "Sphinx",
+      "accept": [
+        "Sphinx de Gizeh"
+      ],
+      "choices": [
+        "Chimère",
+        "Griffon",
+        "Minotaure"
+      ],
+      "explanation": "Le Sphinx a un corps de lion, une tête d'homme… et il a perdu son nez.",
+      "wikipedia": "Sphinx de Gizeh"
+    },
+    {
+      "id": "geographie-c067",
+      "difficulty": 2,
+      "question": "Sur quelle île de l'océan Indien vivait le dodo, un oiseau aujourd'hui disparu ?",
+      "answer": "Maurice",
+      "accept": [
+        "île Maurice"
+      ],
+      "choices": [
+        "La Réunion",
+        "Madagascar",
+        "Seychelles"
+      ],
+      "explanation": "Incapable de voler, le dodo a disparu moins d'un siècle après l'arrivée des Européens.",
+      "wikipedia": "Dodo (oiseau)"
+    },
+    {
+      "id": "geographie-c068",
+      "difficulty": 3,
+      "question": "Quel archipel de l'océan Indien a pour capitale Malé ?",
+      "answer": "Maldives",
+      "accept": [],
+      "choices": [
+        "Seychelles",
+        "Comores",
+        "Maurice"
+      ],
+      "explanation": "Les Maldives sont le pays le plus plat du monde : leur point culminant dépasse à peine 2 mètres.",
+      "wikipedia": "Maldives"
+    },
+    {
+      "id": "geographie-c069",
+      "difficulty": 2,
+      "question": "Quel pays est surnommé le « pays du Matin calme » ?",
+      "answer": "Corée du Sud",
+      "accept": [
+        "Corée"
+      ],
+      "choices": [
+        "Japon",
+        "Chine",
+        "Viêt Nam"
+      ],
+      "explanation": "Le surnom désignait déjà l'ancien royaume de Corée, avant sa division entre Nord et Sud.",
+      "wikipedia": "Pays du Matin calme"
+    },
+    {
+      "id": "geographie-c070",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de la Corée du Sud ?",
+      "answer": "Séoul",
+      "accept": [],
+      "choices": [
+        "Pyongyang",
+        "Busan",
+        "Tokyo"
+      ],
+      "explanation": "Séoul a accueilli les Jeux olympiques d'été en 1988.",
+      "wikipedia": "Séoul"
+    },
+    {
+      "id": "geographie-c071",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de la Thaïlande ?",
+      "answer": "Bangkok",
+      "accept": [],
+      "choices": [
+        "Phuket",
+        "Hanoï",
+        "Manille"
+      ],
+      "explanation": "Le nom officiel complet de Bangkok, en thaï, est le plus long nom de ville du monde.",
+      "wikipedia": "Bangkok"
+    },
+    {
+      "id": "geographie-c072",
+      "difficulty": 3,
+      "question": "Quel pays s'appelait autrefois le Siam ?",
+      "answer": "Thaïlande",
+      "accept": [],
+      "choices": [
+        "Viêt Nam",
+        "Cambodge",
+        "Birmanie"
+      ],
+      "explanation": "L'ancien nom est resté dans les « chats siamois » et les « frères siamois ».",
+      "wikipedia": "Siam"
+    },
+    {
+      "id": "geographie-c073",
+      "difficulty": 2,
+      "question": "Quelle est la capitale du Viêt Nam ?",
+      "answer": "Hanoï",
+      "accept": [
+        "Hanoi"
+      ],
+      "choices": [
+        "Saïgon",
+        "Bangkok",
+        "Phnom Penh"
+      ],
+      "explanation": "La plus grande ville du pays n'est pas Hanoï mais Hô Chi Minh-Ville, l'ancienne Saïgon.",
+      "wikipedia": "Hanoï"
+    },
+    {
+      "id": "geographie-c074",
+      "difficulty": 2,
+      "question": "Dans quel pays se trouvent les temples d'Angkor ?",
+      "answer": "Cambodge",
+      "accept": [],
+      "choices": [
+        "Thaïlande",
+        "Viêt Nam",
+        "Inde"
+      ],
+      "explanation": "Le temple d'Angkor Vat figure sur le drapeau du Cambodge.",
+      "wikipedia": "Angkor"
+    },
+    {
+      "id": "geographie-c075",
+      "difficulty": 2,
+      "question": "Quelle est la capitale de l'Inde ?",
+      "answer": "New Delhi",
+      "accept": [
+        "Delhi"
+      ],
+      "choices": [
+        "Bombay",
+        "Calcutta",
+        "Bangalore"
+      ],
+      "explanation": "New Delhi a été construite par les Britanniques pour remplacer Calcutta comme capitale.",
+      "wikipedia": "New Delhi"
+    },
+    {
+      "id": "geographie-c076",
+      "difficulty": 1,
+      "question": "Dans quelle ville indienne se trouvent les studios de Bollywood ?",
+      "answer": "Bombay",
+      "accept": [
+        "Mumbai"
+      ],
+      "choices": [
+        "Calcutta",
+        "New Delhi",
+        "Madras"
+      ],
+      "explanation": "Bollywood est la contraction de Bombay et de Hollywood.",
+      "wikipedia": "Cinéma hindi"
+    },
+    {
+      "id": "geographie-c077",
+      "difficulty": 1,
+      "question": "Quel est le fleuve sacré des hindous ?",
+      "answer": "Gange",
+      "accept": [],
+      "choices": [
+        "Indus",
+        "Mékong",
+        "Brahmapoutre"
+      ],
+      "explanation": "Les hindous s'y baignent pour se purifier, notamment dans la ville sainte de Bénarès.",
+      "wikipedia": "Gange"
+    },
+    {
+      "id": "geographie-c078",
+      "difficulty": 3,
+      "question": "Quel pays s'appelait autrefois Ceylan ?",
+      "answer": "Sri Lanka",
+      "accept": [],
+      "choices": [
+        "Birmanie",
+        "Indonésie",
+        "Bangladesh"
+      ],
+      "explanation": "Le thé de Ceylan a gardé l'ancien nom de l'île.",
+      "wikipedia": "Sri Lanka"
+    },
+    {
+      "id": "geographie-c079",
+      "difficulty": 1,
+      "question": "Dans quelle chaîne de montagnes se trouve l'Everest ?",
+      "answer": "Himalaya",
+      "accept": [],
+      "choices": [
+        "Andes",
+        "Rocheuses",
+        "Atlas"
+      ],
+      "explanation": "Himalaya signifie « demeure des neiges » en sanskrit.",
+      "wikipedia": "Himalaya"
+    },
+    {
+      "id": "geographie-c080",
+      "difficulty": 3,
+      "question": "Quelle est la capitale du Népal ?",
+      "answer": "Katmandou",
+      "accept": [
+        "Kathmandou"
+      ],
+      "choices": [
+        "Lhassa",
+        "New Delhi",
+        "Dacca"
+      ],
+      "explanation": "Dans les années 1960 et 1970, Katmandou était la destination rêvée des hippies.",
+      "wikipedia": "Katmandou"
+    },
+    {
+      "id": "geographie-c081",
+      "difficulty": 2,
+      "question": "Quel pays a pour capitale Oulan-Bator ?",
+      "answer": "Mongolie",
+      "accept": [],
+      "choices": [
+        "Kazakhstan",
+        "Népal",
+        "Ouzbékistan"
+      ],
+      "explanation": "Oulan-Bator est la capitale la plus froide du monde.",
+      "wikipedia": "Oulan-Bator"
+    },
+    {
+      "id": "geographie-c082",
+      "difficulty": 3,
+      "question": "Quel désert s'étend entre la Chine et la Mongolie ?",
+      "answer": "Gobi",
+      "accept": [
+        "désert de Gobi"
+      ],
+      "choices": [
+        "Kalahari",
+        "Sahara",
+        "Atacama"
+      ],
+      "explanation": "On a trouvé dans le désert de Gobi de nombreux fossiles et œufs de dinosaures.",
+      "wikipedia": "Désert de Gobi"
+    },
+    {
+      "id": "geographie-c083",
+      "difficulty": 2,
+      "question": "Quel palais de Pékin était autrefois réservé à l'empereur et à sa cour ?",
+      "answer": "Cité interdite",
+      "accept": [],
+      "choices": [
+        "Palais d'Été",
+        "Temple du Ciel",
+        "Pagode de jade"
+      ],
+      "explanation": "Selon la tradition, la Cité interdite compterait 9 999 pièces.",
+      "wikipedia": "Cité interdite"
+    },
+    {
+      "id": "geographie-c084",
+      "difficulty": 2,
+      "question": "De quelle couleur sont les cinq étoiles du drapeau chinois ?",
+      "answer": "jaune",
+      "accept": [
+        "or",
+        "doré",
+        "jaunes"
+      ],
+      "choices": [
+        "blanc",
+        "rouge",
+        "bleu"
+      ],
+      "explanation": "La grande étoile représente le Parti communiste chinois.",
+      "wikipedia": "Drapeau de la république populaire de Chine"
+    },
+    {
+      "id": "geographie-c085",
+      "difficulty": 2,
+      "question": "Quel pays a rendu Hong Kong à la Chine en 1997 ?",
+      "answer": "Royaume-Uni",
+      "accept": [
+        "Angleterre",
+        "Grande-Bretagne"
+      ],
+      "choices": [
+        "Portugal",
+        "France",
+        "Japon"
+      ],
+      "explanation": "Hong Kong a été britannique pendant plus de 150 ans.",
+      "wikipedia": "Rétrocession de Hong Kong à la Chine"
+    },
+    {
+      "id": "geographie-c086",
+      "difficulty": 2,
+      "question": "Quel volcan est le point culminant et le symbole du Japon ?",
+      "answer": "mont Fuji",
+      "accept": [
+        "Fuji",
+        "Fujiyama",
+        "Fuji-Yama"
+      ],
+      "choices": [
+        "mont Aso",
+        "Krakatoa",
+        "Pinatubo"
+      ],
+      "explanation": "Le mont Fuji est un volcan toujours considéré comme actif ; sa dernière éruption date de 1707.",
+      "wikipedia": "Mont Fuji"
+    },
+    {
+      "id": "geographie-c087",
+      "difficulty": 2,
+      "question": "Quelle est la monnaie du Japon ?",
+      "answer": "yen",
+      "accept": [],
+      "choices": [
+        "yuan",
+        "won",
+        "dollar"
+      ],
+      "explanation": "Le mot yen signifie « rond » en japonais.",
+      "wikipedia": "Yen"
+    },
+    {
+      "id": "geographie-c088",
+      "difficulty": 3,
+      "question": "Quel pays d'Asie est le plus grand archipel du monde ?",
+      "answer": "Indonésie",
+      "accept": [],
+      "choices": [
+        "Philippines",
+        "Japon",
+        "Maldives"
+      ],
+      "explanation": "L'Indonésie compte plus de 17 000 îles, dont Java, Sumatra et Bali.",
+      "wikipedia": "Indonésie"
+    },
+    {
+      "id": "geographie-c089",
+      "difficulty": 2,
+      "question": "Quelle île touristique d'Indonésie est surnommée « l'île des Dieux » ?",
+      "answer": "Bali",
+      "accept": [],
+      "choices": [
+        "Java",
+        "Sumatra",
+        "Bornéo"
+      ],
+      "explanation": "Bali est une île à majorité hindoue dans un pays très majoritairement musulman.",
+      "wikipedia": "Bali"
+    },
+    {
+      "id": "geographie-c090",
+      "difficulty": 2,
+      "question": "Quel petit pays d'Asie est à la fois une île, une ville et un État ?",
+      "answer": "Singapour",
+      "accept": [],
+      "choices": [
+        "Hong Kong",
+        "Macao",
+        "Brunei"
+      ],
+      "explanation": "Son nom signifie « ville du lion ».",
+      "wikipedia": "Singapour"
+    },
+    {
+      "id": "geographie-c091",
+      "difficulty": 1,
+      "question": "Quel est le continent le plus vaste et le plus peuplé ?",
+      "answer": "Asie",
+      "accept": [],
+      "choices": [
+        "Afrique",
+        "Amérique",
+        "Europe"
+      ],
+      "explanation": "L'Asie abrite plus de la moitié de la population mondiale.",
+      "wikipedia": "Asie"
+    },
+    {
+      "id": "geographie-c092",
+      "difficulty": 2,
+      "question": "Quelle est la capitale de la Turquie ?",
+      "answer": "Ankara",
+      "accept": [],
+      "choices": [
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "explanation": "La ville s'appelait autrefois Angora : elle a donné son nom à la laine et au chat angoras.",
+      "wikipedia": "Ankara"
+    },
+    {
+      "id": "geographie-c093",
+      "difficulty": 1,
+      "question": "Quel pays a pour capitale Kaboul ?",
+      "answer": "Afghanistan",
+      "accept": [],
+      "choices": [
+        "Pakistan",
+        "Iran",
+        "Irak"
+      ],
+      "explanation": "Kaboul est perchée à environ 1 800 mètres d'altitude.",
+      "wikipedia": "Kaboul"
+    },
+    {
+      "id": "geographie-c094",
+      "difficulty": 2,
+      "question": "Quel nom portait autrefois l'Iran ?",
+      "answer": "Perse",
+      "accept": [],
+      "choices": [
+        "Mésopotamie",
+        "Assyrie",
+        "Babylonie"
+      ],
+      "explanation": "C'est en 1935 que le pays a demandé au reste du monde de l'appeler Iran.",
+      "wikipedia": "Iran"
+    },
+    {
+      "id": "geographie-c095",
+      "difficulty": 3,
+      "question": "Dans quel pays se trouve la cité antique de Pétra ?",
+      "answer": "Jordanie",
+      "accept": [],
+      "choices": [
+        "Égypte",
+        "Syrie",
+        "Liban"
+      ],
+      "explanation": "Pétra sert de décor à la fin du film Indiana Jones et la Dernière Croisade.",
+      "wikipedia": "Pétra"
+    },
+    {
+      "id": "geographie-c096",
+      "difficulty": 1,
+      "question": "Quelle ville est sainte à la fois pour les juifs, les chrétiens et les musulmans ?",
+      "answer": "Jérusalem",
+      "accept": [],
+      "choices": [
+        "Bethléem",
+        "La Mecque",
+        "Rome"
+      ],
+      "explanation": "La vieille ville abrite le mur des Lamentations, le Saint-Sépulcre et le dôme du Rocher.",
+      "wikipedia": "Jérusalem"
+    },
+    {
+      "id": "geographie-c097",
+      "difficulty": 1,
+      "question": "Quel pays a pour drapeau une étoile de David bleue sur fond blanc ?",
+      "answer": "Israël",
+      "accept": [],
+      "choices": [
+        "Liban",
+        "Jordanie",
+        "Chypre"
+      ],
+      "explanation": "Le bleu et le blanc rappellent le châle de prière juif.",
+      "wikipedia": "Drapeau d'Israël"
+    },
+    {
+      "id": "geographie-c098",
+      "difficulty": 3,
+      "question": "Quelle « mer » est en réalité le plus grand lac du monde ?",
+      "answer": "mer Caspienne",
+      "accept": [
+        "Caspienne"
+      ],
+      "choices": [
+        "mer Morte",
+        "mer Noire",
+        "mer d'Aral"
+      ],
+      "explanation": "Malgré son nom de mer, elle n'a aucune ouverture sur l'océan.",
+      "wikipedia": "Mer Caspienne"
+    },
+    {
+      "id": "geographie-c099",
+      "difficulty": 3,
+      "question": "Quel détroit sépare l'Asie de l'Amérique ?",
+      "answer": "Béring",
+      "accept": [
+        "détroit de Béring",
+        "Bering"
+      ],
+      "choices": [
+        "Magellan",
+        "Gibraltar",
+        "Bosphore"
+      ],
+      "explanation": "Il porte le nom du navigateur danois Vitus Béring.",
+      "wikipedia": "Détroit de Béring"
+    },
+    {
+      "id": "geographie-c100",
+      "difficulty": 2,
+      "question": "Quel navigateur a donné son nom au détroit situé à la pointe sud de l'Amérique ?",
+      "answer": "Magellan",
+      "accept": [],
+      "choices": [
+        "Vasco de Gama",
+        "Christophe Colomb",
+        "James Cook"
+      ],
+      "explanation": "Magellan est mort aux Philippines : c'est son équipage qui a achevé le premier tour du monde.",
+      "wikipedia": "Détroit de Magellan"
+    },
+    {
+      "id": "geographie-c101",
+      "difficulty": 3,
+      "question": "Quel navigateur italien a donné son prénom à l'Amérique ?",
+      "answer": "Amerigo Vespucci",
+      "accept": [
+        "Vespucci"
+      ],
+      "choices": [
+        "Christophe Colomb",
+        "Marco Polo",
+        "Magellan"
+      ],
+      "explanation": "C'est à Saint-Dié, dans les Vosges, que le nom « America » a été inscrit pour la première fois sur une carte, en 1507.",
+      "wikipedia": "Amerigo Vespucci"
+    },
+    {
+      "id": "geographie-c102",
+      "difficulty": 1,
+      "question": "Quel pays se trouve juste au sud des États-Unis ?",
+      "answer": "Mexique",
+      "accept": [],
+      "choices": [
+        "Cuba",
+        "Guatemala",
+        "Canada"
+      ],
+      "explanation": "La frontière suit en grande partie un fleuve, le Rio Grande.",
+      "wikipedia": "Frontière entre les États-Unis et le Mexique"
+    },
+    {
+      "id": "geographie-c103",
+      "difficulty": 1,
+      "question": "Quelle est la capitale du Mexique ?",
+      "answer": "Mexico",
+      "accept": [],
+      "choices": [
+        "Cancún",
+        "Acapulco",
+        "Guadalajara"
+      ],
+      "explanation": "Mexico est bâtie sur les ruines de Tenochtitlan, la capitale des Aztèques.",
+      "wikipedia": "Mexico"
+    },
+    {
+      "id": "geographie-c104",
+      "difficulty": 1,
+      "question": "Quelle est la capitale de Cuba ?",
+      "answer": "La Havane",
+      "accept": [
+        "Havane"
+      ],
+      "choices": [
+        "Santiago de Cuba",
+        "Varadero",
+        "Kingston"
+      ],
+      "explanation": "La ville a donné son nom au havane, le plus célèbre des cigares.",
+      "wikipedia": "La Havane"
+    },
+    {
+      "id": "geographie-c105",
+      "difficulty": 1,
+      "question": "De quelle île des Caraïbes Bob Marley et le reggae sont-ils originaires ?",
+      "answer": "Jamaïque",
+      "accept": [],
+      "choices": [
+        "Cuba",
+        "Haïti",
+        "Barbade"
+      ],
+      "explanation": "La capitale de l'île, Kingston, abrite un musée Bob Marley dans son ancienne maison.",
+      "wikipedia": "Jamaïque"
+    },
+    {
+      "id": "geographie-c106",
+      "difficulty": 1,
+      "question": "À quel archipel associe-t-on le mystérieux « triangle » où disparaîtraient navires et avions ?",
+      "answer": "Bermudes",
+      "accept": [],
+      "choices": [
+        "Bahamas",
+        "Açores",
+        "Canaries"
+      ],
+      "explanation": "L'archipel a aussi donné son nom au bermuda, le short qui s'arrête au genou.",
+      "wikipedia": "Triangle des Bermudes"
+    },
+    {
+      "id": "geographie-c107",
+      "difficulty": 2,
+      "question": "Quelle chaîne de montagnes longe toute la côte ouest de l'Amérique du Sud ?",
+      "answer": "Andes",
+      "accept": [
+        "cordillère des Andes"
+      ],
+      "choices": [
+        "Rocheuses",
+        "Himalaya",
+        "Appalaches"
+      ],
+      "explanation": "Avec plus de 7 000 kilomètres, c'est la plus longue chaîne de montagnes du monde.",
+      "wikipedia": "Cordillère des Andes"
+    },
+    {
+      "id": "geographie-c108",
+      "difficulty": 2,
+      "question": "Quel pays d'Amérique du Sud s'étire tout en longueur au bord du Pacifique ?",
+      "answer": "Chili",
+      "accept": [],
+      "choices": [
+        "Pérou",
+        "Argentine",
+        "Équateur"
+      ],
+      "explanation": "Le Chili s'étire sur plus de 4 000 kilomètres du nord au sud.",
+      "wikipedia": "Chili"
+    },
+    {
+      "id": "geographie-c109",
+      "difficulty": 2,
+      "question": "Quelle est la capitale de l'Argentine ?",
+      "answer": "Buenos Aires",
+      "accept": [],
+      "choices": [
+        "Santiago",
+        "Montevideo",
+        "Lima"
+      ],
+      "explanation": "C'est à Buenos Aires qu'est né le tango.",
+      "wikipedia": "Buenos Aires"
+    },
+    {
+      "id": "geographie-c110",
+      "difficulty": 2,
+      "question": "Quel astre figure au centre du drapeau de l'Argentine ?",
+      "answer": "soleil",
+      "accept": [],
+      "choices": [
+        "lune",
+        "étoile",
+        "comète"
+      ],
+      "explanation": "On l'appelle le « soleil de Mai », en souvenir de la révolution de mai 1810.",
+      "wikipedia": "Drapeau de l'Argentine"
+    },
+    {
+      "id": "geographie-c111",
+      "difficulty": 2,
+      "question": "Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire ?",
+      "answer": "Équateur",
+      "accept": [],
+      "choices": [
+        "Colombie",
+        "Pérou",
+        "Venezuela"
+      ],
+      "explanation": "La ligne de l'équateur passe à quelques kilomètres de la capitale, Quito.",
+      "wikipedia": "Équateur (pays)"
+    },
+    {
+      "id": "geographie-c112",
+      "difficulty": 1,
+      "question": "Quel pays d'Amérique du Sud doit son nom à Simón Bolívar ?",
+      "answer": "Bolivie",
+      "accept": [],
+      "choices": [
+        "Colombie",
+        "Venezuela",
+        "Pérou"
+      ],
+      "explanation": "Surnommé « le Libérateur », Bolívar a aidé plusieurs pays d'Amérique du Sud à devenir indépendants.",
+      "wikipedia": "Bolivie"
+    },
+    {
+      "id": "geographie-c113",
+      "difficulty": 2,
+      "question": "Quelle est la capitale du Pérou ?",
+      "answer": "Lima",
+      "accept": [],
+      "choices": [
+        "Cuzco",
+        "Quito",
+        "Bogota"
+      ],
+      "explanation": "Lima a été fondée en 1535 par le conquistador espagnol Francisco Pizarro.",
+      "wikipedia": "Lima"
+    },
+    {
+      "id": "geographie-c114",
+      "difficulty": 2,
+      "question": "Quel grand lac est perché dans les Andes, entre le Pérou et la Bolivie ?",
+      "answer": "Titicaca",
+      "accept": [
+        "lac Titicaca"
+      ],
+      "choices": [
+        "Maracaibo",
+        "Victoria",
+        "Tanganyika"
+      ],
+      "explanation": "Situé à plus de 3 800 mètres d'altitude, c'est le plus haut lac navigable du monde.",
+      "wikipedia": "Lac Titicaca"
+    },
+    {
+      "id": "geographie-c115",
+      "difficulty": 2,
+      "question": "Sur quelle île du Pacifique se dressent les statues géantes appelées moaï ?",
+      "answer": "île de Pâques",
+      "accept": [
+        "Pâques",
+        "Rapa Nui"
+      ],
+      "choices": [
+        "Tahiti",
+        "Galápagos",
+        "Hawaï"
+      ],
+      "explanation": "L'île doit son nom au jour où un navigateur néerlandais l'a découverte : le dimanche de Pâques 1722.",
+      "wikipedia": "Île de Pâques"
+    },
+    {
+      "id": "geographie-c116",
+      "difficulty": 1,
+      "question": "Sur quel continent se trouve le pôle Sud ?",
+      "answer": "Antarctique",
+      "accept": [],
+      "choices": [
+        "Arctique",
+        "Océanie",
+        "Amérique du Sud"
+      ],
+      "explanation": "L'Antarctique est le continent le plus froid, le plus sec et le plus venteux.",
+      "wikipedia": "Antarctique"
+    },
+    {
+      "id": "geographie-c117",
+      "difficulty": 1,
+      "question": "Quel océan sépare l'Amérique de l'Europe et de l'Afrique ?",
+      "answer": "Atlantique",
+      "accept": [
+        "océan Atlantique"
+      ],
+      "choices": [
+        "Pacifique",
+        "Indien",
+        "Arctique"
+      ],
+      "explanation": "Son nom vient du titan Atlas, de la mythologie grecque.",
+      "wikipedia": "Océan Atlantique"
+    },
+    {
+      "id": "geographie-c118",
+      "difficulty": 1,
+      "question": "Quel océan entoure le pôle Nord ?",
+      "answer": "Arctique",
+      "accept": [
+        "océan Arctique",
+        "océan glacial Arctique"
+      ],
+      "choices": [
+        "Antarctique",
+        "Atlantique",
+        "Pacifique"
+      ],
+      "explanation": "Arctique vient du grec arktos, « ours », en référence à la constellation de la Grande Ourse.",
+      "wikipedia": "Océan Arctique"
+    },
+    {
+      "id": "geographie-c119",
+      "difficulty": 1,
+      "question": "Dans quelle ville australienne se trouve un célèbre opéra aux toits en forme de voiles ?",
+      "answer": "Sydney",
+      "accept": [],
+      "choices": [
+        "Melbourne",
+        "Canberra",
+        "Brisbane"
+      ],
+      "explanation": "L'opéra a été dessiné par un architecte danois, Jørn Utzon.",
+      "wikipedia": "Opéra de Sydney"
+    }
+  ]
+}

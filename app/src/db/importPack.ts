@@ -1,6 +1,7 @@
 import type { SQLiteDatabase } from "expo-sqlite";
 import type { Pack } from "../pack/types";
 import { PACK_VERSION } from "../pack/version.generated";
+import { inTransaction } from "./schema";
 
 let bundled: Pack | undefined;
 function loadPack(): Pack {
@@ -16,7 +17,8 @@ export async function installedPackVersion(db: SQLiteDatabase): Promise<string |
 
 /**
  * Replace the question table with the bundled pack when its version differs
- * from the installed one. Progress is untouched: questions keep stable ids.
+ * from the installed one. Progress on questions that still exist is kept;
+ * progress on questions that left the bank is dropped.
  */
 export async function importPackIfNeeded(
   db: SQLiteDatabase,
@@ -24,9 +26,8 @@ export async function importPackIfNeeded(
 ): Promise<void> {
   if ((await installedPackVersion(db)) === version) return;
   const pack = load();
-  // A pack from before the quiz format (no questions array) imports as empty.
   const questions = Array.isArray(pack.questions) ? pack.questions : [];
-  await db.withExclusiveTransactionAsync(async (txn) => {
+  await inTransaction(db, async (txn) => {
     await txn.execAsync("DELETE FROM questions;");
     const insert = await txn.prepareAsync("INSERT INTO questions (id, category, difficulty, data) VALUES (?, ?, ?, ?)");
     try {
@@ -34,6 +35,7 @@ export async function importPackIfNeeded(
     } finally {
       await insert.finalizeAsync();
     }
+    await txn.execAsync("DELETE FROM progress WHERE question_id NOT IN (SELECT id FROM questions);");
     await txn.runAsync("INSERT OR REPLACE INTO meta (key, value) VALUES ('pack_version', ?)", pack.version);
   });
 }

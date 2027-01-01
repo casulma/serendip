@@ -1,69 +1,113 @@
+import Ionicons from "@expo/vector-icons/Ionicons";
 import { router, useFocusEffect } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useCallback, useState } from "react";
-import { ScrollView, Text, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { countAvailable, getSettings, overview, type Overview } from "../../db/repo";
+import { Pressable, View } from "react-native";
+import { countAvailable, getSettings, overview, statsByCategory, type CategoryStats, type Overview } from "../../db/repo";
 import { fr } from "../../i18n/fr";
-import { Button, Card, Muted, Overline, ProgressBar, RetryBadge } from "../../ui/components";
-import { fontSize, spacing, useTheme } from "../../ui/theme";
+import { category, type CategoryId } from "../../pack/types";
+import { Button, Card, ProgressBar, SectionTitle, T } from "../../ui/components";
+import { TabScreen } from "../../ui/TabScreen";
+import { categoryColors, radius, shadow, spacing, useTheme } from "../../ui/theme";
+
+type Data = { overview: Overview; themes: CategoryStats[]; size: number; available: number };
 
 export default function Home() {
   const db = useSQLiteContext();
   const t = useTheme();
-  const insets = useSafeAreaInsets();
-  const [o, setO] = useState<Overview | undefined>();
-  const [size, setSize] = useState(10);
-  const [available, setAvailable] = useState(0);
+  const [data, setData] = useState<Data | undefined>();
 
   useFocusEffect(
     useCallback(() => {
       void (async () => {
-        setO(await overview(db));
-        setSize((await getSettings(db)).sessionSize);
-        setAvailable(await countAvailable(db));
+        setData({
+          overview: await overview(db),
+          themes: await statsByCategory(db),
+          size: (await getSettings(db)).sessionSize,
+          available: await countAvailable(db),
+        });
       })();
     }, [db]),
   );
 
-  if (!o) return null;
-  const rate = o.answered > 0 ? Math.round((o.correct / o.answered) * 100) : undefined;
+  if (!data) return <View style={{ flex: 1, backgroundColor: t.background }} />;
+  const { overview: o, themes, size, available } = data;
 
   return (
-    <ScrollView
-      style={{ backgroundColor: t.background }}
-      contentContainerStyle={{ padding: spacing.md, paddingTop: insets.top + spacing.lg, gap: spacing.md }}
-    >
-      <View style={{ gap: spacing.xs, marginBottom: spacing.sm }}>
-        <Text style={{ color: t.text, fontSize: fontSize.hero, fontWeight: "900", letterSpacing: -1 }}>{fr.appName}</Text>
-        <Muted>{fr.home.tagline}</Muted>
+    <TabScreen title={fr.appName} right={o.streak > 0 ? <Streak days={o.streak} /> : undefined}>
+      <View style={[{ backgroundColor: t.accent, borderRadius: radius.lg, padding: spacing.xl, gap: spacing.lg }, shadow(t)]}>
+        <View style={{ gap: spacing.xs }}>
+          <T variant="title" color={t.onAccent}>
+            {fr.home.quickTitle}
+          </T>
+          <T color={t.onAccent} style={{ opacity: 0.85 }}>
+            {available > 0 ? fr.home.quickDetail(Math.min(size, available)) : fr.home.noQuestions}
+          </T>
+        </View>
+        {available > 0 && <Button label={fr.home.play} icon="play" variant="onAccent" onPress={() => router.push({ pathname: "/partie", params: { kind: "rapide" } })} />}
       </View>
 
-      <Card style={{ gap: spacing.md }}>
-        {available === 0 ? (
-          <Muted>{fr.home.noQuestions}</Muted>
-        ) : (
-          <Button label={fr.home.newGame(size)} onPress={() => router.push({ pathname: "/partie", params: { mode: "nouvelle" } })} />
-        )}
-        <View style={{ gap: spacing.xs }}>
-          <ProgressBar value={o.total ? o.seen / o.total : 0} />
-          <Muted>
-            {fr.home.progress(o.seen, o.total)}
-            {rate !== undefined ? ` · ${fr.home.rate(rate)}` : ""}
-          </Muted>
-        </View>
-      </Card>
+      {o.toReview > 0 && (
+        <Pressable accessibilityRole="button" onPress={() => router.push({ pathname: "/partie", params: { kind: "revision" } })}>
+          {({ pressed }) => (
+            <Card style={{ flexDirection: "row", alignItems: "center", gap: spacing.md, opacity: pressed ? 0.7 : 1 }}>
+              <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: t.retrySoft, alignItems: "center", justifyContent: "center" }}>
+                <Ionicons name="refresh" size={22} color={t.retry} />
+              </View>
+              <View style={{ flex: 1 }}>
+                <T variant="label">{fr.home.reviewTitle(o.toReview)}</T>
+                <T variant="small">{fr.home.reviewDetail}</T>
+              </View>
+              <Ionicons name="chevron-forward" size={20} color={t.faint} />
+            </Card>
+          )}
+        </Pressable>
+      )}
 
-      <Card style={{ gap: spacing.sm }}>
-        <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-          <Overline>{fr.home.toReview(o.toReview)}</Overline>
-          {o.toReview > 0 && <RetryBadge />}
+      <SectionTitle>{fr.home.themes}</SectionTitle>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: spacing.md }}>
+        {themes
+          .filter((c) => c.total > 0)
+          .map((c) => (
+            <ThemeTile key={c.category} stats={c} onPress={() => router.push({ pathname: "/partie", params: { kind: "theme", category: c.category } })} />
+          ))}
+      </View>
+      {o.total === 0 && <T muted>{fr.home.empty}</T>}
+    </TabScreen>
+  );
+}
+
+function Streak({ days }: { days: number }) {
+  const t = useTheme();
+  return (
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: t.retrySoft, borderRadius: radius.pill, paddingVertical: 6, paddingHorizontal: 12 }}>
+      <Ionicons name="flame" size={16} color={t.retry} />
+      <T variant="small" color={t.retry} style={{ fontWeight: "700" }}>
+        {fr.home.streak(days)}
+      </T>
+    </View>
+  );
+}
+
+function ThemeTile({ stats, onPress }: { stats: CategoryStats; onPress: () => void }) {
+  const t = useTheme();
+  const c = category(stats.category);
+  const colors = categoryColors(stats.category as CategoryId, t);
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel={c.label} onPress={onPress} style={{ flexBasis: "47%", flexGrow: 1 }}>
+      {({ pressed }) => (
+        <View style={{ backgroundColor: t.surface, borderColor: t.border, borderWidth: 1, borderRadius: radius.md, padding: spacing.md, gap: spacing.sm, opacity: pressed ? 0.7 : 1 }}>
+          <View style={{ flexDirection: "row", alignItems: "center", gap: spacing.sm }}>
+            <View style={{ width: 36, height: 36, borderRadius: 10, backgroundColor: colors.bg, alignItems: "center", justifyContent: "center" }}>
+              <T style={{ fontSize: 18, lineHeight: 24 }}>{c.glyph}</T>
+            </View>
+            <T variant="label" numberOfLines={2} style={{ flex: 1, fontSize: 15, lineHeight: 19 }}>
+              {c.short}
+            </T>
+          </View>
+          <ProgressBar value={stats.total ? stats.seen / stats.total : 0} color={colors.fg} track={colors.bg} height={4} />
         </View>
-        <Muted>{fr.home.toReviewHint}</Muted>
-        {o.toReview > 0 && (
-          <Button label={fr.home.reviewNow} variant="secondary" onPress={() => router.push({ pathname: "/partie", params: { mode: "erreurs" } })} />
-        )}
-      </Card>
-    </ScrollView>
+      )}
+    </Pressable>
   );
 }

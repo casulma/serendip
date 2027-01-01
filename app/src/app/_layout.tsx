@@ -2,10 +2,11 @@ import { Stack } from "expo-router";
 import { SQLiteProvider, type SQLiteDatabase } from "expo-sqlite";
 import { StatusBar } from "expo-status-bar";
 import { Suspense } from "react";
-import { ActivityIndicator, Text, View } from "react-native";
+import { ActivityIndicator, View } from "react-native";
 import { importPackIfNeeded } from "../db/importPack";
 import { migrate } from "../db/schema";
 import { fr } from "../i18n/fr";
+import { T } from "../ui/components";
 import { spacing, useTheme } from "../ui/theme";
 
 async function init(db: SQLiteDatabase) {
@@ -16,10 +17,12 @@ async function init(db: SQLiteDatabase) {
 function Loading() {
   const t = useTheme();
   return (
-    <View style={{ flex: 1, alignItems: "center", justifyContent: "center", gap: spacing.md, backgroundColor: t.background, padding: spacing.lg }}>
+    <View style={{ flex: 1, alignItems: "center", justifyContent: "center", gap: spacing.md, backgroundColor: t.background, padding: spacing.xl }}>
       <ActivityIndicator color={t.accent} />
-      <Text style={{ color: t.text, fontSize: 17 }}>{fr.loading}</Text>
-      <Text style={{ color: t.muted, fontSize: 13, textAlign: "center" }}>{fr.loadingDetail}</Text>
+      <T variant="heading">{fr.loading}</T>
+      <T variant="small" center>
+        {fr.loadingDetail}
+      </T>
     </View>
   );
 }
@@ -28,18 +31,12 @@ export default function RootLayout() {
   const t = useTheme();
   return (
     <Suspense fallback={<Loading />}>
-      {/* New file for the quiz app: the old fact-feed database (serendip.db) is left untouched. */}
       <SQLiteProvider databaseName="serendip-quiz.db" onInit={init} useSuspense>
         <StatusBar style="auto" />
-        <Stack
-          screenOptions={{
-            headerStyle: { backgroundColor: t.background },
-            headerTintColor: t.text,
-            contentStyle: { backgroundColor: t.background },
-          }}
-        >
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-          <Stack.Screen name="partie" options={{ title: "" }} />
+        <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: t.background } }}>
+          <Stack.Screen name="(tabs)" />
+          {/* A game is left with its own close button, which asks before dropping it. */}
+          <Stack.Screen name="partie" options={{ gestureEnabled: false, animation: "slide_from_bottom" }} />
         </Stack>
       </SQLiteProvider>
     </Suspense>

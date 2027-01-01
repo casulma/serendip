@@ -1,10 +1,22 @@
-// Composing a game: a few questions to retry (missed before) mixed with new
-// ones, categories taken in turn so that a game always feels varied.
+// Composing and scoring a game.
 
-export const SESSION_SIZES = [5, 10, 20] as const;
+export const SESSION_SIZES = [5, 10, 15, 20] as const;
 export const DEFAULT_SESSION_SIZE = 10;
-/** Share of a game given to questions missed in earlier games. */
+/** Share of a game given to questions to review. */
 export const RETRY_SHARE = 0.3;
+
+/**
+ * How a question was answered, as in TV quiz shows: "cash" is typed with no
+ * help, "carre" picks among four choices, "duo" among two. "pass" gives up.
+ */
+export type AnswerMode = "cash" | "carre" | "duo" | "pass";
+export const MODE_POINTS: Record<AnswerMode, number> = { cash: 3, carre: 2, duo: 1, pass: 0 };
+export const MAX_POINTS = MODE_POINTS.cash;
+
+export const points = (mode: AnswerMode, correct: boolean) => (correct ? MODE_POINTS[mode] : 0);
+
+/** Only an answer typed with no help shows the question is known. */
+export const isMastered = (mode: AnswerMode, correct: boolean) => correct && mode === "cash";
 
 export type Candidate = { id: string; category: string };
 
@@ -37,8 +49,8 @@ export function roundRobin<T extends Candidate>(items: T[], n: number, random: (
 }
 
 /**
- * The ids of a game: up to 30 % retries, then fresh questions, then (when
- * fresh ones run out) questions already answered right, oldest first.
+ * The ids of a game: up to 30 % of questions to review, then fresh ones, then
+ * (when fresh ones run out) questions already known, oldest first.
  */
 export function composeGame(
   { retries, fresh, replay }: { retries: Candidate[]; fresh: Candidate[]; replay: Candidate[] },
@@ -52,11 +64,21 @@ export function composeGame(
   return shuffle(picked, random).map((c) => c.id);
 }
 
-/** Points: 2 for a typed answer, 1 when the choices were shown, 0 otherwise. */
-export const points = (correct: boolean, hinted: boolean) => (correct ? (hinted ? 1 : 2) : 0);
+/** The four choices of a question in display order, and the two kept in Duo. */
+export function layoutChoices(answer: string, wrong: readonly string[], random: () => number = Math.random) {
+  const carre = shuffle([answer, ...wrong.slice(0, 3)], random);
+  const duo = carre.filter((c) => c === answer || c === wrong[0]);
+  return { carre, duo };
+}
 
-export function scoreMessage(score: number, max: number): string {
-  if (max === 0) return "";
-  const r = score / max;
-  return r === 1 ? "Sans faute, champion !" : r >= 0.75 ? "Superbe partie." : r >= 0.5 ? "Belle partie." : r >= 0.25 ? "Pas mal, on continue." : "Les erreurs reviendront : c'est comme ça qu'on apprend.";
+/** Consecutive days played, ending today or yesterday. `days` are "YYYY-MM-DD" keys. */
+export function streak(days: readonly string[], today: string, previousDay: (day: string) => string): number {
+  const played = new Set(days);
+  let day = played.has(today) ? today : previousDay(today);
+  let n = 0;
+  while (played.has(day)) {
+    n++;
+    day = previousDay(day);
+  }
+  return n;
 }

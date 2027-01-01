@@ -1,12 +1,13 @@
+import Ionicons from "@expo/vector-icons/Ionicons";
 import { Tabs } from "expo-router/tabs";
-import { Text, type ColorValue } from "react-native";
+import type { ColorValue } from "react-native";
 import { fr } from "../../i18n/fr";
+import type { IconName } from "../../ui/components";
 import { useTheme } from "../../ui/theme";
 
-// Plain glyphs keep the tab bar dependency-free (no icon font).
-const icon = (glyph: string) =>
-  function TabIcon({ color }: { color: ColorValue }) {
-    return <Text style={{ color, fontSize: 18 }}>{glyph}</Text>;
+const icon = (name: IconName, focusedName: IconName) =>
+  function TabIcon({ color, focused }: { color: ColorValue; focused: boolean }) {
+    return <Ionicons name={focused ? focusedName : name} size={22} color={color as string} />;
   };
 
 export default function TabsLayout() {
@@ -14,18 +15,17 @@ export default function TabsLayout() {
   return (
     <Tabs
       screenOptions={{
-        headerStyle: { backgroundColor: t.background },
-        headerTintColor: t.text,
-        headerShadowVisible: false,
-        tabBarStyle: { backgroundColor: t.card, borderTopColor: t.border },
+        headerShown: false,
+        tabBarStyle: { backgroundColor: t.surface, borderTopColor: t.border },
         tabBarActiveTintColor: t.accent,
-        tabBarInactiveTintColor: t.muted,
+        tabBarInactiveTintColor: t.faint,
+        tabBarLabelStyle: { fontSize: 11, fontWeight: "600" },
         sceneStyle: { backgroundColor: t.background },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: fr.tabs.play, headerShown: false, tabBarIcon: icon("▶") }} />
-      <Tabs.Screen name="stats" options={{ title: fr.tabs.stats, tabBarIcon: icon("▤") }} />
-      <Tabs.Screen name="reglages" options={{ title: fr.tabs.settings, tabBarIcon: icon("⚙") }} />
+      <Tabs.Screen name="index" options={{ title: fr.tabs.play, tabBarIcon: icon("play-circle-outline", "play-circle") }} />
+      <Tabs.Screen name="stats" options={{ title: fr.tabs.stats, tabBarIcon: icon("stats-chart-outline", "stats-chart") }} />
+      <Tabs.Screen name="reglages" options={{ title: fr.tabs.settings, tabBarIcon: icon("options-outline", "options") }} />
     </Tabs>
   );
 }
