@@ -1,0 +1,4377 @@
+{
+ "category": "sport",
+ "questions": [
+  {
+   "id": "sport-a002",
+   "difficulty": 1,
+   "question": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?",
+   "answer": "11",
+   "accept": [
+    "onze"
+   ],
+   "choices": [
+    "10",
+    "12",
+    "9"
+   ],
+   "explanation": "Le football à onze a ses variantes : on joue aussi à cinq en salle, c'est le futsal.",
+   "wikipedia": "Football"
+  },
+  {
+   "id": "sport-a003",
+   "difficulty": 1,
+   "question": "De quelle couleur est le carton qui exclut un joueur de football ?",
+   "answer": "rouge",
+   "accept": [
+    "carton rouge"
+   ],
+   "choices": [
+    "jaune",
+    "noir",
+    "orange"
+   ],
+   "explanation": "L'arbitre anglais Ken Aston a eu l'idée des cartons en pensant aux feux tricolores : jaune, attention ; rouge, stop.",
+   "wikipedia": "Carton rouge"
+  },
+  {
+   "id": "sport-a004",
+   "difficulty": 1,
+   "question": "En quelle année la France a-t-elle remporté sa première Coupe du monde de football ?",
+   "answer": "1998",
+   "accept": [],
+   "choices": [
+    "2018",
+    "1984",
+    "2006"
+   ],
+   "explanation": "En finale au Stade de France, les Bleus ont battu le Brésil 3 à 0, avec deux buts de la tête de Zinédine Zidane.",
+   "wikipedia": "Coupe du monde de football 1998"
+  },
+  {
+   "id": "sport-a005",
+   "difficulty": 1,
+   "question": "Quel joueur a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
+   "answer": "Zidane",
+   "accept": [
+    "Zinédine Zidane",
+    "Zizou"
+   ],
+   "choices": [
+    "Thuram",
+    "Henry",
+    "Petit"
+   ],
+   "explanation": "Zidane, surnommé Zizou, a grandi à Marseille, dans la cité de la Castellane.",
+   "wikipedia": "Zinédine Zidane"
+  },
+  {
+   "id": "sport-a006",
+   "difficulty": 2,
+   "question": "Quel pays la France a-t-elle battu en finale de la Coupe du monde 2018 ?",
+   "answer": "Croatie",
+   "accept": [],
+   "choices": [
+    "Belgique",
+    "Argentine",
+    "Brésil"
+   ],
+   "explanation": "La France s'est imposée 4 buts à 2, sous une pluie battante au moment de la remise du trophée.",
+   "wikipedia": "Finale de la Coupe du monde de football 2018"
+  },
+  {
+   "id": "sport-a007",
+   "difficulty": 2,
+   "question": "Dans quel pays s'est jouée la Coupe du monde de football 2018, gagnée par la France ?",
+   "answer": "Russie",
+   "accept": [],
+   "choices": [
+    "Brésil",
+    "Allemagne",
+    "Qatar"
+   ],
+   "explanation": "La finale s'est jouée à Moscou, dans le stade Loujniki.",
+   "wikipedia": "Coupe du monde de football 2018"
+  },
+  {
+   "id": "sport-a008",
+   "difficulty": 2,
+   "question": "Quel footballeur argentin a marqué un but surnommé « la main de Dieu » ?",
+   "answer": "Maradona",
+   "accept": [
+    "Diego Maradona"
+   ],
+   "choices": [
+    "Messi",
+    "Batistuta",
+    "Kempes"
+   ],
+   "explanation": "Dans le même match de 1986 contre l'Angleterre, Maradona a aussi marqué le « but du siècle » en dribblant la moitié de l'équipe adverse.",
+   "wikipedia": "Diego Maradona"
+  },
+  {
+   "id": "sport-a009",
+   "difficulty": 1,
+   "question": "Quel footballeur brésilien surnommé « le Roi » a remporté trois Coupes du monde ?",
+   "answer": "Pelé",
+   "accept": [],
+   "choices": [
+    "Ronaldo",
+    "Garrincha",
+    "Zico"
+   ],
+   "explanation": "Pelé a gagné sa première Coupe du monde en 1958, alors qu'il n'avait que 17 ans.",
+   "wikipedia": "Pelé"
+  },
+  {
+   "id": "sport-a010",
+   "difficulty": 1,
+   "question": "Quel club de football joue ses matchs au Parc des Princes ?",
+   "answer": "Paris Saint-Germain",
+   "accept": [
+    "PSG",
+    "Paris SG",
+    "Paris"
+   ],
+   "choices": [
+    "Paris FC",
+    "Red Star",
+    "Stade français"
+   ],
+   "explanation": "Le Paris Saint-Germain est un club jeune : il n'a été fondé qu'en 1970.",
+   "wikipedia": "Parc des Princes"
+  },
+  {
+   "id": "sport-a011",
+   "difficulty": 1,
+   "question": "Dans quel stade joue l'Olympique de Marseille ?",
+   "answer": "Vélodrome",
+   "accept": [
+    "stade Vélodrome",
+    "Orange Vélodrome"
+   ],
+   "choices": [
+    "Parc des Princes",
+    "Geoffroy-Guichard",
+    "Stade de France"
+   ],
+   "explanation": "Comme son nom l'indique, le stade possédait à l'origine une piste cycliste autour de la pelouse.",
+   "wikipedia": "Stade Vélodrome"
+  },
+  {
+   "id": "sport-a012",
+   "difficulty": 2,
+   "question": "Quel a été le premier club français à remporter la Ligue des champions, en 1993 ?",
+   "answer": "Marseille",
+   "accept": [
+    "OM",
+    "Olympique de Marseille"
+   ],
+   "choices": [
+    "Paris Saint-Germain",
+    "Saint-Étienne",
+    "Monaco"
+   ],
+   "explanation": "Le but de la victoire contre l'AC Milan a été marqué de la tête par Basile Boli.",
+   "wikipedia": "Olympique de Marseille"
+  },
+  {
+   "id": "sport-a013",
+   "difficulty": 2,
+   "question": "Quel club de football français est surnommé « les Verts » ?",
+   "answer": "Saint-Étienne",
+   "accept": [
+    "AS Saint-Étienne",
+    "ASSE",
+    "Saint Etienne"
+   ],
+   "choices": [
+    "Nantes",
+    "Lyon",
+    "Lens"
+   ],
+   "explanation": "Son stade, Geoffroy-Guichard, est surnommé « le Chaudron ».",
+   "wikipedia": "Association sportive de Saint-Étienne"
+  },
+  {
+   "id": "sport-a014",
+   "difficulty": 1,
+   "question": "Quel oiseau est l'emblème des équipes de France de football et de rugby ?",
+   "answer": "coq",
+   "accept": [
+    "coq gaulois"
+   ],
+   "choices": [
+    "aigle",
+    "cigogne",
+    "canard"
+   ],
+   "explanation": "Son cri, « cocorico ! », est devenu en France une exclamation de fierté patriotique.",
+   "wikipedia": "Coq gaulois"
+  },
+  {
+   "id": "sport-a015",
+   "difficulty": 1,
+   "question": "Quel pays a pour équipe de football la « Squadra Azzurra » ?",
+   "answer": "Italie",
+   "accept": [],
+   "choices": [
+    "Espagne",
+    "Argentine",
+    "Portugal"
+   ],
+   "explanation": "Azzurra veut dire « bleue » : l'Italie joue en bleu, la couleur de son ancienne famille royale, la maison de Savoie.",
+   "wikipedia": "Équipe d'Italie de football"
+  },
+  {
+   "id": "sport-a016",
+   "difficulty": 2,
+   "question": "Dans quel pays se trouve le stade Maracanã ?",
+   "answer": "Brésil",
+   "accept": [],
+   "choices": [
+    "Argentine",
+    "Mexique",
+    "Espagne"
+   ],
+   "explanation": "Le Maracanã, à Rio de Janeiro, a accueilli près de 200 000 spectateurs pour la finale du Mondial 1950.",
+   "wikipedia": "Stade Maracanã"
+  },
+  {
+   "id": "sport-a017",
+   "difficulty": 1,
+   "question": "Quel trophée récompense chaque année le meilleur footballeur du monde ?",
+   "answer": "Ballon d'or",
+   "accept": [],
+   "choices": [
+    "Soulier d'or",
+    "Gant d'or",
+    "Coupe d'or"
+   ],
+   "explanation": "Le Ballon d'or a été créé en 1956 par un magazine français, France Football.",
+   "wikipedia": "Ballon d'or"
+  },
+  {
+   "id": "sport-a018",
+   "difficulty": 2,
+   "question": "Quel Français a remporté trois Ballons d'or de suite dans les années 1980 ?",
+   "answer": "Platini",
+   "accept": [
+    "Michel Platini"
+   ],
+   "choices": [
+    "Zidane",
+    "Papin",
+    "Giresse"
+   ],
+   "explanation": "Michel Platini a aussi marqué neuf buts en cinq matchs à l'Euro 1984, gagné par la France.",
+   "wikipedia": "Michel Platini"
+  },
+  {
+   "id": "sport-a019",
+   "difficulty": 1,
+   "question": "Quel capitaine des Bleus de 1998 les a entraînés jusqu'au titre mondial en 2018 ?",
+   "answer": "Deschamps",
+   "accept": [
+    "Didier Deschamps"
+   ],
+   "choices": [
+    "Blanc",
+    "Zidane",
+    "Desailly"
+   ],
+   "explanation": "Seuls trois hommes ont gagné la Coupe du monde comme joueur puis comme sélectionneur : Zagallo, Beckenbauer et Deschamps.",
+   "wikipedia": "Didier Deschamps"
+  },
+  {
+   "id": "sport-a020",
+   "difficulty": 1,
+   "question": "Quel geste a valu un carton rouge à Zidane en finale du Mondial 2006 ?",
+   "answer": "coup de tête",
+   "accept": [
+    "coup de boule",
+    "coup de tete"
+   ],
+   "choices": [
+    "tacle par-derrière",
+    "main volontaire",
+    "crachat"
+   ],
+   "explanation": "Ce coup de tête à l'Italien Materazzi a été le tout dernier geste de la carrière de joueur de Zidane.",
+   "wikipedia": "Coup de tête de Zidane"
+  },
+  {
+   "id": "sport-a021",
+   "difficulty": 1,
+   "question": "Combien de minutes dure un match de football, hors prolongation ?",
+   "answer": "90",
+   "accept": [
+    "quatre-vingt-dix",
+    "90 minutes"
+   ],
+   "choices": [
+    "80",
+    "100",
+    "120"
+   ],
+   "explanation": "Le match est coupé en deux mi-temps de 45 minutes, séparées par un quart d'heure de pause.",
+   "wikipedia": "Football"
+  },
+  {
+   "id": "sport-a022",
+   "difficulty": 3,
+   "question": "À combien de mètres du but se tire un penalty ?",
+   "answer": "11",
+   "accept": [
+    "onze",
+    "11 mètres"
+   ],
+   "choices": [
+    "9",
+    "12",
+    "16"
+   ],
+   "explanation": "Cette distance vient d'une mesure anglaise : douze yards.",
+   "wikipedia": "Penalty (football)"
+  },
+  {
+   "id": "sport-a023",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on trois buts marqués par le même joueur dans un match ?",
+   "answer": "triplé",
+   "accept": [
+    "coup du chapeau",
+    "hat-trick",
+    "hat trick"
+   ],
+   "choices": [
+    "doublé",
+    "quadruplé",
+    "grand chelem"
+   ],
+   "explanation": "On parle aussi de « coup du chapeau », une expression venue du cricket.",
+   "wikipedia": "Coup du chapeau"
+  },
+  {
+   "id": "sport-a026",
+   "difficulty": 3,
+   "question": "Dans quelle ville se trouve le stade Santiago-Bernabéu ?",
+   "answer": "Madrid",
+   "accept": [],
+   "choices": [
+    "Barcelone",
+    "Séville",
+    "Valence"
+   ],
+   "explanation": "Le stade porte le nom d'un ancien joueur du Real Madrid devenu président du club pendant 35 ans.",
+   "wikipedia": "Bernabéu"
+  },
+  {
+   "id": "sport-a027",
+   "difficulty": 3,
+   "question": "Dans quel stade joue le FC Barcelone ?",
+   "answer": "Camp Nou",
+   "accept": [
+    "Nou Camp"
+   ],
+   "choices": [
+    "Bernabéu",
+    "San Siro",
+    "Wembley"
+   ],
+   "explanation": "En catalan, Camp Nou veut simplement dire « nouveau terrain ».",
+   "wikipedia": "Camp Nou"
+  },
+  {
+   "id": "sport-a029",
+   "difficulty": 1,
+   "question": "Dans quel pays le football moderne a-t-il été inventé ?",
+   "answer": "Angleterre",
+   "accept": [
+    "Royaume-Uni",
+    "Grande-Bretagne"
+   ],
+   "choices": [
+    "Brésil",
+    "Italie",
+    "France"
+   ],
+   "explanation": "Les règles ont été fixées à Londres en 1863, lors de la création de la fédération anglaise.",
+   "wikipedia": "Football"
+  },
+  {
+   "id": "sport-a031",
+   "difficulty": 1,
+   "question": "Avec quel pays Lionel Messi a-t-il gagné la Coupe du monde en 2022 ?",
+   "answer": "Argentine",
+   "accept": [],
+   "choices": [
+    "Brésil",
+    "Espagne",
+    "Uruguay"
+   ],
+   "explanation": "L'Argentine a battu la France aux tirs au but, malgré trois buts de Kylian Mbappé en finale.",
+   "wikipedia": "Finale de la Coupe du monde de football 2022"
+  },
+  {
+   "id": "sport-a032",
+   "difficulty": 1,
+   "question": "Dans quel pays s'est jouée la Coupe du monde de football 2022 ?",
+   "answer": "Qatar",
+   "accept": [],
+   "choices": [
+    "Arabie saoudite",
+    "Émirats arabes unis",
+    "Russie"
+   ],
+   "explanation": "À cause de la chaleur, ce Mondial s'est joué en novembre et décembre au lieu de l'été.",
+   "wikipedia": "Coupe du monde de football 2022"
+  },
+  {
+   "id": "sport-a034",
+   "difficulty": 1,
+   "question": "Tous les combien d'années a lieu la Coupe du monde de football ?",
+   "answer": "4",
+   "accept": [
+    "quatre",
+    "quatre ans",
+    "4 ans"
+   ],
+   "choices": [
+    "2",
+    "3",
+    "5"
+   ],
+   "explanation": "La Seconde Guerre mondiale a empêché les éditions de 1942 et 1946.",
+   "wikipedia": "Coupe du monde de football"
+  },
+  {
+   "id": "sport-a035",
+   "difficulty": 2,
+   "question": "Quel attaquant français surnommé « Titi » est une légende du club d'Arsenal ?",
+   "answer": "Thierry Henry",
+   "accept": [
+    "Henry"
+   ],
+   "choices": [
+    "Trezeguet",
+    "Anelka",
+    "Wiltord"
+   ],
+   "explanation": "Une statue de Thierry Henry se dresse devant le stade d'Arsenal, à Londres.",
+   "wikipedia": "Thierry Henry"
+  },
+  {
+   "id": "sport-a036",
+   "difficulty": 2,
+   "question": "Quel gardien des Bleus se faisait embrasser le crâne par Laurent Blanc avant les matchs ?",
+   "answer": "Barthez",
+   "accept": [
+    "Fabien Barthez"
+   ],
+   "choices": [
+    "Lama",
+    "Lloris",
+    "Coupet"
+   ],
+   "explanation": "Après le football, Fabien Barthez s'est lancé dans la course automobile.",
+   "wikipedia": "Fabien Barthez"
+  },
+  {
+   "id": "sport-a037",
+   "difficulty": 3,
+   "question": "Quel joueur a marqué le « but en or » de la France en finale de l'Euro 2000 ?",
+   "answer": "Trezeguet",
+   "accept": [
+    "David Trezeguet",
+    "Trézéguet"
+   ],
+   "choices": [
+    "Wiltord",
+    "Henry",
+    "Zidane"
+   ],
+   "explanation": "Wiltord avait égalisé contre l'Italie à la dernière minute, avant le but en or de Trezeguet en prolongation.",
+   "wikipedia": "Championnat d'Europe de football 2000"
+  },
+  {
+   "id": "sport-a040",
+   "difficulty": 2,
+   "question": "Quel pays a pour équipe de football les « Diables rouges » ?",
+   "answer": "Belgique",
+   "accept": [],
+   "choices": [
+    "Espagne",
+    "Danemark",
+    "Suisse"
+   ],
+   "explanation": "Les Diables rouges ont terminé troisièmes du Mondial 2018, battus en demi-finale par la France.",
+   "wikipedia": "Équipe de Belgique de football"
+  },
+  {
+   "id": "sport-a041",
+   "difficulty": 3,
+   "question": "Quelle compétition de football est surnommée « la coupe aux grandes oreilles » ?",
+   "answer": "Ligue des champions",
+   "accept": [
+    "Champions League",
+    "C1",
+    "Ligue des champions de l'UEFA"
+   ],
+   "choices": [
+    "Coupe de France",
+    "Coupe du monde",
+    "Ligue Europa"
+   ],
+   "explanation": "Ce surnom vient des deux grandes anses du trophée.",
+   "wikipedia": "Ligue des champions de l'UEFA"
+  },
+  {
+   "id": "sport-a042",
+   "difficulty": 1,
+   "question": "Quel footballeur anglais a épousé Victoria, des Spice Girls ?",
+   "answer": "Beckham",
+   "accept": [
+    "David Beckham"
+   ],
+   "choices": [
+    "Owen",
+    "Rooney",
+    "Lampard"
+   ],
+   "explanation": "David Beckham a terminé sa carrière en France, au Paris Saint-Germain, en 2013.",
+   "wikipedia": "David Beckham"
+  },
+  {
+   "id": "sport-a043",
+   "difficulty": 3,
+   "question": "Quel club de football a pour surnom « les Canaris » ?",
+   "answer": "Nantes",
+   "accept": [
+    "FC Nantes"
+   ],
+   "choices": [
+    "Sochaux",
+    "Lens",
+    "Toulouse"
+   ],
+   "explanation": "Le surnom vient des couleurs du club nantais : le jaune et le vert.",
+   "wikipedia": "Football Club de Nantes"
+  },
+  {
+   "id": "sport-a044",
+   "difficulty": 3,
+   "question": "Quel club de football du Nord a pour surnom « les Sang et Or » ?",
+   "answer": "Lens",
+   "accept": [
+    "RC Lens",
+    "Racing Club de Lens"
+   ],
+   "choices": [
+    "Lille",
+    "Valenciennes",
+    "Dunkerque"
+   ],
+   "explanation": "Son stade, Bollaert, peut accueillir plus de spectateurs que la ville de Lens ne compte d'habitants.",
+   "wikipedia": "Racing Club de Lens"
+  },
+  {
+   "id": "sport-a045",
+   "difficulty": 3,
+   "question": "Quel club a été sept fois de suite champion de France de football dans les années 2000 ?",
+   "answer": "Lyon",
+   "accept": [
+    "OL",
+    "Olympique lyonnais"
+   ],
+   "choices": [
+    "Marseille",
+    "Bordeaux",
+    "Monaco"
+   ],
+   "explanation": "L'Olympique lyonnais a enchaîné ses sept titres de 2002 à 2008.",
+   "wikipedia": "Olympique lyonnais"
+  },
+  {
+   "id": "sport-a047",
+   "difficulty": 3,
+   "question": "Combien de points vaut un essai au rugby à XV ?",
+   "answer": "5",
+   "accept": [
+    "cinq",
+    "5 points"
+   ],
+   "choices": [
+    "3",
+    "4",
+    "7"
+   ],
+   "explanation": "Après l'essai, un coup de pied entre les poteaux, la transformation, peut rapporter deux points de plus.",
+   "wikipedia": "Essai (rugby à XV)"
+  },
+  {
+   "id": "sport-a048",
+   "difficulty": 1,
+   "question": "Quel pays a pour équipe de rugby les All Blacks ?",
+   "answer": "Nouvelle-Zélande",
+   "accept": [
+    "Nouvelle Zélande"
+   ],
+   "choices": [
+    "Australie",
+    "Afrique du Sud",
+    "Fidji"
+   ],
+   "explanation": "Ils doivent leur nom à leur tenue entièrement noire, ornée d'une fougère argentée.",
+   "wikipedia": "Équipe de Nouvelle-Zélande de rugby à XV"
+  },
+  {
+   "id": "sport-a049",
+   "difficulty": 1,
+   "question": "Comment s'appelle la danse guerrière des All Blacks avant chaque match ?",
+   "answer": "haka",
+   "accept": [],
+   "choices": [
+    "hula",
+    "samba",
+    "kung-fu"
+   ],
+   "explanation": "Le haka est une danse traditionnelle des Maoris, le peuple autochtone de Nouvelle-Zélande.",
+   "wikipedia": "Haka"
+  },
+  {
+   "id": "sport-a051",
+   "difficulty": 2,
+   "question": "Quelle plante est l'emblème de l'équipe de rugby d'Irlande ?",
+   "answer": "trèfle",
+   "accept": [],
+   "choices": [
+    "chardon",
+    "rose",
+    "poireau"
+   ],
+   "explanation": "Selon la légende, saint Patrick se servait du trèfle pour expliquer la Trinité aux Irlandais.",
+   "wikipedia": "Équipe d'Irlande de rugby à XV"
+  },
+  {
+   "id": "sport-a052",
+   "difficulty": 3,
+   "question": "Quel légume est l'emblème du pays de Galles, arboré par ses supporters de rugby ?",
+   "answer": "poireau",
+   "accept": [],
+   "choices": [
+    "chou",
+    "navet",
+    "artichaut"
+   ],
+   "explanation": "Le pays de Galles a une autre plante emblème, plus élégante : le narcisse, cousin de la jonquille.",
+   "wikipedia": "Poireau"
+  },
+  {
+   "id": "sport-a054",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le fait de battre tous ses adversaires dans le Tournoi des Six Nations ?",
+   "answer": "Grand Chelem",
+   "accept": [],
+   "choices": [
+    "Triple couronne",
+    "carton plein",
+    "sans-faute"
+   ],
+   "explanation": "L'expression vient des jeux de cartes, où faire le chelem, c'est remporter tous les plis.",
+   "wikipedia": "Grand Chelem (rugby à XV)"
+  },
+  {
+   "id": "sport-a055",
+   "difficulty": 1,
+   "question": "Quel rugbyman français barbu et chevelu était surnommé « l'homme des cavernes » ?",
+   "answer": "Chabal",
+   "accept": [
+    "Sébastien Chabal"
+   ],
+   "choices": [
+    "Dusautoir",
+    "Michalak",
+    "Harinordoquy"
+   ],
+   "explanation": "Avant de devenir rugbyman professionnel, Sébastien Chabal a travaillé comme ouvrier en usine.",
+   "wikipedia": "Sébastien Chabal"
+  },
+  {
+   "id": "sport-a056",
+   "difficulty": 2,
+   "question": "Quel rugbyman toulousain a été élu meilleur joueur du monde en 2021 ?",
+   "answer": "Dupont",
+   "accept": [
+    "Antoine Dupont"
+   ],
+   "choices": [
+    "Ntamack",
+    "Alldritt",
+    "Penaud"
+   ],
+   "explanation": "Antoine Dupont a aussi été champion olympique de rugby à sept à Paris en 2024.",
+   "wikipedia": "Antoine Dupont"
+  },
+  {
+   "id": "sport-a057",
+   "difficulty": 1,
+   "question": "Au rugby, comment appelle-t-on la phase où les avants se poussent, épaule contre épaule ?",
+   "answer": "mêlée",
+   "accept": [
+    "melée",
+    "mêlée ordonnée"
+   ],
+   "choices": [
+    "touche",
+    "plaquage",
+    "essai"
+   ],
+   "explanation": "Chaque équipe engage huit joueurs dans la mêlée.",
+   "wikipedia": "Mêlée (rugby à XV)"
+  },
+  {
+   "id": "sport-a058",
+   "difficulty": 1,
+   "question": "Au rugby, dans quelle direction est-il interdit de passer le ballon à la main ?",
+   "answer": "vers l'avant",
+   "accept": [
+    "en avant",
+    "avant",
+    "devant"
+   ],
+   "choices": [
+    "en arrière",
+    "sur le côté",
+    "vers le haut"
+   ],
+   "explanation": "Pour avancer, il faut donc courir ballon en main ou taper au pied.",
+   "wikipedia": "Rugby à XV"
+  },
+  {
+   "id": "sport-a059",
+   "difficulty": 2,
+   "question": "Au rugby, quel mot anglais désigne un coup de pied tombé ?",
+   "answer": "drop",
+   "accept": [
+    "drop goal",
+    "drop-goal"
+   ],
+   "choices": [
+    "lob",
+    "smash",
+    "dribble"
+   ],
+   "explanation": "Un drop réussi entre les poteaux rapporte trois points.",
+   "wikipedia": "Drop (rugby)"
+  },
+  {
+   "id": "sport-a061",
+   "difficulty": 2,
+   "question": "Quel pays a remporté la Coupe du monde de rugby 1995 sous les yeux de Nelson Mandela ?",
+   "answer": "Afrique du Sud",
+   "accept": [],
+   "choices": [
+    "Nouvelle-Zélande",
+    "Australie",
+    "Angleterre"
+   ],
+   "explanation": "Clint Eastwood a raconté cette victoire dans le film Invictus, avec Morgan Freeman et Matt Damon.",
+   "wikipedia": "Coupe du monde de rugby à XV 1995"
+  },
+  {
+   "id": "sport-a062",
+   "difficulty": 3,
+   "question": "Quel bouclier reçoit le champion de France de rugby ?",
+   "answer": "Brennus",
+   "accept": [
+    "bouclier de Brennus"
+   ],
+   "choices": [
+    "Vercingétorix",
+    "Arverne",
+    "Astérix"
+   ],
+   "explanation": "Rien à voir avec le chef gaulois : le bouclier porte le nom de son graveur, Charles Brennus.",
+   "wikipedia": "Bouclier de Brennus"
+  },
+  {
+   "id": "sport-a063",
+   "difficulty": 1,
+   "question": "Quelle lettre de l'alphabet forment les poteaux de rugby ?",
+   "answer": "H",
+   "accept": [],
+   "choices": [
+    "Y",
+    "U",
+    "T"
+   ],
+   "explanation": "Contrairement au football, il faut faire passer le ballon au-dessus de la barre.",
+   "wikipedia": "Rugby à XV"
+  },
+  {
+   "id": "sport-a065",
+   "difficulty": 2,
+   "question": "Dans quelle ville se trouve le Stade de France ?",
+   "answer": "Saint-Denis",
+   "accept": [
+    "Saint Denis"
+   ],
+   "choices": [
+    "Paris",
+    "Nanterre",
+    "Créteil"
+   ],
+   "explanation": "Le Stade de France a été construit pour la Coupe du monde de football 1998.",
+   "wikipedia": "Stade de France"
+  },
+  {
+   "id": "sport-a066",
+   "difficulty": 1,
+   "question": "Sur quelle surface se joue le tournoi de Roland-Garros ?",
+   "answer": "terre battue",
+   "accept": [
+    "terre"
+   ],
+   "choices": [
+    "gazon",
+    "ciment",
+    "moquette"
+   ],
+   "explanation": "La couleur ocre vient de la brique pilée qui recouvre les courts.",
+   "wikipedia": "Terre battue"
+  },
+  {
+   "id": "sport-a067",
+   "difficulty": 1,
+   "question": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+   "answer": "gazon",
+   "accept": [
+    "herbe",
+    "pelouse"
+   ],
+   "choices": [
+    "terre battue",
+    "ciment",
+    "parquet"
+   ],
+   "explanation": "Wimbledon est le plus ancien tournoi de tennis du monde : il date de 1877.",
+   "wikipedia": "Tournoi de Wimbledon"
+  },
+  {
+   "id": "sport-a068",
+   "difficulty": 2,
+   "question": "Combien de tournois composent le Grand Chelem de tennis ?",
+   "answer": "4",
+   "accept": [
+    "quatre"
+   ],
+   "choices": [
+    "3",
+    "5",
+    "6"
+   ],
+   "explanation": "Ils se jouent dans l'ordre à Melbourne, Paris, Londres et New York.",
+   "wikipedia": "Grand Chelem (tennis)"
+  },
+  {
+   "id": "sport-a070",
+   "difficulty": 3,
+   "question": "Dans quelle ville se joue l'US Open de tennis ?",
+   "answer": "New York",
+   "accept": [
+    "New-York"
+   ],
+   "choices": [
+    "Miami",
+    "Los Angeles",
+    "Chicago"
+   ],
+   "explanation": "Son court central, le plus grand du monde, porte le nom du champion Arthur Ashe.",
+   "wikipedia": "US Open de tennis"
+  },
+  {
+   "id": "sport-a071",
+   "difficulty": 1,
+   "question": "Quel joueur espagnol a remporté quatorze fois Roland-Garros ?",
+   "answer": "Nadal",
+   "accept": [
+    "Rafael Nadal"
+   ],
+   "choices": [
+    "Alcaraz",
+    "Ferrer",
+    "Moyà"
+   ],
+   "explanation": "Une statue de Rafael Nadal en acier se dresse dans le stade Roland-Garros.",
+   "wikipedia": "Rafael Nadal"
+  },
+  {
+   "id": "sport-a072",
+   "difficulty": 1,
+   "question": "Quel Français a gagné Roland-Garros en 1983 avant de devenir chanteur ?",
+   "answer": "Noah",
+   "accept": [
+    "Yannick Noah"
+   ],
+   "choices": [
+    "Leconte",
+    "Forget",
+    "Pioline"
+   ],
+   "explanation": "Son fils Joakim Noah a fait carrière dans le basket américain, en NBA.",
+   "wikipedia": "Yannick Noah"
+  },
+  {
+   "id": "sport-a073",
+   "difficulty": 1,
+   "question": "Dans quel pays est né le champion de tennis Roger Federer ?",
+   "answer": "Suisse",
+   "accept": [],
+   "choices": [
+    "Autriche",
+    "Allemagne",
+    "Suède"
+   ],
+   "explanation": "Roger Federer est né à Bâle, où il a été ramasseur de balles dans sa jeunesse.",
+   "wikipedia": "Roger Federer"
+  },
+  {
+   "id": "sport-a074",
+   "difficulty": 2,
+   "question": "De quel pays vient le joueur de tennis Novak Djokovic ?",
+   "answer": "Serbie",
+   "accept": [],
+   "choices": [
+    "Croatie",
+    "Russie",
+    "Slovénie"
+   ],
+   "explanation": "Enfant, Djokovic a appris le tennis à Belgrade.",
+   "wikipedia": "Novak Djokovic"
+  },
+  {
+   "id": "sport-a075",
+   "difficulty": 1,
+   "question": "Au tennis, quel score annonce-t-on après 30 ?",
+   "answer": "40",
+   "accept": [
+    "quarante"
+   ],
+   "choices": [
+    "45",
+    "35",
+    "50"
+   ],
+   "explanation": "Selon une hypothèse, ce décompte vient du jeu de paume, où le serveur avançait de quinze pieds à chaque point gagné.",
+   "wikipedia": "Tennis"
+  },
+  {
+   "id": "sport-a076",
+   "difficulty": 1,
+   "question": "Au tennis, comment appelle-t-on un service que l'adversaire ne touche même pas ?",
+   "answer": "ace",
+   "accept": [],
+   "choices": [
+    "smash",
+    "let",
+    "lob"
+   ],
+   "explanation": "Ace veut dire « as » en anglais.",
+   "wikipedia": "Ace (tennis)"
+  },
+  {
+   "id": "sport-a077",
+   "difficulty": 2,
+   "question": "Quel nom anglais donne-t-on au jeu décisif, joué à six jeux partout ?",
+   "answer": "tie-break",
+   "accept": [
+    "tie break",
+    "tiebreak"
+   ],
+   "choices": [
+    "match point",
+    "break",
+    "play-off"
+   ],
+   "explanation": "Le tie-break a été inventé pour éviter les sets interminables.",
+   "wikipedia": "Jeu décisif"
+  },
+  {
+   "id": "sport-a078",
+   "difficulty": 1,
+   "question": "Quel nom de famille portent Serena et Venus, stars du tennis américain ?",
+   "answer": "Williams",
+   "accept": [],
+   "choices": [
+    "Johnson",
+    "Evert",
+    "King"
+   ],
+   "explanation": "Les deux sœurs ont aussi remporté ensemble quatorze titres du Grand Chelem en double.",
+   "wikipedia": "Serena Williams"
+  },
+  {
+   "id": "sport-a079",
+   "difficulty": 2,
+   "question": "Quelle Française a été numéro un mondiale de tennis en 2004 ?",
+   "answer": "Mauresmo",
+   "accept": [
+    "Amélie Mauresmo"
+   ],
+   "choices": [
+    "Pierce",
+    "Bartoli",
+    "Garcia"
+   ],
+   "explanation": "Amélie Mauresmo a ensuite gagné l'Open d'Australie et Wimbledon en 2006.",
+   "wikipedia": "Amélie Mauresmo"
+  },
+  {
+   "id": "sport-a080",
+   "difficulty": 2,
+   "question": "Quel tournoi de tennis oblige les joueurs à s'habiller en blanc ?",
+   "answer": "Wimbledon",
+   "accept": [],
+   "choices": [
+    "Roland-Garros",
+    "US Open",
+    "Open d'Australie"
+   ],
+   "explanation": "Wimbledon est aussi le seul tournoi du Grand Chelem qui se joue encore sur gazon.",
+   "wikipedia": "Tournoi de Wimbledon"
+  },
+  {
+   "id": "sport-a081",
+   "difficulty": 3,
+   "question": "Quel fruit déguste-t-on traditionnellement avec de la crème à Wimbledon ?",
+   "answer": "fraise",
+   "accept": [
+    "fraises"
+   ],
+   "choices": [
+    "framboise",
+    "cerise",
+    "pêche"
+   ],
+   "explanation": "Les spectateurs de Wimbledon en mangent des tonnes pendant la quinzaine.",
+   "wikipedia": "Tournoi de Wimbledon"
+  },
+  {
+   "id": "sport-a082",
+   "difficulty": 3,
+   "question": "Quelle compétition de tennis par équipes a pour trophée un saladier d'argent ?",
+   "answer": "Coupe Davis",
+   "accept": [],
+   "choices": [
+    "Fed Cup",
+    "Laver Cup",
+    "Ryder Cup"
+   ],
+   "explanation": "La coupe porte le nom de l'étudiant américain qui l'a créée en 1900, Dwight Davis.",
+   "wikipedia": "Coupe Davis"
+  },
+  {
+   "id": "sport-a083",
+   "difficulty": 3,
+   "question": "Quel Suédois au bandeau dans les cheveux a gagné six fois Roland-Garros ?",
+   "answer": "Borg",
+   "accept": [
+    "Björn Borg",
+    "Bjorn Borg"
+   ],
+   "choices": [
+    "Edberg",
+    "Wilander",
+    "Söderling"
+   ],
+   "explanation": "Björn Borg a pris sa retraite à seulement 26 ans.",
+   "wikipedia": "Björn Borg"
+  },
+  {
+   "id": "sport-a084",
+   "difficulty": 3,
+   "question": "Quel joueur de tennis américain était célèbre pour ses colères contre les arbitres ?",
+   "answer": "McEnroe",
+   "accept": [
+    "John McEnroe",
+    "Mc Enroe"
+   ],
+   "choices": [
+    "Connors",
+    "Agassi",
+    "Sampras"
+   ],
+   "explanation": "Sa phrase fétiche, « You cannot be serious ! », est devenue le titre de son autobiographie.",
+   "wikipedia": "John McEnroe"
+  },
+  {
+   "id": "sport-a085",
+   "difficulty": 3,
+   "question": "Quelle championne de tennis allemande a épousé Andre Agassi ?",
+   "answer": "Steffi Graf",
+   "accept": [
+    "Graf"
+   ],
+   "choices": [
+    "Seles",
+    "Hingis",
+    "Sabatini"
+   ],
+   "explanation": "En 1988, Steffi Graf a gagné les quatre tournois du Grand Chelem et l'or olympique.",
+   "wikipedia": "Steffi Graf"
+  },
+  {
+   "id": "sport-a087",
+   "difficulty": 2,
+   "question": "Quel coup de tennis fait passer la balle par-dessus un adversaire monté au filet ?",
+   "answer": "lob",
+   "accept": [],
+   "choices": [
+    "smash",
+    "amorti",
+    "volée"
+   ],
+   "explanation": "La riposte classique au lob raté, c'est le smash.",
+   "wikipedia": "Lob (sport)"
+  },
+  {
+   "id": "sport-a089",
+   "difficulty": 1,
+   "question": "Quel champion de tennis surnommé « le Crocodile » a créé une célèbre marque de polos ?",
+   "answer": "Lacoste",
+   "accept": [
+    "René Lacoste"
+   ],
+   "choices": [
+    "Borotra",
+    "Cochet",
+    "Perry"
+   ],
+   "explanation": "René Lacoste faisait partie des « Quatre Mousquetaires » du tennis français.",
+   "wikipedia": "René Lacoste"
+  },
+  {
+   "id": "sport-a090",
+   "difficulty": 1,
+   "question": "De quelle couleur est le maillot du leader du Tour de France ?",
+   "answer": "jaune",
+   "accept": [],
+   "choices": [
+    "vert",
+    "rouge",
+    "blanc"
+   ],
+   "explanation": "Le jaune était la couleur des pages du journal L'Auto, organisateur de la course.",
+   "wikipedia": "Maillot jaune"
+  },
+  {
+   "id": "sport-a091",
+   "difficulty": 1,
+   "question": "Quel motif orne le maillot du meilleur grimpeur du Tour de France ?",
+   "answer": "pois",
+   "accept": [
+    "pois rouges",
+    "à pois",
+    "des pois"
+   ],
+   "choices": [
+    "rayures",
+    "damier",
+    "étoiles"
+   ],
+   "explanation": "Le maillot blanc à pois rouges est apparu sur le Tour en 1975.",
+   "wikipedia": "Maillot à pois"
+  },
+  {
+   "id": "sport-a092",
+   "difficulty": 2,
+   "question": "De quelle couleur est le maillot du meilleur sprinteur du Tour de France ?",
+   "answer": "vert",
+   "accept": [],
+   "choices": [
+    "blanc",
+    "rouge",
+    "bleu"
+   ],
+   "explanation": "Le maillot vert récompense le classement par points.",
+   "wikipedia": "Maillot vert"
+  },
+  {
+   "id": "sport-a093",
+   "difficulty": 1,
+   "question": "Sur quelle avenue parisienne le Tour de France s'achève-t-il traditionnellement ?",
+   "answer": "Champs-Élysées",
+   "accept": [
+    "Champs Elysées",
+    "avenue des Champs-Élysées",
+    "les Champs"
+   ],
+   "choices": [
+    "avenue Foch",
+    "avenue Montaigne",
+    "boulevard Saint-Germain"
+   ],
+   "explanation": "L'arrivée s'y juge depuis 1975. Seule exception : en 2024, le Tour s'est achevé à Nice à cause des Jeux olympiques.",
+   "wikipedia": "Tour de France"
+  },
+  {
+   "id": "sport-a094",
+   "difficulty": 1,
+   "question": "Durant quel mois se court l'essentiel du Tour de France ?",
+   "answer": "juillet",
+   "accept": [],
+   "choices": [
+    "juin",
+    "août",
+    "mai"
+   ],
+   "explanation": "Le Tour dure trois semaines et compte une vingtaine d'étapes.",
+   "wikipedia": "Tour de France"
+  },
+  {
+   "id": "sport-a095",
+   "difficulty": 2,
+   "question": "Quel Breton surnommé « le Blaireau » a gagné cinq Tours de France ?",
+   "answer": "Hinault",
+   "accept": [
+    "Bernard Hinault"
+   ],
+   "choices": [
+    "Fignon",
+    "Bobet",
+    "Thévenet"
+   ],
+   "explanation": "Bernard Hinault a gagné son dernier Tour de France en 1985.",
+   "wikipedia": "Bernard Hinault"
+  },
+  {
+   "id": "sport-a096",
+   "difficulty": 1,
+   "question": "Quel coureur surnommé « Poupou » était l'éternel second du Tour de France ?",
+   "answer": "Poulidor",
+   "accept": [
+    "Raymond Poulidor"
+   ],
+   "choices": [
+    "Anquetil",
+    "Bobet",
+    "Thévenet"
+   ],
+   "explanation": "Raymond Poulidor n'a jamais porté le maillot jaune, pas même une seule journée.",
+   "wikipedia": "Raymond Poulidor"
+  },
+  {
+   "id": "sport-a097",
+   "difficulty": 3,
+   "question": "Quel Belge surnommé « le Cannibale » a gagné cinq Tours de France ?",
+   "answer": "Merckx",
+   "accept": [
+    "Eddy Merckx"
+   ],
+   "choices": [
+    "Van Impe",
+    "Boonen",
+    "Museeuw"
+   ],
+   "explanation": "On le surnommait le Cannibale parce qu'il voulait gagner toutes les courses.",
+   "wikipedia": "Eddy Merckx"
+  },
+  {
+   "id": "sport-a098",
+   "difficulty": 1,
+   "question": "Quel Américain s'est vu retirer ses sept Tours de France pour dopage ?",
+   "answer": "Armstrong",
+   "accept": [
+    "Lance Armstrong"
+   ],
+   "choices": [
+    "LeMond",
+    "Landis",
+    "Hamilton"
+   ],
+   "explanation": "Lance Armstrong a fini par avouer son dopage à la télévision, face à Oprah Winfrey.",
+   "wikipedia": "Lance Armstrong"
+  },
+  {
+   "id": "sport-a099",
+   "difficulty": 2,
+   "question": "Quel nom donne-t-on au dernier du classement général du Tour de France ?",
+   "answer": "lanterne rouge",
+   "accept": [],
+   "choices": [
+    "voiture-balai",
+    "cuillère de bois",
+    "bonnet d'âne"
+   ],
+   "explanation": "L'expression vient du feu rouge accroché à l'arrière du dernier wagon des trains.",
+   "wikipedia": "Lanterne rouge"
+  },
+  {
+   "id": "sport-a100",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le véhicule qui ramasse les coureurs qui abandonnent ?",
+   "answer": "voiture-balai",
+   "accept": [
+    "voiture balai",
+    "camion-balai"
+   ],
+   "choices": [
+    "dépanneuse",
+    "caravane",
+    "ambulance"
+   ],
+   "explanation": "La voiture-balai roule derrière le dernier coureur.",
+   "wikipedia": "Voiture-balai"
+  },
+  {
+   "id": "sport-a101",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le groupe principal des coureurs dans une course cycliste ?",
+   "answer": "peloton",
+   "accept": [],
+   "choices": [
+    "échappée",
+    "caravane",
+    "bordure"
+   ],
+   "explanation": "Rouler dans le peloton permet de s'abriter du vent et d'économiser ses forces.",
+   "wikipedia": "Peloton (cyclisme)"
+  },
+  {
+   "id": "sport-a102",
+   "difficulty": 3,
+   "question": "Quelle course cycliste est surnommée « l'Enfer du Nord » ?",
+   "answer": "Paris-Roubaix",
+   "accept": [
+    "Paris Roubaix"
+   ],
+   "choices": [
+    "Liège-Bastogne-Liège",
+    "Tour des Flandres",
+    "Paris-Tours"
+   ],
+   "explanation": "Le vainqueur reçoit un pavé en guise de trophée.",
+   "wikipedia": "Paris-Roubaix"
+  },
+  {
+   "id": "sport-a103",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on le Tour d'Italie cycliste ?",
+   "answer": "Giro",
+   "accept": [
+    "Giro d'Italia"
+   ],
+   "choices": [
+    "Vuelta",
+    "Corsa",
+    "Ronde"
+   ],
+   "explanation": "Le Giro se court au mois de mai.",
+   "wikipedia": "Tour d'Italie"
+  },
+  {
+   "id": "sport-a104",
+   "difficulty": 3,
+   "question": "De quelle couleur est le maillot du leader du Tour d'Italie ?",
+   "answer": "rose",
+   "accept": [],
+   "choices": [
+    "jaune",
+    "rouge",
+    "bleu"
+   ],
+   "explanation": "Le rose est la couleur du papier de La Gazzetta dello Sport, le journal qui a créé la course.",
+   "wikipedia": "Maillot rose"
+  },
+  {
+   "id": "sport-a105",
+   "difficulty": 2,
+   "question": "Quel pays accueille chaque année la Vuelta, grande course cycliste ?",
+   "answer": "Espagne",
+   "accept": [],
+   "choices": [
+    "Italie",
+    "Portugal",
+    "Colombie"
+   ],
+   "explanation": "Vuelta veut dire « tour » en espagnol.",
+   "wikipedia": "Tour d'Espagne"
+  },
+  {
+   "id": "sport-a106",
+   "difficulty": 3,
+   "question": "Quel sommet du Tour de France est surnommé « le Géant de Provence » ?",
+   "answer": "mont Ventoux",
+   "accept": [
+    "Ventoux"
+   ],
+   "choices": [
+    "Alpe d'Huez",
+    "Tourmalet",
+    "Galibier"
+   ],
+   "explanation": "Son sommet pelé et caillouteux lui vaut un autre surnom : le mont Chauve.",
+   "wikipedia": "Mont Ventoux"
+  },
+  {
+   "id": "sport-a107",
+   "difficulty": 3,
+   "question": "Quelle montée mythique du Tour de France est célèbre pour ses 21 virages ?",
+   "answer": "Alpe d'Huez",
+   "accept": [
+    "L'Alpe d'Huez",
+    "Alpe d Huez"
+   ],
+   "choices": [
+    "Mont Ventoux",
+    "Tourmalet",
+    "Galibier"
+   ],
+   "explanation": "Chaque virage porte le nom de vainqueurs d'étape à l'Alpe d'Huez.",
+   "wikipedia": "Alpe d'Huez"
+  },
+  {
+   "id": "sport-a108",
+   "difficulty": 2,
+   "question": "Dans quel massif montagneux se trouve le col du Tourmalet ?",
+   "answer": "Pyrénées",
+   "accept": [],
+   "choices": [
+    "Alpes",
+    "Massif central",
+    "Vosges"
+   ],
+   "explanation": "Le Tourmalet est le col le plus souvent franchi par le Tour de France.",
+   "wikipedia": "Col du Tourmalet"
+  },
+  {
+   "id": "sport-a109",
+   "difficulty": 3,
+   "question": "Quel Français à lunettes a perdu le Tour de France 1989 pour huit secondes ?",
+   "answer": "Fignon",
+   "accept": [
+    "Laurent Fignon"
+   ],
+   "choices": [
+    "Hinault",
+    "Jalabert",
+    "Virenque"
+   ],
+   "explanation": "Laurent Fignon avait pourtant déjà gagné deux fois le Tour, en 1983 et 1984.",
+   "wikipedia": "Laurent Fignon"
+  },
+  {
+   "id": "sport-a110",
+   "difficulty": 3,
+   "question": "Quel coureur français a remporté sept fois le maillot à pois du Tour de France ?",
+   "answer": "Virenque",
+   "accept": [
+    "Richard Virenque"
+   ],
+   "choices": [
+    "Jalabert",
+    "Voeckler",
+    "Bardet"
+   ],
+   "explanation": "Sa marionnette aux Guignols a rendu célèbre la formule « à l'insu de mon plein gré ».",
+   "wikipedia": "Richard Virenque"
+  },
+  {
+   "id": "sport-b001",
+   "difficulty": 1,
+   "question": "Combien d'anneaux compte le drapeau olympique ?",
+   "answer": "cinq",
+   "accept": [
+    "5"
+   ],
+   "choices": [
+    "six",
+    "quatre",
+    "sept"
+   ],
+   "explanation": "Dessinés par Pierre de Coubertin, les anneaux sont bleu, jaune, noir, vert et rouge sur fond blanc.",
+   "wikipedia": "Symboles olympiques"
+  },
+  {
+   "id": "sport-b002",
+   "difficulty": 1,
+   "question": "Tous les combien d'années les Jeux olympiques d'été ont-ils lieu ?",
+   "answer": "quatre ans",
+   "accept": [
+    "4 ans",
+    "4",
+    "quatre"
+   ],
+   "choices": [
+    "deux ans",
+    "cinq ans",
+    "trois ans"
+   ],
+   "explanation": "Cette période de quatre ans entre deux Jeux porte un nom hérité de l'Antiquité : l'olympiade.",
+   "wikipedia": "Jeux olympiques"
+  },
+  {
+   "id": "sport-b003",
+   "difficulty": 2,
+   "question": "Quel baron français a fait renaître les Jeux olympiques à la fin du XIXe siècle ?",
+   "answer": "Pierre de Coubertin",
+   "accept": [
+    "Coubertin",
+    "de Coubertin"
+   ],
+   "choices": [
+    "Jules Rimet",
+    "Henri Desgrange",
+    "Roland Garros"
+   ],
+   "explanation": "Son cœur repose à Olympie, en Grèce, sur le site des Jeux antiques.",
+   "wikipedia": "Pierre de Coubertin"
+  },
+  {
+   "id": "sport-b004",
+   "difficulty": 2,
+   "question": "Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes, en 1896 ?",
+   "answer": "Athènes",
+   "accept": [],
+   "choices": [
+    "Paris",
+    "Rome",
+    "Londres"
+   ],
+   "explanation": "Ces premiers Jeux ne réunissaient que des hommes : les femmes n'ont été admises qu'en 1900, à Paris.",
+   "wikipedia": "Jeux olympiques de 1896"
+  },
+  {
+   "id": "sport-b005",
+   "difficulty": 1,
+   "question": "Dans quel pays sont nés les Jeux olympiques de l'Antiquité ?",
+   "answer": "Grèce",
+   "accept": [],
+   "choices": [
+    "Italie",
+    "Égypte",
+    "Turquie"
+   ],
+   "explanation": "Les Jeux antiques se tenaient à Olympie, en l'honneur de Zeus.",
+   "wikipedia": "Jeux olympiques antiques"
+  },
+  {
+   "id": "sport-b006",
+   "difficulty": 1,
+   "question": "Quel métal récompense la troisième place aux Jeux olympiques ?",
+   "answer": "bronze",
+   "accept": [
+    "le bronze"
+   ],
+   "choices": [
+    "argent",
+    "cuivre",
+    "étain"
+   ],
+   "explanation": "La médaille d'or, elle, est surtout faite d'argent, recouvert d'une fine couche d'or.",
+   "wikipedia": "Médaille olympique"
+  },
+  {
+   "id": "sport-b007",
+   "difficulty": 1,
+   "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+   "answer": "Paris",
+   "accept": [],
+   "choices": [
+    "Londres",
+    "Tokyo",
+    "Los Angeles"
+   ],
+   "explanation": "Paris avait déjà organisé les Jeux en 1900 et en 1924, cent ans plus tôt.",
+   "wikipedia": "Jeux olympiques d'été de 2024"
+  },
+  {
+   "id": "sport-b008",
+   "difficulty": 2,
+   "question": "Quelle ville de Savoie a accueilli les Jeux olympiques d'hiver de 1992 ?",
+   "answer": "Albertville",
+   "accept": [],
+   "choices": [
+    "Grenoble",
+    "Chamonix",
+    "Annecy"
+   ],
+   "explanation": "La cérémonie d'ouverture, très remarquée, avait été mise en scène par le chorégraphe Philippe Decouflé.",
+   "wikipedia": "Jeux olympiques d'hiver de 1992"
+  },
+  {
+   "id": "sport-b009",
+   "difficulty": 2,
+   "question": "Quelle ville au pied du mont Blanc a accueilli les premiers Jeux olympiques d'hiver, en 1924 ?",
+   "answer": "Chamonix",
+   "accept": [
+    "Chamonix-Mont-Blanc"
+   ],
+   "choices": [
+    "Grenoble",
+    "Megève",
+    "Albertville"
+   ],
+   "explanation": "À l'époque, on parlait seulement d'une « Semaine internationale des sports d'hiver ».",
+   "wikipedia": "Jeux olympiques d'hiver de 1924"
+  },
+  {
+   "id": "sport-b011",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les Jeux réservés aux athlètes handicapés, organisés après les Jeux olympiques ?",
+   "answer": "Jeux paralympiques",
+   "accept": [
+    "paralympiques",
+    "les paralympiques"
+   ],
+   "choices": [
+    "Jeux handisport",
+    "Jeux mondiaux",
+    "Jeux parallèles"
+   ],
+   "explanation": "Les premiers Jeux paralympiques se sont tenus à Rome en 1960.",
+   "wikipedia": "Jeux paralympiques"
+  },
+  {
+   "id": "sport-b013",
+   "difficulty": 1,
+   "question": "Quel nageur français a remporté quatre médailles d'or aux Jeux de Paris 2024 ?",
+   "answer": "Léon Marchand",
+   "accept": [
+    "Marchand"
+   ],
+   "choices": [
+    "Florent Manaudou",
+    "Alain Bernard",
+    "Camille Lacourt"
+   ],
+   "explanation": "Ce Toulousain est fils de deux nageurs olympiques, Xavier Marchand et Céline Bonnet.",
+   "wikipedia": "Léon Marchand"
+  },
+  {
+   "id": "sport-b014",
+   "difficulty": 2,
+   "question": "Quel nageur américain a remporté 23 titres olympiques, un record ?",
+   "answer": "Michael Phelps",
+   "accept": [
+    "Phelps"
+   ],
+   "choices": [
+    "Mark Spitz",
+    "Ian Thorpe",
+    "Ryan Lochte"
+   ],
+   "explanation": "À Pékin, en 2008, il a gagné huit médailles d'or en une seule édition des Jeux.",
+   "wikipedia": "Michael Phelps"
+  },
+  {
+   "id": "sport-b015",
+   "difficulty": 1,
+   "question": "Complétez la devise olympique : « Plus vite, plus haut, plus… » ?",
+   "answer": "fort",
+   "accept": [
+    "plus fort"
+   ],
+   "choices": [
+    "loin",
+    "grand",
+    "beau"
+   ],
+   "explanation": "En latin, cela donne « Citius, Altius, Fortius » ; le mot « ensemble » y a été ajouté en 2021.",
+   "wikipedia": "Devise olympique"
+  },
+  {
+   "id": "sport-b016",
+   "difficulty": 2,
+   "question": "Que symbolisent les cinq anneaux du drapeau olympique ?",
+   "answer": "continents",
+   "accept": [
+    "les continents",
+    "les cinq continents",
+    "cinq continents"
+   ],
+   "choices": [
+    "océans",
+    "saisons",
+    "sports"
+   ],
+   "explanation": "Entrelacés, les anneaux représentent l'union des cinq continents et la rencontre des athlètes du monde entier.",
+   "wikipedia": "Symboles olympiques"
+  },
+  {
+   "id": "sport-b017",
+   "difficulty": 1,
+   "question": "Complétez la célèbre maxime olympique : « L'important, c'est de… » ?",
+   "answer": "participer",
+   "accept": [],
+   "choices": [
+    "gagner",
+    "rêver",
+    "courir"
+   ],
+   "explanation": "On l'attribue à Pierre de Coubertin, qui s'était inspiré du sermon d'un évêque aux Jeux de Londres en 1908.",
+   "wikipedia": "Pierre de Coubertin"
+  },
+  {
+   "id": "sport-b018",
+   "difficulty": 1,
+   "question": "À quel engin volant ressemblait la vasque olympique des Jeux de Paris 2024 ?",
+   "answer": "montgolfière",
+   "accept": [
+    "ballon",
+    "une montgolfière"
+   ],
+   "choices": [
+    "soucoupe volante",
+    "dirigeable",
+    "cerf-volant"
+   ],
+   "explanation": "Installée au jardin des Tuileries, elle s'élevait chaque soir dans le ciel de Paris.",
+   "wikipedia": "Jeux olympiques d'été de 2024"
+  },
+  {
+   "id": "sport-b019",
+   "difficulty": 2,
+   "question": "Sur quelle île de Polynésie ont eu lieu les épreuves de surf des Jeux de 2024 ?",
+   "answer": "Tahiti",
+   "accept": [],
+   "choices": [
+    "Bora-Bora",
+    "Hawaï",
+    "La Réunion"
+   ],
+   "explanation": "Les surfeurs s'affrontaient sur la vague de Teahupoo, à plus de 15 000 kilomètres de Paris.",
+   "wikipedia": "Surf aux Jeux olympiques d'été de 2024"
+  },
+  {
+   "id": "sport-b021",
+   "difficulty": 1,
+   "question": "Quel sprinteur jamaïcain est surnommé « la Foudre » ?",
+   "answer": "Usain Bolt",
+   "accept": [
+    "Bolt"
+   ],
+   "choices": [
+    "Carl Lewis",
+    "Asafa Powell",
+    "Yohan Blake"
+   ],
+   "explanation": "Il fêtait ses victoires en mimant un éclair, bras tendus vers le ciel.",
+   "wikipedia": "Usain Bolt"
+  },
+  {
+   "id": "sport-b023",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le bâton que se transmettent les coureurs d'un relais ?",
+   "answer": "témoin",
+   "accept": [
+    "le témoin"
+   ],
+   "choices": [
+    "relais",
+    "flambeau",
+    "bâtonnet"
+   ],
+   "explanation": "Le passage doit se faire dans une zone bien délimitée, sous peine de disqualification.",
+   "wikipedia": "Relais (athlétisme)"
+  },
+  {
+   "id": "sport-b024",
+   "difficulty": 2,
+   "question": "Dans quelle discipline de saut Renaud Lavillenie a-t-il été champion olympique ?",
+   "answer": "perche",
+   "accept": [
+    "saut à la perche",
+    "la perche"
+   ],
+   "choices": [
+    "saut en hauteur",
+    "saut en longueur",
+    "triple saut"
+   ],
+   "explanation": "En 2014, il a battu le record du monde de Sergueï Bubka, qui tenait depuis plus de vingt ans.",
+   "wikipedia": "Renaud Lavillenie"
+  },
+  {
+   "id": "sport-b025",
+   "difficulty": 2,
+   "question": "Quelle sprinteuse française, née en Guadeloupe, a été triple championne olympique dans les années 1990 ?",
+   "answer": "Marie-José Pérec",
+   "accept": [
+    "Pérec",
+    "Perec"
+   ],
+   "choices": [
+    "Christine Arron",
+    "Muriel Hurtis",
+    "Laura Flessel"
+   ],
+   "explanation": "Sa foulée et son élégance lui ont valu le surnom de « la Gazelle ».",
+   "wikipedia": "Marie-José Pérec"
+  },
+  {
+   "id": "sport-b026",
+   "difficulty": 3,
+   "question": "Quel sprinteur américain a remporté neuf titres olympiques entre 1984 et 1996 ?",
+   "answer": "Carl Lewis",
+   "accept": [
+    "Lewis"
+   ],
+   "choices": [
+    "Jesse Owens",
+    "Ben Johnson",
+    "Michael Johnson"
+   ],
+   "explanation": "Il brillait aussi bien au 100 mètres qu'au saut en longueur, où il a gagné quatre fois de suite.",
+   "wikipedia": "Carl Lewis"
+  },
+  {
+   "id": "sport-b029",
+   "difficulty": 2,
+   "question": "Combien de mètres mesure un tour de piste d'athlétisme ?",
+   "answer": "400",
+   "accept": [
+    "400 m",
+    "400 mètres",
+    "quatre cents"
+   ],
+   "choices": [
+    "500",
+    "300",
+    "250"
+   ],
+   "explanation": "C'est pour cela que les coureurs de 400 mètres partent en décalé : chacun fait exactement un tour.",
+   "wikipedia": "Piste d'athlétisme"
+  },
+  {
+   "id": "sport-b030",
+   "difficulty": 3,
+   "question": "Quel athlète américain a donné son nom à la technique du saut en hauteur sur le dos ?",
+   "answer": "Fosbury",
+   "accept": [
+    "Dick Fosbury"
+   ],
+   "choices": [
+    "Lewis",
+    "Owens",
+    "Beamon"
+   ],
+   "explanation": "Avec ce saut inédit, Dick Fosbury est devenu champion olympique à Mexico en 1968.",
+   "wikipedia": "Dick Fosbury"
+  },
+  {
+   "id": "sport-b032",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on les cales sur lesquelles les sprinteurs posent leurs pieds au départ ?",
+   "answer": "starting-blocks",
+   "accept": [
+    "starting blocks",
+    "starting-block",
+    "blocs de départ"
+   ],
+   "choices": [
+    "crampons",
+    "tremplins",
+    "butoirs"
+   ],
+   "explanation": "Ils sont aujourd'hui équipés de capteurs qui détectent les faux départs.",
+   "wikipedia": "Starting-block"
+  },
+  {
+   "id": "sport-b033",
+   "difficulty": 1,
+   "question": "Quel sport enchaîne natation, vélo et course à pied ?",
+   "answer": "triathlon",
+   "accept": [
+    "le triathlon"
+   ],
+   "choices": [
+    "décathlon",
+    "biathlon",
+    "pentathlon"
+   ],
+   "explanation": "Le triathlon est devenu sport olympique aux Jeux de Sydney, en 2000.",
+   "wikipedia": "Triathlon"
+  },
+  {
+   "id": "sport-b035",
+   "difficulty": 1,
+   "question": "Dans quel sport Teddy Riner est-il devenu une légende ?",
+   "answer": "judo",
+   "accept": [
+    "le judo"
+   ],
+   "choices": [
+    "boxe",
+    "lutte",
+    "karaté"
+   ],
+   "explanation": "Né en Guadeloupe, il est devenu champion d'Europe au lendemain de ses dix-huit ans.",
+   "wikipedia": "Teddy Riner"
+  },
+  {
+   "id": "sport-b036",
+   "difficulty": 1,
+   "question": "De quelle couleur est la ceinture des débutants au judo ?",
+   "answer": "blanche",
+   "accept": [
+    "blanc"
+   ],
+   "choices": [
+    "jaune",
+    "noire",
+    "verte"
+   ],
+   "explanation": "Les ceintures de couleur auraient été introduites en Europe pour encourager les élèves à progresser.",
+   "wikipedia": "Judo"
+  },
+  {
+   "id": "sport-b037",
+   "difficulty": 1,
+   "question": "Dans quel pays le judo est-il né ?",
+   "answer": "Japon",
+   "accept": [
+    "le Japon"
+   ],
+   "choices": [
+    "Chine",
+    "Corée du Sud",
+    "Thaïlande"
+   ],
+   "explanation": "Le judo a été créé en 1882 par Jigoro Kano, et son nom signifie « voie de la souplesse ».",
+   "wikipedia": "Judo"
+  },
+  {
+   "id": "sport-b038",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le tapis sur lequel combattent les judokas ?",
+   "answer": "tatami",
+   "accept": [
+    "le tatami",
+    "tatamis"
+   ],
+   "choices": [
+    "dojo",
+    "kimono",
+    "ring"
+   ],
+   "explanation": "Dans les maisons japonaises, le tatami est un revêtement de sol traditionnel en paille de riz.",
+   "wikipedia": "Tatami"
+  },
+  {
+   "id": "sport-b039",
+   "difficulty": 3,
+   "question": "Quel mot japonais désigne, au judo, le point décisif qui met fin au combat ?",
+   "answer": "ippon",
+   "accept": [],
+   "choices": [
+    "tatami",
+    "kata",
+    "banzaï"
+   ],
+   "explanation": "L'ippon est accordé notamment quand l'adversaire est projeté nettement sur le dos.",
+   "wikipedia": "Ippon"
+  },
+  {
+   "id": "sport-b040",
+   "difficulty": 2,
+   "question": "Quel judoka français, double champion olympique, est ensuite devenu ministre des Sports ?",
+   "answer": "David Douillet",
+   "accept": [
+    "Douillet"
+   ],
+   "choices": [
+    "Teddy Riner",
+    "Thierry Rey",
+    "Djamel Bouras"
+   ],
+   "explanation": "Il a aussi longtemps été le parrain de l'opération Pièces jaunes aux côtés de Bernadette Chirac.",
+   "wikipedia": "David Douillet"
+  },
+  {
+   "id": "sport-b041",
+   "difficulty": 1,
+   "question": "Quel sport de lutte japonais oppose deux colosses dans un cercle ?",
+   "answer": "sumo",
+   "accept": [
+    "le sumo"
+   ],
+   "choices": [
+    "judo",
+    "karaté",
+    "aïkido"
+   ],
+   "explanation": "Avant le combat, les lutteurs jettent du sel pour purifier l'aire de combat.",
+   "wikipedia": "Sumo"
+  },
+  {
+   "id": "sport-b042",
+   "difficulty": 3,
+   "question": "De quel pays le taekwondo est-il originaire ?",
+   "answer": "Corée",
+   "accept": [
+    "Corée du Sud",
+    "la Corée"
+   ],
+   "choices": [
+    "Japon",
+    "Chine",
+    "Viêt Nam"
+   ],
+   "explanation": "Son nom signifie à peu près « la voie du pied et du poing ».",
+   "wikipedia": "Taekwondo"
+  },
+  {
+   "id": "sport-b043",
+   "difficulty": 3,
+   "question": "Quelle arme complète le trio de l'escrime, avec l'épée et le sabre ?",
+   "answer": "fleuret",
+   "accept": [
+    "le fleuret"
+   ],
+   "choices": [
+    "rapière",
+    "dague",
+    "glaive"
+   ],
+   "explanation": "Au fleuret, seules les touches portées au tronc comptent.",
+   "wikipedia": "Fleuret"
+  },
+  {
+   "id": "sport-b044",
+   "difficulty": 2,
+   "question": "Dans quel sport Laura Flessel, surnommée « la Guêpe », a-t-elle été championne olympique ?",
+   "answer": "escrime",
+   "accept": [
+    "l'escrime",
+    "épée"
+   ],
+   "choices": [
+    "judo",
+    "boxe",
+    "tir à l'arc"
+   ],
+   "explanation": "Elle a remporté deux médailles d'or aux Jeux d'Atlanta en 1996, puis est devenue ministre des Sports.",
+   "wikipedia": "Laura Flessel"
+  },
+  {
+   "id": "sport-b045",
+   "difficulty": 2,
+   "question": "Sous quel nom le boxeur Cassius Clay est-il devenu célèbre ?",
+   "answer": "Mohamed Ali",
+   "accept": [
+    "Ali",
+    "Muhammad Ali",
+    "Mohammed Ali"
+   ],
+   "choices": [
+    "Mike Tyson",
+    "Joe Frazier",
+    "George Foreman"
+   ],
+   "explanation": "Il résumait son style par une formule : « Vole comme un papillon, pique comme une abeille. »",
+   "wikipedia": "Mohamed Ali"
+  },
+  {
+   "id": "sport-b047",
+   "difficulty": 1,
+   "question": "Quel boxeur de cinéma est incarné par Sylvester Stallone ?",
+   "answer": "Rocky",
+   "accept": [
+    "Rocky Balboa",
+    "Balboa"
+   ],
+   "choices": [
+    "Rambo",
+    "Raging Bull",
+    "Creed"
+   ],
+   "explanation": "Stallone a écrit lui-même le scénario du premier film, Oscar du meilleur film en 1977.",
+   "wikipedia": "Rocky (film)"
+  },
+  {
+   "id": "sport-b048",
+   "difficulty": 2,
+   "question": "Quel boxeur américain a mordu l'oreille de son adversaire en plein combat, en 1997 ?",
+   "answer": "Mike Tyson",
+   "accept": [
+    "Tyson"
+   ],
+   "choices": [
+    "Mohamed Ali",
+    "Evander Holyfield",
+    "George Foreman"
+   ],
+   "explanation": "Sa victime s'appelait Evander Holyfield, et Tyson a été disqualifié.",
+   "wikipedia": "Mike Tyson"
+  },
+  {
+   "id": "sport-b049",
+   "difficulty": 1,
+   "question": "Comment s'appelle l'estrade entourée de cordes où s'affrontent les boxeurs ?",
+   "answer": "ring",
+   "accept": [
+    "le ring"
+   ],
+   "choices": [
+    "tatami",
+    "octogone",
+    "arène"
+   ],
+   "explanation": "« Ring » veut dire « anneau » en anglais, alors que le ring est carré.",
+   "wikipedia": "Ring de boxe"
+  },
+  {
+   "id": "sport-b050",
+   "difficulty": 3,
+   "question": "Quel boxeur français, grand amour d'Édith Piaf, est mort dans un accident d'avion en 1949 ?",
+   "answer": "Marcel Cerdan",
+   "accept": [
+    "Cerdan"
+   ],
+   "choices": [
+    "Georges Carpentier",
+    "Jean-Claude Bouttier",
+    "Maurice Chevalier"
+   ],
+   "explanation": "Piaf lui a dédié l'une de ses plus célèbres chansons, « Hymne à l'amour ».",
+   "wikipedia": "Marcel Cerdan"
+  },
+  {
+   "id": "sport-b052",
+   "difficulty": 2,
+   "question": "En boxe, comment appelle-t-on le coup de poing donné de bas en haut ?",
+   "answer": "uppercut",
+   "accept": [
+    "l'uppercut"
+   ],
+   "choices": [
+    "crochet",
+    "direct",
+    "swing"
+   ],
+   "explanation": "Le mot vient de l'anglais et signifie littéralement « coup vers le haut ».",
+   "wikipedia": "Coup de poing remontant"
+  },
+  {
+   "id": "sport-b053",
+   "difficulty": 1,
+   "question": "Quelle nage porte le nom d'un insecte ?",
+   "answer": "papillon",
+   "accept": [
+    "le papillon",
+    "nage papillon"
+   ],
+   "choices": [
+    "libellule",
+    "crawl",
+    "brasse"
+   ],
+   "explanation": "Dans cette nage, les deux bras sortent de l'eau en même temps.",
+   "wikipedia": "Papillon (natation)"
+  },
+  {
+   "id": "sport-b054",
+   "difficulty": 2,
+   "question": "Combien de mètres mesure un bassin olympique ?",
+   "answer": "50",
+   "accept": [
+    "50 m",
+    "50 mètres",
+    "cinquante"
+   ],
+   "choices": [
+    "25",
+    "100",
+    "75"
+   ],
+   "explanation": "Un bassin olympique compte dix couloirs et contient environ 2 500 mètres cubes d'eau.",
+   "wikipedia": "Piscine olympique"
+  },
+  {
+   "id": "sport-b055",
+   "difficulty": 2,
+   "question": "Quelle nageuse française a été championne olympique du 400 mètres nage libre à Athènes, en 2004 ?",
+   "answer": "Laure Manaudou",
+   "accept": [
+    "Manaudou"
+   ],
+   "choices": [
+    "Camille Muffat",
+    "Roxana Maracineanu",
+    "Malia Metella"
+   ],
+   "explanation": "Elle n'avait que 17 ans lorsqu'elle a décroché ce titre.",
+   "wikipedia": "Laure Manaudou"
+  },
+  {
+   "id": "sport-b056",
+   "difficulty": 2,
+   "question": "Quelle nage est la plus rapide ?",
+   "answer": "crawl",
+   "accept": [
+    "le crawl",
+    "nage libre"
+   ],
+   "choices": [
+    "papillon",
+    "brasse",
+    "dos"
+   ],
+   "explanation": "En « nage libre », chacun peut nager comme il veut, mais tous choisissent le crawl.",
+   "wikipedia": "Natation sportive"
+  },
+  {
+   "id": "sport-b057",
+   "difficulty": 1,
+   "question": "Quelle nage rappelle les mouvements de la grenouille ?",
+   "answer": "brasse",
+   "accept": [
+    "la brasse"
+   ],
+   "choices": [
+    "crawl",
+    "papillon",
+    "dos crawlé"
+   ],
+   "explanation": "C'est la plus lente des quatre nages de compétition.",
+   "wikipedia": "Brasse (natation)"
+  },
+  {
+   "id": "sport-b058",
+   "difficulty": 1,
+   "question": "Quel sport de ballon oppose deux équipes de nageurs dans une piscine ?",
+   "answer": "water-polo",
+   "accept": [
+    "water polo",
+    "waterpolo"
+   ],
+   "choices": [
+    "aquagym",
+    "handball",
+    "natation synchronisée"
+   ],
+   "explanation": "Chaque équipe compte sept joueurs dans l'eau, dont un gardien.",
+   "wikipedia": "Water-polo"
+  },
+  {
+   "id": "sport-b059",
+   "difficulty": 2,
+   "question": "Quel héros de la jungle le champion de natation Johnny Weissmuller a-t-il incarné au cinéma ?",
+   "answer": "Tarzan",
+   "accept": [],
+   "choices": [
+    "Mowgli",
+    "King Kong",
+    "Zorro"
+   ],
+   "explanation": "Quintuple champion olympique, il a joué Tarzan dans douze films.",
+   "wikipedia": "Johnny Weissmuller"
+  },
+  {
+   "id": "sport-b060",
+   "difficulty": 3,
+   "question": "Dans quel sport de pagaie Tony Estanguet a-t-il été triple champion olympique ?",
+   "answer": "canoë",
+   "accept": [
+    "canoë-kayak",
+    "canoe",
+    "canoë slalom",
+    "canoë monoplace"
+   ],
+   "choices": [
+    "aviron",
+    "voile",
+    "rafting"
+   ],
+   "explanation": "Il a ensuite présidé le comité d'organisation des Jeux de Paris 2024.",
+   "wikipedia": "Tony Estanguet"
+  },
+  {
+   "id": "sport-b061",
+   "difficulty": 2,
+   "question": "Quel sport nautique se pratique avec des rames, en tournant le dos à l'arrivée ?",
+   "answer": "aviron",
+   "accept": [
+    "l'aviron"
+   ],
+   "choices": [
+    "canoë",
+    "kayak",
+    "voile"
+   ],
+   "explanation": "La célèbre course entre les universités d'Oxford et de Cambridge se dispute sur la Tamise.",
+   "wikipedia": "Aviron (sport)"
+  },
+  {
+   "id": "sport-b062",
+   "difficulty": 2,
+   "question": "Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?",
+   "answer": "cinq",
+   "accept": [
+    "5"
+   ],
+   "choices": [
+    "six",
+    "sept",
+    "onze"
+   ],
+   "explanation": "Le basket a été inventé en 1891 par James Naismith, avec des paniers à pêches en guise de paniers.",
+   "wikipedia": "Basket-ball"
+  },
+  {
+   "id": "sport-b064",
+   "difficulty": 1,
+   "question": "Quel basketteur américain portait le numéro 23 des Chicago Bulls ?",
+   "answer": "Michael Jordan",
+   "accept": [
+    "Jordan"
+   ],
+   "choices": [
+    "Magic Johnson",
+    "Kobe Bryant",
+    "Shaquille O'Neal"
+   ],
+   "explanation": "Il a remporté six titres de champion NBA avec les Bulls.",
+   "wikipedia": "Michael Jordan"
+  },
+  {
+   "id": "sport-b066",
+   "difficulty": 1,
+   "question": "Quel basketteur français a été quatre fois champion NBA avec San Antonio ?",
+   "answer": "Tony Parker",
+   "accept": [
+    "Parker"
+   ],
+   "choices": [
+    "Boris Diaw",
+    "Joakim Noah",
+    "Nicolas Batum"
+   ],
+   "explanation": "Il a été marié à l'actrice Eva Longoria, vedette de la série « Desperate Housewives ».",
+   "wikipedia": "Tony Parker"
+  },
+  {
+   "id": "sport-b067",
+   "difficulty": 2,
+   "question": "Quel géant français a été choisi numéro 1 de la draft NBA en 2023 ?",
+   "answer": "Victor Wembanyama",
+   "accept": [
+    "Wembanyama",
+    "Wemby"
+   ],
+   "choices": [
+    "Rudy Gobert",
+    "Tony Parker",
+    "Evan Fournier"
+   ],
+   "explanation": "Il mesure plus de 2,20 mètres et a rejoint les Spurs de San Antonio.",
+   "wikipedia": "Victor Wembanyama"
+  },
+  {
+   "id": "sport-b069",
+   "difficulty": 2,
+   "question": "Au basket, comment appelle-t-on le panier marqué en enfonçant le ballon dans l'arceau ?",
+   "answer": "dunk",
+   "accept": [
+    "smash",
+    "slam dunk"
+   ],
+   "choices": [
+    "alley-oop",
+    "lay-up",
+    "rebond"
+   ],
+   "explanation": "Les meilleurs spécialistes s'affrontent chaque année dans un concours lors du All-Star Game de la NBA.",
+   "wikipedia": "Slam dunk"
+  },
+  {
+   "id": "sport-b070",
+   "difficulty": 3,
+   "question": "Quel surnom portait l'équipe américaine de basket aux Jeux de Barcelone, en 1992 ?",
+   "answer": "Dream Team",
+   "accept": [
+    "la Dream Team"
+   ],
+   "choices": [
+    "All Stars",
+    "Harlem Globetrotters",
+    "Team America"
+   ],
+   "explanation": "Elle réunissait Michael Jordan, Magic Johnson et Larry Bird, et a gagné tous ses matchs largement.",
+   "wikipedia": "Équipe des États-Unis masculine de basket-ball"
+  },
+  {
+   "id": "sport-b071",
+   "difficulty": 2,
+   "question": "Quelle star des Lakers est morte dans un accident d'hélicoptère en 2020 ?",
+   "answer": "Kobe Bryant",
+   "accept": [
+    "Bryant",
+    "Kobe"
+   ],
+   "choices": [
+    "LeBron James",
+    "Magic Johnson",
+    "Shaquille O'Neal"
+   ],
+   "explanation": "Surnommé « Black Mamba », il a vu ses deux maillots, les numéros 8 et 24, retirés par les Lakers.",
+   "wikipedia": "Kobe Bryant"
+  },
+  {
+   "id": "sport-b072",
+   "difficulty": 3,
+   "question": "Combien de joueurs une équipe de handball aligne-t-elle sur le terrain ?",
+   "answer": "sept",
+   "accept": [
+    "7"
+   ],
+   "choices": [
+    "six",
+    "cinq",
+    "huit"
+   ],
+   "explanation": "Six joueurs de champ et un gardien : le handball se jouait autrefois à onze, en plein air.",
+   "wikipedia": "Handball"
+  },
+  {
+   "id": "sport-b073",
+   "difficulty": 2,
+   "question": "Dans quel sport Nikola Karabatic a-t-il été triple champion olympique ?",
+   "answer": "handball",
+   "accept": [
+    "hand",
+    "le handball"
+   ],
+   "choices": [
+    "volley-ball",
+    "basket-ball",
+    "water-polo"
+   ],
+   "explanation": "Son frère cadet Luka a souvent joué à ses côtés en équipe de France.",
+   "wikipedia": "Nikola Karabatic"
+  },
+  {
+   "id": "sport-b076",
+   "difficulty": 1,
+   "question": "Quel pilote allemand a été sept fois champion du monde de Formule 1 entre 1994 et 2004 ?",
+   "answer": "Michael Schumacher",
+   "accept": [
+    "Schumacher",
+    "Schumi"
+   ],
+   "choices": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Niki Lauda"
+   ],
+   "explanation": "Son frère cadet Ralf et son fils Mick ont eux aussi couru en Formule 1.",
+   "wikipedia": "Michael Schumacher"
+  },
+  {
+   "id": "sport-b077",
+   "difficulty": 2,
+   "question": "Quel pilote français, quadruple champion du monde de Formule 1, était surnommé « le Professeur » ?",
+   "answer": "Alain Prost",
+   "accept": [
+    "Prost"
+   ],
+   "choices": [
+    "Jean Alesi",
+    "René Arnoux",
+    "Jacques Laffite"
+   ],
+   "explanation": "Sa rivalité avec Ayrton Senna est restée l'une des plus célèbres de l'histoire du sport.",
+   "wikipedia": "Alain Prost"
+  },
+  {
+   "id": "sport-b078",
+   "difficulty": 2,
+   "question": "Quel pilote brésilien de Formule 1 s'est tué en course à Imola, en 1994 ?",
+   "answer": "Ayrton Senna",
+   "accept": [
+    "Senna"
+   ],
+   "choices": [
+    "Nelson Piquet",
+    "Emerson Fittipaldi",
+    "Rubens Barrichello"
+   ],
+   "explanation": "Le Brésil a décrété trois jours de deuil national à sa mort.",
+   "wikipedia": "Ayrton Senna"
+  },
+  {
+   "id": "sport-b079",
+   "difficulty": 1,
+   "question": "Quel motif noir et blanc orne le drapeau agité à l'arrivée d'une course automobile ?",
+   "answer": "damier",
+   "accept": [
+    "à damier",
+    "un damier",
+    "damiers"
+   ],
+   "choices": [
+    "rayures",
+    "pois",
+    "zigzags"
+   ],
+   "explanation": "Un drapeau jaune signale un danger, et un drapeau rouge l'arrêt de la course.",
+   "wikipedia": "Drapeau à damier"
+  },
+  {
+   "id": "sport-b081",
+   "difficulty": 2,
+   "question": "En Formule 1, comment appelle-t-on la première place sur la grille de départ ?",
+   "answer": "pole position",
+   "accept": [
+    "pole",
+    "la pole position",
+    "la pole"
+   ],
+   "choices": [
+    "première ligne",
+    "safety car",
+    "top départ"
+   ],
+   "explanation": "Elle revient au pilote le plus rapide des qualifications, la veille de la course.",
+   "wikipedia": "Pole position"
+  },
+  {
+   "id": "sport-b082",
+   "difficulty": 1,
+   "question": "Quelle capitale africaine a donné son nom à un célèbre rallye parti de Paris ?",
+   "answer": "Dakar",
+   "accept": [],
+   "choices": [
+    "Alger",
+    "Bamako",
+    "Tunis"
+   ],
+   "explanation": "Le rallye ne passe plus par le Sénégal : il se court en Arabie saoudite depuis 2020.",
+   "wikipedia": "Rallye Dakar"
+  },
+  {
+   "id": "sport-b083",
+   "difficulty": 2,
+   "question": "Dans quel sport automobile Sébastien Loeb a-t-il été neuf fois champion du monde ?",
+   "answer": "rallye",
+   "accept": [
+    "le rallye",
+    "rallyes",
+    "WRC"
+   ],
+   "choices": [
+    "Formule 1",
+    "endurance",
+    "karting"
+   ],
+   "explanation": "Cet Alsacien, ancien gymnaste, a décroché ses neuf titres d'affilée, de 2004 à 2012.",
+   "wikipedia": "Sébastien Loeb"
+  },
+  {
+   "id": "sport-b084",
+   "difficulty": 1,
+   "question": "Quelle boisson pétillante les pilotes vainqueurs font-ils gicler sur le podium ?",
+   "answer": "champagne",
+   "accept": [
+    "le champagne",
+    "du champagne"
+   ],
+   "choices": [
+    "cidre",
+    "bière",
+    "limonade"
+   ],
+   "explanation": "La tradition est née aux 24 Heures du Mans dans les années 1960.",
+   "wikipedia": "Champagne (AOC)"
+  },
+  {
+   "id": "sport-b085",
+   "difficulty": 2,
+   "question": "Quel sport d'hiver associe le ski de fond et le tir à la carabine ?",
+   "answer": "biathlon",
+   "accept": [
+    "le biathlon"
+   ],
+   "choices": [
+    "combiné nordique",
+    "triathlon",
+    "skicross"
+   ],
+   "explanation": "Dans la plupart des courses, chaque cible manquée oblige le skieur à parcourir un tour de pénalité.",
+   "wikipedia": "Biathlon"
+  },
+  {
+   "id": "sport-b086",
+   "difficulty": 2,
+   "question": "Quel biathlète français a remporté cinq titres olympiques entre 2014 et 2018 ?",
+   "answer": "Martin Fourcade",
+   "accept": [
+    "Fourcade"
+   ],
+   "choices": [
+    "Quentin Fillon Maillet",
+    "Raphaël Poirée",
+    "Émilien Jacquelin"
+   ],
+   "explanation": "Originaire des Pyrénées-Orientales, il a suivi dans ce sport son frère aîné Simon.",
+   "wikipedia": "Martin Fourcade"
+  },
+  {
+   "id": "sport-b087",
+   "difficulty": 3,
+   "question": "Quel skieur français a remporté trois médailles d'or aux Jeux de Grenoble, en 1968 ?",
+   "answer": "Jean-Claude Killy",
+   "accept": [
+    "Killy"
+   ],
+   "choices": [
+    "Luc Alphand",
+    "Henri Oreiller",
+    "Alberto Tomba"
+   ],
+   "explanation": "Le domaine skiable de Val-d'Isère et Tignes a longtemps porté son nom : l'Espace Killy.",
+   "wikipedia": "Jean-Claude Killy"
+  },
+  {
+   "id": "sport-b088",
+   "difficulty": 1,
+   "question": "Sur quelle surface joue-t-on au curling ?",
+   "answer": "glace",
+   "accept": [
+    "la glace",
+    "patinoire"
+   ],
+   "choices": [
+    "gazon",
+    "sable",
+    "parquet"
+   ],
+   "explanation": "Les joueurs frottent la glace avec des balais pour guider la pierre vers la cible.",
+   "wikipedia": "Curling"
+  },
+  {
+   "id": "sport-b090",
+   "difficulty": 2,
+   "question": "Quel sport d'hiver pratiquent les Jamaïcains du film « Rasta Rockett » ?",
+   "answer": "bobsleigh",
+   "accept": [
+    "bob",
+    "le bobsleigh"
+   ],
+   "choices": [
+    "luge",
+    "ski alpin",
+    "patinage de vitesse"
+   ],
+   "explanation": "Le film s'inspire d'une histoire vraie : la Jamaïque a bien participé aux Jeux de Calgary en 1988.",
+   "wikipedia": "Rasta Rockett"
+  },
+  {
+   "id": "sport-b091",
+   "difficulty": 1,
+   "question": "De quelle couleur sont les pistes de ski les plus difficiles ?",
+   "answer": "noire",
+   "accept": [
+    "noir",
+    "noires"
+   ],
+   "choices": [
+    "rouge",
+    "bleue",
+    "verte"
+   ],
+   "explanation": "En France, les pistes vont du vert au noir, en passant par le bleu et le rouge.",
+   "wikipedia": "Piste de ski"
+  },
+  {
+   "id": "sport-b092",
+   "difficulty": 1,
+   "question": "Dans quelle épreuve de ski alpin zigzague-t-on entre des piquets ?",
+   "answer": "slalom",
+   "accept": [
+    "le slalom",
+    "slalom spécial",
+    "slalom géant"
+   ],
+   "choices": [
+    "descente",
+    "saut à ski",
+    "ski de fond"
+   ],
+   "explanation": "Le mot vient du norvégien et désignait une trace dans une pente.",
+   "wikipedia": "Slalom (ski)"
+  },
+  {
+   "id": "sport-b093",
+   "difficulty": 3,
+   "question": "Quel patineur français a incarné d'Artagnan sur la glace aux Jeux de Nagano, en 1998 ?",
+   "answer": "Philippe Candeloro",
+   "accept": [
+    "Candeloro"
+   ],
+   "choices": [
+    "Brian Joubert",
+    "Surya Bonaly",
+    "Gwendal Peizerat"
+   ],
+   "explanation": "Il y a gagné sa deuxième médaille de bronze olympique, avant de devenir commentateur à la télévision.",
+   "wikipedia": "Philippe Candeloro"
+  },
+  {
+   "id": "sport-b095",
+   "difficulty": 2,
+   "question": "Dans quel pays le hockey sur glace est-il le sport d'hiver national ?",
+   "answer": "Canada",
+   "accept": [
+    "le Canada"
+   ],
+   "choices": [
+    "États-Unis",
+    "Suède",
+    "Russie"
+   ],
+   "explanation": "Son trophée le plus célèbre, la Coupe Stanley, se dispute depuis la fin du XIXe siècle.",
+   "wikipedia": "Hockey sur glace"
+  },
+  {
+   "id": "sport-b096",
+   "difficulty": 2,
+   "question": "Quelle course à la voile autour du monde, en solitaire, part des Sables-d'Olonne ?",
+   "answer": "Vendée Globe",
+   "accept": [
+    "le Vendée Globe"
+   ],
+   "choices": [
+    "Route du Rhum",
+    "Transat Jacques-Vabre",
+    "Solitaire du Figaro"
+   ],
+   "explanation": "Surnommée « l'Everest des mers », elle se court sans escale et sans assistance.",
+   "wikipedia": "Vendée Globe"
+  },
+  {
+   "id": "sport-b097",
+   "difficulty": 2,
+   "question": "Quel célèbre navigateur français, disparu en mer en 1998, barrait les voiliers Pen Duick ?",
+   "answer": "Éric Tabarly",
+   "accept": [
+    "Tabarly"
+   ],
+   "choices": [
+    "Olivier de Kersauson",
+    "Alain Colas",
+    "Loïck Peyron"
+   ],
+   "explanation": "« Pen Duick » signifie littéralement « petite tête noire » en breton.",
+   "wikipedia": "Éric Tabarly"
+  },
+  {
+   "id": "sport-b098",
+   "difficulty": 2,
+   "question": "Quelle course à la voile relie Saint-Malo à la Guadeloupe ?",
+   "answer": "Route du Rhum",
+   "accept": [
+    "la Route du Rhum"
+   ],
+   "choices": [
+    "Vendée Globe",
+    "Transat Jacques-Vabre",
+    "Coupe de l'America"
+   ],
+   "explanation": "Elle se court en solitaire tous les quatre ans, depuis 1978.",
+   "wikipedia": "Route du Rhum"
+  },
+  {
+   "id": "sport-b099",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on un voilier à deux coques ?",
+   "answer": "catamaran",
+   "accept": [
+    "un catamaran"
+   ],
+   "choices": [
+    "trimaran",
+    "monocoque",
+    "galion"
+   ],
+   "explanation": "Le mot vient du tamoul, une langue du sud de l'Inde.",
+   "wikipedia": "Catamaran"
+  },
+  {
+   "id": "sport-b101",
+   "difficulty": 2,
+   "question": "Sur un bateau, quel côté désigne le mot « bâbord » ?",
+   "answer": "gauche",
+   "accept": [
+    "la gauche",
+    "côté gauche",
+    "à gauche"
+   ],
+   "choices": [
+    "droite",
+    "avant",
+    "arrière"
+   ],
+   "explanation": "Le mot vient du néerlandais et désignait le côté auquel le timonier tournait le dos.",
+   "wikipedia": "Bâbord et tribord"
+  },
+  {
+   "id": "sport-b102",
+   "difficulty": 2,
+   "question": "Combien de trous compte un parcours de golf classique ?",
+   "answer": "18",
+   "accept": [
+    "dix-huit"
+   ],
+   "choices": [
+    "12",
+    "9",
+    "21"
+   ],
+   "explanation": "Il existe aussi des parcours de 9 trous, que l'on parcourt deux fois.",
+   "wikipedia": "Golf"
+  },
+  {
+   "id": "sport-b103",
+   "difficulty": 1,
+   "question": "Quel champion de golf américain se fait appeler « Tiger » ?",
+   "answer": "Woods",
+   "accept": [
+    "Tiger Woods"
+   ],
+   "choices": [
+    "Jordan",
+    "Nicklaus",
+    "Armstrong"
+   ],
+   "explanation": "Son vrai prénom est Eldrick ; « Tiger » était le surnom d'un ami soldat de son père.",
+   "wikipedia": "Tiger Woods"
+  },
+  {
+   "id": "sport-b104",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la canne avec laquelle le golfeur frappe la balle ?",
+   "answer": "club",
+   "accept": [
+    "un club",
+    "clubs"
+   ],
+   "choices": [
+    "crosse",
+    "batte",
+    "maillet"
+   ],
+   "explanation": "Un joueur peut emporter jusqu'à quatorze clubs dans son sac.",
+   "wikipedia": "Club (golf)"
+  },
+  {
+   "id": "sport-b105",
+   "difficulty": 3,
+   "question": "Au golf, comment appelle-t-on la zone d'herbe rase où se trouve le trou ?",
+   "answer": "green",
+   "accept": [
+    "le green"
+   ],
+   "choices": [
+    "fairway",
+    "bunker",
+    "rough"
+   ],
+   "explanation": "« Green » veut simplement dire « vert » en anglais.",
+   "wikipedia": "Golf"
+  },
+  {
+   "id": "sport-b106",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on la personne qui porte les clubs d'un golfeur ?",
+   "answer": "caddie",
+   "accept": [
+    "caddy",
+    "cadet",
+    "le caddie"
+   ],
+   "choices": [
+    "porteur",
+    "groom",
+    "majordome"
+   ],
+   "explanation": "Le mot viendrait du français « cadet », passé par l'Écosse.",
+   "wikipedia": "Caddie (golf)"
+  },
+  {
+   "id": "sport-b108",
+   "difficulty": 1,
+   "question": "Quel sport regroupe le dressage, le saut d'obstacles et le concours complet ?",
+   "answer": "équitation",
+   "accept": [
+    "l'équitation",
+    "sports équestres"
+   ],
+   "choices": [
+    "gymnastique",
+    "polo",
+    "escrime"
+   ],
+   "explanation": "C'est l'un des rares sports olympiques où hommes et femmes s'affrontent dans les mêmes épreuves.",
+   "wikipedia": "Équitation"
+  },
+  {
+   "id": "sport-b109",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on l'étui dans lequel l'archer range ses flèches ?",
+   "answer": "carquois",
+   "accept": [
+    "le carquois",
+    "un carquois"
+   ],
+   "choices": [
+    "fourreau",
+    "besace",
+    "gibecière"
+   ],
+   "explanation": "Cupidon et Robin des Bois sont presque toujours représentés avec le leur.",
+   "wikipedia": "Carquois"
+  },
+  {
+   "id": "sport-b110",
+   "difficulty": 1,
+   "question": "Quel est l'autre nom, plus familier, du tennis de table ?",
+   "answer": "ping-pong",
+   "accept": [
+    "ping pong",
+    "pingpong"
+   ],
+   "choices": [
+    "badminton",
+    "squash",
+    "padel"
+   ],
+   "explanation": "Le nom imite le bruit de la balle, et un joueur de ping-pong s'appelle un pongiste.",
+   "wikipedia": "Tennis de table"
+  },
+  {
+   "id": "sport-b111",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le projectile à plumes que l'on frappe au badminton ?",
+   "answer": "volant",
+   "accept": [
+    "le volant"
+   ],
+   "choices": [
+    "plumeau",
+    "balle",
+    "fléchette"
+   ],
+   "explanation": "Un volant traditionnel est fait de seize plumes d'oie.",
+   "wikipedia": "Volant (sport)"
+  },
+  {
+   "id": "sport-b114",
+   "difficulty": 2,
+   "question": "Comment s'appelle la grande finale du championnat de football américain ?",
+   "answer": "Super Bowl",
+   "accept": [
+    "Superbowl",
+    "le Super Bowl"
+   ],
+   "choices": [
+    "World Series",
+    "Final Four",
+    "Grand Chelem"
+   ],
+   "explanation": "Son spectacle de la mi-temps attire chaque année les plus grandes stars de la chanson.",
+   "wikipedia": "Super Bowl"
+  },
+  {
+   "id": "sport-b116",
+   "difficulty": 2,
+   "question": "Dans quel sport l'Américaine Simone Biles est-elle une star mondiale ?",
+   "answer": "gymnastique",
+   "accept": [
+    "la gymnastique",
+    "gym",
+    "gymnastique artistique"
+   ],
+   "choices": [
+    "natation",
+    "athlétisme",
+    "patinage artistique"
+   ],
+   "explanation": "Plusieurs figures, qu'elle a été la première à réussir, portent son nom dans le code de pointage.",
+   "wikipedia": "Simone Biles"
+  },
+  {
+   "id": "sport-b117",
+   "difficulty": 2,
+   "question": "Quel sport se joue à cheval, avec un maillet et une balle ?",
+   "answer": "polo",
+   "accept": [
+    "le polo"
+   ],
+   "choices": [
+    "croquet",
+    "cricket",
+    "horse-ball"
+   ],
+   "explanation": "Ce sport a donné son nom à une chemisette à col, portée à l'origine par les joueurs.",
+   "wikipedia": "Polo"
+  },
+  {
+   "id": "sport-b118",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le cavalier qui monte un cheval de course ?",
+   "answer": "jockey",
+   "accept": [
+    "un jockey"
+   ],
+   "choices": [
+    "écuyer",
+    "palefrenier",
+    "cow-boy"
+   ],
+   "explanation": "Les jockeys doivent rester très légers et sont pesés avant et après chaque course.",
+   "wikipedia": "Cavalier professionnel"
+  },
+  {
+   "id": "sport-c002",
+   "difficulty": 1,
+   "question": "Aux cartes, quelle enseigne rouge accompagne le cœur ?",
+   "answer": "carreau",
+   "accept": [
+    "carreaux"
+   ],
+   "choices": [
+    "pique",
+    "trèfle",
+    "losange"
+   ],
+   "explanation": "Les quatre enseignes françaises sont le cœur, le carreau, le trèfle et le pique.",
+   "wikipedia": "Carreau (carte à jouer)"
+  },
+  {
+   "id": "sport-c004",
+   "difficulty": 2,
+   "question": "Au poker, comment appelle-t-on quatre cartes de même valeur ?",
+   "answer": "carré",
+   "accept": [],
+   "choices": [
+    "brelan",
+    "full",
+    "quinte"
+   ],
+   "explanation": "Le carré n'est battu que par la quinte flush, cinq cartes de la même couleur qui se suivent.",
+   "wikipedia": "Main au poker"
+  },
+  {
+   "id": "sport-c005",
+   "difficulty": 1,
+   "question": "Au poker, comment appelle-t-on le fait de faire croire qu'on a un bon jeu ?",
+   "answer": "bluff",
+   "accept": [
+    "bluffer"
+   ],
+   "choices": [
+    "tapis",
+    "relance",
+    "feinte"
+   ],
+   "explanation": "Le mot vient de l'anglais et s'emploie aujourd'hui bien au-delà des tables de poker.",
+   "wikipedia": "Poker"
+  },
+  {
+   "id": "sport-c006",
+   "difficulty": 2,
+   "question": "De quel État américain le poker « hold'em » porte-t-il le nom ?",
+   "answer": "Texas",
+   "accept": [],
+   "choices": [
+    "Nevada",
+    "Floride",
+    "Californie"
+   ],
+   "explanation": "Au Texas hold'em, chaque joueur ne reçoit que deux cartes, et cinq cartes communes sont retournées sur la table.",
+   "wikipedia": "Texas hold'em"
+  },
+  {
+   "id": "sport-c007",
+   "difficulty": 2,
+   "question": "À la belote, quelle carte est la plus forte à l'atout ?",
+   "answer": "valet",
+   "accept": [
+    "valet d'atout"
+   ],
+   "choices": [
+    "as",
+    "roi",
+    "dix"
+   ],
+   "explanation": "À l'atout, le valet vaut 20 points et le neuf, juste derrière lui, en vaut 14.",
+   "wikipedia": "Belote"
+  },
+  {
+   "id": "sport-c008",
+   "difficulty": 3,
+   "question": "Au tarot, quel nom d'animal porte le paquet de cartes mis de côté pour le preneur ?",
+   "answer": "chien",
+   "accept": [],
+   "choices": [
+    "chat",
+    "renard",
+    "loup"
+   ],
+   "explanation": "À quatre joueurs, le chien compte six cartes.",
+   "wikipedia": "Tarot français"
+  },
+  {
+   "id": "sport-c009",
+   "difficulty": 1,
+   "question": "Dans quel jeu de cartes à deux la carte la plus forte remporte-t-elle simplement le pli ?",
+   "answer": "bataille",
+   "accept": [],
+   "choices": [
+    "belote",
+    "rami",
+    "poker"
+   ],
+   "explanation": "Quand les deux cartes retournées ont la même valeur, il y a « bataille ».",
+   "wikipedia": "Bataille (jeu)"
+  },
+  {
+   "id": "sport-c010",
+   "difficulty": 1,
+   "question": "Au jeu des 7 familles, que dit-on à l'adversaire qui demande une carte qu'on n'a pas ?",
+   "answer": "Pioche",
+   "accept": [
+    "pioche !"
+   ],
+   "choices": [
+    "Perdu",
+    "Passe",
+    "Raté"
+   ],
+   "explanation": "Chaque famille compte six membres : le grand-père, la grand-mère, le père, la mère, le fils et la fille.",
+   "wikipedia": "7 familles"
+  },
+  {
+   "id": "sport-c011",
+   "difficulty": 1,
+   "question": "Au Mille Bornes, quelle carte permet de repartir après un feu rouge ?",
+   "answer": "feu vert",
+   "accept": [
+    "vert"
+   ],
+   "choices": [
+    "roue de secours",
+    "essence",
+    "priorité"
+   ],
+   "explanation": "Le Mille Bornes a été créé en France en 1954 par Edmond Dujardin.",
+   "wikipedia": "1000 Bornes"
+  },
+  {
+   "id": "sport-c012",
+   "difficulty": 1,
+   "question": "Dans quel jeu de cartes coloré crie-t-on le nom du jeu quand il ne reste qu'une carte ?",
+   "answer": "Uno",
+   "accept": [],
+   "choices": [
+    "Dobble",
+    "Rami",
+    "Mille Bornes"
+   ],
+   "explanation": "Le Uno a été inventé en 1971 par un coiffeur américain, Merle Robbins.",
+   "wikipedia": "Uno"
+  },
+  {
+   "id": "sport-c013",
+   "difficulty": 2,
+   "question": "Quel jeu de cartes en solitaire est aussi appelé « patience » ?",
+   "answer": "réussite",
+   "accept": [
+    "solitaire"
+   ],
+   "choices": [
+    "bataille",
+    "rami",
+    "belote"
+   ],
+   "explanation": "C'est le jeu idéal quand on est seul : il suffit d'un paquet de cartes.",
+   "wikipedia": "Patience (jeu)"
+  },
+  {
+   "id": "sport-c014",
+   "difficulty": 2,
+   "question": "Au blackjack, quel total de points ne faut-il pas dépasser ?",
+   "answer": "21",
+   "accept": [
+    "vingt et un",
+    "vingt-et-un"
+   ],
+   "choices": [
+    "31",
+    "20",
+    "11"
+   ],
+   "explanation": "Un as accompagné d'une carte valant dix fait « blackjack », la meilleure main possible.",
+   "wikipedia": "Blackjack (jeu)"
+  },
+  {
+   "id": "sport-c015",
+   "difficulty": 2,
+   "question": "Au bridge, combien de joueurs s'assoient autour de la table ?",
+   "answer": "4",
+   "accept": [
+    "quatre"
+   ],
+   "choices": [
+    "2",
+    "6",
+    "3"
+   ],
+   "explanation": "Les deux équipes portent le nom des points cardinaux : Nord-Sud contre Est-Ouest.",
+   "wikipedia": "Bridge"
+  },
+  {
+   "id": "sport-c016",
+   "difficulty": 3,
+   "question": "Combien de cases compte un échiquier ?",
+   "answer": "64",
+   "accept": [
+    "soixante-quatre"
+   ],
+   "choices": [
+    "100",
+    "81",
+    "48"
+   ],
+   "explanation": "L'échiquier compte huit rangées et huit colonnes.",
+   "wikipedia": "Échiquier"
+  },
+  {
+   "id": "sport-c017",
+   "difficulty": 2,
+   "question": "Aux échecs, quelle pièce se déplace uniquement en diagonale ?",
+   "answer": "fou",
+   "accept": [],
+   "choices": [
+    "tour",
+    "cavalier",
+    "dame"
+   ],
+   "explanation": "En anglais, le fou s'appelle « bishop », c'est-à-dire l'évêque.",
+   "wikipedia": "Fou (échecs)"
+  },
+  {
+   "id": "sport-c018",
+   "difficulty": 1,
+   "question": "Aux échecs, quelle pièce a la forme d'une tête de cheval ?",
+   "answer": "cavalier",
+   "accept": [
+    "cheval"
+   ],
+   "choices": [
+    "fou",
+    "tour",
+    "pion"
+   ],
+   "explanation": "Le cavalier est la seule pièce qui peut sauter par-dessus les autres.",
+   "wikipedia": "Cavalier (échecs)"
+  },
+  {
+   "id": "sport-c019",
+   "difficulty": 2,
+   "question": "Aux échecs, quelle est la pièce la plus puissante ?",
+   "answer": "dame",
+   "accept": [
+    "reine"
+   ],
+   "choices": [
+    "roi",
+    "tour",
+    "fou"
+   ],
+   "explanation": "La dame se déplace à la fois comme la tour et comme le fou.",
+   "wikipedia": "Dame (échecs)"
+  },
+  {
+   "id": "sport-c024",
+   "difficulty": 1,
+   "question": "Dans quel jeu de société peut-on acheter la rue de la Paix ?",
+   "answer": "Monopoly",
+   "accept": [],
+   "choices": [
+    "Cluedo",
+    "La Bonne Paye",
+    "Risk"
+   ],
+   "explanation": "Dans l'édition française, la rue de la Paix est la case la plus chère du plateau, juste avant la case Départ.",
+   "wikipedia": "Monopoly"
+  },
+  {
+   "id": "sport-c025",
+   "difficulty": 1,
+   "question": "Au Monopoly, quelle case rapporte de l'argent chaque fois qu'on y passe ?",
+   "answer": "case départ",
+   "accept": [
+    "départ"
+   ],
+   "choices": [
+    "parc gratuit",
+    "caisse de communauté",
+    "chance"
+   ],
+   "explanation": "Le Monopoly est commercialisé aux États-Unis depuis 1935.",
+   "wikipedia": "Monopoly"
+  },
+  {
+   "id": "sport-c026",
+   "difficulty": 1,
+   "question": "Au Cluedo, quel colonel fait partie des suspects ?",
+   "answer": "Moutarde",
+   "accept": [
+    "colonel Moutarde"
+   ],
+   "choices": [
+    "Olive",
+    "Violet",
+    "Ketchup"
+   ],
+   "explanation": "Les autres suspects portent aussi des noms de couleurs : Rose, Pervenche, Leblanc, Olive et Violet.",
+   "wikipedia": "Cluedo"
+  },
+  {
+   "id": "sport-c027",
+   "difficulty": 1,
+   "question": "Dans quel jeu de société cherche-t-on le coupable, l'arme et le lieu du crime ?",
+   "answer": "Cluedo",
+   "accept": [],
+   "choices": [
+    "Monopoly",
+    "Qui est-ce ?",
+    "Risk"
+   ],
+   "explanation": "Le Cluedo a été imaginé en Angleterre pendant la Seconde Guerre mondiale.",
+   "wikipedia": "Cluedo"
+  },
+  {
+   "id": "sport-c028",
+   "difficulty": 3,
+   "question": "Au Scrabble, sur quel support chaque joueur range-t-il ses lettres ?",
+   "answer": "chevalet",
+   "accept": [
+    "chevalets"
+   ],
+   "choices": [
+    "pupitre",
+    "réglette",
+    "présentoir"
+   ],
+   "explanation": "Chaque joueur y garde sept lettres ; les poser toutes d'un coup rapporte 50 points de prime.",
+   "wikipedia": "Scrabble"
+  },
+  {
+   "id": "sport-c029",
+   "difficulty": 3,
+   "question": "Au Scrabble, combien de points vaut un joker ?",
+   "answer": "0",
+   "accept": [
+    "zéro",
+    "aucun"
+   ],
+   "choices": [
+    "1",
+    "5",
+    "10"
+   ],
+   "explanation": "Les deux jokers du jeu sont des « lettres blanches », sans aucune inscription.",
+   "wikipedia": "Scrabble"
+  },
+  {
+   "id": "sport-c030",
+   "difficulty": 2,
+   "question": "Dans quel jeu de société conquiert-on le monde avec des armées et des dés ?",
+   "answer": "Risk",
+   "accept": [],
+   "choices": [
+    "Stratego",
+    "Monopoly",
+    "Cluedo"
+   ],
+   "explanation": "Risk a été créé en 1957 par un réalisateur français, Albert Lamorisse, sous le nom « La Conquête du Monde ».",
+   "wikipedia": "Risk"
+  },
+  {
+   "id": "sport-c031",
+   "difficulty": 1,
+   "question": "Dans quel jeu devine-t-on un personnage en posant des questions sur son visage ?",
+   "answer": "Qui est-ce ?",
+   "accept": [
+    "Qui est-ce"
+   ],
+   "choices": [
+    "Cluedo",
+    "Docteur Maboul",
+    "Memory"
+   ],
+   "explanation": "Chaque joueur a devant lui les portraits de vingt-quatre personnages, et on ne répond que par oui ou par non.",
+   "wikipedia": "Qui est-ce ?"
+  },
+  {
+   "id": "sport-c032",
+   "difficulty": 1,
+   "question": "Dans quel jeu opère-t-on un patient à la pince sans toucher les bords ?",
+   "answer": "Docteur Maboul",
+   "accept": [
+    "Dr Maboul",
+    "Maboul"
+   ],
+   "choices": [
+    "Qui est-ce ?",
+    "Cluedo",
+    "Mikado"
+   ],
+   "explanation": "Quand la pince touche le bord, le nez rouge du patient s'allume.",
+   "wikipedia": "Docteur Maboul"
+  },
+  {
+   "id": "sport-c033",
+   "difficulty": 1,
+   "question": "Dans quel jeu glisse-t-on des pions jaunes et rouges dans une grille verticale ?",
+   "answer": "Puissance 4",
+   "accept": [
+    "Puissance quatre"
+   ],
+   "choices": [
+    "Morpion",
+    "Dames",
+    "Othello"
+   ],
+   "explanation": "La grille compte six rangées et sept colonnes.",
+   "wikipedia": "Puissance 4"
+  },
+  {
+   "id": "sport-c034",
+   "difficulty": 1,
+   "question": "Au Trivial Pursuit, quel nom de fromage donne-t-on aux parts colorées à gagner ?",
+   "answer": "camembert",
+   "accept": [
+    "camemberts"
+   ],
+   "choices": [
+    "brie",
+    "emmental",
+    "comté"
+   ],
+   "explanation": "Le Trivial Pursuit a été inventé en 1979 par deux Canadiens.",
+   "wikipedia": "Trivial Pursuit"
+  },
+  {
+   "id": "sport-c035",
+   "difficulty": 1,
+   "question": "Dans quel jeu de société dessine-t-on pour faire deviner un mot ?",
+   "answer": "Pictionary",
+   "accept": [],
+   "choices": [
+    "Taboo",
+    "Scrabble",
+    "Trivial Pursuit"
+   ],
+   "explanation": "Son nom mélange les mots anglais « picture », image, et « dictionary », dictionnaire.",
+   "wikipedia": "Pictionary"
+  },
+  {
+   "id": "sport-c036",
+   "difficulty": 2,
+   "question": "Dans quel jeu lance-t-on cinq dés pour réaliser brelans, fulls et grandes suites ?",
+   "answer": "Yams",
+   "accept": [
+    "Yam's",
+    "Yahtzee",
+    "Yam"
+   ],
+   "choices": [
+    "421",
+    "Backgammon",
+    "Petits chevaux"
+   ],
+   "explanation": "Après chaque lancer, on peut mettre des dés de côté et relancer les autres.",
+   "wikipedia": "Yahtzee"
+  },
+  {
+   "id": "sport-c038",
+   "difficulty": 1,
+   "question": "Aux petits chevaux, quel chiffre faut-il obtenir au dé pour sortir un cheval de l'écurie ?",
+   "answer": "6",
+   "accept": [
+    "six"
+   ],
+   "choices": [
+    "1",
+    "5",
+    "4"
+   ],
+   "explanation": "Faire un six permet aussi de rejouer.",
+   "wikipedia": "Jeu des petits chevaux"
+  },
+  {
+   "id": "sport-c039",
+   "difficulty": 3,
+   "question": "Quelle somme obtient-on en additionnant deux faces opposées d'un dé ?",
+   "answer": "7",
+   "accept": [
+    "sept"
+   ],
+   "choices": [
+    "6",
+    "8",
+    "9"
+   ],
+   "explanation": "Le un est toujours opposé au six, le deux au cinq et le trois au quatre.",
+   "wikipedia": "Dé"
+  },
+  {
+   "id": "sport-c040",
+   "difficulty": 2,
+   "question": "Dans quel jeu de stratégie asiatique pose-t-on des pierres noires et blanches ?",
+   "answer": "go",
+   "accept": [
+    "jeu de go"
+   ],
+   "choices": [
+    "mah-jong",
+    "Othello",
+    "dames"
+   ],
+   "explanation": "Le plateau de go s'appelle le goban.",
+   "wikipedia": "Go (jeu)"
+  },
+  {
+   "id": "sport-c041",
+   "difficulty": 2,
+   "question": "De quel pays vient le jeu de mah-jong ?",
+   "answer": "Chine",
+   "accept": [],
+   "choices": [
+    "Japon",
+    "Inde",
+    "Corée"
+   ],
+   "explanation": "Le mah-jong se joue à quatre avec des tuiles, autrefois en os et en bambou.",
+   "wikipedia": "Mah-jong"
+  },
+  {
+   "id": "sport-c042",
+   "difficulty": 1,
+   "question": "Dans quel jeu pose-t-on bout à bout des pièces allant du double-blanc au double-six ?",
+   "answer": "dominos",
+   "accept": [
+    "domino"
+   ],
+   "choices": [
+    "dés",
+    "mah-jong",
+    "dames"
+   ],
+   "explanation": "Un jeu classique compte vingt-huit dominos.",
+   "wikipedia": "Dominos (jeu)"
+  },
+  {
+   "id": "sport-c043",
+   "difficulty": 1,
+   "question": "Quel jeu d'adresse consiste à retirer des baguettes sans faire bouger les autres ?",
+   "answer": "mikado",
+   "accept": [],
+   "choices": [
+    "Jenga",
+    "dominos",
+    "osselets"
+   ],
+   "explanation": "« Mikado » est un ancien titre de l'empereur du Japon, et c'est aussi le nom de la baguette qui rapporte le plus.",
+   "wikipedia": "Mikado (jeu)"
+  },
+  {
+   "id": "sport-c044",
+   "difficulty": 3,
+   "question": "Dans quel jeu retire-t-on des blocs de bois d'une tour sans la faire tomber ?",
+   "answer": "Jenga",
+   "accept": [],
+   "choices": [
+    "Mikado",
+    "Kapla",
+    "Tetris"
+   ],
+   "explanation": "Son nom vient d'un mot swahili qui signifie « construire ».",
+   "wikipedia": "Jenga"
+  },
+  {
+   "id": "sport-c045",
+   "difficulty": 1,
+   "question": "Dans quel jeu annonce-t-on « touché », puis « coulé » ?",
+   "answer": "bataille navale",
+   "accept": [
+    "touché-coulé",
+    "touché coulé"
+   ],
+   "choices": [
+    "Risk",
+    "Stratego",
+    "Puissance 4"
+   ],
+   "explanation": "Chaque joueur cache sa flotte sur une grille dont les cases sont repérées par une lettre et un chiffre.",
+   "wikipedia": "Bataille navale (jeu)"
+  },
+  {
+   "id": "sport-c046",
+   "difficulty": 1,
+   "question": "Dans quel jeu à deux trace-t-on des croix et des ronds dans une grille de neuf cases ?",
+   "answer": "morpion",
+   "accept": [
+    "tic-tac-toe"
+   ],
+   "choices": [
+    "pendu",
+    "sudoku",
+    "dames"
+   ],
+   "explanation": "Les anglophones l'appellent « tic-tac-toe ».",
+   "wikipedia": "Tic-tac-toe"
+  },
+  {
+   "id": "sport-c047",
+   "difficulty": 1,
+   "question": "Dans quel jeu dessine-t-on une potence à chaque mauvaise lettre proposée ?",
+   "answer": "pendu",
+   "accept": [
+    "jeu du pendu",
+    "le pendu"
+   ],
+   "choices": [
+    "morpion",
+    "Scrabble",
+    "Motus"
+   ],
+   "explanation": "Le jeu se joue avec un simple papier et un crayon.",
+   "wikipedia": "Pendu (jeu)"
+  },
+  {
+   "id": "sport-c048",
+   "difficulty": 1,
+   "question": "Quel jeu de logique consiste à remplir une grille avec les chiffres de 1 à 9 ?",
+   "answer": "sudoku",
+   "accept": [],
+   "choices": [
+    "mots croisés",
+    "morpion",
+    "Scrabble"
+   ],
+   "explanation": "Son nom japonais signifie à peu près « chiffre unique ».",
+   "wikipedia": "Sudoku"
+  },
+  {
+   "id": "sport-c049",
+   "difficulty": 2,
+   "question": "Dans quel jeu de société fait-on deviner un mot sans prononcer les mots interdits ?",
+   "answer": "Taboo",
+   "accept": [
+    "Tabou"
+   ],
+   "choices": [
+    "Pictionary",
+    "Time's Up",
+    "Scrabble"
+   ],
+   "explanation": "Un adversaire surveille la carte, prêt à signaler le moindre mot défendu.",
+   "wikipedia": "Taboo"
+  },
+  {
+   "id": "sport-c050",
+   "difficulty": 3,
+   "question": "Dans quel jeu de société touche-t-on son salaire à la fin de chaque mois ?",
+   "answer": "La Bonne Paye",
+   "accept": [
+    "Bonne Paye"
+   ],
+   "choices": [
+    "Monopoly",
+    "Destins",
+    "Cluedo"
+   ],
+   "explanation": "Chaque case du plateau représente une journée du mois.",
+   "wikipedia": "La Bonne Paye"
+  },
+  {
+   "id": "sport-c051",
+   "difficulty": 3,
+   "question": "Aux Loups-garous de Thiercelieux, quel personnage découvre chaque nuit l'identité d'un joueur ?",
+   "answer": "voyante",
+   "accept": [],
+   "choices": [
+    "sorcière",
+    "chasseur",
+    "Cupidon"
+   ],
+   "explanation": "Le jeu a été créé par deux Français et édité pour la première fois en 2001.",
+   "wikipedia": "Les Loups-garous de Thiercelieux"
+  },
+  {
+   "id": "sport-c052",
+   "difficulty": 3,
+   "question": "Dans quel jeu aux cartes rondes cherche-t-on le symbole commun à deux cartes ?",
+   "answer": "Dobble",
+   "accept": [],
+   "choices": [
+    "Uno",
+    "Jungle Speed",
+    "Memory"
+   ],
+   "explanation": "Deux cartes du Dobble ont toujours un symbole en commun, et un seul.",
+   "wikipedia": "Dobble"
+  },
+  {
+   "id": "sport-c053",
+   "difficulty": 1,
+   "question": "Dans quel jeu retourne-t-on des cartes pour retrouver des paires d'images identiques ?",
+   "answer": "Memory",
+   "accept": [
+    "Mémory",
+    "jeu de mémoire"
+   ],
+   "choices": [
+    "Dobble",
+    "Uno",
+    "Sept familles"
+   ],
+   "explanation": "Le jeu est édité depuis 1959 par la marque allemande Ravensburger.",
+   "wikipedia": "Jeu de paires"
+  },
+  {
+   "id": "sport-c055",
+   "difficulty": 1,
+   "question": "Quel est le métier de Mario, le héros de Nintendo ?",
+   "answer": "plombier",
+   "accept": [],
+   "choices": [
+    "pompier",
+    "maçon",
+    "pizzaïolo"
+   ],
+   "explanation": "À ses débuts, dans Donkey Kong, Mario était charpentier.",
+   "wikipedia": "Mario (personnage)"
+  },
+  {
+   "id": "sport-c056",
+   "difficulty": 1,
+   "question": "Quel personnage jaune avale des pastilles dans un labyrinthe hanté par des fantômes ?",
+   "answer": "Pac-Man",
+   "accept": [
+    "Pacman"
+   ],
+   "choices": [
+    "Pikachu",
+    "Kirby",
+    "Sonic"
+   ],
+   "explanation": "Le jeu est sorti au Japon en 1980. Ses quatre fantômes s'appellent Blinky, Pinky, Inky et Clyde.",
+   "wikipedia": "Pac-Man"
+  },
+  {
+   "id": "sport-c057",
+   "difficulty": 2,
+   "question": "Quel jeu vidéo de construction se déroule dans un monde entièrement fait de cubes ?",
+   "answer": "Minecraft",
+   "accept": [],
+   "choices": [
+    "Fortnite",
+    "Tetris",
+    "Roblox"
+   ],
+   "explanation": "Minecraft est le jeu vidéo le plus vendu de l'histoire.",
+   "wikipedia": "Minecraft"
+  },
+  {
+   "id": "sport-c058",
+   "difficulty": 1,
+   "question": "Quel cerceau en plastique fait-on tourner autour de la taille ?",
+   "answer": "hula hoop",
+   "accept": [
+    "hula-hoop",
+    "houla hop",
+    "hula hop"
+   ],
+   "choices": [
+    "diabolo",
+    "frisbee",
+    "yo-yo"
+   ],
+   "explanation": "Le hula hoop a fait fureur à la fin des années 1950.",
+   "wikipedia": "Hula hoop"
+  },
+  {
+   "id": "sport-c059",
+   "difficulty": 2,
+   "question": "Quel jouet consiste à rattraper une boule percée sur un bâton ?",
+   "answer": "bilboquet",
+   "accept": [],
+   "choices": [
+    "diabolo",
+    "yo-yo",
+    "toupie"
+   ],
+   "explanation": "Le roi de France Henri III a lancé la mode du bilboquet à la cour.",
+   "wikipedia": "Bilboquet"
+  },
+  {
+   "id": "sport-c060",
+   "difficulty": 2,
+   "question": "Quel animal de compagnie virtuel japonais fallait-il nourrir sur un petit écran en forme d'œuf ?",
+   "answer": "Tamagotchi",
+   "accept": [],
+   "choices": [
+    "Furby",
+    "Pokémon",
+    "Game Boy"
+   ],
+   "explanation": "Le Tamagotchi est sorti au Japon en 1996.",
+   "wikipedia": "Tamagotchi"
+  },
+  {
+   "id": "sport-c061",
+   "difficulty": 2,
+   "question": "Quel jeu de construction en métal se monte avec des vis et des écrous ?",
+   "answer": "Meccano",
+   "accept": [
+    "Mécano"
+   ],
+   "choices": [
+    "Lego",
+    "Kapla",
+    "Playmobil"
+   ],
+   "explanation": "Le Meccano a été inventé en Angleterre par Frank Hornby au tout début du XXe siècle.",
+   "wikipedia": "Meccano"
+  },
+  {
+   "id": "sport-c062",
+   "difficulty": 1,
+   "question": "Quel jouet fait-on voler au bout d'un fil les jours de vent ?",
+   "answer": "cerf-volant",
+   "accept": [
+    "cerf volant"
+   ],
+   "choices": [
+    "boomerang",
+    "frisbee",
+    "planeur"
+   ],
+   "explanation": "Les cerfs-volants sont nés en Chine il y a plus de deux mille ans.",
+   "wikipedia": "Cerf-volant"
+  },
+  {
+   "id": "sport-c063",
+   "difficulty": 1,
+   "question": "Quel objet courbe revient vers celui qui l'a lancé ?",
+   "answer": "boomerang",
+   "accept": [],
+   "choices": [
+    "frisbee",
+    "javelot",
+    "cerf-volant"
+   ],
+   "explanation": "Le boomerang est associé aux Aborigènes d'Australie.",
+   "wikipedia": "Boomerang"
+  },
+  {
+   "id": "sport-c065",
+   "difficulty": 1,
+   "question": "À quel jeu joue-t-on en sautant à cloche-pied sur des cases tracées à la craie ?",
+   "answer": "marelle",
+   "accept": [],
+   "choices": [
+    "élastique",
+    "chat perché",
+    "corde à sauter"
+   ],
+   "explanation": "On lance un palet, puis on saute de case en case sans marcher sur les traits, de la « terre » jusqu'au « ciel ».",
+   "wikipedia": "Marelle"
+  },
+  {
+   "id": "sport-c066",
+   "difficulty": 2,
+   "question": "À la marelle, on part de la case « Terre » pour arriver à quelle case ?",
+   "answer": "ciel",
+   "accept": [],
+   "choices": [
+    "soleil",
+    "lune",
+    "maison"
+   ],
+   "explanation": "Pendant le parcours, il est interdit d'empiéter sur les lignes du tracé.",
+   "wikipedia": "Marelle"
+  },
+  {
+   "id": "sport-c068",
+   "difficulty": 1,
+   "question": "Dans quel jeu faut-il se figer dès que le meneur se retourne ?",
+   "answer": "1, 2, 3, soleil",
+   "accept": [
+    "un, deux, trois, soleil",
+    "123 soleil",
+    "un deux trois soleil",
+    "1 2 3 soleil"
+   ],
+   "choices": [
+    "chat perché",
+    "Jacques a dit",
+    "cache-cache"
+   ],
+   "explanation": "Le meneur compte face au mur, puis se retourne d'un coup : celui qu'il voit bouger repart de la ligne de départ.",
+   "wikipedia": "Un, deux, trois, soleil"
+  },
+  {
+   "id": "sport-c069",
+   "difficulty": 1,
+   "question": "Dans quel jeu n'obéit-on qu'aux ordres précédés d'un prénom ?",
+   "answer": "Jacques a dit",
+   "accept": [],
+   "choices": [
+    "colin-maillard",
+    "chat perché",
+    "cache-cache"
+   ],
+   "explanation": "Celui qui obéit à un ordre donné sans la formule « Jacques a dit » est éliminé. Les anglophones disent « Simon says ».",
+   "wikipedia": "Jacques a dit"
+  },
+  {
+   "id": "sport-c070",
+   "difficulty": 1,
+   "question": "Dans quel jeu un joueur aux yeux bandés doit-il attraper les autres ?",
+   "answer": "colin-maillard",
+   "accept": [
+    "colin maillard"
+   ],
+   "choices": [
+    "cache-cache",
+    "chat perché",
+    "épervier"
+   ],
+   "explanation": "Une fois sa proie attrapée, le chasseur doit encore la reconnaître au toucher.",
+   "wikipedia": "Colin-maillard"
+  },
+  {
+   "id": "sport-c071",
+   "difficulty": 1,
+   "question": "Avec quelles petites boules de verre joue-t-on dans la cour de récréation ?",
+   "answer": "billes",
+   "accept": [
+    "bille"
+   ],
+   "choices": [
+    "osselets",
+    "perles",
+    "toupies"
+   ],
+   "explanation": "Le mot « calot » désigne une bille plus grosse que les autres, qui sert à tirer.",
+   "wikipedia": "Jeu de billes"
+  },
+  {
+   "id": "sport-c072",
+   "difficulty": 1,
+   "question": "Quel jeu consiste à sauter par-dessus un camarade penché en avant ?",
+   "answer": "saute-mouton",
+   "accept": [
+    "saute mouton"
+   ],
+   "choices": [
+    "chat perché",
+    "marelle",
+    "épervier"
+   ],
+   "explanation": "Le sauteur prend appui des deux mains sur le dos de son camarade, puis se penche à son tour pour le suivant.",
+   "wikipedia": "Saute-mouton"
+  },
+  {
+   "id": "sport-c073",
+   "difficulty": 1,
+   "question": "Dans quel jeu de poursuite est-on à l'abri dès qu'on grimpe en hauteur ?",
+   "answer": "chat perché",
+   "accept": [],
+   "choices": [
+    "cache-cache",
+    "épervier",
+    "colin-maillard"
+   ],
+   "explanation": "C'est l'une des variantes les plus connues du jeu du loup, qu'on appelle aussi jeu du chat.",
+   "wikipedia": "Jeu du loup"
+  },
+  {
+   "id": "sport-c074",
+   "difficulty": 2,
+   "question": "Dans quel jeu de ballon les joueurs touchés vont-ils en prison derrière le camp adverse ?",
+   "answer": "balle au prisonnier",
+   "accept": [
+    "ballon prisonnier",
+    "ballon au prisonnier"
+   ],
+   "choices": [
+    "épervier",
+    "balle assise",
+    "passe à dix"
+   ],
+   "explanation": "Un prisonnier peut se délivrer en touchant à son tour un adversaire.",
+   "wikipedia": "Balle aux prisonniers"
+  },
+  {
+   "id": "sport-c075",
+   "difficulty": 1,
+   "question": "Dans quel jeu faut-il vite s'asseoir quand la musique s'arrête ?",
+   "answer": "chaises musicales",
+   "accept": [
+    "chaise musicale"
+   ],
+   "choices": [
+    "Jacques a dit",
+    "chat perché",
+    "colin-maillard"
+   ],
+   "explanation": "Il y a toujours une chaise de moins que de joueurs : celui qui reste debout est éliminé, et on retire une chaise.",
+   "wikipedia": "Chaises musicales"
+  },
+  {
+   "id": "sport-c076",
+   "difficulty": 2,
+   "question": "Quel objet rempli de bonbons casse-t-on à coups de bâton lors d'une fête ?",
+   "answer": "piñata",
+   "accept": [
+    "pinata"
+   ],
+   "choices": [
+    "tirelire",
+    "pochette-surprise",
+    "lampion"
+   ],
+   "explanation": "La piñata est une tradition très populaire au Mexique.",
+   "wikipedia": "Piñata"
+  },
+  {
+   "id": "sport-c077",
+   "difficulty": 3,
+   "question": "À la roulette, de quelle couleur est la case du zéro ?",
+   "answer": "vert",
+   "accept": [
+    "verte"
+   ],
+   "choices": [
+    "rouge",
+    "noir",
+    "blanc"
+   ],
+   "explanation": "Les trente-six autres numéros se partagent entre le rouge et le noir.",
+   "wikipedia": "Roulette (jeu de hasard)"
+  },
+  {
+   "id": "sport-c078",
+   "difficulty": 1,
+   "question": "Au casino, comment appelle-t-on l'employé qui dirige une table de jeu ?",
+   "answer": "croupier",
+   "accept": [
+    "croupière"
+   ],
+   "choices": [
+    "banquier",
+    "donneur",
+    "caissier"
+   ],
+   "explanation": "C'est lui qui lance la bille de la roulette et annonce « Rien ne va plus ».",
+   "wikipedia": "Croupier"
+  },
+  {
+   "id": "sport-c079",
+   "difficulty": 2,
+   "question": "Au casino, quelle machine surnomme-t-on le « bandit manchot » ?",
+   "answer": "machine à sous",
+   "accept": [
+    "machines à sous"
+   ],
+   "choices": [
+    "roulette",
+    "flipper",
+    "juke-box"
+   ],
+   "explanation": "Le « bandit manchot » doit son surnom à son levier unique, qu'on abaisse pour lancer le jeu.",
+   "wikipedia": "Machine à sous"
+  },
+  {
+   "id": "sport-c080",
+   "difficulty": 1,
+   "question": "Quel mot anglais désigne le gros lot d'une machine à sous ?",
+   "answer": "jackpot",
+   "accept": [],
+   "choices": [
+    "bingo",
+    "banco",
+    "strike"
+   ],
+   "explanation": "Les toutes premières machines à sous datent de la fin du XIXe siècle, aux États-Unis.",
+   "wikipedia": "Machine à sous"
+  },
+  {
+   "id": "sport-c081",
+   "difficulty": 1,
+   "question": "Sur combien de chevaux parie-t-on au tiercé ?",
+   "answer": "3",
+   "accept": [
+    "trois"
+   ],
+   "choices": [
+    "4",
+    "5",
+    "2"
+   ],
+   "explanation": "Le tiercé a été lancé par le PMU en 1954.",
+   "wikipedia": "Tiercé (jeu)"
+  },
+  {
+   "id": "sport-c083",
+   "difficulty": 1,
+   "question": "À la pétanque, comment appelle-t-on la petite boule qui sert de cible ?",
+   "answer": "cochonnet",
+   "accept": [
+    "bouchon",
+    "but",
+    "petit"
+   ],
+   "choices": [
+    "goret",
+    "pointeur",
+    "palet"
+   ],
+   "explanation": "Le mot pétanque vient du provençal « pieds tanqués », c'est-à-dire pieds joints.",
+   "wikipedia": "Pétanque"
+  },
+  {
+   "id": "sport-c084",
+   "difficulty": 2,
+   "question": "À la pétanque, quel prénom féminin désigne une défaite 13 à 0 ?",
+   "answer": "Fanny",
+   "accept": [
+    "fanny"
+   ],
+   "choices": [
+    "Marie",
+    "Mireille",
+    "Jeannette"
+   ],
+   "explanation": "La tradition veut que les perdants embrassent les fesses de Fanny.",
+   "wikipedia": "Embrasser Fanny"
+  },
+  {
+   "id": "sport-c085",
+   "difficulty": 2,
+   "question": "En combien de points se joue une partie de pétanque ?",
+   "answer": "13",
+   "accept": [
+    "treize"
+   ],
+   "choices": [
+    "11",
+    "15",
+    "21"
+   ],
+   "explanation": "La pétanque est née en 1907 à La Ciotat, près de Marseille.",
+   "wikipedia": "Pétanque"
+  },
+  {
+   "id": "sport-c086",
+   "difficulty": 2,
+   "question": "Au bowling, combien de quilles faut-il renverser ?",
+   "answer": "10",
+   "accept": [
+    "dix"
+   ],
+   "choices": [
+    "9",
+    "12",
+    "8"
+   ],
+   "explanation": "Les dix quilles sont disposées en triangle.",
+   "wikipedia": "Bowling"
+  },
+  {
+   "id": "sport-c087",
+   "difficulty": 1,
+   "question": "Au bowling, comment appelle-t-on le fait de renverser toutes les quilles du premier coup ?",
+   "answer": "strike",
+   "accept": [
+    "un strike"
+   ],
+   "choices": [
+    "spare",
+    "ace",
+    "carreau"
+   ],
+   "explanation": "En deux lancers, cela s'appelle un « spare ».",
+   "wikipedia": "Bowling"
+  },
+  {
+   "id": "sport-c088",
+   "difficulty": 1,
+   "question": "Au billard, avec quel bâton frappe-t-on les billes ?",
+   "answer": "queue",
+   "accept": [
+    "queue de billard"
+   ],
+   "choices": [
+    "canne",
+    "crosse",
+    "club"
+   ],
+   "explanation": "On enduit son extrémité de craie, que les joueurs appellent le « bleu ».",
+   "wikipedia": "Billard"
+  },
+  {
+   "id": "sport-c090",
+   "difficulty": 1,
+   "question": "Quel jeu de café oppose deux équipes de petits footballeurs fixés sur des barres ?",
+   "answer": "baby-foot",
+   "accept": [
+    "babyfoot",
+    "baby foot"
+   ],
+   "choices": [
+    "flipper",
+    "billard",
+    "fléchettes"
+   ],
+   "explanation": "En anglais, le baby-foot se dit « table football ».",
+   "wikipedia": "Baby-foot"
+  },
+  {
+   "id": "sport-c091",
+   "difficulty": 1,
+   "question": "Dans quel jeu de café renvoie-t-on une bille d'acier avec deux battes ?",
+   "answer": "flipper",
+   "accept": [],
+   "choices": [
+    "baby-foot",
+    "billard",
+    "juke-box"
+   ],
+   "explanation": "Secouer trop fort la machine provoque un « tilt », et la partie s'arrête.",
+   "wikipedia": "Flipper"
+  },
+  {
+   "id": "sport-c093",
+   "difficulty": 3,
+   "question": "Que collectionne un numismate ?",
+   "answer": "pièces de monnaie",
+   "accept": [
+    "monnaies",
+    "pièces",
+    "monnaie",
+    "des pièces",
+    "pièces et médailles"
+   ],
+   "choices": [
+    "timbres",
+    "cartes postales",
+    "papillons"
+   ],
+   "explanation": "La numismatique s'intéresse aussi aux médailles.",
+   "wikipedia": "Numismatique"
+  },
+  {
+   "id": "sport-c094",
+   "difficulty": 1,
+   "question": "Quel loisir consiste à assembler de petites pièces découpées pour former une image ?",
+   "answer": "puzzle",
+   "accept": [],
+   "choices": [
+    "mosaïque",
+    "collage",
+    "tangram"
+   ],
+   "explanation": "En 1766, un graveur londonien eut l'idée de découper des cartes de géographie pour les vendre comme jeu éducatif.",
+   "wikipedia": "Puzzle"
+  },
+  {
+   "id": "sport-c095",
+   "difficulty": 1,
+   "question": "Quel loisir créatif se pratique avec deux aiguilles et une pelote de laine ?",
+   "answer": "tricot",
+   "accept": [
+    "tricoter"
+   ],
+   "choices": [
+    "crochet",
+    "broderie",
+    "couture"
+   ],
+   "explanation": "Pendant le travail, les mailles restent tenues sur les aiguilles.",
+   "wikipedia": "Tricot"
+  },
+  {
+   "id": "sport-c096",
+   "difficulty": 1,
+   "question": "Quelle attraction de fête foraine est aussi appelée « grand huit » ?",
+   "answer": "montagnes russes",
+   "accept": [
+    "montagne russe"
+   ],
+   "choices": [
+    "grande roue",
+    "train fantôme",
+    "chenille"
+   ],
+   "explanation": "En Russie, ces manèges s'appellent paradoxalement… les « montagnes américaines ».",
+   "wikipedia": "Montagnes russes"
+  },
+  {
+   "id": "sport-c097",
+   "difficulty": 1,
+   "question": "Quelle friandise de fête foraine est faite de sucre filé enroulé sur un bâton ?",
+   "answer": "barbe à papa",
+   "accept": [],
+   "choices": [
+    "pomme d'amour",
+    "guimauve",
+    "nougat"
+   ],
+   "explanation": "La machine à barbe à papa a été inventée en 1897 par un confiseur et… un dentiste.",
+   "wikipedia": "Barbe à papa"
+  },
+  {
+   "id": "sport-c099",
+   "difficulty": 2,
+   "question": "Que signifient les lettres GR des sentiers balisés en rouge et blanc ?",
+   "answer": "grande randonnée",
+   "accept": [
+    "sentier de grande randonnée",
+    "grandes randonnées"
+   ],
+   "choices": [
+    "grande route",
+    "grand raid",
+    "guide rural"
+   ],
+   "explanation": "Le GR 20, qui traverse la Corse, est réputé l'un des plus difficiles d'Europe.",
+   "wikipedia": "Sentier de grande randonnée"
+  },
+  {
+   "id": "sport-c100",
+   "difficulty": 1,
+   "question": "Quel loisir se pratique avec une canne, un hameçon et un bouchon ?",
+   "answer": "pêche",
+   "accept": [
+    "pêche à la ligne"
+   ],
+   "choices": [
+    "chasse",
+    "golf",
+    "randonnée"
+   ],
+   "explanation": "La pêche de loisir s'est beaucoup développée à partir des années 1950.",
+   "wikipedia": "Pêche (halieutique)"
+  }
+ ]
+}

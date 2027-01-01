@@ -44,7 +44,7 @@
     "Étiennais",
     "Stéphaniens"
    ],
-   "explanation": "Étienne vient du grec Stephanos, « couronné » : c'est le même prénom que Stéphane.",
+   "explanation": "Étienne et Stéphane sont deux formes du même prénom, venu du grec Stephanos.",
    "wikipedia": "Saint-Étienne"
   },
   {
@@ -122,12 +122,12 @@
     "cartes postales",
     "papillons"
    ],
-   "explanation": "La philatélie est née peu après le premier timbre-poste, émis en Angleterre en 1840.",
+   "explanation": "Le mot « philatélie » a été inventé en 1864 par un collectionneur français.",
    "wikipedia": "Philatélie"
   },
   {
    "id": "langue-b009",
-   "difficulty": 3,
+   "difficulty": 2,
    "question": "Que collectionne un cartophile ?",
    "answer": "cartes postales",
    "accept": [
@@ -138,7 +138,7 @@
     "cartes routières",
     "cartes de visite"
    ],
-   "explanation": "La cartophilie est l'une des collections les plus répandues avec celle des timbres.",
+   "explanation": "Cette collection s'est répandue en France au début du XXe siècle, l'âge d'or de la carte postale.",
    "wikipedia": "Cartophilie"
   },
   {
@@ -358,7 +358,7 @@
    "choices": [
     "poupe",
     "proue",
-    "babord arrière"
+    "arrière"
    ],
    "explanation": "Bâbord est à gauche et tribord à droite quand on regarde vers l'avant du navire.",
    "wikipedia": "Bâbord et tribord"
@@ -631,34 +631,6 @@
   },
   {
    "id": "langue-b042",
-   "difficulty": 1,
-   "question": "Quel est le féminin de « empereur » ?",
-   "answer": "impératrice",
-   "accept": [],
-   "choices": [
-    "empereuse",
-    "empresse",
-    "emperesse"
-   ],
-   "explanation": "Joséphine, épouse de Napoléon, fut la première impératrice des Français.",
-   "wikipedia": "empereur"
-  },
-  {
-   "id": "langue-b043",
-   "difficulty": 1,
-   "question": "Quel est le féminin de « héros » ?",
-   "answer": "héroïne",
-   "accept": [],
-   "choices": [
-    "héroe",
-    "héroïsse",
-    "héroesse"
-   ],
-   "explanation": "Au féminin, le « h » n'est plus aspiré : on dit « l'héroïne » mais « le héros ».",
-   "wikipedia": "Héros"
-  },
-  {
-   "id": "langue-b044",
    "difficulty": 3,
    "question": "Quel mot désigne l'épouse d'un fils, comme « gendre » désigne le mari d'une fille ?",
    "answer": "bru",
@@ -675,21 +647,7 @@
    "wikipedia": "Alliance (famille)"
   },
   {
-   "id": "langue-b045",
-   "difficulty": 2,
-   "question": "Quel est le féminin de « tsar » ?",
-   "answer": "tsarine",
-   "accept": [],
-   "choices": [
-    "tsaresse",
-    "tsara",
-    "tsarette"
-   ],
-   "explanation": "Catherine II, la plus célèbre des tsarines, a régné plus de trente ans sur la Russie.",
-   "wikipedia": "Tsar"
-  },
-  {
-   "id": "langue-b046",
+   "id": "langue-b043",
    "difficulty": 1,
    "question": "Quel est le pluriel de « œil » ?",
    "answer": "yeux",
@@ -703,7 +661,7 @@
    "wikipedia": "Œil"
   },
   {
-   "id": "langue-b047",
+   "id": "langue-b044",
    "difficulty": 1,
    "question": "Complétez la liste : bijou, caillou, chou, genou, hibou, joujou et… ?",
    "answer": "pou",
@@ -719,7 +677,7 @@
    "wikipedia": "Pluriels irréguliers en français"
   },
   {
-   "id": "langue-b048",
+   "id": "langue-b045",
    "difficulty": 2,
    "question": "Quel est le pluriel de « bail » ?",
    "answer": "baux",
@@ -733,7 +691,7 @@
    "wikipedia": "Bail commercial"
   },
   {
-   "id": "langue-b049",
+   "id": "langue-b046",
    "difficulty": 1,
    "question": "Quel est le pluriel de « festival » ?",
    "answer": "festivals",
@@ -747,21 +705,7 @@
    "wikipedia": "Festival"
   },
   {
-   "id": "langue-b050",
-   "difficulty": 1,
-   "question": "Quel est le pluriel de « mademoiselle » ?",
-   "answer": "mesdemoiselles",
-   "accept": [],
-   "choices": [
-    "mademoiselles",
-    "mesdamoiselles",
-    "mademoisellent"
-   ],
-   "explanation": "Comme « madame » et « monsieur », le mot est formé d'un possessif : ma demoiselle.",
-   "wikipedia": "Mademoiselle"
-  },
-  {
-   "id": "langue-b051",
+   "id": "langue-b047",
    "difficulty": 1,
    "question": "Quel est le pluriel de « pneu » ?",
    "answer": "pneus",
@@ -775,7 +719,7 @@
    "wikipedia": "Pneumatique (véhicule)"
   },
   {
-   "id": "langue-b052",
+   "id": "langue-b048",
    "difficulty": 3,
    "question": "Avec « amour » et « délice », quel nom d'instrument devient féminin au pluriel ?",
    "answer": "orgue",
@@ -791,7 +735,7 @@
    "wikipedia": "Orgue"
   },
   {
-   "id": "langue-b053",
+   "id": "langue-b049",
    "difficulty": 1,
    "question": "Combien de lettres compte l'alphabet français ?",
    "answer": "26",
@@ -808,7 +752,7 @@
    "wikipedia": "Alphabet du français"
   },
   {
-   "id": "langue-b054",
+   "id": "langue-b050",
    "difficulty": 1,
    "question": "Combien de voyelles compte l'alphabet français ?",
    "answer": "6",
@@ -824,7 +768,7 @@
    "wikipedia": "Alphabet du français"
   },
   {
-   "id": "langue-b055",
+   "id": "langue-b051",
    "difficulty": 1,
    "question": "Quelle lettre de l'alphabet appelle-t-on aussi « i grec » ?",
    "answer": "y",
@@ -834,11 +778,11 @@
     "i",
     "k"
    ],
-   "explanation": "C'est aussi le nom d'une commune de la Somme, la plus courte de France.",
+   "explanation": "C'est aussi le nom d'un village de la Somme, le plus court de France.",
    "wikipedia": "Y (lettre)"
   },
   {
-   "id": "langue-b056",
+   "id": "langue-b052",
    "difficulty": 1,
    "question": "Quelle lettre est la plus utilisée en français ?",
    "answer": "e",
@@ -852,7 +796,7 @@
    "wikipedia": "Fréquence d'apparition des lettres"
   },
   {
-   "id": "langue-b057",
+   "id": "langue-b053",
    "difficulty": 1,
    "question": "Quel signe place-t-on sous le « c » pour qu'il se prononce « s » ?",
    "answer": "cédille",
@@ -866,7 +810,7 @@
    "wikipedia": "Cédille"
   },
   {
-   "id": "langue-b058",
+   "id": "langue-b054",
    "difficulty": 1,
    "question": "Comment appelle-t-on les deux points placés sur le « e » de « Noël » ?",
    "answer": "tréma",
@@ -880,7 +824,7 @@
    "wikipedia": "Tréma"
   },
   {
-   "id": "langue-b059",
+   "id": "langue-b055",
    "difficulty": 1,
    "question": "Quel accent surnomme-t-on « le chapeau » ?",
    "answer": "circonflexe",
@@ -896,7 +840,7 @@
    "wikipedia": "Accent circonflexe en français"
   },
   {
-   "id": "langue-b060",
+   "id": "langue-b056",
    "difficulty": 1,
    "question": "Quel accent porte le « e » du mot « été » ?",
    "answer": "aigu",
@@ -912,7 +856,7 @@
    "wikipedia": "Accent aigu"
   },
   {
-   "id": "langue-b061",
+   "id": "langue-b057",
    "difficulty": 3,
    "question": "Quel est le seul mot français dans lequel le « u » porte un accent grave ?",
    "answer": "où",
@@ -926,7 +870,7 @@
    "wikipedia": "Ù"
   },
   {
-   "id": "langue-b062",
+   "id": "langue-b058",
    "difficulty": 1,
    "question": "Quel signe de ponctuation marque la surprise ou la colère ?",
    "answer": "point d'exclamation",
@@ -940,7 +884,7 @@
    "wikipedia": "Point d'exclamation"
   },
   {
-   "id": "langue-b063",
+   "id": "langue-b059",
    "difficulty": 1,
    "question": "Quel signe de ponctuation s'écrit « ; » ?",
    "answer": "point-virgule",
@@ -956,7 +900,7 @@
    "wikipedia": "Point-virgule"
   },
   {
-   "id": "langue-b064",
+   "id": "langue-b060",
    "difficulty": 1,
    "question": "Comment appelle-t-on le signe « … » à la fin d'une phrase ?",
    "answer": "points de suspension",
@@ -973,7 +917,7 @@
    "wikipedia": "Points de suspension"
   },
   {
-   "id": "langue-b065",
+   "id": "langue-b061",
    "difficulty": 1,
    "question": "Comment appelle-t-on les signes qui encadrent une citation ?",
    "answer": "guillemets",
@@ -989,7 +933,7 @@
    "wikipedia": "Guillemet"
   },
   {
-   "id": "langue-b066",
+   "id": "langue-b062",
    "difficulty": 1,
    "question": "Quel signe relie les mots dans « arc-en-ciel » ?",
    "answer": "trait d'union",
@@ -1005,7 +949,7 @@
    "wikipedia": "Trait d'union"
   },
   {
-   "id": "langue-b067",
+   "id": "langue-b063",
    "difficulty": 3,
    "question": "Comment appelle-t-on le signe « & » ?",
    "answer": "esperluette",
@@ -1023,7 +967,7 @@
    "wikipedia": "Esperluette"
   },
   {
-   "id": "langue-b068",
+   "id": "langue-b064",
    "difficulty": 2,
    "question": "Comment appelle-t-on le petit signe en forme d'étoile, « * » ?",
    "answer": "astérisque",
@@ -1037,7 +981,7 @@
    "wikipedia": "Astérisque"
   },
   {
-   "id": "langue-b069",
+   "id": "langue-b065",
    "difficulty": 1,
    "question": "À l'écrit, par quel type de lettre commence toujours une phrase ?",
    "answer": "majuscule",
@@ -1054,7 +998,7 @@
    "wikipedia": "Capitale et majuscule"
   },
   {
-   "id": "langue-b070",
+   "id": "langue-b066",
    "difficulty": 1,
    "question": "À quel temps est le verbe dans « Il était une fois » ?",
    "answer": "imparfait",
@@ -1068,7 +1012,7 @@
    "wikipedia": "Imparfait de l'indicatif en français"
   },
   {
-   "id": "langue-b071",
+   "id": "langue-b067",
    "difficulty": 1,
    "question": "À quel temps est conjugué le verbe dans « j'ai mangé » ?",
    "answer": "passé composé",
@@ -1082,7 +1026,7 @@
    "wikipedia": "Passé composé en français"
   },
   {
-   "id": "langue-b072",
+   "id": "langue-b068",
    "difficulty": 2,
    "question": "À quel mode sont conjugués les verbes dans « Viens ! » et « Sortez ! » ?",
    "answer": "impératif",
@@ -1096,7 +1040,7 @@
    "wikipedia": "Impératif (grammaire)"
   },
   {
-   "id": "langue-b073",
+   "id": "langue-b069",
    "difficulty": 2,
    "question": "Quelle est la nature grammaticale du mot « rapidement » ?",
    "answer": "adverbe",
@@ -1110,7 +1054,7 @@
    "wikipedia": "Adverbe"
   },
   {
-   "id": "langue-b074",
+   "id": "langue-b070",
    "difficulty": 1,
    "question": "Combien de groupes de verbes compte la conjugaison française ?",
    "answer": "trois",
@@ -1126,7 +1070,7 @@
    "wikipedia": "Morphologie du verbe en français"
   },
   {
-   "id": "langue-b075",
+   "id": "langue-b071",
    "difficulty": 1,
    "question": "À quel groupe appartient le verbe « finir » ?",
    "answer": "deuxième",
@@ -1146,7 +1090,7 @@
    "wikipedia": "Conjugaison des verbes du deuxième groupe en français"
   },
   {
-   "id": "langue-b076",
+   "id": "langue-b072",
    "difficulty": 1,
    "question": "Avec « avoir », quel est l'autre verbe auxiliaire du français ?",
    "answer": "être",
@@ -1160,7 +1104,7 @@
    "wikipedia": "Verbe auxiliaire"
   },
   {
-   "id": "langue-b077",
+   "id": "langue-b073",
    "difficulty": 1,
    "question": "« Mais où est donc Ornicar ? » aide à retenir les conjonctions de quoi ?",
    "answer": "coordination",
@@ -1177,7 +1121,7 @@
    "wikipedia": "Conjonction de coordination en français"
   },
   {
-   "id": "langue-b078",
+   "id": "langue-b074",
    "difficulty": 2,
    "question": "En plus du verbe « être », de quel verbe « je suis » est-il une forme ?",
    "answer": "suivre",
@@ -1191,51 +1135,21 @@
    "wikipedia": "Conjugaison des verbes du troisième groupe en français"
   },
   {
-   "id": "langue-b079",
-   "difficulty": 2,
-   "question": "Comment appelle-t-on un verbe comme « se laver » ou « se lever » ?",
-   "answer": "pronominal",
-   "accept": [
-    "verbe pronominal"
-   ],
-   "choices": [
-    "réfléchissant",
-    "personnel",
-    "auxiliaire"
-   ],
-   "explanation": "Aux temps composés, ces verbes se conjuguent toujours avec l'auxiliaire être.",
-   "wikipedia": "Verbe pronominal"
-  },
-  {
-   "id": "langue-b080",
+   "id": "langue-b075",
    "difficulty": 1,
    "question": "On ne dit pas « plus bon », mais… ?",
    "answer": "meilleur",
    "accept": [],
    "choices": [
     "mieux",
-    "plus bien",
-    "bonnard"
+    "plus mieux",
+    "bonifié"
    ],
    "explanation": "De même, « plus mauvais » peut se dire « pire ».",
    "wikipedia": "Degré de comparaison"
   },
   {
-   "id": "langue-b081",
-   "difficulty": 2,
-   "question": "Comment écrit-on le nombre 80 en toutes lettres ?",
-   "answer": "quatre-vingts",
-   "accept": [],
-   "choices": [
-    "quatre-vingt",
-    "quatres-vingts",
-    "quatres-vingt"
-   ],
-   "explanation": "Le « s » disparaît dès qu'un autre nombre suit : quatre-vingt-un.",
-   "wikipedia": "80 (nombre)"
-  },
-  {
-   "id": "langue-b082",
+   "id": "langue-b076",
    "difficulty": 1,
    "question": "Comment dit-on « quatre-vingt-dix » en Belgique et en Suisse ?",
    "answer": "nonante",
@@ -1249,7 +1163,7 @@
    "wikipedia": "90 (nombre)"
   },
   {
-   "id": "langue-b083",
+   "id": "langue-b077",
    "difficulty": 2,
    "question": "Quel mot est souvent cité comme le plus long du dictionnaire français ?",
    "answer": "anticonstitutionnellement",
@@ -1263,21 +1177,21 @@
    "wikipedia": "Liste des mots les plus longs en français"
   },
   {
-   "id": "langue-b084",
+   "id": "langue-b078",
    "difficulty": 2,
    "question": "Quel nom d'animal de six lettres contient cinq voyelles différentes ?",
    "answer": "oiseau",
    "accept": [],
    "choices": [
     "iguane",
-    "souris",
-    "taupe"
+    "mouton",
+    "souris"
    ],
    "explanation": "Et aucune de ses lettres ne se prononce comme dans l'alphabet.",
    "wikipedia": "Oiseau"
   },
   {
-   "id": "langue-b085",
+   "id": "langue-b079",
    "difficulty": 1,
    "question": "Quel célèbre petit livre scolaire est consacré à la conjugaison ?",
    "answer": "Bescherelle",
@@ -1293,7 +1207,7 @@
    "wikipedia": "Bescherelle"
   },
   {
-   "id": "langue-b086",
+   "id": "langue-b080",
    "difficulty": 2,
    "question": "Quel journaliste présentait à la télévision la grande dictée des Dicos d'or ?",
    "answer": "Bernard Pivot",
@@ -1309,23 +1223,7 @@
    "wikipedia": "Dicos d'or"
   },
   {
-   "id": "langue-b087",
-   "difficulty": 1,
-   "question": "Que signifie le « F » de « SNCF » ?",
-   "answer": "français",
-   "accept": [
-    "Français"
-   ],
-   "choices": [
-    "France",
-    "ferroviaire",
-    "fer"
-   ],
-   "explanation": "Le sigle complet : Société nationale des chemins de fer français.",
-   "wikipedia": "Société nationale des chemins de fer français"
-  },
-  {
-   "id": "langue-b088",
+   "id": "langue-b081",
    "difficulty": 1,
    "question": "Que signifie le « V » de « TGV » ?",
    "answer": "vitesse",
@@ -1339,7 +1237,7 @@
    "wikipedia": "TGV"
   },
   {
-   "id": "langue-b089",
+   "id": "langue-b082",
    "difficulty": 1,
    "question": "Que signifie le « V » de « OVNI » ?",
    "answer": "volant",
@@ -1353,7 +1251,7 @@
    "wikipedia": "Objet volant non identifié"
   },
   {
-   "id": "langue-b090",
+   "id": "langue-b083",
    "difficulty": 2,
    "question": "Que signifie le « L » de « HLM » ?",
    "answer": "loyer",
@@ -1367,7 +1265,7 @@
    "wikipedia": "Habitation à loyer modéré"
   },
   {
-   "id": "langue-b091",
+   "id": "langue-b084",
    "difficulty": 1,
    "question": "Dans un contrat de travail en « CDI », que signifie le « I » ?",
    "answer": "indéterminée",
@@ -1383,7 +1281,7 @@
    "wikipedia": "Contrat de travail à durée indéterminée"
   },
   {
-   "id": "langue-b092",
+   "id": "langue-b085",
    "difficulty": 1,
    "question": "Dans un message, que signifie « MDR » ?",
    "answer": "mort de rire",
@@ -1399,7 +1297,7 @@
    "wikipedia": "LOL"
   },
   {
-   "id": "langue-b093",
+   "id": "langue-b086",
    "difficulty": 1,
    "question": "Pour chercher du travail, on envoie un « CV » : que signifient ces lettres ?",
    "answer": "curriculum vitæ",
@@ -1416,7 +1314,7 @@
    "wikipedia": "Curriculum vitæ"
   },
   {
-   "id": "langue-b094",
+   "id": "langue-b087",
    "difficulty": 2,
    "question": "Sur un carton d'invitation, que signifient les lettres « RSVP » ?",
    "answer": "Répondez s'il vous plaît",
@@ -1433,7 +1331,7 @@
    "wikipedia": "Invitation"
   },
   {
-   "id": "langue-b095",
+   "id": "langue-b088",
    "difficulty": 1,
    "question": "Que signifie l'abréviation « etc. » ?",
    "answer": "et cetera",
@@ -1451,7 +1349,7 @@
    "wikipedia": "Et cetera"
   },
   {
-   "id": "langue-b096",
+   "id": "langue-b089",
    "difficulty": 1,
    "question": "Que signifient les lettres « P.-S. » à la fin d'une lettre ?",
    "answer": "post-scriptum",
@@ -1468,7 +1366,7 @@
    "wikipedia": "Post-scriptum"
   },
   {
-   "id": "langue-b097",
+   "id": "langue-b090",
    "difficulty": 2,
    "question": "Quel mot désigne une suite d'initiales comme « SNCF » ou « RATP » ?",
    "answer": "sigle",
@@ -1484,7 +1382,7 @@
    "wikipedia": "Sigle"
   },
   {
-   "id": "langue-b098",
+   "id": "langue-b091",
    "difficulty": 1,
    "question": "Quel animal barrit ?",
    "answer": "éléphant",
@@ -1498,7 +1396,7 @@
    "wikipedia": "Liste de cris d'animaux"
   },
   {
-   "id": "langue-b099",
+   "id": "langue-b092",
    "difficulty": 1,
    "question": "Comment appelle-t-on une personne qui a cent ans ou plus ?",
    "answer": "centenaire",
@@ -1512,7 +1410,7 @@
    "wikipedia": "Centenaire (personne)"
   },
   {
-   "id": "langue-b100",
+   "id": "langue-b093",
    "difficulty": 3,
    "question": "Un magazine bimestriel paraît tous les combien de mois ?",
    "answer": "deux",
@@ -1530,7 +1428,7 @@
    "wikipedia": "Bimestriel"
   },
   {
-   "id": "langue-b101",
+   "id": "langue-b094",
    "difficulty": 1,
    "question": "Comment appelle-t-on un journal qui paraît une fois par semaine ?",
    "answer": "hebdomadaire",
@@ -1546,7 +1444,7 @@
    "wikipedia": "Publication périodique"
   },
   {
-   "id": "langue-b102",
+   "id": "langue-b095",
    "difficulty": 1,
    "question": "Quel mot désigne un groupe d'abeilles ?",
    "answer": "essaim",
@@ -1560,7 +1458,7 @@
    "wikipedia": "Essaim"
   },
   {
-   "id": "langue-b103",
+   "id": "langue-b096",
    "difficulty": 1,
    "question": "Quel mot désigne à la fois un fruit et un homme de loi ?",
    "answer": "avocat",
@@ -1574,7 +1472,7 @@
    "wikipedia": "Avocat (fruit)"
   },
   {
-   "id": "langue-b104",
+   "id": "langue-b097",
    "difficulty": 1,
    "question": "Quel légume désigne aussi un très mauvais film ?",
    "answer": "navet",
@@ -1588,7 +1486,7 @@
    "wikipedia": "Navet (film)"
   },
   {
-   "id": "langue-b105",
+   "id": "langue-b098",
    "difficulty": 2,
    "question": "Quel nom désigne le fait d'être aveugle ?",
    "answer": "cécité",
@@ -1602,21 +1500,21 @@
    "wikipedia": "Cécité"
   },
   {
-   "id": "langue-b106",
+   "id": "langue-b099",
    "difficulty": 2,
    "question": "Quel nom désigne le fait d'être chauve ?",
    "answer": "calvitie",
    "accept": [],
    "choices": [
     "chauveté",
-    "alopécie",
+    "chauvinisme",
     "tonsure"
    ],
    "explanation": "Le mot vient du latin calvus, « chauve ».",
    "wikipedia": "Alopécie"
   },
   {
-   "id": "langue-b107",
+   "id": "langue-b100",
    "difficulty": 3,
    "question": "Quel adjectif qualifie ce qui se rapporte au mouton ?",
    "answer": "ovin",
@@ -1630,7 +1528,7 @@
    "wikipedia": "Mouton"
   },
   {
-   "id": "langue-b108",
+   "id": "langue-b101",
    "difficulty": 1,
    "question": "Quel adjectif qualifie ce qui se rapporte au chien ?",
    "answer": "canin",
@@ -1644,7 +1542,7 @@
    "wikipedia": "Chien"
   },
   {
-   "id": "langue-b109",
+   "id": "langue-b102",
    "difficulty": 2,
    "question": "Que mange un animal piscivore ?",
    "answer": "poissons",
@@ -1661,7 +1559,7 @@
    "wikipedia": "Piscivore"
   },
   {
-   "id": "langue-b110",
+   "id": "langue-b103",
    "difficulty": 2,
    "question": "Comment appelle-t-on le meurtre d'un roi ?",
    "answer": "régicide",
@@ -1675,7 +1573,7 @@
    "wikipedia": "Régicide"
   },
   {
-   "id": "langue-b111",
+   "id": "langue-b104",
    "difficulty": 1,
    "question": "Quels animaux étudie un ornithologue ?",
    "answer": "oiseaux",
@@ -1691,7 +1589,7 @@
    "wikipedia": "Ornithologie"
   },
   {
-   "id": "langue-b112",
+   "id": "langue-b105",
    "difficulty": 1,
    "question": "De quelle boisson un œnologue est-il le spécialiste ?",
    "answer": "vin",
@@ -1705,24 +1603,7 @@
    "wikipedia": "Œnologie"
   },
   {
-   "id": "langue-b113",
-   "difficulty": 2,
-   "question": "Qu'analyse un graphologue ?",
-   "answer": "écriture",
-   "accept": [
-    "écritures",
-    "l'écriture manuscrite"
-   ],
-   "choices": [
-    "graphiques",
-    "dessins",
-    "signatures"
-   ],
-   "explanation": "Il prétend deviner le caractère d'une personne d'après sa façon d'écrire.",
-   "wikipedia": "Graphologie"
-  },
-  {
-   "id": "langue-b114",
+   "id": "langue-b106",
    "difficulty": 1,
    "question": "Qu'emprunte-t-on dans une ludothèque ?",
    "answer": "jeux",
@@ -1740,7 +1621,7 @@
    "wikipedia": "Ludothèque"
   },
   {
-   "id": "langue-b115",
+   "id": "langue-b107",
    "difficulty": 1,
    "question": "Comment appelle-t-on l'artiste qui fait parler sa marionnette sans remuer les lèvres ?",
    "answer": "ventriloque",
@@ -1754,7 +1635,7 @@
    "wikipedia": "ventriloque"
   },
   {
-   "id": "langue-b116",
+   "id": "langue-b108",
    "difficulty": 1,
    "question": "Comment appelle-t-on le nom d'emprunt sous lequel un artiste se fait connaître ?",
    "answer": "pseudonyme",
@@ -1772,7 +1653,7 @@
    "wikipedia": "Pseudonyme"
   },
   {
-   "id": "langue-b117",
+   "id": "langue-b109",
    "difficulty": 1,
    "question": "Quelle écriture en relief permet aux aveugles de lire avec les doigts ?",
    "answer": "braille",
@@ -1786,7 +1667,7 @@
    "wikipedia": "Braille"
   },
   {
-   "id": "langue-b118",
+   "id": "langue-b110",
    "difficulty": 2,
    "question": "Quel mot désigne une faute de frappe dans un texte imprimé ?",
    "answer": "coquille",
@@ -1800,7 +1681,7 @@
    "wikipedia": "Coquille (typographie)"
   },
   {
-   "id": "langue-b119",
+   "id": "langue-b111",
    "difficulty": 2,
    "question": "Comment appelle-t-on le fait de copier l'œuvre d'un autre en la faisant passer pour sienne ?",
    "answer": "plagiat",

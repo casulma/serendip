@@ -486,7 +486,7 @@
         "travail"
       ],
       "explanation": "Copain et compagnon ont la même origine latine : celui avec qui l'on partage le pain.",
-      "wikipedia": "Compagnon"
+      "wikipedia": "Compagnonnage"
     },
     {
       "id": "langue-c034",
@@ -521,27 +521,10 @@
         "grande bouche"
       ],
       "explanation": "On retrouve « hippos », le cheval, dans hippodrome et hippique, et « potamos », le fleuve, dans Mésopotamie.",
-      "wikipedia": "Hippopotamidae"
+      "wikipedia": "Hippopotamus amphibius"
     },
     {
       "id": "langue-c036",
-      "difficulty": 3,
-      "question": "Que signifie « dinosaure » en grec ancien ?",
-      "answer": "lézard terrible",
-      "accept": [
-        "terrible lézard",
-        "terriblement grand lézard"
-      ],
-      "choices": [
-        "dragon ancien",
-        "monstre géant",
-        "grand oiseau"
-      ],
-      "explanation": "Le mot a été inventé en 1842 par le savant anglais Richard Owen.",
-      "wikipedia": "Dinosauria"
-    },
-    {
-      "id": "langue-c037",
       "difficulty": 2,
       "question": "De quel mot « vélo » est-il l'abréviation ?",
       "answer": "vélocipède",
@@ -555,7 +538,7 @@
       "wikipedia": "Vélocipède"
     },
     {
-      "id": "langue-c038",
+      "id": "langue-c037",
       "difficulty": 1,
       "question": "De quel mot « métro » est-il l'abréviation ?",
       "answer": "métropolitain",
@@ -571,7 +554,7 @@
       "wikipedia": "Métro de Paris"
     },
     {
-      "id": "langue-c039",
+      "id": "langue-c038",
       "difficulty": 2,
       "question": "De quel mot « cinéma » est-il l'abréviation ?",
       "answer": "cinématographe",
@@ -585,7 +568,7 @@
       "wikipedia": "Caméra Cinématographe"
     },
     {
-      "id": "langue-c040",
+      "id": "langue-c039",
       "difficulty": 1,
       "question": "Le mot « alphabet » est formé des deux premières lettres de quelle langue ?",
       "answer": "grec",
@@ -602,7 +585,7 @@
       "wikipedia": "Alphabet"
     },
     {
-      "id": "langue-c041",
+      "id": "langue-c040",
       "difficulty": 1,
       "question": "De quelle langue viennent les mots « piano », « opéra » et « spaghetti » ?",
       "answer": "italien",
@@ -618,7 +601,7 @@
       "wikipedia": "Italien"
     },
     {
-      "id": "langue-c042",
+      "id": "langue-c041",
       "difficulty": 1,
       "question": "De quelle langue viennent les mots « judo », « karaoké » et « manga » ?",
       "answer": "japonais",
@@ -634,7 +617,7 @@
       "wikipedia": "Karaoké"
     },
     {
-      "id": "langue-c043",
+      "id": "langue-c042",
       "difficulty": 2,
       "question": "De quelle langue viennent les mots « algèbre », « zéro » et « hasard » ?",
       "answer": "arabe",
@@ -647,10 +630,10 @@
         "hébreu"
       ],
       "explanation": "L'arabe a aussi donné au français abricot, café, sucre, magasin et jupe.",
-      "wikipedia": "Mots français d'origine arabe"
+      "wikipedia": "Arabe"
     },
     {
-      "id": "langue-c044",
+      "id": "langue-c043",
       "difficulty": 1,
       "question": "De quelle langue viennent les mots « sieste », « moustique » et « camarade » ?",
       "answer": "espagnol",
@@ -667,7 +650,7 @@
       "wikipedia": "Sieste"
     },
     {
-      "id": "langue-c045",
+      "id": "langue-c044",
       "difficulty": 2,
       "question": "De quelle langue viennent les mots « redingote », « paquebot » et « bifteck » ?",
       "answer": "anglais",
@@ -683,7 +666,7 @@
       "wikipedia": "Redingote"
     },
     {
-      "id": "langue-c046",
+      "id": "langue-c045",
       "difficulty": 3,
       "question": "De quelle langue viennent les mots « kayak », « anorak » et « igloo » ?",
       "answer": "inuit",
@@ -702,7 +685,7 @@
       "wikipedia": "Igloo"
     },
     {
-      "id": "langue-c047",
+      "id": "langue-c046",
       "difficulty": 3,
       "question": "De quelle langue vient le mot « yaourt » ?",
       "answer": "turc",
@@ -718,7 +701,7 @@
       "wikipedia": "Yaourt"
     },
     {
-      "id": "langue-c048",
+      "id": "langue-c047",
       "difficulty": 3,
       "question": "De quelle langue vient le mot « robot » ?",
       "answer": "tchèque",
@@ -734,7 +717,7 @@
       "wikipedia": "Robot"
     },
     {
-      "id": "langue-c049",
+      "id": "langue-c048",
       "difficulty": 2,
       "question": "De quelle langue vient le mot « sauna » ?",
       "answer": "finnois",
@@ -751,7 +734,7 @@
       "wikipedia": "Sauna"
     },
     {
-      "id": "langue-c050",
+      "id": "langue-c049",
       "difficulty": 3,
       "question": "De quelle langue vient le mot « ski » ?",
       "answer": "norvégien",
@@ -767,7 +750,7 @@
       "wikipedia": "Ski"
     },
     {
-      "id": "langue-c051",
+      "id": "langue-c050",
       "difficulty": 2,
       "question": "Quel peuple du Mexique nous a légué les mots « tomate », « chocolat » et « avocat » ?",
       "answer": "Aztèques",
@@ -784,7 +767,7 @@
       "wikipedia": "Nahuatl"
     },
     {
-      "id": "langue-c052",
+      "id": "langue-c051",
       "difficulty": 2,
       "question": "Quelle langue d'Afrique de l'Est nous a donné « safari » et « hakuna matata » ?",
       "answer": "swahili",
@@ -801,7 +784,7 @@
       "wikipedia": "Swahili"
     },
     {
-      "id": "langue-c053",
+      "id": "langue-c052",
       "difficulty": 2,
       "question": "Quel mot désignant une petite fenêtre vient de la question allemande « Was ist das ? » ?",
       "answer": "vasistas",
@@ -815,7 +798,7 @@
       "wikipedia": "Vasistas"
     },
     {
-      "id": "langue-c054",
+      "id": "langue-c053",
       "difficulty": 2,
       "question": "Quel sport doit son nom au mot français « tenez », lancé au moment du service ?",
       "answer": "tennis",
@@ -829,7 +812,7 @@
       "wikipedia": "Tennis"
     },
     {
-      "id": "langue-c055",
+      "id": "langue-c054",
       "difficulty": 2,
       "question": "Quel mot japonais signifiant « vent divin » désigne un pilote-suicide ?",
       "answer": "kamikaze",
@@ -843,7 +826,7 @@
       "wikipedia": "Kamikaze"
     },
     {
-      "id": "langue-c056",
+      "id": "langue-c055",
       "difficulty": 1,
       "question": "Quel mot japonais désigne l'art de plier le papier ?",
       "answer": "origami",
@@ -857,7 +840,7 @@
       "wikipedia": "Origami"
     },
     {
-      "id": "langue-c057",
+      "id": "langue-c056",
       "difficulty": 2,
       "question": "Quel mot français, inventé au Québec, remplace le mot « e-mail » ?",
       "answer": "courriel",
@@ -871,7 +854,7 @@
       "wikipedia": "Courrier électronique"
     },
     {
-      "id": "langue-c058",
+      "id": "langue-c057",
       "difficulty": 2,
       "question": "Quel mot français a été inventé en 1955 pour traduire l'anglais « computer » ?",
       "answer": "ordinateur",
@@ -885,7 +868,7 @@
       "wikipedia": "Ordinateur"
     },
     {
-      "id": "langue-c059",
+      "id": "langue-c058",
       "difficulty": 1,
       "question": "En verlan, que signifie « une meuf » ?",
       "answer": "femme",
@@ -901,7 +884,7 @@
       "wikipedia": "Verlan"
     },
     {
-      "id": "langue-c060",
+      "id": "langue-c059",
       "difficulty": 1,
       "question": "En verlan, que signifie « relou » ?",
       "answer": "lourd",
@@ -915,7 +898,7 @@
       "wikipedia": "Verlan"
     },
     {
-      "id": "langue-c061",
+      "id": "langue-c060",
       "difficulty": 1,
       "question": "Le mot « verlan » est lui-même le verlan de quelle expression ?",
       "answer": "l'envers",
@@ -933,7 +916,7 @@
       "wikipedia": "Verlan"
     },
     {
-      "id": "langue-c062",
+      "id": "langue-c061",
       "difficulty": 1,
       "question": "En argot, que désignent « le fric », « le blé » et « l'oseille » ?",
       "answer": "argent",
@@ -949,7 +932,7 @@
       "wikipedia": "Argot"
     },
     {
-      "id": "langue-c063",
+      "id": "langue-c062",
       "difficulty": 1,
       "question": "En argot, que désigne une « bagnole » ?",
       "answer": "voiture",
@@ -963,10 +946,10 @@
         "valise"
       ],
       "explanation": "On dit aussi une caisse, une tire ou une chignole.",
-      "wikipedia": "Bagnole"
+      "wikipedia": "Automobile"
     },
     {
-      "id": "langue-c064",
+      "id": "langue-c063",
       "difficulty": 1,
       "question": "En argot, que sont des « godasses » ou des « pompes » ?",
       "answer": "chaussures",
@@ -983,7 +966,7 @@
       "wikipedia": "Chaussure"
     },
     {
-      "id": "langue-c065",
+      "id": "langue-c064",
       "difficulty": 1,
       "question": "En argot, quelle boisson appelle-t-on « le pinard » ?",
       "answer": "vin",
@@ -1000,7 +983,7 @@
       "wikipedia": "Pinard (vin)"
     },
     {
-      "id": "langue-c066",
+      "id": "langue-c065",
       "difficulty": 1,
       "question": "En argot, quel animal est un « clébard » ?",
       "answer": "chien",
@@ -1014,7 +997,7 @@
       "wikipedia": "Chien"
     },
     {
-      "id": "langue-c067",
+      "id": "langue-c066",
       "difficulty": 1,
       "question": "Dans quelle province du Canada le français est-il la seule langue officielle ?",
       "answer": "Québec",
@@ -1030,7 +1013,7 @@
       "wikipedia": "Québec"
     },
     {
-      "id": "langue-c068",
+      "id": "langue-c067",
       "difficulty": 2,
       "question": "Combien de langues nationales la Suisse compte-t-elle ?",
       "answer": "quatre",
@@ -1046,7 +1029,7 @@
       "wikipedia": "Langues en Suisse"
     },
     {
-      "id": "langue-c069",
+      "id": "langue-c068",
       "difficulty": 3,
       "question": "Combien de langues officielles la Belgique compte-t-elle ?",
       "answer": "trois",
@@ -1062,7 +1045,7 @@
       "wikipedia": "Langues en Belgique"
     },
     {
-      "id": "langue-c070",
+      "id": "langue-c069",
       "difficulty": 3,
       "question": "Quelle langue parle-t-on en Iran ?",
       "answer": "persan",
@@ -1080,7 +1063,7 @@
       "wikipedia": "Persan"
     },
     {
-      "id": "langue-c071",
+      "id": "langue-c070",
       "difficulty": 2,
       "question": "Quelle est la langue la plus parlée en Inde ?",
       "answer": "hindi",
@@ -1097,7 +1080,7 @@
       "wikipedia": "Hindi"
     },
     {
-      "id": "langue-c072",
+      "id": "langue-c071",
       "difficulty": 3,
       "question": "Quelle langue a été inventée par le docteur Zamenhof pour être parlée dans le monde entier ?",
       "answer": "espéranto",
@@ -1114,7 +1097,7 @@
       "wikipedia": "Espéranto"
     },
     {
-      "id": "langue-c073",
+      "id": "langue-c072",
       "difficulty": 1,
       "question": "Quelle langue ancienne apprend-on en récitant « rosa, rosa, rosam » ?",
       "answer": "latin",
@@ -1130,7 +1113,7 @@
       "wikipedia": "Latin"
     },
     {
-      "id": "langue-c074",
+      "id": "langue-c073",
       "difficulty": 1,
       "question": "Quelle région de France est le pays des Ch'tis ?",
       "answer": "Nord",
@@ -1148,7 +1131,7 @@
       "wikipedia": "Bienvenue chez les Ch'tis"
     },
     {
-      "id": "langue-c075",
+      "id": "langue-c074",
       "difficulty": 1,
       "question": "Quelle langue régionale parle-t-on à Biarritz comme à Bilbao ?",
       "answer": "basque",
@@ -1165,7 +1148,7 @@
       "wikipedia": "Basque"
     },
     {
-      "id": "langue-c076",
+      "id": "langue-c075",
       "difficulty": 2,
       "question": "Quelle langue parle-t-on à Barcelone, en plus de l'espagnol ?",
       "answer": "catalan",
@@ -1181,7 +1164,7 @@
       "wikipedia": "Catalan"
     },
     {
-      "id": "langue-c077",
+      "id": "langue-c076",
       "difficulty": 2,
       "question": "Quelle langue parle-t-on en Haïti, avec le français ?",
       "answer": "créole",
@@ -1198,7 +1181,7 @@
       "wikipedia": "Créole haïtien"
     },
     {
-      "id": "langue-c078",
+      "id": "langue-c077",
       "difficulty": 3,
       "question": "Quelle langue parlait Jésus ?",
       "answer": "araméen",
@@ -1214,7 +1197,7 @@
       "wikipedia": "Araméen"
     },
     {
-      "id": "langue-c079",
+      "id": "langue-c078",
       "difficulty": 1,
       "question": "Combien de voyelles l'alphabet français compte-t-il ?",
       "answer": "six",
@@ -1230,7 +1213,7 @@
       "wikipedia": "Alphabet du français"
     },
     {
-      "id": "langue-c080",
+      "id": "langue-c079",
       "difficulty": 1,
       "question": "Quelle est la première lettre de l'alphabet grec ?",
       "answer": "alpha",
@@ -1244,7 +1227,7 @@
       "wikipedia": "Alpha"
     },
     {
-      "id": "langue-c081",
+      "id": "langue-c080",
       "difficulty": 2,
       "question": "Quelle est la dernière lettre de l'alphabet grec ?",
       "answer": "oméga",
@@ -1258,7 +1241,7 @@
       "wikipedia": "Oméga"
     },
     {
-      "id": "langue-c082",
+      "id": "langue-c081",
       "difficulty": 2,
       "question": "Quel alphabet utilise-t-on pour écrire le russe ?",
       "answer": "cyrillique",
@@ -1274,7 +1257,7 @@
       "wikipedia": "Alphabet cyrillique"
     },
     {
-      "id": "langue-c083",
+      "id": "langue-c082",
       "difficulty": 1,
       "question": "Dans quel sens écrit-on l'arabe ?",
       "answer": "de droite à gauche",
@@ -1292,7 +1275,7 @@
       "wikipedia": "Alphabet arabe"
     },
     {
-      "id": "langue-c084",
+      "id": "langue-c083",
       "difficulty": 2,
       "question": "Quel signe surmonte le n de l'espagnol « señor » ?",
       "answer": "tilde",
@@ -1306,7 +1289,7 @@
       "wikipedia": "Tilde"
     },
     {
-      "id": "langue-c085",
+      "id": "langue-c084",
       "difficulty": 2,
       "question": "Dans l'alphabet des pilotes d'avion, quel prénom désigne la lettre R ?",
       "answer": "Roméo",
@@ -1322,7 +1305,7 @@
       "wikipedia": "Alphabet radiotéléphonique international"
     },
     {
-      "id": "langue-c086",
+      "id": "langue-c085",
       "difficulty": 1,
       "question": "Que signifie « gracias » en espagnol ?",
       "answer": "merci",
@@ -1333,10 +1316,10 @@
         "au revoir"
       ],
       "explanation": "Pour répondre, on dit « de nada » : de rien.",
-      "wikipedia": "Espagnol"
+      "wikipedia": "Remerciement"
     },
     {
-      "id": "langue-c087",
+      "id": "langue-c086",
       "difficulty": 1,
       "question": "Quel mot italien sert à dire aussi bien bonjour qu'au revoir ?",
       "answer": "ciao",
@@ -1352,7 +1335,7 @@
       "wikipedia": "Ciao"
     },
     {
-      "id": "langue-c088",
+      "id": "langue-c087",
       "difficulty": 1,
       "question": "Dans quelle langue dit-on « danke » pour dire merci ?",
       "answer": "allemand",
@@ -1368,7 +1351,7 @@
       "wikipedia": "Allemand"
     },
     {
-      "id": "langue-c089",
+      "id": "langue-c088",
       "difficulty": 1,
       "question": "Dans quelle langue dit-on « da » pour oui et « niet » pour non ?",
       "answer": "russe",
@@ -1384,7 +1367,7 @@
       "wikipedia": "Russe"
     },
     {
-      "id": "langue-c090",
+      "id": "langue-c089",
       "difficulty": 2,
       "question": "Dans quelle langue dit-on « shalom » pour saluer quelqu'un ?",
       "answer": "hébreu",
@@ -1400,7 +1383,7 @@
       "wikipedia": "Shalom"
     },
     {
-      "id": "langue-c091",
+      "id": "langue-c090",
       "difficulty": 1,
       "question": "Dans quel archipel américain se salue-t-on en disant « aloha » ?",
       "answer": "Hawaï",
@@ -1417,23 +1400,7 @@
       "wikipedia": "Aloha"
     },
     {
-      "id": "langue-c092",
-      "difficulty": 1,
-      "question": "Que signifie « amigo » en espagnol ?",
-      "answer": "ami",
-      "accept": [
-        "copain"
-      ],
-      "choices": [
-        "frère",
-        "amour",
-        "voisin"
-      ],
-      "explanation": "Au féminin, on dit « amiga ».",
-      "wikipedia": "Espagnol"
-    },
-    {
-      "id": "langue-c093",
+      "id": "langue-c091",
       "difficulty": 1,
       "question": "Que signifie « fiesta » en espagnol ?",
       "answer": "fête",
@@ -1449,24 +1416,7 @@
       "wikipedia": "Fête"
     },
     {
-      "id": "langue-c094",
-      "difficulty": 1,
-      "question": "Que signifie « mañana » en espagnol ?",
-      "answer": "demain",
-      "accept": [
-        "matin",
-        "le matin"
-      ],
-      "choices": [
-        "hier",
-        "aujourd'hui",
-        "jamais"
-      ],
-      "explanation": "Le mot veut aussi dire « matin » : « mañana por la mañana », c'est demain matin.",
-      "wikipedia": "Espagnol"
-    },
-    {
-      "id": "langue-c095",
+      "id": "langue-c092",
       "difficulty": 1,
       "question": "Que signifie « Feliz Navidad » en espagnol ?",
       "answer": "Joyeux Noël",
@@ -1482,7 +1432,7 @@
       "wikipedia": "Feliz Navidad"
     },
     {
-      "id": "langue-c096",
+      "id": "langue-c093",
       "difficulty": 1,
       "question": "Que signifie « ti amo » en italien ?",
       "answer": "je t'aime",
@@ -1493,10 +1443,10 @@
         "tu es belle"
       ],
       "explanation": "C'est le titre d'un tube d'Umberto Tozzi, sorti en 1977.",
-      "wikipedia": "Ti amo"
+      "wikipedia": "Ti amo (chanson d'Umberto Tozzi)"
     },
     {
-      "id": "langue-c097",
+      "id": "langue-c094",
       "difficulty": 1,
       "question": "Que signifie le nom de la ville de Los Angeles en espagnol ?",
       "answer": "les anges",
@@ -1512,7 +1462,7 @@
       "wikipedia": "Los Angeles"
     },
     {
-      "id": "langue-c098",
+      "id": "langue-c095",
       "difficulty": 1,
       "question": "Que signifie « Casablanca » en espagnol ?",
       "answer": "maison blanche",
@@ -1528,7 +1478,7 @@
       "wikipedia": "Casablanca"
     },
     {
-      "id": "langue-c099",
+      "id": "langue-c096",
       "difficulty": 1,
       "question": "Que signifie « Costa Rica » en espagnol ?",
       "answer": "côte riche",
@@ -1544,7 +1494,7 @@
       "wikipedia": "Costa Rica"
     },
     {
-      "id": "langue-c100",
+      "id": "langue-c097",
       "difficulty": 2,
       "question": "Que signifie le mot « Sahara » en arabe ?",
       "answer": "désert",
@@ -1560,7 +1510,7 @@
       "wikipedia": "Sahara"
     },
     {
-      "id": "langue-c101",
+      "id": "langue-c098",
       "difficulty": 1,
       "question": "Que signifie mot à mot « hot-dog » en anglais ?",
       "answer": "chien chaud",
@@ -1574,7 +1524,7 @@
       "wikipedia": "Hot-dog"
     },
     {
-      "id": "langue-c102",
+      "id": "langue-c099",
       "difficulty": 1,
       "question": "Que signifie « basket » en anglais, comme dans « basket-ball » ?",
       "answer": "panier",
@@ -1588,7 +1538,7 @@
       "wikipedia": "Basket-ball"
     },
     {
-      "id": "langue-c103",
+      "id": "langue-c100",
       "difficulty": 1,
       "question": "Que signifie « cheese », que l'on dit pour sourire sur les photos ?",
       "answer": "fromage",
@@ -1602,7 +1552,7 @@
       "wikipedia": "Fromage"
     },
     {
-      "id": "langue-c104",
+      "id": "langue-c101",
       "difficulty": 1,
       "question": "Que signifie « Black Friday » en anglais ?",
       "answer": "vendredi noir",
@@ -1613,10 +1563,10 @@
         "jour noir"
       ],
       "explanation": "Cette journée de soldes vient des États-Unis, où elle suit la fête de Thanksgiving.",
-      "wikipedia": "Black Friday"
+      "wikipedia": "Black Friday (commerce)"
     },
     {
-      "id": "langue-c105",
+      "id": "langue-c102",
       "difficulty": 1,
       "question": "Quel fruit les Anglais appellent-ils « pineapple » ?",
       "answer": "ananas",
@@ -1630,7 +1580,7 @@
       "wikipedia": "Ananas"
     },
     {
-      "id": "langue-c106",
+      "id": "langue-c103",
       "difficulty": 2,
       "question": "Quel fruit les Anglais appellent-ils « grape » ?",
       "answer": "raisin",
@@ -1644,7 +1594,7 @@
       "wikipedia": "Raisin"
     },
     {
-      "id": "langue-c107",
+      "id": "langue-c104",
       "difficulty": 2,
       "question": "Que signifie le mot anglais « library » ?",
       "answer": "bibliothèque",
@@ -1655,10 +1605,10 @@
         "livre"
       ],
       "explanation": "C'est un faux ami célèbre : la librairie, elle, se dit « bookshop ».",
-      "wikipedia": "Faux-ami"
+      "wikipedia": "Bibliothèque"
     },
     {
-      "id": "langue-c108",
+      "id": "langue-c105",
       "difficulty": 2,
       "question": "Que signifie « sweat » en anglais, comme dans « sweat-shirt » ?",
       "answer": "sueur",
@@ -1676,7 +1626,7 @@
       "wikipedia": "Sweat-shirt"
     },
     {
-      "id": "langue-c109",
+      "id": "langue-c106",
       "difficulty": 1,
       "question": "Comment dit-on « Noël » en anglais ?",
       "answer": "Christmas",
@@ -1692,7 +1642,7 @@
       "wikipedia": "Noël"
     },
     {
-      "id": "langue-c110",
+      "id": "langue-c107",
       "difficulty": 2,
       "question": "Que signifie « El Niño », le nom d'un phénomène climatique du Pacifique ?",
       "answer": "l'enfant",

@@ -2,6 +2,1334 @@
  "category": "sciences",
  "questions": [
   {
+   "id": "sciences-a002",
+   "difficulty": 2,
+   "question": "Quel est le plus grand organe du corps humain ?",
+   "answer": "peau",
+   "accept": [],
+   "choices": [
+    "foie",
+    "intestin",
+    "poumon"
+   ],
+   "explanation": "Étalée, la peau d'un adulte couvrirait près de deux mètres carrés.",
+   "wikipedia": "Peau"
+  },
+  {
+   "id": "sciences-a003",
+   "difficulty": 1,
+   "question": "Quel organe est touché par une hépatite ?",
+   "answer": "foie",
+   "accept": [],
+   "choices": [
+    "rein",
+    "estomac",
+    "poumon"
+   ],
+   "explanation": "Le foie a un talent rare : il peut se régénérer, même après qu'on en a retiré une grande partie.",
+   "wikipedia": "Foie"
+  },
+  {
+   "id": "sciences-a004",
+   "difficulty": 2,
+   "question": "Quel organe fabrique l'insuline ?",
+   "answer": "pancréas",
+   "accept": [],
+   "choices": [
+    "foie",
+    "rein",
+    "rate"
+   ],
+   "explanation": "Caché derrière l'estomac, le pancréas fabrique aussi des sucs indispensables à la digestion.",
+   "wikipedia": "Pancréas"
+  },
+  {
+   "id": "sciences-a005",
+   "difficulty": 3,
+   "question": "Quel est l'organe le plus greffé en France ?",
+   "answer": "rein",
+   "accept": [
+    "reins"
+   ],
+   "choices": [
+    "foie",
+    "cœur",
+    "poumon"
+   ],
+   "explanation": "On peut le donner de son vivant, puisqu'un seul rein suffit pour vivre normalement.",
+   "wikipedia": "Transplantation rénale"
+  },
+  {
+   "id": "sciences-a006",
+   "difficulty": 1,
+   "question": "Quel organe en forme de poche reçoit les aliments que l'on avale ?",
+   "answer": "estomac",
+   "accept": [],
+   "choices": [
+    "intestin",
+    "foie",
+    "vessie"
+   ],
+   "explanation": "Son suc est si acide que l'estomac doit s'en protéger lui-même par une couche de mucus.",
+   "wikipedia": "Estomac"
+  },
+  {
+   "id": "sciences-a007",
+   "difficulty": 2,
+   "question": "Quel organe voisin de l'estomac porte le même nom que la femelle du rat ?",
+   "answer": "rate",
+   "accept": [],
+   "choices": [
+    "foie",
+    "pancréas",
+    "vésicule"
+   ],
+   "explanation": "On peut vivre sans rate ; quant à « se dilater la rate », cela veut dire rire aux éclats.",
+   "wikipedia": "Rate"
+  },
+  {
+   "id": "sciences-a009",
+   "difficulty": 3,
+   "question": "Quelle glande en forme de papillon se trouve à la base du cou ?",
+   "answer": "thyroïde",
+   "accept": [],
+   "choices": [
+    "hypophyse",
+    "thymus",
+    "pancréas"
+   ],
+   "explanation": "Elle a besoin d'iode pour fonctionner, d'où les comprimés d'iode distribués près des centrales nucléaires.",
+   "wikipedia": "Glande thyroïde"
+  },
+  {
+   "id": "sciences-a010",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le petit bout de chair qui pend au fond de la gorge ?",
+   "answer": "luette",
+   "accept": [
+    "uvule"
+   ],
+   "choices": [
+    "glotte",
+    "amygdale",
+    "épiglotte"
+   ],
+   "explanation": "Quand on avale, elle se relève pour empêcher les aliments de remonter dans le nez.",
+   "wikipedia": "Luette"
+  },
+  {
+   "id": "sciences-a011",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les cellules nerveuses du cerveau ?",
+   "answer": "neurones",
+   "accept": [
+    "neurone"
+   ],
+   "choices": [
+    "synapses",
+    "globules",
+    "ganglions"
+   ],
+   "explanation": "Notre cerveau en contient environ 86 milliards.",
+   "wikipedia": "Neurone"
+  },
+  {
+   "id": "sciences-a012",
+   "difficulty": 2,
+   "question": "Quel organe consomme à lui seul environ un cinquième de notre énergie ?",
+   "answer": "cerveau",
+   "accept": [],
+   "choices": [
+    "cœur",
+    "foie",
+    "estomac"
+   ],
+   "explanation": "Il ne pèse pourtant qu'environ 2 % du poids du corps.",
+   "wikipedia": "Cerveau humain"
+  },
+  {
+   "id": "sciences-a013",
+   "difficulty": 2,
+   "question": "Quel est l'os le plus long du corps humain ?",
+   "answer": "fémur",
+   "accept": [],
+   "choices": [
+    "tibia",
+    "humérus",
+    "péroné"
+   ],
+   "explanation": "L'os de la cuisse est aussi le plus solide du squelette.",
+   "wikipedia": "Fémur"
+  },
+  {
+   "id": "sciences-a014",
+   "difficulty": 1,
+   "question": "Quel petit os protège l'avant du genou ?",
+   "answer": "rotule",
+   "accept": [
+    "patella"
+   ],
+   "choices": [
+    "ménisque",
+    "péroné",
+    "tibia"
+   ],
+   "explanation": "Son nom vient du latin et signifie « petite roue ».",
+   "wikipedia": "Patella (os)"
+  },
+  {
+   "id": "sciences-a015",
+   "difficulty": 2,
+   "question": "Quel os relie l'épaule au sternum et se casse souvent lors des chutes à vélo ?",
+   "answer": "clavicule",
+   "accept": [],
+   "choices": [
+    "omoplate",
+    "humérus",
+    "côte"
+   ],
+   "explanation": "Son nom signifie « petite clé » en latin.",
+   "wikipedia": "Clavicule"
+  },
+  {
+   "id": "sciences-a016",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les os empilés qui forment la colonne du dos ?",
+   "answer": "vertèbres",
+   "accept": [
+    "vertèbre"
+   ],
+   "choices": [
+    "côtes",
+    "disques",
+    "phalanges"
+   ],
+   "explanation": "Nous en avons sept dans le cou, exactement comme la girafe : les siennes sont simplement bien plus longues.",
+   "wikipedia": "Vertèbre cervicale"
+  },
+  {
+   "id": "sciences-a017",
+   "difficulty": 2,
+   "question": "Quel petit os termine la colonne vertébrale, tout en bas du dos ?",
+   "answer": "coccyx",
+   "accept": [],
+   "choices": [
+    "sacrum",
+    "bassin",
+    "sternum"
+   ],
+   "explanation": "Le coccyx est un vestige de la queue de nos lointains ancêtres.",
+   "wikipedia": "Coccyx"
+  },
+  {
+   "id": "sciences-a018",
+   "difficulty": 3,
+   "question": "Dans quelle partie du corps se trouve l'étrier, le plus petit os humain ?",
+   "answer": "oreille",
+   "accept": [
+    "oreilles"
+   ],
+   "choices": [
+    "nez",
+    "pied",
+    "main"
+   ],
+   "explanation": "Il voisine avec deux autres osselets aux noms d'outils : le marteau et l'enclume.",
+   "wikipedia": "Étrier (os)"
+  },
+  {
+   "id": "sciences-a020",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le plus petit doigt de la main ?",
+   "answer": "auriculaire",
+   "accept": [],
+   "choices": [
+    "annulaire",
+    "index",
+    "majeur"
+   ],
+   "explanation": "Son nom vient du mot oreille : c'est le seul doigt assez fin pour s'y glisser.",
+   "wikipedia": "Auriculaire (anatomie)"
+  },
+  {
+   "id": "sciences-a021",
+   "difficulty": 1,
+   "question": "Quel muscle du bras gonfle-t-on pour montrer sa force ?",
+   "answer": "biceps",
+   "accept": [],
+   "choices": [
+    "triceps",
+    "quadriceps",
+    "deltoïde"
+   ],
+   "explanation": "Son nom signifie « deux têtes » en latin, car ce muscle s'attache en haut par deux tendons.",
+   "wikipedia": "Muscle biceps brachial"
+  },
+  {
+   "id": "sciences-a022",
+   "difficulty": 1,
+   "question": "Quels muscles du ventre dessinent la fameuse « tablette de chocolat » ?",
+   "answer": "abdominaux",
+   "accept": [
+    "abdos"
+   ],
+   "choices": [
+    "pectoraux",
+    "dorsaux",
+    "fessiers"
+   ],
+   "explanation": "Tout le monde possède cette tablette : elle est simplement cachée sous une couche de graisse plus ou moins épaisse.",
+   "wikipedia": "Muscle droit de l'abdomen"
+  },
+  {
+   "id": "sciences-a023",
+   "difficulty": 3,
+   "question": "Quel muscle, situé sous les poumons, est responsable du hoquet ?",
+   "answer": "diaphragme",
+   "accept": [],
+   "choices": [
+    "pectoral",
+    "trapèze",
+    "grand dorsal"
+   ],
+   "explanation": "Le record appartient à un Américain, Charles Osborne, qui a eu le hoquet pendant 68 ans.",
+   "wikipedia": "Hoquet"
+  },
+  {
+   "id": "sciences-a025",
+   "difficulty": 2,
+   "question": "Quel pigment donne sa couleur à la peau quand on bronze ?",
+   "answer": "mélanine",
+   "accept": [],
+   "choices": [
+    "kératine",
+    "chlorophylle",
+    "hémoglobine"
+   ],
+   "explanation": "Le bronzage est une défense : la peau fabrique davantage de mélanine pour se protéger des ultraviolets.",
+   "wikipedia": "Mélanine"
+  },
+  {
+   "id": "sciences-a026",
+   "difficulty": 3,
+   "question": "De quelle matière sont faits les cheveux et les ongles ?",
+   "answer": "kératine",
+   "accept": [],
+   "choices": [
+    "collagène",
+    "cartilage",
+    "calcium"
+   ],
+   "explanation": "La kératine compose aussi les cornes, les plumes et les écailles des animaux.",
+   "wikipedia": "Kératine"
+  },
+  {
+   "id": "sciences-a027",
+   "difficulty": 1,
+   "question": "Quels rayons du soleil provoquent les coups de soleil ?",
+   "answer": "ultraviolets",
+   "accept": [
+    "UV",
+    "ultraviolet",
+    "rayons ultraviolets",
+    "rayons UV"
+   ],
+   "choices": [
+    "infrarouges",
+    "rayons X",
+    "rayons gamma"
+   ],
+   "explanation": "Ils traversent les nuages : on peut donc attraper un coup de soleil par temps couvert.",
+   "wikipedia": "Coup de soleil"
+  },
+  {
+   "id": "sciences-a029",
+   "difficulty": 1,
+   "question": "Quel oiseau de basse-cour a donné son nom à la chair hérissée par le froid ?",
+   "answer": "poule",
+   "accept": [],
+   "choices": [
+    "oie",
+    "canard",
+    "dinde"
+   ],
+   "explanation": "Les Anglais, eux, parlent de « chair d'oie ».",
+   "wikipedia": "Chair de poule"
+  },
+  {
+   "id": "sciences-a030",
+   "difficulty": 1,
+   "question": "Quel fruit a donné son nom à la bosse visible sur le cou des hommes ?",
+   "answer": "pomme",
+   "accept": [
+    "pomme d'Adam"
+   ],
+   "choices": [
+    "poire",
+    "noix",
+    "figue"
+   ],
+   "explanation": "Selon la légende, un morceau du fruit défendu serait resté coincé dans la gorge d'Adam.",
+   "wikipedia": "Proéminence laryngée du cartilage thyroïde"
+  },
+  {
+   "id": "sciences-a034",
+   "difficulty": 1,
+   "question": "Quelle partie colorée de l'œil porte le nom d'une fleur ?",
+   "answer": "iris",
+   "accept": [],
+   "choices": [
+    "pupille",
+    "rétine",
+    "cornée"
+   ],
+   "explanation": "Iris était, chez les Grecs, la messagère des dieux et la déesse de l'arc-en-ciel.",
+   "wikipedia": "Iris (anatomie)"
+  },
+  {
+   "id": "sciences-a035",
+   "difficulty": 3,
+   "question": "Quelle lentille naturelle de l'œil devient opaque en cas de cataracte ?",
+   "answer": "cristallin",
+   "accept": [],
+   "choices": [
+    "cornée",
+    "rétine",
+    "iris"
+   ],
+   "explanation": "L'opération, qui remplace le cristallin par un implant, est l'une des plus pratiquées en France.",
+   "wikipedia": "Cataracte (maladie)"
+  },
+  {
+   "id": "sciences-a036",
+   "difficulty": 2,
+   "question": "Quel défaut de la vue empêche de voir net de loin ?",
+   "answer": "myopie",
+   "accept": [],
+   "choices": [
+    "presbytie",
+    "hypermétropie",
+    "astigmatisme"
+   ],
+   "explanation": "La myopie progresse partout dans le monde, notamment parce que les enfants passent moins de temps dehors.",
+   "wikipedia": "Myopie"
+  },
+  {
+   "id": "sciences-a037",
+   "difficulty": 1,
+   "question": "Quel trouble de la vue fait confondre le rouge et le vert ?",
+   "answer": "daltonisme",
+   "accept": [],
+   "choices": [
+    "strabisme",
+    "astigmatisme",
+    "myopie"
+   ],
+   "explanation": "Il porte le nom du chimiste anglais John Dalton, qui en était lui-même atteint, et touche surtout les hommes.",
+   "wikipedia": "Daltonisme"
+  },
+  {
+   "id": "sciences-a039",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on un sifflement que l'on entend en permanence dans l'oreille ?",
+   "answer": "acouphène",
+   "accept": [
+    "acouphènes"
+   ],
+   "choices": [
+    "otite",
+    "vertige",
+    "larsen"
+   ],
+   "explanation": "Ce bruit n'existe que pour celui qui l'entend.",
+   "wikipedia": "Acouphène"
+  },
+  {
+   "id": "sciences-a040",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les petits reliefs de la langue qui perçoivent les saveurs ?",
+   "answer": "papilles",
+   "accept": [
+    "papilles gustatives",
+    "papille"
+   ],
+   "choices": [
+    "pupilles",
+    "amygdales",
+    "glandes"
+   ],
+   "explanation": "Elles distinguent cinq saveurs : sucré, salé, acide, amer et umami, un mot japonais.",
+   "wikipedia": "Langue (anatomie humaine)"
+  },
+  {
+   "id": "sciences-a041",
+   "difficulty": 3,
+   "question": "Quel groupe sanguin est dit « donneur universel » ?",
+   "answer": "O",
+   "accept": [
+    "O négatif",
+    "O-",
+    "0",
+    "zéro"
+   ],
+   "choices": [
+    "A",
+    "AB",
+    "B"
+   ],
+   "explanation": "À l'inverse, le groupe AB est dit receveur universel.",
+   "wikipedia": "Groupe sanguin"
+  },
+  {
+   "id": "sciences-a042",
+   "difficulty": 1,
+   "question": "Quelles cellules du sang défendent le corps contre les microbes ?",
+   "answer": "globules blancs",
+   "accept": [
+    "leucocytes",
+    "blancs"
+   ],
+   "choices": [
+    "globules rouges",
+    "plaquettes",
+    "anticorps"
+   ],
+   "explanation": "Ils sont bien moins nombreux que les globules rouges, mais ce sont les soldats du système immunitaire.",
+   "wikipedia": "Leucocyte"
+  },
+  {
+   "id": "sciences-a043",
+   "difficulty": 2,
+   "question": "Environ combien de litres de sang le corps d'un adulte contient-il ?",
+   "answer": "5 litres",
+   "accept": [
+    "5",
+    "cinq",
+    "cinq litres"
+   ],
+   "choices": [
+    "3 litres",
+    "8 litres",
+    "12 litres"
+   ],
+   "explanation": "Lors d'un don du sang, on en prélève un peu moins d'un demi-litre.",
+   "wikipedia": "Sang"
+  },
+  {
+   "id": "sciences-a044",
+   "difficulty": 1,
+   "question": "Quelle graisse du sang bouche les artères quand elle est en excès ?",
+   "answer": "cholestérol",
+   "accept": [],
+   "choices": [
+    "glucose",
+    "urée",
+    "fer"
+   ],
+   "explanation": "Il n'est pas qu'un ennemi : le corps en fabrique lui-même, car toutes nos cellules en ont besoin.",
+   "wikipedia": "Cholestérol"
+  },
+  {
+   "id": "sciences-a045",
+   "difficulty": 1,
+   "question": "Sous quel nom médical désigne-t-on la crise cardiaque ?",
+   "answer": "infarctus",
+   "accept": [
+    "infarctus du myocarde"
+   ],
+   "choices": [
+    "AVC",
+    "embolie",
+    "anévrisme"
+   ],
+   "explanation": "Il survient quand une artère qui nourrit le cœur se bouche.",
+   "wikipedia": "Infarctus du myocarde"
+  },
+  {
+   "id": "sciences-a046",
+   "difficulty": 3,
+   "question": "Quelle hormone est surnommée « l'hormone du sommeil » ?",
+   "answer": "mélatonine",
+   "accept": [],
+   "choices": [
+    "sérotonine",
+    "adrénaline",
+    "mélanine"
+   ],
+   "explanation": "Notre cerveau la fabrique quand la nuit tombe ; la lumière freine sa production.",
+   "wikipedia": "Mélatonine"
+  },
+  {
+   "id": "sciences-a047",
+   "difficulty": 2,
+   "question": "Combien de dents compte la dentition complète d'un adulte ?",
+   "answer": "32",
+   "accept": [
+    "trente-deux"
+   ],
+   "choices": [
+    "28",
+    "30",
+    "36"
+   ],
+   "explanation": "Un enfant, lui, n'a que 20 dents de lait.",
+   "wikipedia": "dent (anatomie humaine)"
+  },
+  {
+   "id": "sciences-a048",
+   "difficulty": 1,
+   "question": "Quelles dents poussent en dernier, souvent à l'âge adulte ?",
+   "answer": "dents de sagesse",
+   "accept": [
+    "sagesse"
+   ],
+   "choices": [
+    "dents de lait",
+    "canines",
+    "incisives"
+   ],
+   "explanation": "Elles doivent leur nom à leur arrivée tardive, à un âge où l'on est censé être devenu sage.",
+   "wikipedia": "Dent de sagesse"
+  },
+  {
+   "id": "sciences-a049",
+   "difficulty": 1,
+   "question": "Quelle matière très dure recouvre nos dents ?",
+   "answer": "émail",
+   "accept": [],
+   "choices": [
+    "ivoire",
+    "calcaire",
+    "nacre"
+   ],
+   "explanation": "L'émail est la substance la plus dure du corps humain.",
+   "wikipedia": "Émail dentaire"
+  },
+  {
+   "id": "sciences-a051",
+   "difficulty": 1,
+   "question": "Quel minéral, abondant dans le lait, fortifie les os ?",
+   "answer": "calcium",
+   "accept": [],
+   "choices": [
+    "fer",
+    "magnésium",
+    "potassium"
+   ],
+   "explanation": "Presque tout le calcium de notre corps, environ 99 %, se trouve dans les os et les dents.",
+   "wikipedia": "Calcium"
+  },
+  {
+   "id": "sciences-a053",
+   "difficulty": 2,
+   "question": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+   "answer": "D",
+   "accept": [
+    "vitamine D"
+   ],
+   "choices": [
+    "C",
+    "A",
+    "E"
+   ],
+   "explanation": "Elle aide à fixer le calcium sur les os : en manquer provoque chez l'enfant le rachitisme.",
+   "wikipedia": "Vitamine D"
+  },
+  {
+   "id": "sciences-a054",
+   "difficulty": 2,
+   "question": "Quelle maladie des marins était due au manque de vitamine C ?",
+   "answer": "scorbut",
+   "accept": [],
+   "choices": [
+    "choléra",
+    "typhus",
+    "rachitisme"
+   ],
+   "explanation": "La marine anglaise l'a combattu en distribuant du jus de citron à ses équipages.",
+   "wikipedia": "Scorbut"
+  },
+  {
+   "id": "sciences-a055",
+   "difficulty": 1,
+   "question": "Combien de fruits et légumes par jour est-il recommandé de manger ?",
+   "answer": "cinq",
+   "accept": [
+    "5"
+   ],
+   "choices": [
+    "trois",
+    "sept",
+    "dix"
+   ],
+   "explanation": "Ce repère vient d'un programme de santé publique lancé en France en 2001.",
+   "wikipedia": "Programme national nutrition santé"
+  },
+  {
+   "id": "sciences-a056",
+   "difficulty": 1,
+   "question": "Quelle substance du tabac rend les fumeurs dépendants ?",
+   "answer": "nicotine",
+   "accept": [],
+   "choices": [
+    "goudron",
+    "caféine",
+    "monoxyde de carbone"
+   ],
+   "explanation": "Elle doit son nom à Jean Nicot, qui introduisit le tabac à la cour de France au XVIe siècle.",
+   "wikipedia": "Nicotine"
+  },
+  {
+   "id": "sciences-a057",
+   "difficulty": 3,
+   "question": "Que mesure-t-on en calories ?",
+   "answer": "énergie",
+   "accept": [
+    "l'énergie"
+   ],
+   "choices": [
+    "poids",
+    "graisse",
+    "sucre"
+   ],
+   "explanation": "À l'origine, une calorie est l'énergie nécessaire pour réchauffer d'un degré un gramme d'eau.",
+   "wikipedia": "Calorie"
+  },
+  {
+   "id": "sciences-a058",
+   "difficulty": 3,
+   "question": "Quelle est la boisson la plus bue dans le monde après l'eau ?",
+   "answer": "thé",
+   "accept": [],
+   "choices": [
+    "café",
+    "bière",
+    "lait"
+   ],
+   "explanation": "Selon la légende, un empereur chinois l'aurait découvert quand des feuilles sont tombées dans son eau chaude.",
+   "wikipedia": "Thé"
+  },
+  {
+   "id": "sciences-a059",
+   "difficulty": 1,
+   "question": "Quelle maladie, qui porte le nom d'un médecin allemand, efface peu à peu la mémoire ?",
+   "answer": "Alzheimer",
+   "accept": [
+    "maladie d'Alzheimer"
+   ],
+   "choices": [
+    "Parkinson",
+    "Charcot",
+    "Huntington"
+   ],
+   "explanation": "Le docteur Alois Alzheimer l'a décrite pour la première fois en 1906.",
+   "wikipedia": "Maladie d'Alzheimer"
+  },
+  {
+   "id": "sciences-a060",
+   "difficulty": 1,
+   "question": "Quelle maladie du cerveau est connue pour les tremblements qu'elle provoque ?",
+   "answer": "Parkinson",
+   "accept": [
+    "maladie de Parkinson"
+   ],
+   "choices": [
+    "Alzheimer",
+    "Charcot",
+    "épilepsie"
+   ],
+   "explanation": "Le boxeur Mohamed Ali et l'acteur Michael J. Fox en ont été atteints.",
+   "wikipedia": "Maladie de Parkinson"
+  },
+  {
+   "id": "sciences-a061",
+   "difficulty": 1,
+   "question": "Quelle maladie oblige à surveiller son taux de sucre dans le sang ?",
+   "answer": "diabète",
+   "accept": [],
+   "choices": [
+    "hypertension",
+    "anémie",
+    "hémophilie"
+   ],
+   "explanation": "Avant la découverte de l'insuline, en 1921, le diabète de l'enfant était mortel.",
+   "wikipedia": "Diabète sucré"
+  },
+  {
+   "id": "sciences-a062",
+   "difficulty": 1,
+   "question": "Quelle maladie infantile couvre la peau de boutons qui démangent ?",
+   "answer": "varicelle",
+   "accept": [],
+   "choices": [
+    "rougeole",
+    "rubéole",
+    "scarlatine"
+   ],
+   "explanation": "Le virus reste ensuite endormi dans le corps et peut se réveiller bien plus tard sous forme de zona.",
+   "wikipedia": "Varicelle"
+  },
+  {
+   "id": "sciences-a063",
+   "difficulty": 1,
+   "question": "Quelle maladie fait gonfler les joues des enfants ?",
+   "answer": "oreillons",
+   "accept": [],
+   "choices": [
+    "rougeole",
+    "coqueluche",
+    "scarlatine"
+   ],
+   "explanation": "C'est le O du vaccin ROR, avec la rougeole et la rubéole.",
+   "wikipedia": "Oreillons"
+  },
+  {
+   "id": "sciences-a064",
+   "difficulty": 2,
+   "question": "Quelle maladie tropicale, transmise par un moustique, est aussi appelée malaria ?",
+   "answer": "paludisme",
+   "accept": [],
+   "choices": [
+    "dengue",
+    "fièvre jaune",
+    "chikungunya"
+   ],
+   "explanation": "Son nom vient du latin palus, le marais ; malaria, lui, signifie « mauvais air » en italien.",
+   "wikipedia": "Paludisme"
+  },
+  {
+   "id": "sciences-a065",
+   "difficulty": 2,
+   "question": "Quelle maladie peut-on attraper après une morsure de tique en forêt ?",
+   "answer": "maladie de Lyme",
+   "accept": [
+    "Lyme",
+    "borréliose"
+   ],
+   "choices": [
+    "rage",
+    "tétanos",
+    "paludisme"
+   ],
+   "explanation": "Lyme est une petite ville des États-Unis où la maladie a été identifiée dans les années 1970.",
+   "wikipedia": "Maladie de Lyme"
+  },
+  {
+   "id": "sciences-a066",
+   "difficulty": 1,
+   "question": "Quelle maladie mortelle peut être transmise par la morsure d'un chien ou d'un renard ?",
+   "answer": "rage",
+   "accept": [],
+   "choices": [
+    "tétanos",
+    "peste",
+    "gale"
+   ],
+   "explanation": "Elle tue encore des dizaines de milliers de personnes chaque année dans le monde.",
+   "wikipedia": "Rage (maladie)"
+  },
+  {
+   "id": "sciences-a067",
+   "difficulty": 1,
+   "question": "Quelle maladie redoute-t-on après s'être blessé avec un clou rouillé ?",
+   "answer": "tétanos",
+   "accept": [],
+   "choices": [
+    "rage",
+    "gangrène",
+    "septicémie"
+   ],
+   "explanation": "La rouille n'y est pour rien : la bactérie responsable vit dans la terre et entre par la plaie.",
+   "wikipedia": "Tétanos"
+  },
+  {
+   "id": "sciences-a068",
+   "difficulty": 1,
+   "question": "Quel pays a donné son nom à la terrible grippe de 1918 ?",
+   "answer": "Espagne",
+   "accept": [],
+   "choices": [
+    "Russie",
+    "Chine",
+    "Portugal"
+   ],
+   "explanation": "Elle ne venait pas d'Espagne : ce pays neutre était simplement le seul à en parler librement en pleine guerre.",
+   "wikipedia": "Grippe espagnole"
+  },
+  {
+   "id": "sciences-a070",
+   "difficulty": 2,
+   "question": "Quel sigle de trois lettres désigne le virus du sida ?",
+   "answer": "VIH",
+   "accept": [
+    "HIV"
+   ],
+   "choices": [
+    "HPV",
+    "VHB",
+    "BCG"
+   ],
+   "explanation": "Il a été isolé en 1983 à l'Institut Pasteur, ce qui a valu un prix Nobel à deux chercheurs français.",
+   "wikipedia": "Virus de l'immunodéficience humaine"
+  },
+  {
+   "id": "sciences-a071",
+   "difficulty": 3,
+   "question": "Quelle maladie humaine est la seule à avoir été éradiquée grâce à la vaccination ?",
+   "answer": "variole",
+   "accept": [],
+   "choices": [
+    "polio",
+    "peste",
+    "tuberculose"
+   ],
+   "explanation": "L'OMS a officiellement déclaré sa disparition en 1980.",
+   "wikipedia": "Variole"
+  },
+  {
+   "id": "sciences-a072",
+   "difficulty": 1,
+   "question": "Quelle maladie respiratoire soulage-t-on avec de la Ventoline ?",
+   "answer": "asthme",
+   "accept": [],
+   "choices": [
+    "bronchite",
+    "pneumonie",
+    "apnée du sommeil"
+   ],
+   "explanation": "Le mot vient du grec et signifie « respiration difficile ».",
+   "wikipedia": "Asthme"
+  },
+  {
+   "id": "sciences-a073",
+   "difficulty": 2,
+   "question": "Quel crustacé a donné son nom au cancer ?",
+   "answer": "crabe",
+   "accept": [],
+   "choices": [
+    "homard",
+    "écrevisse",
+    "crevette"
+   ],
+   "explanation": "Cancer signifie « crabe » en latin : certaines tumeurs évoquaient l'animal et ses pattes.",
+   "wikipedia": "Cancer"
+  },
+  {
+   "id": "sciences-a074",
+   "difficulty": 1,
+   "question": "Quel traitement du cancer fait souvent tomber les cheveux ?",
+   "answer": "chimiothérapie",
+   "accept": [
+    "chimio"
+   ],
+   "choices": [
+    "radiothérapie",
+    "dialyse",
+    "immunothérapie"
+   ],
+   "explanation": "Les cheveux repoussent après la fin du traitement.",
+   "wikipedia": "Chimiothérapie"
+  },
+  {
+   "id": "sciences-a075",
+   "difficulty": 1,
+   "question": "De quelle couleur est le ruban de la lutte contre le cancer du sein ?",
+   "answer": "rose",
+   "accept": [],
+   "choices": [
+    "rouge",
+    "bleu",
+    "violet"
+   ],
+   "explanation": "Chaque année, le mois d'octobre lui est consacré : c'est « Octobre rose ».",
+   "wikipedia": "Octobre rose"
+  },
+  {
+   "id": "sciences-a076",
+   "difficulty": 2,
+   "question": "Quel insecte africain transmet la maladie du sommeil ?",
+   "answer": "mouche tsé-tsé",
+   "accept": [
+    "tsé-tsé",
+    "mouche tsé tsé",
+    "glossine"
+   ],
+   "choices": [
+    "moustique tigre",
+    "taon",
+    "frelon"
+   ],
+   "explanation": "Elle se nourrit de sang, comme le moustique.",
+   "wikipedia": "Mouche tsé-tsé"
+  },
+  {
+   "id": "sciences-a079",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on une personne qui se croit toujours malade ?",
+   "answer": "hypocondriaque",
+   "accept": [
+    "hypocondre",
+    "malade imaginaire"
+   ],
+   "choices": [
+    "mythomane",
+    "paranoïaque",
+    "insomniaque"
+   ],
+   "explanation": "C'est le sujet du « Malade imaginaire », la dernière pièce de Molière.",
+   "wikipedia": "Hypocondrie"
+  },
+  {
+   "id": "sciences-a080",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on une personne qui marche en dormant ?",
+   "answer": "somnambule",
+   "accept": [],
+   "choices": [
+    "insomniaque",
+    "noctambule",
+    "narcoleptique"
+   ],
+   "explanation": "Le somnambulisme touche surtout les enfants et disparaît le plus souvent à l'adolescence.",
+   "wikipedia": "Somnambulisme"
+  },
+  {
+   "id": "sciences-a081",
+   "difficulty": 1,
+   "question": "Quel réflexe réputé contagieux fait ouvrir grand la bouche ?",
+   "answer": "bâillement",
+   "accept": [
+    "bâiller",
+    "bâillements"
+   ],
+   "choices": [
+    "éternuement",
+    "hoquet",
+    "toux"
+   ],
+   "explanation": "On bâille déjà dans le ventre de sa mère.",
+   "wikipedia": "Bâillement"
+  },
+  {
+   "id": "sciences-a082",
+   "difficulty": 1,
+   "question": "Quelle est la température normale du corps humain, en degrés Celsius ?",
+   "answer": "37",
+   "accept": [
+    "37 degrés",
+    "trente-sept"
+   ],
+   "choices": [
+    "36",
+    "38",
+    "35"
+   ],
+   "explanation": "À partir de 38 °C, on parle de fièvre.",
+   "wikipedia": "Température corporelle humaine"
+  },
+  {
+   "id": "sciences-a083",
+   "difficulty": 3,
+   "question": "Contre quelle maladie le vaccin BCG protège-t-il ?",
+   "answer": "tuberculose",
+   "accept": [],
+   "choices": [
+    "tétanos",
+    "polio",
+    "diphtérie"
+   ],
+   "explanation": "Les lettres C et G sont les initiales de ses inventeurs français, Calmette et Guérin.",
+   "wikipedia": "Vaccin bilié de Calmette et Guérin"
+  },
+  {
+   "id": "sciences-a084",
+   "difficulty": 2,
+   "question": "Quel premier antibiotique Alexander Fleming a-t-il découvert grâce à une moisissure ?",
+   "answer": "pénicilline",
+   "accept": [],
+   "choices": [
+    "aspirine",
+    "morphine",
+    "cortisone"
+   ],
+   "explanation": "Il l'a découverte par hasard en 1928 : une moisissure avait contaminé une de ses cultures de bactéries.",
+   "wikipedia": "Pénicilline"
+  },
+  {
+   "id": "sciences-a085",
+   "difficulty": 2,
+   "question": "Contre quels microbes les antibiotiques sont-ils efficaces ?",
+   "answer": "bactéries",
+   "accept": [
+    "bactérie"
+   ],
+   "choices": [
+    "virus",
+    "champignons",
+    "parasites"
+   ],
+   "explanation": "Ils ne peuvent rien contre les virus, d'où le slogan « Les antibiotiques, c'est pas automatique ».",
+   "wikipedia": "Antibiotique"
+  },
+  {
+   "id": "sciences-a086",
+   "difficulty": 2,
+   "question": "Quel médicament très courant vient à l'origine de l'écorce de saule ?",
+   "answer": "aspirine",
+   "accept": [],
+   "choices": [
+    "paracétamol",
+    "morphine",
+    "quinine"
+   ],
+   "explanation": "Le laboratoire allemand Bayer l'a commercialisée en 1899.",
+   "wikipedia": "Acide acétylsalicylique"
+  },
+  {
+   "id": "sciences-a087",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on un faux médicament qui soulage parce que le patient y croit ?",
+   "answer": "placebo",
+   "accept": [],
+   "choices": [
+    "générique",
+    "antidote",
+    "sérum"
+   ],
+   "explanation": "Le mot signifie « je plairai » en latin.",
+   "wikipedia": "Effet placebo"
+  },
+  {
+   "id": "sciences-a088",
+   "difficulty": 1,
+   "question": "Quelle médecine chinoise utilise de fines aiguilles ?",
+   "answer": "acupuncture",
+   "accept": [
+    "acuponcture"
+   ],
+   "choices": [
+    "homéopathie",
+    "ostéopathie",
+    "hypnose"
+   ],
+   "explanation": "Son nom vient du latin acus, l'aiguille.",
+   "wikipedia": "Acupuncture"
+  },
+  {
+   "id": "sciences-a089",
+   "difficulty": 2,
+   "question": "Quel médecin grec a donné son nom au serment des médecins ?",
+   "answer": "Hippocrate",
+   "accept": [],
+   "choices": [
+    "Socrate",
+    "Galien",
+    "Aristote"
+   ],
+   "explanation": "Ce médecin de l'Antiquité est considéré comme le père de la médecine.",
+   "wikipedia": "Serment d'Hippocrate"
+  },
+  {
+   "id": "sciences-a090",
+   "difficulty": 1,
+   "question": "Quel animal s'enroule autour du caducée des médecins ?",
+   "answer": "serpent",
+   "accept": [],
+   "choices": [
+    "dragon",
+    "lézard",
+    "anguille"
+   ],
+   "explanation": "C'est le serpent du bâton d'Asclépios, le dieu grec de la médecine.",
+   "wikipedia": "Caducée"
+  },
+  {
+   "id": "sciences-a091",
+   "difficulty": 1,
+   "question": "De quelle couleur est la croix des pharmacies en France ?",
+   "answer": "verte",
+   "accept": [
+    "vert"
+   ],
+   "choices": [
+    "rouge",
+    "bleue",
+    "blanche"
+   ],
+   "explanation": "Les pharmaciens ont d'abord arboré une croix rouge, avant que celle-ci ne soit réservée à la Croix-Rouge.",
+   "wikipedia": "Croix verte (pharmacie)"
+  },
+  {
+   "id": "sciences-a092",
+   "difficulty": 1,
+   "question": "Quel numéro compose-t-on pour appeler le SAMU ?",
+   "answer": "15",
+   "accept": [
+    "quinze",
+    "le 15"
+   ],
+   "choices": [
+    "18",
+    "17",
+    "112"
+   ],
+   "explanation": "Le 18 appelle les pompiers et le 17 la police.",
+   "wikipedia": "Service d'aide médicale urgente"
+  },
+  {
+   "id": "sciences-a093",
+   "difficulty": 1,
+   "question": "Quel examen permet de voir le bébé dans le ventre de sa mère ?",
+   "answer": "échographie",
+   "accept": [
+    "écho"
+   ],
+   "choices": [
+    "radiographie",
+    "IRM",
+    "scanner"
+   ],
+   "explanation": "Elle utilise des ultrasons, sur le même principe que le sonar des sous-marins.",
+   "wikipedia": "Échographie"
+  },
+  {
+   "id": "sciences-a095",
+   "difficulty": 1,
+   "question": "Quelle opération permet de faire naître un bébé en ouvrant le ventre de la mère ?",
+   "answer": "césarienne",
+   "accept": [],
+   "choices": [
+    "péridurale",
+    "épisiotomie",
+    "forceps"
+   ],
+   "explanation": "Contrairement à la légende, Jules César n'est sans doute pas né de cette façon.",
+   "wikipedia": "Césarienne"
+  },
+  {
+   "id": "sciences-a096",
+   "difficulty": 1,
+   "question": "Quel professionnel de santé accompagne les femmes pendant l'accouchement ?",
+   "answer": "sage-femme",
+   "accept": [
+    "sage femme",
+    "maïeuticien"
+   ],
+   "choices": [
+    "infirmière",
+    "puéricultrice",
+    "aide-soignante"
+   ],
+   "explanation": "Un homme qui exerce ce métier s'appelle aussi sage-femme, ou maïeuticien.",
+   "wikipedia": "Sage-femme"
+  },
+  {
+   "id": "sciences-a098",
+   "difficulty": 1,
+   "question": "Quel médecin endort les patients avant une opération ?",
+   "answer": "anesthésiste",
+   "accept": [],
+   "choices": [
+    "chirurgien",
+    "radiologue",
+    "urgentiste"
+   ],
+   "explanation": "Avant l'invention de l'anesthésie, au XIXe siècle, on opérait les patients éveillés.",
+   "wikipedia": "Anesthésie"
+  },
+  {
+   "id": "sciences-a101",
+   "difficulty": 1,
+   "question": "Quelle molécule en forme de double hélice porte notre patrimoine génétique ?",
+   "answer": "ADN",
+   "accept": [
+    "acide désoxyribonucléique"
+   ],
+   "choices": [
+    "ARN",
+    "OGM",
+    "ATP"
+   ],
+   "explanation": "Sa structure en double hélice a été découverte en 1953.",
+   "wikipedia": "Acide désoxyribonucléique"
+  },
+  {
+   "id": "sciences-a102",
+   "difficulty": 2,
+   "question": "Quel médecin provençal du XVIe siècle est resté célèbre pour ses prophéties ?",
+   "answer": "Nostradamus",
+   "accept": [],
+   "choices": [
+    "Paracelse",
+    "Rabelais",
+    "Ambroise Paré"
+   ],
+   "explanation": "Apothicaire de formation, il a soigné des malades de la peste avant de publier ses prophéties.",
+   "wikipedia": "Nostradamus"
+  },
+  {
+   "id": "sciences-a103",
+   "difficulty": 2,
+   "question": "Quel médecin autrichien a inventé la psychanalyse ?",
+   "answer": "Freud",
+   "accept": [
+    "Sigmund Freud"
+   ],
+   "choices": [
+    "Jung",
+    "Lacan",
+    "Pavlov"
+   ],
+   "explanation": "Il recevait ses patients à Vienne, allongés sur un divan devenu célèbre.",
+   "wikipedia": "Sigmund Freud"
+  },
+  {
+   "id": "sciences-a104",
+   "difficulty": 2,
+   "question": "Quel animal Pavlov faisait-il saliver au son d'une cloche ?",
+   "answer": "chien",
+   "accept": [
+    "chiens"
+   ],
+   "choices": [
+    "chat",
+    "singe",
+    "souris"
+   ],
+   "explanation": "Ces expériences sont si célèbres qu'on parle encore de « réflexe de Pavlov ».",
+   "wikipedia": "Ivan Pavlov"
+  },
+  {
+   "id": "sciences-a105",
+   "difficulty": 1,
+   "question": "Quelle émission télévisée collecte chaque année des dons contre les maladies génétiques ?",
+   "answer": "Téléthon",
+   "accept": [],
+   "choices": [
+    "Sidaction",
+    "Pièces jaunes",
+    "Enfoirés"
+   ],
+   "explanation": "Son nom est la contraction de télévision et de marathon.",
+   "wikipedia": "Téléthon"
+  },
+  {
+   "id": "sciences-a106",
+   "difficulty": 1,
+   "question": "Comment s'appelle la carte verte de l'Assurance maladie ?",
+   "answer": "carte Vitale",
+   "accept": [
+    "Vitale"
+   ],
+   "choices": [
+    "carte Santé",
+    "carte Sésame",
+    "carte Mutuelle"
+   ],
+   "explanation": "Elle a été lancée en 1998 et a remplacé peu à peu les feuilles de soins en papier.",
+   "wikipedia": "Carte Vitale"
+  },
+  {
    "id": "sciences-b001",
    "difficulty": 1,
    "question": "Quelle planète est surnommée la planète rouge ?",
@@ -72,6 +1400,20 @@
    ],
    "explanation": "On en comptait neuf jusqu'en 2006, année où Pluton a été reclassée en planète naine.",
    "wikipedia": "Système solaire"
+  },
+  {
+   "id": "sciences-b006",
+   "difficulty": 2,
+   "question": "Quelle ancienne planète a été reclassée en planète naine en 2006 ?",
+   "answer": "Pluton",
+   "accept": [],
+   "choices": [
+    "Neptune",
+    "Uranus",
+    "Mercure"
+   ],
+   "explanation": "Découverte en 1930, Pluton est plus petite que notre Lune.",
+   "wikipedia": "Pluton (planète naine)"
   },
   {
    "id": "sciences-b007",
@@ -1372,6 +2714,1227 @@
    ],
    "explanation": "2 est le seul nombre premier qui soit pair.",
    "wikipedia": "Nombre premier"
+  },
+  {
+   "id": "sciences-c001",
+   "difficulty": 2,
+   "question": "Quel inventeur a déposé en 1876 le brevet du téléphone ?",
+   "answer": "Graham Bell",
+   "accept": [
+    "Bell",
+    "Alexander Graham Bell"
+   ],
+   "choices": [
+    "Edison",
+    "Morse",
+    "Marconi"
+   ],
+   "explanation": "Sa mère et sa femme étaient sourdes, et il a longtemps enseigné aux sourds.",
+   "wikipedia": "Alexander Graham Bell"
+  },
+  {
+   "id": "sciences-c002",
+   "difficulty": 1,
+   "question": "Quelle physicienne a reçu deux prix Nobel, en physique puis en chimie ?",
+   "answer": "Marie Curie",
+   "accept": [
+    "Curie"
+   ],
+   "choices": [
+    "Irène Joliot-Curie",
+    "Rosalind Franklin",
+    "Ada Lovelace"
+   ],
+   "explanation": "Elle est la première femme à avoir reçu un prix Nobel, et sa fille Irène en a obtenu un à son tour.",
+   "wikipedia": "Marie Curie"
+  },
+  {
+   "id": "sciences-c003",
+   "difficulty": 1,
+   "question": "Quel code fait de points et de traits servait à envoyer les télégrammes ?",
+   "answer": "morse",
+   "accept": [
+    "code Morse",
+    "le morse"
+   ],
+   "choices": [
+    "braille",
+    "binaire",
+    "sémaphore"
+   ],
+   "explanation": "Samuel Morse était peintre de métier avant de se passionner pour le télégraphe.",
+   "wikipedia": "Samuel Morse"
+  },
+  {
+   "id": "sciences-c005",
+   "difficulty": 1,
+   "question": "Quelle marque française a rendu célèbre le stylo à bille jetable ?",
+   "answer": "Bic",
+   "accept": [],
+   "choices": [
+    "Waterman",
+    "Reynolds",
+    "Parker"
+   ],
+   "explanation": "Son modèle Cristal, lancé en 1950, s'est vendu à plus de cent milliards d'exemplaires.",
+   "wikipedia": "Bic Cristal"
+  },
+  {
+   "id": "sciences-c007",
+   "difficulty": 2,
+   "question": "Quel industriel américain a généralisé le travail à la chaîne dans ses usines automobiles ?",
+   "answer": "Ford",
+   "accept": [
+    "Henry Ford"
+   ],
+   "choices": [
+    "Chrysler",
+    "Chevrolet",
+    "Rockefeller"
+   ],
+   "explanation": "Son modèle T s'est vendu à plus de quinze millions d'exemplaires.",
+   "wikipedia": "Henry Ford"
+  },
+  {
+   "id": "sciences-c008",
+   "difficulty": 1,
+   "question": "Qui a présenté le premier iPhone en 2007 ?",
+   "answer": "Steve Jobs",
+   "accept": [
+    "Jobs"
+   ],
+   "choices": [
+    "Bill Gates",
+    "Elon Musk",
+    "Tim Cook"
+   ],
+   "explanation": "Il avait fondé Apple en 1976 avec Steve Wozniak.",
+   "wikipedia": "Steve Jobs"
+  },
+  {
+   "id": "sciences-c009",
+   "difficulty": 1,
+   "question": "Qui a fondé Microsoft avec son ami Paul Allen ?",
+   "answer": "Bill Gates",
+   "accept": [
+    "Gates"
+   ],
+   "choices": [
+    "Steve Jobs",
+    "Jeff Bezos",
+    "Mark Zuckerberg"
+   ],
+   "explanation": "Il a abandonné ses études à Harvard pour créer son entreprise en 1975.",
+   "wikipedia": "Bill Gates"
+  },
+  {
+   "id": "sciences-c010",
+   "difficulty": 1,
+   "question": "Qui a créé Facebook quand il était étudiant à Harvard ?",
+   "answer": "Mark Zuckerberg",
+   "accept": [
+    "Zuckerberg"
+   ],
+   "choices": [
+    "Elon Musk",
+    "Bill Gates",
+    "Jack Dorsey"
+   ],
+   "explanation": "Le film The Social Network raconte la naissance du réseau social.",
+   "wikipedia": "Mark Zuckerberg"
+  },
+  {
+   "id": "sciences-c011",
+   "difficulty": 2,
+   "question": "Quel inventeur d'origine serbe a donné son nom à une marque de voitures électriques ?",
+   "answer": "Tesla",
+   "accept": [
+    "Nikola Tesla"
+   ],
+   "choices": [
+    "Edison",
+    "Volta",
+    "Ampère"
+   ],
+   "explanation": "Nikola Tesla a travaillé pour Edison avant de devenir son grand rival.",
+   "wikipedia": "Nikola Tesla"
+  },
+  {
+   "id": "sciences-c013",
+   "difficulty": 1,
+   "question": "Quelle marque de pneus a pour mascotte le bonhomme Bibendum ?",
+   "answer": "Michelin",
+   "accept": [],
+   "choices": [
+    "Dunlop",
+    "Goodyear",
+    "Pirelli"
+   ],
+   "explanation": "Bibendum est né en 1898 d'une pile de pneus qui faisait penser à un bonhomme sans bras.",
+   "wikipedia": "Bibendum"
+  },
+  {
+   "id": "sciences-c014",
+   "difficulty": 1,
+   "question": "Quel animal est l'emblème de la marque Peugeot ?",
+   "answer": "lion",
+   "accept": [],
+   "choices": [
+    "tigre",
+    "cheval",
+    "aigle"
+   ],
+   "explanation": "Avant les voitures, Peugeot fabriquait des scies, des moulins à café et des bicyclettes.",
+   "wikipedia": "Peugeot"
+  },
+  {
+   "id": "sciences-c015",
+   "difficulty": 1,
+   "question": "Quelle marque allemande de voitures a pour logo une étoile à trois branches ?",
+   "answer": "Mercedes",
+   "accept": [
+    "Mercedes-Benz"
+   ],
+   "choices": [
+    "BMW",
+    "Audi",
+    "Opel"
+   ],
+   "explanation": "Mercedes était le prénom de la fille d'un homme d'affaires qui vendait les voitures Daimler.",
+   "wikipedia": "Mercedes-Benz"
+  },
+  {
+   "id": "sciences-c016",
+   "difficulty": 1,
+   "question": "Quelle marque française a produit la 2 CV ?",
+   "answer": "Citroën",
+   "accept": [
+    "Citroen"
+   ],
+   "choices": [
+    "Renault",
+    "Peugeot",
+    "Simca"
+   ],
+   "explanation": "Elle devait pouvoir traverser un champ labouré avec un panier d'œufs sans en casser un seul.",
+   "wikipedia": "Citroën 2 CV"
+  },
+  {
+   "id": "sciences-c017",
+   "difficulty": 1,
+   "question": "Quelle marque allemande a produit la Coccinelle ?",
+   "answer": "Volkswagen",
+   "accept": [
+    "VW"
+   ],
+   "choices": [
+    "Opel",
+    "Mercedes",
+    "BMW"
+   ],
+   "explanation": "Plus de 21 millions de Coccinelle ont été fabriquées.",
+   "wikipedia": "Volkswagen Coccinelle"
+  },
+  {
+   "id": "sciences-c020",
+   "difficulty": 1,
+   "question": "Quel train à grande vitesse relie Paris à Londres ?",
+   "answer": "Eurostar",
+   "accept": [],
+   "choices": [
+    "Thalys",
+    "Orient-Express",
+    "Transsibérien"
+   ],
+   "explanation": "Dans le tunnel sous la Manche, il roule à 160 km/h.",
+   "wikipedia": "Eurostar"
+  },
+  {
+   "id": "sciences-c022",
+   "difficulty": 2,
+   "question": "Quel pays a mis en service le train à grande vitesse Shinkansen ?",
+   "answer": "Japon",
+   "accept": [],
+   "choices": [
+    "Chine",
+    "Corée du Sud",
+    "Allemagne"
+   ],
+   "explanation": "Il a été inauguré en 1964, juste avant les Jeux olympiques de Tokyo.",
+   "wikipedia": "Shinkansen"
+  },
+  {
+   "id": "sciences-c024",
+   "difficulty": 1,
+   "question": "Quel constructeur européen d'avions a son siège à Toulouse ?",
+   "answer": "Airbus",
+   "accept": [],
+   "choices": [
+    "Boeing",
+    "Dassault",
+    "Ariane"
+   ],
+   "explanation": "Ses pièces voyagent dans un avion-cargo ventru surnommé le Beluga.",
+   "wikipedia": "Airbus Commercial Aircraft"
+  },
+  {
+   "id": "sciences-c025",
+   "difficulty": 1,
+   "question": "Quel constructeur américain a créé le 747, surnommé « Jumbo Jet » ?",
+   "answer": "Boeing",
+   "accept": [],
+   "choices": [
+    "Airbus",
+    "Lockheed",
+    "Douglas"
+   ],
+   "explanation": "Le 747 se reconnaît à sa bosse à l'avant, qui abrite un second pont.",
+   "wikipedia": "Boeing 747"
+  },
+  {
+   "id": "sciences-c026",
+   "difficulty": 3,
+   "question": "De quelle couleur est en réalité la « boîte noire » d'un avion ?",
+   "answer": "orange",
+   "accept": [],
+   "choices": [
+    "noire",
+    "rouge",
+    "jaune"
+   ],
+   "explanation": "Cette couleur vive aide à la retrouver après un accident.",
+   "wikipedia": "Enregistreur de vol"
+  },
+  {
+   "id": "sciences-c027",
+   "difficulty": 1,
+   "question": "Quel mot désigne un engin volant sans pilote à bord, souvent télécommandé ?",
+   "answer": "drone",
+   "accept": [],
+   "choices": [
+    "planeur",
+    "ULM",
+    "deltaplane"
+   ],
+   "explanation": "En anglais, le mot désigne à l'origine le faux bourdon, le mâle de l'abeille.",
+   "wikipedia": "Drone"
+  },
+  {
+   "id": "sciences-c028",
+   "difficulty": 3,
+   "question": "Quel comte allemand a donné son nom à de célèbres ballons dirigeables ?",
+   "answer": "Zeppelin",
+   "accept": [
+    "Ferdinand von Zeppelin",
+    "von Zeppelin"
+   ],
+   "choices": [
+    "Bismarck",
+    "Messerschmitt",
+    "Krupp"
+   ],
+   "explanation": "Son premier dirigeable a volé en 1900 au-dessus du lac de Constance.",
+   "wikipedia": "Ferdinand von Zeppelin"
+  },
+  {
+   "id": "sciences-c029",
+   "difficulty": 2,
+   "question": "Quel carburant alimente les réacteurs des avions de ligne ?",
+   "answer": "kérosène",
+   "accept": [
+    "kerosene"
+   ],
+   "choices": [
+    "gazole",
+    "essence",
+    "hydrogène"
+   ],
+   "explanation": "Avant l'aviation, il servait de combustible pour les lampes à pétrole.",
+   "wikipedia": "Kérosène"
+  },
+  {
+   "id": "sciences-c030",
+   "difficulty": 3,
+   "question": "Quel constructeur français fabrique l'avion de chasse Rafale ?",
+   "answer": "Dassault",
+   "accept": [
+    "Dassault Aviation"
+   ],
+   "choices": [
+    "Airbus",
+    "Thales",
+    "Safran"
+   ],
+   "explanation": "Avant le Rafale, l'entreprise avait produit les célèbres Mirage.",
+   "wikipedia": "Dassault Rafale"
+  },
+  {
+   "id": "sciences-c031",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le côté gauche d'un bateau ?",
+   "answer": "bâbord",
+   "accept": [
+    "babord"
+   ],
+   "choices": [
+    "tribord",
+    "proue",
+    "poupe"
+   ],
+   "explanation": "Pour s'en souvenir, on pense au mot « batterie » : « ba » à gauche, « tri » à droite.",
+   "wikipedia": "Bâbord et tribord"
+  },
+  {
+   "id": "sciences-c033",
+   "difficulty": 1,
+   "question": "Quel général a donné son nom au porte-avions nucléaire français ?",
+   "answer": "Charles de Gaulle",
+   "accept": [
+    "de Gaulle"
+   ],
+   "choices": [
+    "Foch",
+    "Leclerc",
+    "La Fayette"
+   ],
+   "explanation": "Il a succédé au Clemenceau et au Foch.",
+   "wikipedia": "Charles de Gaulle (porte-avions)"
+  },
+  {
+   "id": "sciences-c034",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on un véhicule marin qui glisse sur un coussin d'air ?",
+   "answer": "aéroglisseur",
+   "accept": [
+    "hovercraft",
+    "aeroglisseur"
+   ],
+   "choices": [
+    "hydravion",
+    "catamaran",
+    "hors-bord"
+   ],
+   "explanation": "De gros aéroglisseurs ont longtemps transporté voitures et passagers à travers la Manche.",
+   "wikipedia": "Aéroglisseur"
+  },
+  {
+   "id": "sciences-c035",
+   "difficulty": 3,
+   "question": "Quel pont de Londres s'ouvre en deux pour laisser passer les bateaux ?",
+   "answer": "Tower Bridge",
+   "accept": [],
+   "choices": [
+    "London Bridge",
+    "pont de Westminster",
+    "Millennium Bridge"
+   ],
+   "explanation": "Inauguré en 1894, il doit son nom à la tour de Londres toute proche.",
+   "wikipedia": "Tower Bridge"
+  },
+  {
+   "id": "sciences-c036",
+   "difficulty": 1,
+   "question": "Quel matériau de construction mélange ciment, sable, gravier et eau ?",
+   "answer": "béton",
+   "accept": [
+    "beton"
+   ],
+   "choices": [
+    "mortier",
+    "plâtre",
+    "bitume"
+   ],
+   "explanation": "Les Romains en faisaient déjà grand usage pour leurs monuments.",
+   "wikipedia": "Béton de ciment"
+  },
+  {
+   "id": "sciences-c037",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le signe @ des adresses électroniques ?",
+   "answer": "arobase",
+   "accept": [
+    "arobas",
+    "arrobase",
+    "a commercial"
+   ],
+   "choices": [
+    "esperluette",
+    "dièse",
+    "astérisque"
+   ],
+   "explanation": "Les Italiens l'appellent « escargot » et les Néerlandais « queue de singe ».",
+   "wikipedia": "Arobase"
+  },
+  {
+   "id": "sciences-c039",
+   "difficulty": 1,
+   "question": "Quel moteur de recherche a été créé par Larry Page et Sergey Brin ?",
+   "answer": "Google",
+   "accept": [],
+   "choices": [
+    "Yahoo",
+    "Bing",
+    "Firefox"
+   ],
+   "explanation": "Son nom vient de « gogol », un nombre qui s'écrit avec un 1 suivi de cent zéros.",
+   "wikipedia": "Google"
+  },
+  {
+   "id": "sciences-c040",
+   "difficulty": 1,
+   "question": "Quelle encyclopédie en ligne est rédigée par des bénévoles ?",
+   "answer": "Wikipédia",
+   "accept": [
+    "Wikipedia"
+   ],
+   "choices": [
+    "Larousse",
+    "Universalis",
+    "Encarta"
+   ],
+   "explanation": "Créée en 2001, elle tire son nom d'un mot hawaïen, « wiki », qui veut dire « rapide ».",
+   "wikipedia": "Wikipédia"
+  },
+  {
+   "id": "sciences-c041",
+   "difficulty": 1,
+   "question": "Quel site de vidéos en ligne a été racheté par Google en 2006 ?",
+   "answer": "YouTube",
+   "accept": [
+    "You Tube"
+   ],
+   "choices": [
+    "Dailymotion",
+    "Netflix",
+    "Vimeo"
+   ],
+   "explanation": "La toute première vidéo, « Me at the zoo », montre l'un des fondateurs en visite au zoo.",
+   "wikipedia": "YouTube"
+  },
+  {
+   "id": "sciences-c042",
+   "difficulty": 1,
+   "question": "Quelle entreprise de vente en ligne a été fondée par Jeff Bezos ?",
+   "answer": "Amazon",
+   "accept": [],
+   "choices": [
+    "eBay",
+    "Alibaba",
+    "Cdiscount"
+   ],
+   "explanation": "À ses débuts, le site ne vendait que des livres.",
+   "wikipedia": "Amazon"
+  },
+  {
+   "id": "sciences-c043",
+   "difficulty": 1,
+   "question": "Quel réseau social a été rebaptisé X par Elon Musk ?",
+   "answer": "Twitter",
+   "accept": [],
+   "choices": [
+    "Facebook",
+    "Instagram",
+    "Snapchat"
+   ],
+   "explanation": "Son logo était un oiseau bleu et ses messages s'appelaient des tweets, « gazouillis » en anglais.",
+   "wikipedia": "X (réseau social)"
+  },
+  {
+   "id": "sciences-c044",
+   "difficulty": 1,
+   "question": "Quel robot conversationnel a été lancé fin 2022 par l'entreprise OpenAI ?",
+   "answer": "ChatGPT",
+   "accept": [
+    "Chat GPT"
+   ],
+   "choices": [
+    "Siri",
+    "Alexa",
+    "Gemini"
+   ],
+   "explanation": "Il a dépassé les cent millions d'utilisateurs en deux mois.",
+   "wikipedia": "ChatGPT"
+  },
+  {
+   "id": "sciences-c045",
+   "difficulty": 2,
+   "question": "Quel système pour téléphones a pour mascotte un petit robot vert ?",
+   "answer": "Android",
+   "accept": [],
+   "choices": [
+    "iOS",
+    "Windows",
+    "BlackBerry"
+   ],
+   "explanation": "Ses versions ont longtemps porté des noms de desserts : Cupcake, Donut, KitKat, Oreo…",
+   "wikipedia": "Android"
+  },
+  {
+   "id": "sciences-c047",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les courriels publicitaires indésirables ?",
+   "answer": "spam",
+   "accept": [
+    "pourriel",
+    "spams"
+   ],
+   "choices": [
+    "cookie",
+    "bug",
+    "buzz"
+   ],
+   "explanation": "Le mot vient d'une marque de viande en conserve, tournée en dérision dans un sketch des Monty Python.",
+   "wikipedia": "Spam"
+  },
+  {
+   "id": "sciences-c048",
+   "difficulty": 1,
+   "question": "Quel nom porte la connexion sans fil qui relie nos appareils à la box Internet ?",
+   "answer": "Wi-Fi",
+   "accept": [
+    "wifi",
+    "Wi Fi"
+   ],
+   "choices": [
+    "Bluetooth",
+    "ADSL",
+    "Ethernet"
+   ],
+   "explanation": "Son nom est un clin d'œil à « Hi-Fi », la haute-fidélité.",
+   "wikipedia": "Wi-Fi"
+  },
+  {
+   "id": "sciences-c049",
+   "difficulty": 2,
+   "question": "Quelle technologie sans fil porte le surnom d'un roi viking, « à la dent bleue » ?",
+   "answer": "Bluetooth",
+   "accept": [],
+   "choices": [
+    "Wi-Fi",
+    "4G",
+    "infrarouge"
+   ],
+   "explanation": "Son logo réunit en runes les initiales du roi danois Harald.",
+   "wikipedia": "Bluetooth"
+  },
+  {
+   "id": "sciences-c050",
+   "difficulty": 1,
+   "question": "Sur quel petit terminal français tapait-on « 3615 » dans les années 1980 ?",
+   "answer": "Minitel",
+   "accept": [
+    "le Minitel"
+   ],
+   "choices": [
+    "Bi-Bop",
+    "Tam-Tam",
+    "fax"
+   ],
+   "explanation": "Distribué gratuitement aux abonnés du téléphone, il a fonctionné jusqu'en 2012.",
+   "wikipedia": "Minitel"
+  },
+  {
+   "id": "sciences-c051",
+   "difficulty": 1,
+   "question": "Quelles sont les six premières lettres d'un clavier d'ordinateur français ?",
+   "answer": "AZERTY",
+   "accept": [],
+   "choices": [
+    "QWERTY",
+    "ABCDEF",
+    "QWERTZ"
+   ],
+   "explanation": "Cette disposition vient des machines à écrire.",
+   "wikipedia": "AZERTY"
+  },
+  {
+   "id": "sciences-c052",
+   "difficulty": 2,
+   "question": "Quel mot japonais désigne les petites images qu'on glisse dans les messages ?",
+   "answer": "emoji",
+   "accept": [
+    "émoji",
+    "emojis",
+    "émojis"
+   ],
+   "choices": [
+    "manga",
+    "kawaii",
+    "origami"
+   ],
+   "explanation": "Le mot signifie « image-lettre » et n'a aucun lien avec le mot « émotion ».",
+   "wikipedia": "Émoji"
+  },
+  {
+   "id": "sciences-c054",
+   "difficulty": 2,
+   "question": "Comment surnomme-t-on la région de Californie où sont installés Apple et Google ?",
+   "answer": "Silicon Valley",
+   "accept": [
+    "la Silicon Valley"
+   ],
+   "choices": [
+    "Death Valley",
+    "Sun Valley",
+    "Napa Valley"
+   ],
+   "explanation": "Elle doit son nom au silicium, le matériau des puces électroniques.",
+   "wikipedia": "Silicon Valley"
+  },
+  {
+   "id": "sciences-c056",
+   "difficulty": 1,
+   "question": "Quel sigle désigne le système de guidage par satellite des voitures ?",
+   "answer": "GPS",
+   "accept": [],
+   "choices": [
+    "GSM",
+    "ABS",
+    "SMS"
+   ],
+   "explanation": "Ce système a été mis en place par l'armée américaine, à des fins militaires, avant de guider les automobilistes.",
+   "wikipedia": "Global Positioning System"
+  },
+  {
+   "id": "sciences-c057",
+   "difficulty": 1,
+   "question": "Quel sigle de trois lettres désigne la petite clé où l'on stocke ses fichiers ?",
+   "answer": "USB",
+   "accept": [
+    "clé USB"
+   ],
+   "choices": [
+    "DVD",
+    "PDF",
+    "SIM"
+   ],
+   "explanation": "USB signifie « Universal Serial Bus ».",
+   "wikipedia": "Clé USB"
+  },
+  {
+   "id": "sciences-c058",
+   "difficulty": 1,
+   "question": "Quel code-barres carré se scanne avec l'appareil photo d'un téléphone ?",
+   "answer": "QR code",
+   "accept": [
+    "QR",
+    "code QR",
+    "QRcode"
+   ],
+   "choices": [
+    "code PIN",
+    "code Morse",
+    "code postal"
+   ],
+   "explanation": "Inventé au Japon en 1994 pour suivre des pièces automobiles, il signifie « quick response », réponse rapide.",
+   "wikipedia": "Code QR"
+  },
+  {
+   "id": "sciences-c059",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le fil de verre, fin comme un cheveu, qui transporte Internet à très haut débit ?",
+   "answer": "fibre optique",
+   "accept": [
+    "fibre",
+    "la fibre"
+   ],
+   "choices": [
+    "câble coaxial",
+    "fil de cuivre",
+    "ADSL"
+   ],
+   "explanation": "Les données y voyagent sous forme de lumière.",
+   "wikipedia": "Fibre optique"
+  },
+  {
+   "id": "sciences-c060",
+   "difficulty": 1,
+   "question": "Quel faisceau de lumière très concentrée lit les CD et les codes-barres ?",
+   "answer": "laser",
+   "accept": [
+    "rayon laser"
+   ],
+   "choices": [
+    "infrarouge",
+    "radar",
+    "rayon X"
+   ],
+   "explanation": "Le mot est un sigle anglais, et Einstein en avait décrit le principe dès 1917.",
+   "wikipedia": "Laser"
+  },
+  {
+   "id": "sciences-c061",
+   "difficulty": 2,
+   "question": "Quelle technique fabrique un objet couche par couche à partir d'un fichier informatique ?",
+   "answer": "impression 3D",
+   "accept": [
+    "imprimante 3D",
+    "3D",
+    "impression en 3D"
+   ],
+   "choices": [
+    "gravure laser",
+    "moulage",
+    "hologramme"
+   ],
+   "explanation": "On imprime ainsi des prothèses, des pièces d'avion et même des maisons.",
+   "wikipedia": "Impression 3D"
+  },
+  {
+   "id": "sciences-c064",
+   "difficulty": 2,
+   "question": "Quelle marque finlandaise dominait le marché des téléphones portables dans les années 2000 ?",
+   "answer": "Nokia",
+   "accept": [],
+   "choices": [
+    "Ericsson",
+    "Motorola",
+    "Samsung"
+   ],
+   "explanation": "Son modèle 3310 s'est vendu à 126 millions d'exemplaires.",
+   "wikipedia": "Nokia"
+  },
+  {
+   "id": "sciences-c065",
+   "difficulty": 3,
+   "question": "Quel appareil inventé par Edison a permis pour la première fois d'enregistrer la voix ?",
+   "answer": "phonographe",
+   "accept": [],
+   "choices": [
+    "gramophone",
+    "magnétophone",
+    "télégraphe"
+   ],
+   "explanation": "En 1877, Edison y enregistra la comptine « Mary had a little lamb ».",
+   "wikipedia": "Phonographe"
+  },
+  {
+   "id": "sciences-c066",
+   "difficulty": 2,
+   "question": "Combien de tours par minute fait un disque vinyle grand format ?",
+   "answer": "33",
+   "accept": [
+    "33 tours",
+    "trente-trois",
+    "33 1/3"
+   ],
+   "choices": [
+    "45",
+    "78",
+    "16"
+   ],
+   "explanation": "Le 45 tours, plus petit, ne contenait en général qu'une chanson par face.",
+   "wikipedia": "Disque microsillon"
+  },
+  {
+   "id": "sciences-c068",
+   "difficulty": 2,
+   "question": "Sous quel nom de marque connaît-on la fermeture auto-agrippante, ou « scratch » ?",
+   "answer": "Velcro",
+   "accept": [],
+   "choices": [
+    "Scotch",
+    "Éclair",
+    "Kevlar"
+   ],
+   "explanation": "Son inventeur suisse s'est inspiré des fruits de bardane accrochés aux poils de son chien.",
+   "wikipedia": "Velcro"
+  },
+  {
+   "id": "sciences-c069",
+   "difficulty": 1,
+   "question": "Quel nom de marque donne-t-on couramment à la fermeture à glissière ?",
+   "answer": "Éclair",
+   "accept": [
+    "fermeture Éclair",
+    "Eclair"
+   ],
+   "choices": [
+    "Scotch",
+    "Velcro",
+    "Express"
+   ],
+   "explanation": "Les anglophones, eux, l'appellent « zip ».",
+   "wikipedia": "Fermeture éclair"
+  },
+  {
+   "id": "sciences-c070",
+   "difficulty": 3,
+   "question": "Quelle marque française a lancé la Cocotte-Minute ?",
+   "answer": "SEB",
+   "accept": [
+    "Seb"
+   ],
+   "choices": [
+    "Moulinex",
+    "Tefal",
+    "Le Creuset"
+   ],
+   "explanation": "SEB signifie Société d'emboutissage de Bourgogne.",
+   "wikipedia": "Groupe SEB"
+  },
+  {
+   "id": "sciences-c071",
+   "difficulty": 2,
+   "question": "Quel revêtement antiadhésif recouvre les poêles Tefal ?",
+   "answer": "Téflon",
+   "accept": [
+    "teflon"
+   ],
+   "choices": [
+    "Kevlar",
+    "Pyrex",
+    "Inox"
+   ],
+   "explanation": "Tefal est la contraction de « Téflon » et d'« aluminium ».",
+   "wikipedia": "Tefal"
+  },
+  {
+   "id": "sciences-c074",
+   "difficulty": 1,
+   "question": "Quel instrument le médecin utilise-t-il pour écouter le cœur et les poumons ?",
+   "answer": "stéthoscope",
+   "accept": [
+    "stethoscope"
+   ],
+   "choices": [
+    "tensiomètre",
+    "otoscope",
+    "thermomètre"
+   ],
+   "explanation": "René Laennec l'a inventé en 1816 en roulant une liasse de papier, par pudeur devant une jeune patiente.",
+   "wikipedia": "Stéthoscope"
+  },
+  {
+   "id": "sciences-c075",
+   "difficulty": 1,
+   "question": "Quel instrument permet à un sous-marin de voir au-dessus de la surface ?",
+   "answer": "périscope",
+   "accept": [
+    "periscope"
+   ],
+   "choices": [
+    "télescope",
+    "sonar",
+    "radar"
+   ],
+   "explanation": "Il fonctionne grâce à un jeu de miroirs ou de prismes.",
+   "wikipedia": "Périscope"
+  },
+  {
+   "id": "sciences-c076",
+   "difficulty": 1,
+   "question": "Quel appareil repère les avions grâce à des ondes et flashe les automobilistes trop rapides ?",
+   "answer": "radar",
+   "accept": [],
+   "choices": [
+    "sonar",
+    "laser",
+    "GPS"
+   ],
+   "explanation": "Le mot est un acronyme anglais : « radio detection and ranging ».",
+   "wikipedia": "Radar"
+  },
+  {
+   "id": "sciences-c077",
+   "difficulty": 2,
+   "question": "Quel appareil permet à un sous-marin de repérer les obstacles grâce aux sons ?",
+   "answer": "sonar",
+   "accept": [],
+   "choices": [
+    "radar",
+    "périscope",
+    "sismographe"
+   ],
+   "explanation": "Les baleines, les dauphins et les chauves-souris se repèrent de la même façon : c'est l'écholocalisation.",
+   "wikipedia": "Sonar"
+  },
+  {
+   "id": "sciences-c078",
+   "difficulty": 3,
+   "question": "Quel mot, venu du français « m'aider », les pilotes répètent-ils trois fois en cas de détresse ?",
+   "answer": "Mayday",
+   "accept": [
+    "May day"
+   ],
+   "choices": [
+    "SOS",
+    "Help",
+    "Roger"
+   ],
+   "explanation": "Il a été choisi dans les années 1920 à l'aéroport de Croydon, près de Londres.",
+   "wikipedia": "Mayday"
+  },
+  {
+   "id": "sciences-c079",
+   "difficulty": 1,
+   "question": "Quel instrument ancien donne l'heure grâce à l'ombre d'une tige ?",
+   "answer": "cadran solaire",
+   "accept": [],
+   "choices": [
+    "sablier",
+    "pendule",
+    "boussole"
+   ],
+   "explanation": "La tige qui projette l'ombre s'appelle le style, ou gnomon.",
+   "wikipedia": "Cadran solaire"
+  },
+  {
+   "id": "sciences-c081",
+   "difficulty": 3,
+   "question": "Dans quel pays les briques Lego ont-elles été inventées ?",
+   "answer": "Danemark",
+   "accept": [],
+   "choices": [
+    "Suède",
+    "Allemagne",
+    "Pays-Bas"
+   ],
+   "explanation": "Lego vient du danois « leg godt », qui veut dire « joue bien ».",
+   "wikipedia": "Lego"
+  },
+  {
+   "id": "sciences-c084",
+   "difficulty": 1,
+   "question": "Quel véhicule à deux roues est surnommé « la petite reine » ?",
+   "answer": "vélo",
+   "accept": [
+    "bicyclette",
+    "le vélo"
+   ],
+   "choices": [
+    "moto",
+    "trottinette",
+    "mobylette"
+   ],
+   "explanation": "Le surnom viendrait de la jeune reine Wilhelmine des Pays-Bas, qui aimait se déplacer à bicyclette.",
+   "wikipedia": "Vélo"
+  },
+  {
+   "id": "sciences-c086",
+   "difficulty": 1,
+   "question": "Quel animal a donné son nom à l'unité de puissance des moteurs de voiture ?",
+   "answer": "cheval",
+   "accept": [
+    "cheval-vapeur",
+    "chevaux"
+   ],
+   "choices": [
+    "bœuf",
+    "taureau",
+    "âne"
+   ],
+   "explanation": "James Watt a créé le cheval-vapeur pour vendre ses machines à des clients qui utilisaient jusque-là des chevaux.",
+   "wikipedia": "Cheval-vapeur"
+  },
+  {
+   "id": "sciences-c087",
+   "difficulty": 1,
+   "question": "Dans une voiture à boîte manuelle, quelle pédale se trouve tout à gauche ?",
+   "answer": "embrayage",
+   "accept": [
+    "pédale d'embrayage",
+    "l'embrayage"
+   ],
+   "choices": [
+    "frein",
+    "accélérateur",
+    "frein à main"
+   ],
+   "explanation": "Les voitures à boîte automatique n'ont que deux pédales : le frein et l'accélérateur.",
+   "wikipedia": "Embrayage"
+  },
+  {
+   "id": "sciences-c089",
+   "difficulty": 2,
+   "question": "Quel concours français récompense chaque année les meilleurs inventeurs ?",
+   "answer": "Lépine",
+   "accept": [
+    "concours Lépine"
+   ],
+   "choices": [
+    "Eiffel",
+    "Pasteur",
+    "Goncourt"
+   ],
+   "explanation": "Le stylo à bille et le fer à repasser à vapeur y ont été présentés.",
+   "wikipedia": "Concours Lépine"
+  },
+  {
+   "id": "sciences-c092",
+   "difficulty": 3,
+   "question": "En quel métal la tour Eiffel est-elle construite ?",
+   "answer": "fer",
+   "accept": [
+    "fer puddlé"
+   ],
+   "choices": [
+    "acier",
+    "fonte",
+    "bronze"
+   ],
+   "explanation": "Elle a été construite en deux ans, deux mois et cinq jours, avec 2,5 millions de rivets.",
+   "wikipedia": "Tour Eiffel"
+  },
+  {
+   "id": "sciences-c094",
+   "difficulty": 3,
+   "question": "Dans quelle ville italienne la marque Fiat est-elle née ?",
+   "answer": "Turin",
+   "accept": [
+    "Torino"
+   ],
+   "choices": [
+    "Milan",
+    "Rome",
+    "Naples"
+   ],
+   "explanation": "Fiat est un sigle : Fabbrica Italiana Automobili Torino.",
+   "wikipedia": "Fiat"
+  },
+  {
+   "id": "sciences-c096",
+   "difficulty": 2,
+   "question": "À quel jeu l'ordinateur Deep Blue a-t-il battu le champion du monde en 1997 ?",
+   "answer": "échecs",
+   "accept": [
+    "jeu d'échecs",
+    "les échecs",
+    "echecs"
+   ],
+   "choices": [
+    "jeu de go",
+    "dames",
+    "poker"
+   ],
+   "explanation": "Son adversaire était le Russe Garry Kasparov.",
+   "wikipedia": "Deep Blue"
+  },
+  {
+   "id": "sciences-c097",
+   "difficulty": 1,
+   "question": "Sur un ordinateur, à quoi sert le raccourci clavier Ctrl + C ?",
+   "answer": "copier",
+   "accept": [
+    "copie",
+    "à copier",
+    "copier-coller"
+   ],
+   "choices": [
+    "coller",
+    "couper",
+    "annuler"
+   ],
+   "explanation": "Pour coller, c'est Ctrl + V : les touches C et V sont voisines sur le clavier.",
+   "wikipedia": "Copier-coller"
+  },
+  {
+   "id": "sciences-c100",
+   "difficulty": 2,
+   "question": "Quel réseau social de partage de photos a été racheté par Facebook en 2012 ?",
+   "answer": "Instagram",
+   "accept": [
+    "Insta"
+   ],
+   "choices": [
+    "Snapchat",
+    "Pinterest",
+    "TikTok"
+   ],
+   "explanation": "L'application de photos avait été créée à peine deux ans plus tôt, en 2010.",
+   "wikipedia": "Instagram"
+  },
+  {
+   "id": "sciences-c101",
+   "difficulty": 2,
+   "question": "Quelle plateforme de streaming a commencé par louer des DVD par correspondance ?",
+   "answer": "Netflix",
+   "accept": [],
+   "choices": [
+    "Disney+",
+    "Canal+",
+    "Prime Video"
+   ],
+   "explanation": "Fondée en 1997 en Californie, elle s'est lancée dans le streaming dix ans plus tard.",
+   "wikipedia": "Netflix"
+  },
+  {
+   "id": "sciences-c103",
+   "difficulty": 2,
+   "question": "Quel métal très léger donne son nom aux batteries des téléphones portables ?",
+   "answer": "lithium",
+   "accept": [],
+   "choices": [
+    "plomb",
+    "zinc",
+    "cuivre"
+   ],
+   "explanation": "C'est le moins dense de tous les métaux : il est deux fois plus léger que l'eau.",
+   "wikipedia": "Lithium"
+  },
+  {
+   "id": "sciences-c104",
+   "difficulty": 1,
+   "question": "Quel engin de chantier porte le nom d'un oiseau échassier ?",
+   "answer": "grue",
+   "accept": [
+    "la grue"
+   ],
+   "choices": [
+    "cigogne",
+    "héron",
+    "autruche"
+   ],
+   "explanation": "En anglais aussi, l'engin et l'oiseau portent le même nom : crane.",
+   "wikipedia": "Grue (engin)"
+  },
+  {
+   "id": "sciences-c105",
+   "difficulty": 2,
+   "question": "Quel outil contient une bulle d'air pour vérifier qu'une étagère est bien horizontale ?",
+   "answer": "niveau",
+   "accept": [
+    "niveau à bulle"
+   ],
+   "choices": [
+    "équerre",
+    "fil à plomb",
+    "compas"
+   ],
+   "explanation": "La bulle flotte dans un petit tube rempli de liquide, souvent de l'alcool.",
+   "wikipedia": "Niveau à bulle"
+  },
+  {
+   "id": "sciences-c106",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le poste de pilotage d'un avion ?",
+   "answer": "cockpit",
+   "accept": [
+    "cabine de pilotage"
+   ],
+   "choices": [
+    "soute",
+    "carlingue",
+    "fuselage"
+   ],
+   "explanation": "Le mot anglais désignait à l'origine l'arène des combats de coqs.",
+   "wikipedia": "Poste de pilotage"
+  },
+  {
+   "id": "sciences-c107",
+   "difficulty": 3,
+   "question": "Sur quel fleuve le haut barrage d'Assouan a-t-il été construit ?",
+   "answer": "Nil",
+   "accept": [
+    "le Nil"
+   ],
+   "choices": [
+    "Tigre",
+    "Euphrate",
+    "Niger"
+   ],
+   "explanation": "Les temples d'Abou Simbel ont dû être déplacés pour échapper aux eaux du lac de retenue.",
+   "wikipedia": "Haut barrage d'Assouan"
   }
  ]
 }

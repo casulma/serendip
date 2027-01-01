@@ -1,0 +1,4348 @@
+{
+ "category": "arts-litterature",
+ "questions": [
+  {
+   "id": "arts-litterature-a002",
+   "difficulty": 1,
+   "question": "Dans la fable de La Fontaine, quel animal très lent bat le lièvre à la course ?",
+   "answer": "tortue",
+   "accept": [],
+   "choices": [
+    "escargot",
+    "hérisson",
+    "limace"
+   ],
+   "explanation": "La fable commence par sa morale, devenue proverbe : « Rien ne sert de courir ; il faut partir à point. »",
+   "wikipedia": "Le Lièvre et la Tortue (La Fontaine)"
+  },
+  {
+   "id": "arts-litterature-a003",
+   "difficulty": 1,
+   "question": "Quel auteur du XVIIe siècle a écrit « La Cigale et la Fourmi » ?",
+   "answer": "La Fontaine",
+   "accept": [
+    "Jean de La Fontaine"
+   ],
+   "choices": [
+    "Molière",
+    "Perrault",
+    "Victor Hugo"
+   ],
+   "explanation": "« La Cigale et la Fourmi » est la toute première fable de son premier recueil, paru en 1668.",
+   "wikipedia": "Jean de La Fontaine"
+  },
+  {
+   "id": "arts-litterature-a004",
+   "difficulty": 2,
+   "question": "Complétez la morale de La Fontaine : « La raison du plus fort est toujours… » ?",
+   "answer": "la meilleure",
+   "accept": [
+    "meilleure"
+   ],
+   "choices": [
+    "la plus juste",
+    "la plus sûre",
+    "la dernière"
+   ],
+   "explanation": "C'est le premier vers du « Loup et l'Agneau », où le loup dévore l'agneau « sans autre forme de procès ».",
+   "wikipedia": "Le Loup et l'Agneau"
+  },
+  {
+   "id": "arts-litterature-a005",
+   "difficulty": 1,
+   "question": "Quel légume la marraine de Cendrillon transforme-t-elle en carrosse ?",
+   "answer": "citrouille",
+   "accept": [],
+   "choices": [
+    "melon",
+    "tomate",
+    "navet"
+   ],
+   "explanation": "Dans le conte de Perrault, six souris deviennent les chevaux du carrosse et un gros rat fait le cocher.",
+   "wikipedia": "Cendrillon"
+  },
+  {
+   "id": "arts-litterature-a006",
+   "difficulty": 2,
+   "question": "Avec un petit pot de beurre, que porte le Petit Chaperon rouge à sa grand-mère ?",
+   "answer": "galette",
+   "accept": [
+    "une galette"
+   ],
+   "choices": [
+    "tarte",
+    "brioche",
+    "confiture"
+   ],
+   "explanation": "« Tire la chevillette, la bobinette cherra » : la célèbre formule de la grand-mère vient de la version de Charles Perrault.",
+   "wikipedia": "Le Petit Chaperon rouge"
+  },
+  {
+   "id": "arts-litterature-a008",
+   "difficulty": 1,
+   "question": "À quel objet la méchante reine de Blanche-Neige demande-t-elle qui est la plus belle ?",
+   "answer": "miroir",
+   "accept": [
+    "miroir magique"
+   ],
+   "choices": [
+    "portrait",
+    "boule de cristal",
+    "bague"
+   ],
+   "explanation": "Le miroir ne sait pas mentir : c'est sa franchise qui déclenche la jalousie de la reine et toute l'histoire.",
+   "wikipedia": "Blanche-Neige"
+  },
+  {
+   "id": "arts-litterature-a009",
+   "difficulty": 2,
+   "question": "De quel pays venaient les frères Grimm, auteurs de Blanche-Neige ?",
+   "answer": "Allemagne",
+   "accept": [],
+   "choices": [
+    "Danemark",
+    "Autriche",
+    "Angleterre"
+   ],
+   "explanation": "Jacob et Wilhelm Grimm étaient avant tout des savants : ils ont aussi lancé un immense dictionnaire de la langue allemande.",
+   "wikipedia": "Frères Grimm"
+  },
+  {
+   "id": "arts-litterature-a010",
+   "difficulty": 1,
+   "question": "Quel animal porte des bottes dans un célèbre conte de Perrault ?",
+   "answer": "chat",
+   "accept": [
+    "chat botté"
+   ],
+   "choices": [
+    "renard",
+    "loup",
+    "lapin"
+   ],
+   "explanation": "Son maître n'est qu'un fils de meunier : c'est le chat qui lui invente le titre de marquis de Carabas.",
+   "wikipedia": "Le Maître chat ou le Chat botté"
+  },
+  {
+   "id": "arts-litterature-a011",
+   "difficulty": 1,
+   "question": "De quelle couleur est la barbe du terrible mari des contes de Perrault ?",
+   "answer": "bleue",
+   "accept": [
+    "bleu"
+   ],
+   "choices": [
+    "noire",
+    "rousse",
+    "verte"
+   ],
+   "explanation": "Sa jeune épouse n'a qu'un interdit : ouvrir le petit cabinet où sont cachées les précédentes femmes de son mari.",
+   "wikipedia": "La Barbe bleue"
+  },
+  {
+   "id": "arts-litterature-a012",
+   "difficulty": 3,
+   "question": "Quel auteur français a écrit Cendrillon et Le Petit Chaperon rouge ?",
+   "answer": "Perrault",
+   "accept": [
+    "Charles Perrault"
+   ],
+   "choices": [
+    "Grimm",
+    "Andersen",
+    "La Fontaine"
+   ],
+   "explanation": "Ses contes ont paru en 1697, avec pour sous-titre « Contes de ma mère l'Oye ».",
+   "wikipedia": "Charles Perrault"
+  },
+  {
+   "id": "arts-litterature-a013",
+   "difficulty": 3,
+   "question": "Quel auteur danois a écrit La Petite Sirène ?",
+   "answer": "Andersen",
+   "accept": [
+    "Hans Christian Andersen"
+   ],
+   "choices": [
+    "Grimm",
+    "Perrault",
+    "Dickens"
+   ],
+   "explanation": "À Copenhague, une statue de la Petite Sirène assise sur son rocher est devenue l'emblème de la ville.",
+   "wikipedia": "Hans Christian Andersen"
+  },
+  {
+   "id": "arts-litterature-a014",
+   "difficulty": 1,
+   "question": "Quel objet Aladdin doit-il frotter pour faire apparaître le génie ?",
+   "answer": "lampe",
+   "accept": [
+    "lampe merveilleuse",
+    "lampe à huile"
+   ],
+   "choices": [
+    "tapis",
+    "miroir",
+    "bouteille"
+   ],
+   "explanation": "Ce conte a été ajouté aux Mille et Une Nuits par leur traducteur français, Antoine Galland, au début du XVIIIe siècle.",
+   "wikipedia": "Aladin ou la Lampe merveilleuse"
+  },
+  {
+   "id": "arts-litterature-a015",
+   "difficulty": 1,
+   "question": "Quelle formule magique ouvre la caverne d'Ali Baba ?",
+   "answer": "Sésame ouvre-toi",
+   "accept": [
+    "Sésame",
+    "Sésame, ouvre-toi"
+   ],
+   "choices": [
+    "Abracadabra",
+    "Hocus pocus",
+    "Ainsi soit-il"
+   ],
+   "explanation": "Caché dans un arbre, Ali Baba surprend la formule du chef des voleurs ; pour refermer la grotte, on dit « Sésame, ferme-toi ».",
+   "wikipedia": "Ali Baba et les Quarante Voleurs"
+  },
+  {
+   "id": "arts-litterature-a016",
+   "difficulty": 1,
+   "question": "Combien de voleurs Ali Baba affronte-t-il dans le conte des Mille et Une Nuits ?",
+   "answer": "quarante",
+   "accept": [
+    "40"
+   ],
+   "choices": [
+    "trente",
+    "cent",
+    "douze"
+   ],
+   "explanation": "C'est Morgiane, l'habile servante d'Ali Baba, qui déjoue les plans des voleurs cachés dans des jarres.",
+   "wikipedia": "Ali Baba et les Quarante Voleurs"
+  },
+  {
+   "id": "arts-litterature-a017",
+   "difficulty": 1,
+   "question": "Pendant combien d'années la Belle au bois dormant reste-t-elle endormie ?",
+   "answer": "cent ans",
+   "accept": [
+    "100",
+    "cent",
+    "100 ans"
+   ],
+   "choices": [
+    "mille ans",
+    "vingt ans",
+    "sept ans"
+   ],
+   "explanation": "Le mauvais sort est jeté par une vieille fée, vexée de ne pas avoir été invitée au baptême.",
+   "wikipedia": "La Belle au bois dormant"
+  },
+  {
+   "id": "arts-litterature-a018",
+   "difficulty": 1,
+   "question": "Que vend la petite fille du conte d'Andersen dans la rue enneigée ?",
+   "answer": "allumettes",
+   "accept": [
+    "des allumettes"
+   ],
+   "choices": [
+    "fleurs",
+    "marrons",
+    "bougies"
+   ],
+   "explanation": "Le conte se passe le soir du 31 décembre : chaque allumette craquée offre à la fillette une vision merveilleuse.",
+   "wikipedia": "La Petite Fille aux allumettes"
+  },
+  {
+   "id": "arts-litterature-a019",
+   "difficulty": 2,
+   "question": "De quel animal la princesse d'un conte de Perrault porte-t-elle la peau pour se cacher ?",
+   "answer": "âne",
+   "accept": [
+    "ane"
+   ],
+   "choices": [
+    "ours",
+    "loup",
+    "mouton"
+   ],
+   "explanation": "Cet âne n'avait rien d'ordinaire : il faisait la fortune du roi en produisant des écus d'or.",
+   "wikipedia": "Peau d'Âne"
+  },
+  {
+   "id": "arts-litterature-a020",
+   "difficulty": 1,
+   "question": "Dans Les Trois Petits Cochons, en quoi est bâtie la maison qui résiste au loup ?",
+   "answer": "briques",
+   "accept": [
+    "brique",
+    "en briques"
+   ],
+   "choices": [
+    "paille",
+    "bois",
+    "terre"
+   ],
+   "explanation": "Le loup a beau souffler de toutes ses forces, seules les maisons de paille et de bois s'envolent.",
+   "wikipedia": "Les Trois Petits Cochons"
+  },
+  {
+   "id": "arts-litterature-a021",
+   "difficulty": 1,
+   "question": "Quel légume magique permet à Jack de grimper jusqu'au ciel ?",
+   "answer": "haricot",
+   "accept": [
+    "haricot magique"
+   ],
+   "choices": [
+    "petit pois",
+    "citrouille",
+    "maïs"
+   ],
+   "explanation": "Tout en haut de la tige, Jack découvre la demeure d'un géant et lui dérobe une poule aux œufs d'or.",
+   "wikipedia": "Jack et le Haricot magique"
+  },
+  {
+   "id": "arts-litterature-a022",
+   "difficulty": 2,
+   "question": "De quels animaux le joueur de flûte débarrasse-t-il la ville de Hamelin ?",
+   "answer": "rats",
+   "accept": [
+    "rat",
+    "des rats"
+   ],
+   "choices": [
+    "serpents",
+    "loups",
+    "corbeaux"
+   ],
+   "explanation": "La légende finit mal : n'ayant pas été payé, le musicien revient et emmène cette fois tous les enfants de la ville.",
+   "wikipedia": "Le Joueur de flûte de Hamelin"
+  },
+  {
+   "id": "arts-litterature-a023",
+   "difficulty": 1,
+   "question": "Quel garçon du Pays imaginaire refuse de grandir ?",
+   "answer": "Peter Pan",
+   "accept": [],
+   "choices": [
+    "Pinocchio",
+    "Mowgli",
+    "Tom Sawyer"
+   ],
+   "explanation": "On parle de « syndrome de Peter Pan » pour les adultes qui n'arrivent pas à quitter l'enfance.",
+   "wikipedia": "Peter Pan"
+  },
+  {
+   "id": "arts-litterature-a024",
+   "difficulty": 1,
+   "question": "Par quelle formule de quatre mots commencent traditionnellement les contes de fées ?",
+   "answer": "Il était une fois",
+   "accept": [
+    "était une fois"
+   ],
+   "choices": [
+    "Un beau jour",
+    "Il y a longtemps",
+    "Au commencement était"
+   ],
+   "explanation": "Charles Perrault utilisait déjà cette formule au XVIIe siècle pour ouvrir ses contes.",
+   "wikipedia": "Il était une fois (expression)"
+  },
+  {
+   "id": "arts-litterature-a025",
+   "difficulty": 1,
+   "question": "Complétez la fin des contes : « Ils se marièrent et eurent beaucoup d'… » ?",
+   "answer": "enfants",
+   "accept": [],
+   "choices": [
+    "bonheur",
+    "richesses",
+    "soucis"
+   ],
+   "explanation": "Surprise : cette formule finale, si célèbre, ne figure dans aucun des contes de Perrault.",
+   "wikipedia": "Il était une fois (expression)"
+  },
+  {
+   "id": "arts-litterature-a027",
+   "difficulty": 2,
+   "question": "Comment s'appelle l'ancien forçat, héros des Misérables ?",
+   "answer": "Jean Valjean",
+   "accept": [
+    "Valjean"
+   ],
+   "choices": [
+    "Javert",
+    "Marius",
+    "Thénardier"
+   ],
+   "explanation": "Il a passé dix-neuf ans au bagne : cinq pour avoir volé un pain, le reste pour ses tentatives d'évasion.",
+   "wikipedia": "Jean Valjean"
+  },
+  {
+   "id": "arts-litterature-a028",
+   "difficulty": 1,
+   "question": "Quel bossu sonne les cloches dans Notre-Dame de Paris ?",
+   "answer": "Quasimodo",
+   "accept": [],
+   "choices": [
+    "Frollo",
+    "Phœbus",
+    "Gavroche"
+   ],
+   "explanation": "Il doit son nom au dimanche de Quasimodo, celui qui suit Pâques : c'est ce jour-là qu'il fut trouvé.",
+   "wikipedia": "Quasimodo (personnage)"
+  },
+  {
+   "id": "arts-litterature-a030",
+   "difficulty": 2,
+   "question": "Quel écrivain a créé d'Artagnan et le comte de Monte-Cristo ?",
+   "answer": "Alexandre Dumas",
+   "accept": [
+    "Dumas"
+   ],
+   "choices": [
+    "Victor Hugo",
+    "Jules Verne",
+    "Honoré de Balzac"
+   ],
+   "explanation": "Depuis 2002, il repose au Panthéon, où son cercueil est entré escorté par des mousquetaires à cheval.",
+   "wikipedia": "Alexandre Dumas"
+  },
+  {
+   "id": "arts-litterature-a031",
+   "difficulty": 2,
+   "question": "Quel écrivain français a écrit Vingt Mille Lieues sous les mers ?",
+   "answer": "Jules Verne",
+   "accept": [
+    "Verne"
+   ],
+   "choices": [
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Émile Zola"
+   ],
+   "explanation": "Né à Nantes, il est l'un des auteurs les plus traduits dans le monde.",
+   "wikipedia": "Jules Verne"
+  },
+  {
+   "id": "arts-litterature-a032",
+   "difficulty": 2,
+   "question": "Quel aviateur et écrivain a écrit Le Petit Prince ?",
+   "answer": "Saint-Exupéry",
+   "accept": [
+    "Antoine de Saint-Exupéry",
+    "Saint Exupéry",
+    "Saint-Exupery"
+   ],
+   "choices": [
+    "Jacques Prévert",
+    "Marcel Pagnol",
+    "Albert Camus"
+   ],
+   "explanation": "Il a disparu en vol au-dessus de la Méditerranée en 1944, un an après la parution du livre.",
+   "wikipedia": "Antoine de Saint-Exupéry"
+  },
+  {
+   "id": "arts-litterature-a033",
+   "difficulty": 1,
+   "question": "Complétez la demande du Petit Prince : « S'il vous plaît… dessine-moi un… » ?",
+   "answer": "mouton",
+   "accept": [
+    "un mouton"
+   ],
+   "choices": [
+    "renard",
+    "éléphant",
+    "chameau"
+   ],
+   "explanation": "Lassé, l'aviateur finit par dessiner une simple caisse : le mouton est dedans, et le Petit Prince est ravi.",
+   "wikipedia": "Le Petit Prince"
+  },
+  {
+   "id": "arts-litterature-a034",
+   "difficulty": 2,
+   "question": "Quel animal demande au Petit Prince de l'apprivoiser ?",
+   "answer": "renard",
+   "accept": [
+    "le renard"
+   ],
+   "choices": [
+    "mouton",
+    "serpent",
+    "loup"
+   ],
+   "explanation": "C'est lui qui confie le secret du livre : « On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux. »",
+   "wikipedia": "Le Petit Prince"
+  },
+  {
+   "id": "arts-litterature-a035",
+   "difficulty": 3,
+   "question": "Quel roman de Zola se déroule chez les mineurs du Nord ?",
+   "answer": "Germinal",
+   "accept": [],
+   "choices": [
+    "L'Assommoir",
+    "Nana",
+    "La Bête humaine"
+   ],
+   "explanation": "Germinal était un mois de printemps du calendrier révolutionnaire : celui où les graines germent.",
+   "wikipedia": "Germinal (roman)"
+  },
+  {
+   "id": "arts-litterature-a036",
+   "difficulty": 2,
+   "question": "Quel écrivain a publié « J'accuse… ! » pour défendre le capitaine Dreyfus ?",
+   "answer": "Émile Zola",
+   "accept": [
+    "Zola",
+    "Emile Zola"
+   ],
+   "choices": [
+    "Victor Hugo",
+    "Anatole France",
+    "Guy de Maupassant"
+   ],
+   "explanation": "L'article, paru à la une du journal L'Aurore en 1898, lui valut une condamnation et un exil à Londres.",
+   "wikipedia": "J'accuse…!"
+  },
+  {
+   "id": "arts-litterature-a037",
+   "difficulty": 3,
+   "question": "Quel écrivain a écrit Madame Bovary ?",
+   "answer": "Flaubert",
+   "accept": [
+    "Gustave Flaubert"
+   ],
+   "choices": [
+    "Balzac",
+    "Stendhal",
+    "Maupassant"
+   ],
+   "explanation": "Le roman fit scandale : en 1857, Flaubert fut jugé pour outrage aux bonnes mœurs, puis acquitté.",
+   "wikipedia": "Gustave Flaubert"
+  },
+  {
+   "id": "arts-litterature-a038",
+   "difficulty": 2,
+   "question": "Quel petit gâteau trempé dans le thé réveille les souvenirs de Marcel Proust ?",
+   "answer": "madeleine",
+   "accept": [],
+   "choices": [
+    "macaron",
+    "biscuit",
+    "sablé"
+   ],
+   "explanation": "On parle depuis de « madeleine de Proust » pour un goût ou une odeur qui fait ressurgir un souvenir d'enfance.",
+   "wikipedia": "Madeleine de Proust"
+  },
+  {
+   "id": "arts-litterature-a039",
+   "difficulty": 2,
+   "question": "Quel écrivain est parti « À la recherche du temps perdu » ?",
+   "answer": "Proust",
+   "accept": [
+    "Marcel Proust"
+   ],
+   "choices": [
+    "Balzac",
+    "Gide",
+    "Céline"
+   ],
+   "explanation": "Son roman en sept tomes commence par une phrase célèbre : « Longtemps, je me suis couché de bonne heure. »",
+   "wikipedia": "À la recherche du temps perdu"
+  },
+  {
+   "id": "arts-litterature-a040",
+   "difficulty": 3,
+   "question": "Quel écrivain a écrit L'Étranger et La Peste ?",
+   "answer": "Camus",
+   "accept": [
+    "Albert Camus"
+   ],
+   "choices": [
+    "Sartre",
+    "Malraux",
+    "Gide"
+   ],
+   "explanation": "Né en Algérie, il a reçu le prix Nobel de littérature en 1957, à 44 ans.",
+   "wikipedia": "Albert Camus"
+  },
+  {
+   "id": "arts-litterature-a041",
+   "difficulty": 1,
+   "question": "Dans le conte d'Alphonse Daudet, quel animal de monsieur Seguin est mangé par le loup ?",
+   "answer": "chèvre",
+   "accept": [
+    "chevre"
+   ],
+   "choices": [
+    "brebis",
+    "agneau",
+    "poule"
+   ],
+   "explanation": "Elle s'appelle Blanquette et se bat toute la nuit : le loup ne la mange qu'au lever du jour.",
+   "wikipedia": "La Chèvre de monsieur Seguin"
+  },
+  {
+   "id": "arts-litterature-a042",
+   "difficulty": 2,
+   "question": "Quel écrivain provençal a écrit La Gloire de mon père ?",
+   "answer": "Pagnol",
+   "accept": [
+    "Marcel Pagnol"
+   ],
+   "choices": [
+    "Daudet",
+    "Giono",
+    "Mistral"
+   ],
+   "explanation": "Né à Aubagne, il est aussi l'auteur de Jean de Florette et de Manon des Sources.",
+   "wikipedia": "Marcel Pagnol"
+  },
+  {
+   "id": "arts-litterature-a044",
+   "difficulty": 3,
+   "question": "Quelle romancière a pris un prénom d'homme pour signer La Mare au diable ?",
+   "answer": "George Sand",
+   "accept": [
+    "Sand"
+   ],
+   "choices": [
+    "Colette",
+    "Comtesse de Ségur",
+    "Simone de Beauvoir"
+   ],
+   "explanation": "De son vrai nom Aurore Dupin, elle s'habillait volontiers en homme et fut la compagne de Musset puis de Chopin.",
+   "wikipedia": "George Sand"
+  },
+  {
+   "id": "arts-litterature-a046",
+   "difficulty": 3,
+   "question": "Quelle philosophe et romancière a écrit Le Deuxième Sexe ?",
+   "answer": "Simone de Beauvoir",
+   "accept": [
+    "Beauvoir",
+    "de Beauvoir"
+   ],
+   "choices": [
+    "Françoise Sagan",
+    "Colette",
+    "Marguerite Duras"
+   ],
+   "explanation": "On y lit l'une des phrases les plus citées du féminisme : « On ne naît pas femme : on le devient. »",
+   "wikipedia": "Le Deuxième Sexe"
+  },
+  {
+   "id": "arts-litterature-a047",
+   "difficulty": 2,
+   "question": "Complétez la formule de Jean-Paul Sartre : « L'enfer, c'est… » ?",
+   "answer": "les autres",
+   "accept": [
+    "autres"
+   ],
+   "choices": [
+    "la solitude",
+    "les hommes",
+    "la guerre"
+   ],
+   "explanation": "La réplique vient de la pièce Huis clos, où trois personnages sont enfermés ensemble pour l'éternité.",
+   "wikipedia": "Huis clos (Sartre)"
+  },
+  {
+   "id": "arts-litterature-a048",
+   "difficulty": 3,
+   "question": "Quel philosophe des Lumières a écrit Candide ?",
+   "answer": "Voltaire",
+   "accept": [],
+   "choices": [
+    "Rousseau",
+    "Diderot",
+    "Montesquieu"
+   ],
+   "explanation": "Voltaire est un nom de plume : il s'appelait en réalité François-Marie Arouet.",
+   "wikipedia": "Voltaire"
+  },
+  {
+   "id": "arts-litterature-a049",
+   "difficulty": 3,
+   "question": "Complétez la conclusion de Candide : « Il faut cultiver notre… » ?",
+   "answer": "jardin",
+   "accept": [],
+   "choices": [
+    "esprit",
+    "mémoire",
+    "bonheur"
+   ],
+   "explanation": "C'est la conclusion du conte : après mille catastrophes, Candide choisit d'améliorer son petit coin de monde.",
+   "wikipedia": "Candide"
+  },
+  {
+   "id": "arts-litterature-a050",
+   "difficulty": 1,
+   "question": "Quel auteur de théâtre a écrit L'Avare, Tartuffe et Dom Juan ?",
+   "answer": "Molière",
+   "accept": [],
+   "choices": [
+    "Racine",
+    "Corneille",
+    "Marivaux"
+   ],
+   "explanation": "De son vrai nom Jean-Baptiste Poquelin, il était aussi comédien et chef de troupe, protégé par Louis XIV.",
+   "wikipedia": "Molière"
+  },
+  {
+   "id": "arts-litterature-a051",
+   "difficulty": 2,
+   "question": "Complétez la réplique de Molière : « Que diable allait-il faire dans cette… » ?",
+   "answer": "galère",
+   "accept": [
+    "galere"
+   ],
+   "choices": [
+    "affaire",
+    "histoire",
+    "aventure"
+   ],
+   "explanation": "Dans Les Fourberies de Scapin, le vieux Géronte répète cette phrase en boucle : elle est devenue proverbiale.",
+   "wikipedia": "Les Fourberies de Scapin"
+  },
+  {
+   "id": "arts-litterature-a052",
+   "difficulty": 3,
+   "question": "Quelle pièce Molière jouait-il lors du malaise qui lui fut fatal ?",
+   "answer": "Le Malade imaginaire",
+   "accept": [
+    "Malade imaginaire"
+   ],
+   "choices": [
+    "L'Avare",
+    "Dom Juan",
+    "Le Misanthrope"
+   ],
+   "explanation": "Pris de malaise pendant la quatrième représentation, en février 1673, il mourut chez lui quelques heures plus tard.",
+   "wikipedia": "Le Malade imaginaire"
+  },
+  {
+   "id": "arts-litterature-a053",
+   "difficulty": 2,
+   "question": "Quel théâtre parisien est surnommé « la maison de Molière » ?",
+   "answer": "Comédie-Française",
+   "accept": [
+    "Comédie Française",
+    "la Comédie-Française"
+   ],
+   "choices": [
+    "Odéon",
+    "Opéra Garnier",
+    "Théâtre du Châtelet"
+   ],
+   "explanation": "Elle a pourtant été fondée en 1680, sept ans après la mort de Molière.",
+   "wikipedia": "Comédie-Française"
+  },
+  {
+   "id": "arts-litterature-a054",
+   "difficulty": 3,
+   "question": "Dans quelle pièce de Corneille Rodrigue aime-t-il Chimène ?",
+   "answer": "Le Cid",
+   "accept": [
+    "Cid"
+   ],
+   "choices": [
+    "Horace",
+    "Phèdre",
+    "Cinna"
+   ],
+   "explanation": "« Va, je ne te hais point » : par ces mots, Chimène avoue à Rodrigue qu'elle l'aime toujours.",
+   "wikipedia": "Le Cid (Corneille)"
+  },
+  {
+   "id": "arts-litterature-a055",
+   "difficulty": 1,
+   "question": "Quel auteur anglais a écrit Hamlet et Macbeth ?",
+   "answer": "Shakespeare",
+   "accept": [
+    "William Shakespeare"
+   ],
+   "choices": [
+    "Dickens",
+    "Oscar Wilde",
+    "Byron"
+   ],
+   "explanation": "Il est né et mort à Stratford-upon-Avon, petite ville anglaise devenue un lieu de pèlerinage.",
+   "wikipedia": "William Shakespeare"
+  },
+  {
+   "id": "arts-litterature-a056",
+   "difficulty": 1,
+   "question": "Complétez la réplique d'Hamlet : « Être ou ne pas être, telle est… » ?",
+   "answer": "la question",
+   "accept": [
+    "question"
+   ],
+   "choices": [
+    "la réponse",
+    "la vie",
+    "l'énigme"
+   ],
+   "explanation": "C'est le début d'un monologue de l'acte III, où le prince Hamlet se demande s'il ne vaudrait pas mieux mourir.",
+   "wikipedia": "To be, or not to be"
+  },
+  {
+   "id": "arts-litterature-a057",
+   "difficulty": 3,
+   "question": "Quel auteur a écrit la pièce Cyrano de Bergerac ?",
+   "answer": "Edmond Rostand",
+   "accept": [
+    "Rostand"
+   ],
+   "choices": [
+    "Molière",
+    "Victor Hugo",
+    "Georges Feydeau"
+   ],
+   "explanation": "Son fils Jean Rostand est devenu un biologiste célèbre.",
+   "wikipedia": "Edmond Rostand"
+  },
+  {
+   "id": "arts-litterature-a058",
+   "difficulty": 2,
+   "question": "À qui le docteur Faust vend-il son âme ?",
+   "answer": "diable",
+   "accept": [
+    "le diable",
+    "Méphistophélès",
+    "Satan",
+    "Méphisto",
+    "démon"
+   ],
+   "choices": [
+    "sorcière",
+    "roi",
+    "fantôme"
+   ],
+   "explanation": "La légende a inspiré une pièce à l'Allemand Goethe et un opéra au Français Gounod.",
+   "wikipedia": "Faust"
+  },
+  {
+   "id": "arts-litterature-a060",
+   "difficulty": 1,
+   "question": "Combien de coups frappe-t-on traditionnellement avant le lever du rideau au théâtre ?",
+   "answer": "trois",
+   "accept": [
+    "3"
+   ],
+   "choices": [
+    "deux",
+    "cinq",
+    "sept"
+   ],
+   "explanation": "Ils sont frappés sur le plancher de la scène avec un bâton appelé le brigadier.",
+   "wikipedia": "Trois coups"
+  },
+  {
+   "id": "arts-litterature-a061",
+   "difficulty": 2,
+   "question": "Quelle couleur est réputée porter malheur sur une scène de théâtre ?",
+   "answer": "vert",
+   "accept": [
+    "verte",
+    "le vert"
+   ],
+   "choices": [
+    "rouge",
+    "noir",
+    "jaune"
+   ],
+   "explanation": "Une légende veut que Molière ait porté un costume vert lors de sa dernière représentation.",
+   "wikipedia": "Superstitions au théâtre"
+  },
+  {
+   "id": "arts-litterature-a062",
+   "difficulty": 1,
+   "question": "Quel gros mot dit-on à un comédien pour lui souhaiter bonne chance ?",
+   "answer": "merde",
+   "accept": [],
+   "choices": [
+    "zut",
+    "flûte",
+    "mince"
+   ],
+   "explanation": "Autrefois, beaucoup de crottin devant le théâtre signifiait beaucoup de fiacres, donc beaucoup de spectateurs.",
+   "wikipedia": "Superstitions au théâtre"
+  },
+  {
+   "id": "arts-litterature-a063",
+   "difficulty": 2,
+   "question": "Au théâtre, quel côté de la scène s'oppose au « côté cour » ?",
+   "answer": "côté jardin",
+   "accept": [
+    "jardin",
+    "le jardin"
+   ],
+   "choices": [
+    "côté rue",
+    "côté salle",
+    "côté rideau"
+   ],
+   "explanation": "Vu de la salle, le jardin est à gauche et la cour à droite.",
+   "wikipedia": "Côté cour et côté jardin"
+  },
+  {
+   "id": "arts-litterature-a064",
+   "difficulty": 2,
+   "question": "Au théâtre, qui rappelait discrètement leur texte aux comédiens en cas de trou de mémoire ?",
+   "answer": "souffleur",
+   "accept": [
+    "le souffleur"
+   ],
+   "choices": [
+    "régisseur",
+    "ouvreur",
+    "figurant"
+   ],
+   "explanation": "Il se cachait dans un « trou du souffleur », une petite niche à l'avant de la scène.",
+   "wikipedia": "Souffleur (théâtre)"
+  },
+  {
+   "id": "arts-litterature-a065",
+   "difficulty": 2,
+   "question": "Quelle ville du Vaucluse accueille chaque été un célèbre festival de théâtre ?",
+   "answer": "Avignon",
+   "accept": [],
+   "choices": [
+    "Orange",
+    "Aix-en-Provence",
+    "Arles"
+   ],
+   "explanation": "Le festival a été fondé en 1947 par Jean Vilar, et son cœur bat dans la cour d'honneur du palais des Papes.",
+   "wikipedia": "Festival d'Avignon"
+  },
+  {
+   "id": "arts-litterature-a066",
+   "difficulty": 2,
+   "question": "Contre quoi Don Quichotte se bat-il en croyant affronter des géants ?",
+   "answer": "moulins à vent",
+   "accept": [
+    "moulins",
+    "des moulins",
+    "moulin"
+   ],
+   "choices": [
+    "épouvantails",
+    "nuages",
+    "arbres"
+   ],
+   "explanation": "De là vient l'expression « se battre contre des moulins à vent » : lutter contre des ennemis imaginaires.",
+   "wikipedia": "Don Quichotte"
+  },
+  {
+   "id": "arts-litterature-a067",
+   "difficulty": 3,
+   "question": "Comment s'appelle le fidèle écuyer de Don Quichotte ?",
+   "answer": "Sancho Panza",
+   "accept": [
+    "Sancho",
+    "Sancho Pança"
+   ],
+   "choices": [
+    "Rossinante",
+    "Sganarelle",
+    "Passepartout"
+   ],
+   "explanation": "Paysan plein de bon sens, il suit son maître à dos d'âne dans l'espoir de gouverner une île.",
+   "wikipedia": "Sancho Panza"
+  },
+  {
+   "id": "arts-litterature-a069",
+   "difficulty": 2,
+   "question": "Quel jour de la semaine donne son nom au compagnon de Robinson Crusoé ?",
+   "answer": "vendredi",
+   "accept": [],
+   "choices": [
+    "dimanche",
+    "lundi",
+    "samedi"
+   ],
+   "explanation": "Robinson l'appelle ainsi en souvenir du jour où il lui a sauvé la vie.",
+   "wikipedia": "Robinson Crusoé"
+  },
+  {
+   "id": "arts-litterature-a070",
+   "difficulty": 3,
+   "question": "Comment s'appellent les minuscules habitants que Gulliver rencontre après son naufrage ?",
+   "answer": "Lilliputiens",
+   "accept": [
+    "Lilliput",
+    "lilliputien"
+   ],
+   "choices": [
+    "Hobbits",
+    "Lutins",
+    "Pygmées"
+   ],
+   "explanation": "Leur nom est entré dans le dictionnaire : « lilliputien » signifie aujourd'hui « très petit ».",
+   "wikipedia": "Les Voyages de Gulliver"
+  },
+  {
+   "id": "arts-litterature-a071",
+   "difficulty": 3,
+   "question": "Quel écrivain anglais a écrit Oliver Twist et David Copperfield ?",
+   "answer": "Dickens",
+   "accept": [
+    "Charles Dickens"
+   ],
+   "choices": [
+    "Shakespeare",
+    "Kipling",
+    "Stevenson"
+   ],
+   "explanation": "Enfant, il dut travailler dans une fabrique de cirage pendant que son père était en prison pour dettes.",
+   "wikipedia": "Charles Dickens"
+  },
+  {
+   "id": "arts-litterature-a072",
+   "difficulty": 1,
+   "question": "Quel enfant élevé par des loups est le héros du Livre de la jungle ?",
+   "answer": "Mowgli",
+   "accept": [],
+   "choices": [
+    "Tarzan",
+    "Simba",
+    "Bambi"
+   ],
+   "explanation": "Son créateur, Rudyard Kipling, a vécu plusieurs années en Inde, où il a puisé l'inspiration de ses histoires.",
+   "wikipedia": "Le Livre de la jungle"
+  },
+  {
+   "id": "arts-litterature-a073",
+   "difficulty": 2,
+   "question": "Quel est le double maléfique du docteur Jekyll ?",
+   "answer": "Mister Hyde",
+   "accept": [
+    "Hyde",
+    "Mr Hyde",
+    "M. Hyde",
+    "Mr. Hyde"
+   ],
+   "choices": [
+    "Frankenstein",
+    "Moriarty",
+    "Dracula"
+   ],
+   "explanation": "Le roman est signé Robert Louis Stevenson, l'auteur écossais de L'Île au trésor.",
+   "wikipedia": "L'Étrange Cas du docteur Jekyll et de mister Hyde"
+  },
+  {
+   "id": "arts-litterature-a074",
+   "difficulty": 3,
+   "question": "Quel écrivain russe a écrit Guerre et Paix ?",
+   "answer": "Tolstoï",
+   "accept": [
+    "Léon Tolstoï",
+    "Tolstoi"
+   ],
+   "choices": [
+    "Dostoïevski",
+    "Tchekhov",
+    "Pouchkine"
+   ],
+   "explanation": "Le roman raconte la Russie au temps des guerres contre Napoléon.",
+   "wikipedia": "Guerre et Paix"
+  },
+  {
+   "id": "arts-litterature-a075",
+   "difficulty": 3,
+   "question": "Quel poète italien a écrit La Divine Comédie ?",
+   "answer": "Dante",
+   "accept": [
+    "Dante Alighieri"
+   ],
+   "choices": [
+    "Pétrarque",
+    "Machiavel",
+    "Boccace"
+   ],
+   "explanation": "Son poème traverse l'Enfer, le Purgatoire et le Paradis.",
+   "wikipedia": "Divine Comédie"
+  },
+  {
+   "id": "arts-litterature-a076",
+   "difficulty": 2,
+   "question": "Quel héros grec met dix ans à rentrer chez lui dans l'Odyssée ?",
+   "answer": "Ulysse",
+   "accept": [],
+   "choices": [
+    "Achille",
+    "Hercule",
+    "Jason"
+   ],
+   "explanation": "Son nom grec, Odysseus, a donné le titre du poème… et le mot « odyssée ».",
+   "wikipedia": "Odyssée"
+  },
+  {
+   "id": "arts-litterature-a077",
+   "difficulty": 2,
+   "question": "À quel poète grec attribue-t-on l'Iliade et l'Odyssée ?",
+   "answer": "Homère",
+   "accept": [
+    "Homere"
+   ],
+   "choices": [
+    "Virgile",
+    "Sophocle",
+    "Ésope"
+   ],
+   "explanation": "La tradition le décrit comme un poète aveugle.",
+   "wikipedia": "Homère"
+  },
+  {
+   "id": "arts-litterature-a078",
+   "difficulty": 3,
+   "question": "Quelle épouse fidèle attend Ulysse en tissant une toile ?",
+   "answer": "Pénélope",
+   "accept": [
+    "Penelope"
+   ],
+   "choices": [
+    "Hélène",
+    "Circé",
+    "Ariane"
+   ],
+   "explanation": "Pour repousser ses prétendants, elle défait chaque nuit ce qu'elle a tissé le jour.",
+   "wikipedia": "Pénélope"
+  },
+  {
+   "id": "arts-litterature-a079",
+   "difficulty": 2,
+   "question": "Quel garçon farceur imaginé par Mark Twain a pour ami Huckleberry Finn ?",
+   "answer": "Tom Sawyer",
+   "accept": [
+    "Sawyer"
+   ],
+   "choices": [
+    "Oliver Twist",
+    "Peter Pan",
+    "David Copperfield"
+   ],
+   "explanation": "Puni, il doit repeindre une palissade… et parvient à faire payer ses camarades pour le faire à sa place.",
+   "wikipedia": "Les Aventures de Tom Sawyer"
+  },
+  {
+   "id": "arts-litterature-a080",
+   "difficulty": 3,
+   "question": "Quel écrivain irlandais a écrit Le Portrait de Dorian Gray ?",
+   "answer": "Oscar Wilde",
+   "accept": [
+    "Wilde"
+   ],
+   "choices": [
+    "Charles Dickens",
+    "Conan Doyle",
+    "Rudyard Kipling"
+   ],
+   "explanation": "Mort à Paris en 1900, il repose au cimetière du Père-Lachaise.",
+   "wikipedia": "Oscar Wilde"
+  },
+  {
+   "id": "arts-litterature-a081",
+   "difficulty": 2,
+   "question": "Comment s'appelle l'épée magique du roi Arthur ?",
+   "answer": "Excalibur",
+   "accept": [],
+   "choices": [
+    "Durandal",
+    "Joyeuse",
+    "Damoclès"
+   ],
+   "explanation": "Selon les récits, Arthur la reçoit de la Dame du Lac, et elle doit retourner au lac à sa mort.",
+   "wikipedia": "Excalibur"
+  },
+  {
+   "id": "arts-litterature-a082",
+   "difficulty": 1,
+   "question": "Quel enchanteur conseille le roi Arthur ?",
+   "answer": "Merlin",
+   "accept": [
+    "Merlin l'Enchanteur"
+   ],
+   "choices": [
+    "Gandalf",
+    "Lancelot",
+    "Perceval"
+   ],
+   "explanation": "En Bretagne, on montre son tombeau dans la forêt de Paimpont, souvent identifiée à Brocéliande.",
+   "wikipedia": "Merlin"
+  },
+  {
+   "id": "arts-litterature-a083",
+   "difficulty": 3,
+   "question": "Quelle princesse aime Tristan dans la célèbre légende médiévale ?",
+   "answer": "Iseut",
+   "accept": [
+    "Yseult",
+    "Isolde",
+    "Iseult",
+    "Yseut",
+    "Iseult la Blonde"
+   ],
+   "choices": [
+    "Guenièvre",
+    "Juliette",
+    "Chimène"
+   ],
+   "explanation": "Ils tombent amoureux en buvant par erreur un philtre d'amour destiné au roi Marc.",
+   "wikipedia": "Tristan et Iseut"
+  },
+  {
+   "id": "arts-litterature-a084",
+   "difficulty": 2,
+   "question": "Dans quelle forêt anglaise se cache Robin des Bois ?",
+   "answer": "Sherwood",
+   "accept": [
+    "forêt de Sherwood"
+   ],
+   "choices": [
+    "Nottingham",
+    "Brocéliande",
+    "Windsor"
+   ],
+   "explanation": "La forêt de Sherwood existe bel et bien, près de Nottingham.",
+   "wikipedia": "Robin des Bois"
+  },
+  {
+   "id": "arts-litterature-a085",
+   "difficulty": 1,
+   "question": "Quel fruit Guillaume Tell doit-il transpercer d'une flèche sur la tête de son fils ?",
+   "answer": "pomme",
+   "accept": [
+    "une pomme"
+   ],
+   "choices": [
+    "poire",
+    "orange",
+    "noix"
+   ],
+   "explanation": "Héros légendaire de la Suisse, il tirait à l'arbalète.",
+   "wikipedia": "Guillaume Tell"
+  },
+  {
+   "id": "arts-litterature-a086",
+   "difficulty": 3,
+   "question": "Quel poète de la Renaissance a écrit « Mignonne, allons voir si la rose » ?",
+   "answer": "Ronsard",
+   "accept": [
+    "Pierre de Ronsard"
+   ],
+   "choices": [
+    "Du Bellay",
+    "Villon",
+    "Rabelais"
+   ],
+   "explanation": "Très célèbre de son vivant, il était surnommé le « prince des poètes ».",
+   "wikipedia": "Pierre de Ronsard"
+  },
+  {
+   "id": "arts-litterature-a087",
+   "difficulty": 2,
+   "question": "Complétez le vers de Du Bellay : « Heureux qui, comme Ulysse, a fait un beau… » ?",
+   "answer": "voyage",
+   "accept": [],
+   "choices": [
+    "périple",
+    "retour",
+    "chemin"
+   ],
+   "explanation": "Du Bellay l'a écrit à Rome, où il regrettait son petit village d'Anjou.",
+   "wikipedia": "Les Regrets"
+  },
+  {
+   "id": "arts-litterature-a088",
+   "difficulty": 3,
+   "question": "Quel poète a écrit « Le Cancre » et « Pour faire le portrait d'un oiseau » ?",
+   "answer": "Prévert",
+   "accept": [
+    "Jacques Prévert"
+   ],
+   "choices": [
+    "Desnos",
+    "Éluard",
+    "Apollinaire"
+   ],
+   "explanation": "Il a aussi écrit les paroles de la chanson « Les Feuilles mortes ».",
+   "wikipedia": "Jacques Prévert"
+  },
+  {
+   "id": "arts-litterature-a089",
+   "difficulty": 2,
+   "question": "Complétez le vers de Verlaine : « Les sanglots longs des violons de l'… » ?",
+   "answer": "automne",
+   "accept": [
+    "l'automne"
+   ],
+   "choices": [
+    "hiver",
+    "printemps",
+    "été"
+   ],
+   "explanation": "Ces vers ont servi de message codé sur Radio Londres pour annoncer le Débarquement de juin 1944.",
+   "wikipedia": "Chanson d'automne"
+  },
+  {
+   "id": "arts-litterature-a090",
+   "difficulty": 3,
+   "question": "Quel jeune poète a écrit « Le Dormeur du val » à seize ans ?",
+   "answer": "Rimbaud",
+   "accept": [
+    "Arthur Rimbaud"
+   ],
+   "choices": [
+    "Verlaine",
+    "Baudelaire",
+    "Victor Hugo"
+   ],
+   "explanation": "Il a cessé d'écrire vers vingt ans, avant de partir faire du commerce en Afrique.",
+   "wikipedia": "Arthur Rimbaud"
+  },
+  {
+   "id": "arts-litterature-a091",
+   "difficulty": 2,
+   "question": "Quel poète a écrit Les Fleurs du mal ?",
+   "answer": "Baudelaire",
+   "accept": [
+    "Charles Baudelaire"
+   ],
+   "choices": [
+    "Rimbaud",
+    "Verlaine",
+    "Mallarmé"
+   ],
+   "explanation": "Le recueil fut condamné en 1857 pour outrage à la morale publique : six poèmes durent en être retirés.",
+   "wikipedia": "Les Fleurs du mal"
+  },
+  {
+   "id": "arts-litterature-a092",
+   "difficulty": 3,
+   "question": "Sous quel pont parisien « coule la Seine » dans le poème d'Apollinaire ?",
+   "answer": "pont Mirabeau",
+   "accept": [
+    "Mirabeau",
+    "le pont Mirabeau"
+   ],
+   "choices": [
+    "Pont-Neuf",
+    "pont des Arts",
+    "pont de l'Alma"
+   ],
+   "explanation": "Apollinaire y évoque la fin de son histoire d'amour avec la peintre Marie Laurencin.",
+   "wikipedia": "Le Pont Mirabeau"
+  },
+  {
+   "id": "arts-litterature-a093",
+   "difficulty": 3,
+   "question": "Complétez le vers de Lamartine : « Ô temps ! suspends ton… » ?",
+   "answer": "vol",
+   "accept": [],
+   "choices": [
+    "cours",
+    "souffle",
+    "pas"
+   ],
+   "explanation": "Le poème s'intitule « Le Lac » : il s'agit du lac du Bourget, en Savoie.",
+   "wikipedia": "Le Lac (poème)"
+  },
+  {
+   "id": "arts-litterature-a094",
+   "difficulty": 3,
+   "question": "Quel mot Paul Éluard écrit-il « sur mes cahiers d'écolier » dans son plus célèbre poème ?",
+   "answer": "Liberté",
+   "accept": [
+    "liberte"
+   ],
+   "choices": [
+    "Amour",
+    "Paix",
+    "Espoir"
+   ],
+   "explanation": "En 1942, des milliers d'exemplaires du poème ont été parachutés par des avions britanniques au-dessus de la France occupée.",
+   "wikipedia": "Liberté (poème)"
+  },
+  {
+   "id": "arts-litterature-a095",
+   "difficulty": 2,
+   "question": "Combien de syllabes compte un alexandrin ?",
+   "answer": "douze",
+   "accept": [
+    "12"
+   ],
+   "choices": [
+    "dix",
+    "huit",
+    "quatorze"
+   ],
+   "explanation": "Ce vers doit son nom au Roman d'Alexandre, un poème du Moyen Âge.",
+   "wikipedia": "Alexandrin"
+  },
+  {
+   "id": "arts-litterature-a096",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on un poème de quatorze vers ?",
+   "answer": "sonnet",
+   "accept": [],
+   "choices": [
+    "ode",
+    "ballade",
+    "rondeau"
+   ],
+   "explanation": "Le sonnet est né en Italie avant d'être adopté en France à la Renaissance.",
+   "wikipedia": "Sonnet"
+  },
+  {
+   "id": "arts-litterature-a100",
+   "difficulty": 2,
+   "question": "Quel dictionnaire a pour emblème une semeuse soufflant sur un pissenlit ?",
+   "answer": "Larousse",
+   "accept": [
+    "Petit Larousse",
+    "le Larousse"
+   ],
+   "choices": [
+    "Robert",
+    "Littré",
+    "Hachette"
+   ],
+   "explanation": "Sa devise : « Je sème à tout vent ».",
+   "wikipedia": "Éditions Larousse"
+  },
+  {
+   "id": "arts-litterature-a101",
+   "difficulty": 2,
+   "question": "Quel est le plus prestigieux prix littéraire français, décerné depuis 1903 ?",
+   "answer": "Goncourt",
+   "accept": [
+    "prix Goncourt"
+   ],
+   "choices": [
+    "Renaudot",
+    "Femina",
+    "Médicis"
+   ],
+   "explanation": "Le lauréat ne reçoit qu'un chèque symbolique de dix euros… mais s'assure des ventes énormes.",
+   "wikipedia": "Prix Goncourt"
+  },
+  {
+   "id": "arts-litterature-a102",
+   "difficulty": 3,
+   "question": "Comment surnomme-t-on les membres de l'Académie française ?",
+   "answer": "Immortels",
+   "accept": [
+    "les Immortels",
+    "immortel"
+   ],
+   "choices": [
+    "Sages",
+    "Éternels",
+    "Vénérables"
+   ],
+   "explanation": "Le surnom vient de la devise de l'Académie : « À l'immortalité ».",
+   "wikipedia": "Académie française"
+  },
+  {
+   "id": "arts-litterature-a103",
+   "difficulty": 1,
+   "question": "Dans Les Misérables, quelle fillette est exploitée par les aubergistes Thénardier ?",
+   "answer": "Cosette",
+   "accept": [],
+   "choices": [
+    "Fantine",
+    "Éponine",
+    "Causette"
+   ],
+   "explanation": "Sa mère, Fantine, l'avait confiée naïvement à ce couple ; Jean Valjean vient la chercher un 24 décembre.",
+   "wikipedia": "Cosette"
+  },
+  {
+   "id": "arts-litterature-a104",
+   "difficulty": 1,
+   "question": "Quel jeune homme de Vérone est amoureux de Juliette ?",
+   "answer": "Roméo",
+   "accept": [
+    "Romeo"
+   ],
+   "choices": [
+    "Hamlet",
+    "Othello",
+    "Tristan"
+   ],
+   "explanation": "Leurs deux familles, les Montaigu et les Capulet, se détestent : c'est tout le drame de la pièce de Shakespeare.",
+   "wikipedia": "Roméo et Juliette"
+  },
+  {
+   "id": "arts-litterature-a105",
+   "difficulty": 1,
+   "question": "Dans Le Livre de la jungle, comment s'appelle l'ours ami du héros ?",
+   "answer": "Baloo",
+   "accept": [
+    "Balou"
+   ],
+   "choices": [
+    "Bagheera",
+    "Winnie",
+    "Paddington"
+   ],
+   "explanation": "Dans le livre de Kipling, Baloo est un instructeur plutôt sévère : c'est Walt Disney qui en a fait un joyeux luron.",
+   "wikipedia": "Baloo"
+  },
+  {
+   "id": "arts-litterature-a106",
+   "difficulty": 2,
+   "question": "Quelle héroïne de conte laisse pendre ses très longs cheveux du haut d'une tour ?",
+   "answer": "Raiponce",
+   "accept": [],
+   "choices": [
+    "Cendrillon",
+    "Blanche-Neige",
+    "Boucle d'or"
+   ],
+   "explanation": "Son nom est celui d'une plante potagère, que sa mère enceinte avait très envie de manger.",
+   "wikipedia": "Raiponce (conte)"
+  },
+  {
+   "id": "arts-litterature-a107",
+   "difficulty": 1,
+   "question": "Chez quels animaux Boucle d'or s'invite-t-elle pour goûter trois bols de soupe ?",
+   "answer": "ours",
+   "accept": [
+    "trois ours",
+    "des ours"
+   ],
+   "choices": [
+    "loups",
+    "cochons",
+    "lapins"
+   ],
+   "explanation": "Elle essaie aussi leurs trois chaises et leurs trois lits, et s'endort dans celui du petit.",
+   "wikipedia": "Boucle d'or et les Trois Ours"
+  },
+  {
+   "id": "arts-litterature-a108",
+   "difficulty": 1,
+   "question": "Dans le conte des frères Grimm, quel est le prénom de la sœur de Hansel ?",
+   "answer": "Gretel",
+   "accept": [],
+   "choices": [
+    "Heidi",
+    "Greta",
+    "Alice"
+   ],
+   "explanation": "Perdus dans la forêt, les deux enfants découvrent une maison en pain d'épices… habitée par une sorcière.",
+   "wikipedia": "Hansel et Gretel"
+  },
+  {
+   "id": "arts-litterature-b001",
+   "difficulty": 1,
+   "question": "Comment s'appelle le petit chien d'Obélix ?",
+   "answer": "Idéfix",
+   "accept": [],
+   "choices": [
+    "Milou",
+    "Rantanplan",
+    "Bill"
+   ],
+   "explanation": "Son nom a été choisi grâce à un concours organisé auprès des lecteurs du journal Pilote.",
+   "wikipedia": "Idéfix"
+  },
+  {
+   "id": "arts-litterature-b002",
+   "difficulty": 1,
+   "question": "Quel druide prépare la potion magique dans le village d'Astérix ?",
+   "answer": "Panoramix",
+   "accept": [],
+   "choices": [
+    "Assurancetourix",
+    "Abraracourcix",
+    "Agecanonix"
+   ],
+   "explanation": "Il cueille son gui avec une serpe d'or, et sa potion se boit aussi bien que sa recette reste secrète.",
+   "wikipedia": "Panoramix"
+  },
+  {
+   "id": "arts-litterature-b003",
+   "difficulty": 1,
+   "question": "Dans quoi Obélix est-il tombé quand il était petit ?",
+   "answer": "potion magique",
+   "accept": [
+    "marmite",
+    "marmite de potion magique",
+    "la marmite",
+    "chaudron"
+   ],
+   "choices": [
+    "tonneau de cervoise",
+    "puits",
+    "mer"
+   ],
+   "explanation": "Les effets de la potion étant permanents chez lui, le druide lui en refuse la moindre gorgée.",
+   "wikipedia": "Obélix"
+  },
+  {
+   "id": "arts-litterature-b004",
+   "difficulty": 2,
+   "question": "Quel dessinateur a créé Astérix avec le scénariste René Goscinny ?",
+   "answer": "Uderzo",
+   "accept": [
+    "Albert Uderzo"
+   ],
+   "choices": [
+    "Hergé",
+    "Franquin",
+    "Morris"
+   ],
+   "explanation": "Après la mort de Goscinny en 1977, Albert Uderzo a continué seul la série, textes et dessins.",
+   "wikipedia": "Albert Uderzo"
+  },
+  {
+   "id": "arts-litterature-b005",
+   "difficulty": 1,
+   "question": "Quel métier exerce Tintin ?",
+   "answer": "reporter",
+   "accept": [
+    "journaliste"
+   ],
+   "choices": [
+    "détective",
+    "policier",
+    "explorateur"
+   ],
+   "explanation": "Ce journaliste globe-trotter est apparu en 1929 dans Le Petit Vingtième, un supplément belge pour la jeunesse.",
+   "wikipedia": "Les Aventures de Tintin"
+  },
+  {
+   "id": "arts-litterature-b006",
+   "difficulty": 1,
+   "question": "Complétez le juron du capitaine Haddock : « Mille millions de mille… » ?",
+   "answer": "sabords",
+   "accept": [
+    "sabord"
+   ],
+   "choices": [
+    "tonnerres",
+    "pirates",
+    "moules"
+   ],
+   "explanation": "Un sabord est une ouverture dans la coque d'un navire, par laquelle passait le fût des canons.",
+   "wikipedia": "Capitaine Haddock"
+  },
+  {
+   "id": "arts-litterature-b007",
+   "difficulty": 1,
+   "question": "Quel professeur dur d'oreille invente la fusée qui emmène Tintin sur la Lune ?",
+   "answer": "Tournesol",
+   "accept": [
+    "Tryphon Tournesol",
+    "professeur Tournesol"
+   ],
+   "choices": [
+    "Nimbus",
+    "Mortimer",
+    "Champignac"
+   ],
+   "explanation": "Hergé s'est inspiré du physicien suisse Auguste Piccard, qu'il croisait dans les rues de Bruxelles.",
+   "wikipedia": "Professeur Tournesol"
+  },
+  {
+   "id": "arts-litterature-b008",
+   "difficulty": 1,
+   "question": "Quel dessinateur belge est le créateur de Tintin ?",
+   "answer": "Hergé",
+   "accept": [
+    "Georges Remi"
+   ],
+   "choices": [
+    "Franquin",
+    "Peyo",
+    "Morris"
+   ],
+   "explanation": "Son pseudonyme vient de ses initiales inversées : R. G., pour Georges Remi.",
+   "wikipedia": "Hergé"
+  },
+  {
+   "id": "arts-litterature-b009",
+   "difficulty": 1,
+   "question": "Comment s'appelle le cheval de Lucky Luke ?",
+   "answer": "Jolly Jumper",
+   "accept": [
+    "Jolly"
+   ],
+   "choices": [
+    "Petit Tonnerre",
+    "Tornado",
+    "Rantanplan"
+   ],
+   "explanation": "Ce cheval blanc est présenté comme le plus rapide de l'Ouest, et il parle au lecteur.",
+   "wikipedia": "Jolly Jumper"
+  },
+  {
+   "id": "arts-litterature-b010",
+   "difficulty": 1,
+   "question": "Combien sont les frères Dalton, ennemis de Lucky Luke ?",
+   "answer": "quatre",
+   "accept": [
+    "4"
+   ],
+   "choices": [
+    "trois",
+    "cinq",
+    "deux"
+   ],
+   "explanation": "Du plus petit au plus grand : Joe, Jack, William et Averell.",
+   "wikipedia": "Frères Dalton (Lucky Luke)"
+  },
+  {
+   "id": "arts-litterature-b011",
+   "difficulty": 2,
+   "question": "Quel chien de Lucky Luke est réputé le plus bête de l'Ouest ?",
+   "answer": "Rantanplan",
+   "accept": [
+    "Ran-Tan-Plan",
+    "Ran Tan Plan"
+   ],
+   "choices": [
+    "Idéfix",
+    "Milou",
+    "Rintintin"
+   ],
+   "explanation": "Son nom parodie celui de Rintintin, le chien héros de cinéma et de télévision.",
+   "wikipedia": "Rantanplan"
+  },
+  {
+   "id": "arts-litterature-b012",
+   "difficulty": 1,
+   "question": "Quel héros de BD, roi de la gaffe, s'exclame « M'enfin ! » ?",
+   "answer": "Gaston Lagaffe",
+   "accept": [
+    "Gaston",
+    "Lagaffe"
+   ],
+   "choices": [
+    "Achille Talon",
+    "Titeuf",
+    "Spirou"
+   ],
+   "explanation": "Gaston est apparu en 1957 dans le journal Spirou, d'abord sans aucune explication sur sa présence.",
+   "wikipedia": "Gaston Lagaffe"
+  },
+  {
+   "id": "arts-litterature-b013",
+   "difficulty": 3,
+   "question": "Quel dessinateur belge a créé Gaston Lagaffe et le Marsupilami ?",
+   "answer": "Franquin",
+   "accept": [
+    "André Franquin"
+   ],
+   "choices": [
+    "Hergé",
+    "Peyo",
+    "Uderzo"
+   ],
+   "explanation": "Franquin a aussi dessiné les aventures de Spirou et Fantasio pendant plus de vingt ans.",
+   "wikipedia": "André Franquin"
+  },
+  {
+   "id": "arts-litterature-b015",
+   "difficulty": 3,
+   "question": "Comment s'appelle le chat du sorcier Gargamel, l'ennemi des Schtroumpfs ?",
+   "answer": "Azraël",
+   "accept": [
+    "Azrael"
+   ],
+   "choices": [
+    "Lucifer",
+    "Grosminet",
+    "Belzébuth"
+   ],
+   "explanation": "Gargamel veut capturer les Schtroumpfs pour fabriquer la pierre philosophale, celle qui change les métaux en or.",
+   "wikipedia": "Gargamel"
+  },
+  {
+   "id": "arts-litterature-b016",
+   "difficulty": 1,
+   "question": "Dans quoi habitent les Schtroumpfs ?",
+   "answer": "champignons",
+   "accept": [
+    "champignon",
+    "des champignons",
+    "maisons champignons"
+   ],
+   "choices": [
+    "arbres creux",
+    "terriers",
+    "citrouilles"
+   ],
+   "explanation": "Les Schtroumpfs sont d'abord apparus comme personnages secondaires dans la série Johan et Pirlouit.",
+   "wikipedia": "Les Schtroumpfs"
+  },
+  {
+   "id": "arts-litterature-b017",
+   "difficulty": 1,
+   "question": "De quelle couleur est le bonnet du Grand Schtroumpf ?",
+   "answer": "rouge",
+   "accept": [],
+   "choices": [
+    "blanc",
+    "bleu",
+    "jaune"
+   ],
+   "explanation": "Avec ses 542 ans, il est de loin le plus âgé du village, ce qui explique sa barbe blanche.",
+   "wikipedia": "Grand Schtroumpf"
+  },
+  {
+   "id": "arts-litterature-b018",
+   "difficulty": 3,
+   "question": "Quel dessinateur belge a créé les Schtroumpfs ?",
+   "answer": "Peyo",
+   "accept": [
+    "Pierre Culliford"
+   ],
+   "choices": [
+    "Hergé",
+    "Franquin",
+    "Roba"
+   ],
+   "explanation": "Le mot « schtroumpf » lui serait venu à table, en demandant le sel à son ami Franquin.",
+   "wikipedia": "Peyo"
+  },
+  {
+   "id": "arts-litterature-b019",
+   "difficulty": 3,
+   "question": "De quelle race est le chien Bill, dans la BD « Boule et Bill » ?",
+   "answer": "cocker",
+   "accept": [
+    "cocker anglais",
+    "cocker spaniel"
+   ],
+   "choices": [
+    "teckel",
+    "basset",
+    "caniche"
+   ],
+   "explanation": "La famille compte aussi une tortue, prénommée Caroline.",
+   "wikipedia": "Boule et Bill"
+  },
+  {
+   "id": "arts-litterature-b020",
+   "difficulty": 2,
+   "question": "Quel héros de BD porte un costume rouge de groom ?",
+   "answer": "Spirou",
+   "accept": [],
+   "choices": [
+    "Fantasio",
+    "Tintin",
+    "Gaston Lagaffe"
+   ],
+   "explanation": "Son nom signifie « écureuil » en wallon, et c'est justement un écureuil, Spip, qui l'accompagne.",
+   "wikipedia": "Spirou"
+  },
+  {
+   "id": "arts-litterature-b021",
+   "difficulty": 1,
+   "question": "Quel jeune héros de BD à la mèche blonde a été créé par Zep ?",
+   "answer": "Titeuf",
+   "accept": [],
+   "choices": [
+    "Cédric",
+    "Kid Paddle",
+    "Le Petit Spirou"
+   ],
+   "explanation": "Son nom viendrait de « p'tit œuf » : Zep trouvait que son personnage avait la tête en forme d'œuf.",
+   "wikipedia": "Titeuf"
+  },
+  {
+   "id": "arts-litterature-b022",
+   "difficulty": 3,
+   "question": "Quel dessinateur belge est le père du personnage « Le Chat » ?",
+   "answer": "Geluck",
+   "accept": [
+    "Philippe Geluck"
+   ],
+   "choices": [
+    "Franquin",
+    "Gotlib",
+    "Cabu"
+   ],
+   "explanation": "Le Chat est né en 1983 dans les pages du quotidien belge Le Soir.",
+   "wikipedia": "Le Chat (bande dessinée)"
+  },
+  {
+   "id": "arts-litterature-b023",
+   "difficulty": 2,
+   "question": "De quelle région française vient Bécassine ?",
+   "answer": "Bretagne",
+   "accept": [],
+   "choices": [
+    "Normandie",
+    "Alsace",
+    "Auvergne"
+   ],
+   "explanation": "Née en 1905, elle est l'une des toutes premières héroïnes de la bande dessinée française.",
+   "wikipedia": "Bécassine (bande dessinée)"
+  },
+  {
+   "id": "arts-litterature-b024",
+   "difficulty": 2,
+   "question": "Quel vizir de BD veut devenir « calife à la place du calife » ?",
+   "answer": "Iznogoud",
+   "accept": [],
+   "choices": [
+    "Aladdin",
+    "Jafar",
+    "Haroun"
+   ],
+   "explanation": "Son nom est un jeu de mots sur l'anglais « he's no good » : il n'est bon à rien.",
+   "wikipedia": "Iznogoud"
+  },
+  {
+   "id": "arts-litterature-b025",
+   "difficulty": 2,
+   "question": "Quelle ville de Charente accueille chaque année un grand festival de bande dessinée ?",
+   "answer": "Angoulême",
+   "accept": [
+    "Angouleme"
+   ],
+   "choices": [
+    "Cognac",
+    "La Rochelle",
+    "Poitiers"
+   ],
+   "explanation": "Les prix remis au festival s'appellent les Fauves, du nom de sa mascotte dessinée par Lewis Trondheim.",
+   "wikipedia": "Festival international de la bande dessinée d'Angoulême"
+  },
+  {
+   "id": "arts-litterature-b026",
+   "difficulty": 1,
+   "question": "Dans une BD, comment appelle-t-on l'espace où sont écrites les paroles des personnages ?",
+   "answer": "bulle",
+   "accept": [
+    "bulles",
+    "phylactère"
+   ],
+   "choices": [
+    "case",
+    "planche",
+    "nuage"
+   ],
+   "explanation": "Son nom savant est le phylactère, un mot nettement moins facile à placer.",
+   "wikipedia": "Phylactère"
+  },
+  {
+   "id": "arts-litterature-b028",
+   "difficulty": 1,
+   "question": "Quel chien de BD dort sur le toit de sa niche ?",
+   "answer": "Snoopy",
+   "accept": [],
+   "choices": [
+    "Pluto",
+    "Rantanplan",
+    "Bill"
+   ],
+   "explanation": "Snoopy est un beagle, et son meilleur ami est un petit oiseau jaune nommé Woodstock.",
+   "wikipedia": "Snoopy"
+  },
+  {
+   "id": "arts-litterature-b029",
+   "difficulty": 1,
+   "question": "Quel plat italien le chat Garfield adore-t-il ?",
+   "answer": "lasagnes",
+   "accept": [
+    "lasagne"
+   ],
+   "choices": [
+    "pizza",
+    "spaghettis",
+    "raviolis"
+   ],
+   "explanation": "Garfield partage sa maison avec son maître Jon et un chien pas très malin, Odie.",
+   "wikipedia": "Garfield (bande dessinée)"
+  },
+  {
+   "id": "arts-litterature-b031",
+   "difficulty": 1,
+   "question": "Quel canard richissime est l'oncle de Donald ?",
+   "answer": "Picsou",
+   "accept": [
+    "Balthazar Picsou",
+    "oncle Picsou"
+   ],
+   "choices": [
+    "Gontran",
+    "Géo Trouvetou",
+    "Flairsou"
+   ],
+   "explanation": "Il garde précieusement son « sou fétiche », la toute première pièce qu'il a gagnée.",
+   "wikipedia": "Balthazar Picsou"
+  },
+  {
+   "id": "arts-litterature-b032",
+   "difficulty": 1,
+   "question": "Complétez le trio des neveux de Donald : Riri, Fifi et… ?",
+   "answer": "Loulou",
+   "accept": [],
+   "choices": [
+    "Lili",
+    "Zaza",
+    "Toutou"
+   ],
+   "explanation": "On les distingue à la couleur de leur casquette : rouge, bleue ou verte.",
+   "wikipedia": "Riri, Fifi et Loulou"
+  },
+  {
+   "id": "arts-litterature-b033",
+   "difficulty": 3,
+   "question": "Quel scénariste d'Astérix a aussi écrit « Le Petit Nicolas » ?",
+   "answer": "Goscinny",
+   "accept": [
+    "René Goscinny"
+   ],
+   "choices": [
+    "Uderzo",
+    "Sempé",
+    "Hergé"
+   ],
+   "explanation": "René Goscinny a également écrit Lucky Luke et Iznogoud, et dirigé le journal Pilote.",
+   "wikipedia": "René Goscinny"
+  },
+  {
+   "id": "arts-litterature-b035",
+   "difficulty": 1,
+   "question": "Quelle héroïne de livres pour enfants va « à la plage » ou « à la ferme » ?",
+   "answer": "Martine",
+   "accept": [],
+   "choices": [
+    "Caroline",
+    "Bécassine",
+    "Heidi"
+   ],
+   "explanation": "Son petit chien s'appelle Patapouf, et la série compte soixante albums.",
+   "wikipedia": "Martine (série)"
+  },
+  {
+   "id": "arts-litterature-b037",
+   "difficulty": 2,
+   "question": "Quel métier exerce Oui-Oui au Pays des jouets ?",
+   "answer": "chauffeur de taxi",
+   "accept": [
+    "taxi",
+    "chauffeur",
+    "conducteur de taxi"
+   ],
+   "choices": [
+    "facteur",
+    "gendarme",
+    "épicier"
+   ],
+   "explanation": "Ce pantin de bois doit son nom à sa tête montée sur ressort, qui dodeline sans cesse.",
+   "wikipedia": "Oui-Oui"
+  },
+  {
+   "id": "arts-litterature-b039",
+   "difficulty": 2,
+   "question": "Quelle comtesse a écrit « Les Malheurs de Sophie » ?",
+   "answer": "Ségur",
+   "accept": [
+    "comtesse de Ségur",
+    "Sophie de Ségur",
+    "Sophie Rostopchine"
+   ],
+   "choices": [
+    "Sévigné",
+    "Pompadour",
+    "Barry"
+   ],
+   "explanation": "Née en Russie, elle n'a commencé à écrire qu'à plus de cinquante ans, pour ses petits-enfants.",
+   "wikipedia": "Comtesse de Ségur"
+  },
+  {
+   "id": "arts-litterature-b040",
+   "difficulty": 1,
+   "question": "Quel animal toujours en retard Alice suit-elle jusqu'au pays des merveilles ?",
+   "answer": "lapin blanc",
+   "accept": [
+    "lapin",
+    "un lapin"
+   ],
+   "choices": [
+    "chat",
+    "lièvre",
+    "souris"
+   ],
+   "explanation": "Il court en regardant sa montre à gousset, qu'il sort de la poche de son gilet.",
+   "wikipedia": "Les Aventures d'Alice au pays des merveilles"
+  },
+  {
+   "id": "arts-litterature-b042",
+   "difficulty": 1,
+   "question": "Quelle petite fée accompagne Peter Pan ?",
+   "answer": "Clochette",
+   "accept": [
+    "fée Clochette",
+    "Tinker Bell"
+   ],
+   "choices": [
+    "Wendy",
+    "Carabosse",
+    "Morgane"
+   ],
+   "explanation": "Dans la pièce d'origine, en 1904, elle s'appelle Tinker Bell, un nom d'abord traduit en France par Tinn-Tamm.",
+   "wikipedia": "Fée Clochette"
+  },
+  {
+   "id": "arts-litterature-b043",
+   "difficulty": 1,
+   "question": "Quel animal a avalé la main du capitaine Crochet ?",
+   "answer": "crocodile",
+   "accept": [
+    "un crocodile"
+   ],
+   "choices": [
+    "requin",
+    "baleine",
+    "tigre"
+   ],
+   "explanation": "Ce crocodile a aussi avalé un réveil, dont le tic-tac prévient le capitaine de son arrivée.",
+   "wikipedia": "Capitaine Crochet"
+  },
+  {
+   "id": "arts-litterature-b044",
+   "difficulty": 2,
+   "question": "Dans « Le Livre de la jungle », quel animal est Shere Khan ?",
+   "answer": "tigre",
+   "accept": [
+    "un tigre",
+    "tigre du Bengale"
+   ],
+   "choices": [
+    "panthère",
+    "lion",
+    "serpent"
+   ],
+   "explanation": "Le serpent de l'histoire s'appelle Kaa, et la panthère noire Bagheera.",
+   "wikipedia": "Shere Khan"
+  },
+  {
+   "id": "arts-litterature-b045",
+   "difficulty": 3,
+   "question": "Quel écrivain britannique a écrit « Le Livre de la jungle » ?",
+   "answer": "Kipling",
+   "accept": [
+    "Rudyard Kipling"
+   ],
+   "choices": [
+    "Stevenson",
+    "Dickens",
+    "Conan Doyle"
+   ],
+   "explanation": "Né en Inde, à Bombay, il a reçu le prix Nobel de littérature en 1907.",
+   "wikipedia": "Rudyard Kipling"
+  },
+  {
+   "id": "arts-litterature-b047",
+   "difficulty": 1,
+   "question": "Dans « Charlie et la Chocolaterie », de quelle couleur est le ticket gagnant ?",
+   "answer": "or",
+   "accept": [
+    "doré",
+    "d'or"
+   ],
+   "choices": [
+    "argent",
+    "rouge",
+    "vert"
+   ],
+   "explanation": "Seuls cinq tickets d'or sont cachés dans les tablettes de chocolat Wonka du monde entier.",
+   "wikipedia": "Charlie et la Chocolaterie"
+  },
+  {
+   "id": "arts-litterature-b048",
+   "difficulty": 3,
+   "question": "Quel écrivain a imaginé « Charlie et la Chocolaterie » ?",
+   "answer": "Roald Dahl",
+   "accept": [
+    "Dahl"
+   ],
+   "choices": [
+    "Lewis Carroll",
+    "J. K. Rowling",
+    "Tim Burton"
+   ],
+   "explanation": "Avant d'écrire pour les enfants, ce Britannique a été pilote de chasse pendant la Seconde Guerre mondiale.",
+   "wikipedia": "Roald Dahl"
+  },
+  {
+   "id": "arts-litterature-b051",
+   "difficulty": 1,
+   "question": "Quelles sont les deux couleurs du pull rayé du héros de « Où est Charlie ? » ?",
+   "answer": "rouge et blanc",
+   "accept": [
+    "blanc et rouge",
+    "rouge blanc"
+   ],
+   "choices": [
+    "bleu et blanc",
+    "jaune et noir",
+    "rouge et noir"
+   ],
+   "explanation": "Le personnage change de prénom selon les pays : il s'appelle Wally au Royaume-Uni et Waldo aux États-Unis.",
+   "wikipedia": "Où est Charlie ?"
+  },
+  {
+   "id": "arts-litterature-b052",
+   "difficulty": 2,
+   "question": "Quel capitaine commande le sous-marin Nautilus ?",
+   "answer": "Nemo",
+   "accept": [
+    "capitaine Nemo"
+   ],
+   "choices": [
+    "Haddock",
+    "Achab",
+    "Crochet"
+   ],
+   "explanation": "Nemo signifie « personne » en latin.",
+   "wikipedia": "Capitaine Nemo"
+  },
+  {
+   "id": "arts-litterature-b053",
+   "difficulty": 1,
+   "question": "En combien de jours Phileas Fogg parie-t-il de faire le tour du monde ?",
+   "answer": "80",
+   "accept": [
+    "quatre-vingts",
+    "quatre-vingt",
+    "80 jours"
+   ],
+   "choices": [
+    "100",
+    "60",
+    "90"
+   ],
+   "explanation": "Il gagne son pari grâce au décalage horaire : en voyageant vers l'est, il a gagné un jour.",
+   "wikipedia": "Le Tour du monde en quatre-vingts jours"
+  },
+  {
+   "id": "arts-litterature-b054",
+   "difficulty": 1,
+   "question": "Quelle forme a la cicatrice de Harry Potter ?",
+   "answer": "éclair",
+   "accept": [
+    "un éclair"
+   ],
+   "choices": [
+    "étoile",
+    "croix",
+    "lune"
+   ],
+   "explanation": "Elle lui a été laissée sur le front par le sortilège du mage noir Voldemort.",
+   "wikipedia": "Harry Potter (personnage)"
+  },
+  {
+   "id": "arts-litterature-b055",
+   "difficulty": 2,
+   "question": "Quel sport les élèves de Poudlard pratiquent-ils sur des balais volants ?",
+   "answer": "Quidditch",
+   "accept": [],
+   "choices": [
+    "Polo",
+    "Balai-ball",
+    "Cricket"
+   ],
+   "explanation": "Attraper la petite balle dorée, le Vif d'or, rapporte 150 points et met fin au match.",
+   "wikipedia": "Quidditch"
+  },
+  {
+   "id": "arts-litterature-b057",
+   "difficulty": 2,
+   "question": "Quelle romancière britannique a écrit Harry Potter ?",
+   "answer": "J. K. Rowling",
+   "accept": [
+    "Rowling",
+    "JK Rowling",
+    "Joanne Rowling"
+   ],
+   "choices": [
+    "Agatha Christie",
+    "Stephenie Meyer",
+    "Suzanne Collins"
+   ],
+   "explanation": "Son éditeur craignait que les garçons ne boudent un livre écrit par une femme, d'où les simples initiales.",
+   "wikipedia": "J. K. Rowling"
+  },
+  {
+   "id": "arts-litterature-b058",
+   "difficulty": 2,
+   "question": "Quel écrivain britannique a écrit « Le Seigneur des anneaux » ?",
+   "answer": "Tolkien",
+   "accept": [
+    "J. R. R. Tolkien",
+    "JRR Tolkien"
+   ],
+   "choices": [
+    "C. S. Lewis",
+    "George R. R. Martin",
+    "J. K. Rowling"
+   ],
+   "explanation": "Professeur à Oxford, Tolkien a inventé des langues entières pour les peuples de son univers.",
+   "wikipedia": "J. R. R. Tolkien"
+  },
+  {
+   "id": "arts-litterature-b059",
+   "difficulty": 2,
+   "question": "Quelle créature du « Seigneur des anneaux » appelle l'anneau « mon précieux » ?",
+   "answer": "Gollum",
+   "accept": [],
+   "choices": [
+    "Gandalf",
+    "Sauron",
+    "Frodon"
+   ],
+   "explanation": "Avant que l'anneau ne le transforme, il s'appelait Sméagol.",
+   "wikipedia": "Gollum"
+  },
+  {
+   "id": "arts-litterature-b060",
+   "difficulty": 2,
+   "question": "Quel magicien du « Seigneur des anneaux » est d'abord « le Gris », puis « le Blanc » ?",
+   "answer": "Gandalf",
+   "accept": [],
+   "choices": [
+    "Saroumane",
+    "Merlin",
+    "Dumbledore"
+   ],
+   "explanation": "On le reconnaît à son chapeau pointu, à son bâton et à sa longue barbe.",
+   "wikipedia": "Gandalf"
+  },
+  {
+   "id": "arts-litterature-b061",
+   "difficulty": 2,
+   "question": "Comment s'appelle le hobbit héros du roman « Le Hobbit » ?",
+   "answer": "Bilbo",
+   "accept": [
+    "Bilbon",
+    "Bilbo Bessac",
+    "Bilbon Sacquet"
+   ],
+   "choices": [
+    "Frodon",
+    "Sam",
+    "Pippin"
+   ],
+   "explanation": "C'est lui qui trouve l'anneau, bien avant de le léguer à son héritier Frodon.",
+   "wikipedia": "Le Hobbit"
+  },
+  {
+   "id": "arts-litterature-b062",
+   "difficulty": 2,
+   "question": "Par quel meuble les enfants entrent-ils dans le monde de Narnia ?",
+   "answer": "armoire",
+   "accept": [
+    "une armoire",
+    "penderie",
+    "garde-robe"
+   ],
+   "choices": [
+    "miroir",
+    "coffre",
+    "horloge"
+   ],
+   "explanation": "Le lion Aslan règne sur ce monde où les animaux parlent.",
+   "wikipedia": "Le Lion, la Sorcière blanche et l'Armoire magique"
+  },
+  {
+   "id": "arts-litterature-b064",
+   "difficulty": 1,
+   "question": "Dans la saga « Twilight », quelle créature est Edward Cullen ?",
+   "answer": "vampire",
+   "accept": [
+    "un vampire"
+   ],
+   "choices": [
+    "loup-garou",
+    "sorcier",
+    "fantôme"
+   ],
+   "explanation": "Particularité des vampires de Twilight : au soleil, leur peau scintille.",
+   "wikipedia": "Twilight"
+  },
+  {
+   "id": "arts-litterature-b065",
+   "difficulty": 2,
+   "question": "Quelle arme l'héroïne de « Hunger Games », Katniss, manie-t-elle à la perfection ?",
+   "answer": "arc",
+   "accept": [
+    "arc et flèches",
+    "un arc"
+   ],
+   "choices": [
+    "épée",
+    "arbalète",
+    "lance"
+   ],
+   "explanation": "Katniss se porte volontaire pour les jeux afin de prendre la place de sa petite sœur.",
+   "wikipedia": "Hunger Games (série littéraire)"
+  },
+  {
+   "id": "arts-litterature-b066",
+   "difficulty": 1,
+   "question": "Quel docteur est le fidèle ami de Sherlock Holmes ?",
+   "answer": "Watson",
+   "accept": [
+    "docteur Watson",
+    "John Watson"
+   ],
+   "choices": [
+    "Moriarty",
+    "Jekyll",
+    "Hastings"
+   ],
+   "explanation": "C'est lui le narrateur de presque toutes les enquêtes du détective.",
+   "wikipedia": "Docteur Watson"
+  },
+  {
+   "id": "arts-litterature-b067",
+   "difficulty": 3,
+   "question": "Dans quelle rue de Londres habite Sherlock Holmes ?",
+   "answer": "Baker Street",
+   "accept": [
+    "Baker"
+   ],
+   "choices": [
+    "Downing Street",
+    "Oxford Street",
+    "Abbey Road"
+   ],
+   "explanation": "L'adresse exacte, le 221B, n'existait pas à l'époque où les romans ont été écrits.",
+   "wikipedia": "221B Baker Street"
+  },
+  {
+   "id": "arts-litterature-b068",
+   "difficulty": 3,
+   "question": "Quel écrivain britannique a créé Sherlock Holmes ?",
+   "answer": "Conan Doyle",
+   "accept": [
+    "Arthur Conan Doyle",
+    "Doyle"
+   ],
+   "choices": [
+    "Agatha Christie",
+    "Dickens",
+    "Stevenson"
+   ],
+   "explanation": "Lassé de son héros, il l'a fait mourir dans une chute d'eau, avant de devoir le ressusciter.",
+   "wikipedia": "Arthur Conan Doyle"
+  },
+  {
+   "id": "arts-litterature-b069",
+   "difficulty": 2,
+   "question": "Quelle romancière britannique est surnommée « la reine du crime » ?",
+   "answer": "Agatha Christie",
+   "accept": [
+    "Christie"
+   ],
+   "choices": [
+    "Mary Higgins Clark",
+    "J. K. Rowling",
+    "Jane Austen"
+   ],
+   "explanation": "En 1926, elle a elle-même disparu pendant onze jours, un mystère jamais vraiment éclairci.",
+   "wikipedia": "Agatha Christie"
+  },
+  {
+   "id": "arts-litterature-b070",
+   "difficulty": 2,
+   "question": "De quelle nationalité est le détective Hercule Poirot ?",
+   "answer": "belge",
+   "accept": [
+    "Belge",
+    "Belgique"
+   ],
+   "choices": [
+    "français",
+    "suisse",
+    "anglais"
+   ],
+   "explanation": "Il s'agace d'être sans cesse pris pour un Français.",
+   "wikipedia": "Hercule Poirot"
+  },
+  {
+   "id": "arts-litterature-b072",
+   "difficulty": 3,
+   "question": "Quelle vieille demoiselle anglaise résout des enquêtes chez Agatha Christie ?",
+   "answer": "Miss Marple",
+   "accept": [
+    "Marple",
+    "Jane Marple"
+   ],
+   "choices": [
+    "Miss Daisy",
+    "Miss Moneypenny",
+    "Mary Poppins"
+   ],
+   "explanation": "Elle mène l'enquête sans quitter son tricot ni son petit village de St. Mary Mead.",
+   "wikipedia": "Miss Marple"
+  },
+  {
+   "id": "arts-litterature-b074",
+   "difficulty": 2,
+   "question": "Quel commissaire fumeur de pipe est le héros des romans de Georges Simenon ?",
+   "answer": "Maigret",
+   "accept": [
+    "Jules Maigret",
+    "commissaire Maigret"
+   ],
+   "choices": [
+    "Navarro",
+    "Moulin",
+    "San-Antonio"
+   ],
+   "explanation": "Son bureau se trouve à Paris, au 36, quai des Orfèvres.",
+   "wikipedia": "Commissaire Maigret"
+  },
+  {
+   "id": "arts-litterature-b076",
+   "difficulty": 1,
+   "question": "Quel agent secret britannique a été créé par le romancier Ian Fleming ?",
+   "answer": "James Bond",
+   "accept": [
+    "Bond",
+    "007"
+   ],
+   "choices": [
+    "Sherlock Holmes",
+    "Jason Bourne",
+    "OSS 117"
+   ],
+   "explanation": "Fleming a emprunté le nom de son héros à l'auteur d'un guide sur les oiseaux des Antilles.",
+   "wikipedia": "James Bond"
+  },
+  {
+   "id": "arts-litterature-b077",
+   "difficulty": 3,
+   "question": "Quel romancier américain a écrit « Da Vinci Code » ?",
+   "answer": "Dan Brown",
+   "accept": [
+    "Brown"
+   ],
+   "choices": [
+    "Stephen King",
+    "Harlan Coben",
+    "John Grisham"
+   ],
+   "explanation": "L'intrigue s'ouvre à Paris, par un meurtre commis au musée du Louvre.",
+   "wikipedia": "Da Vinci Code"
+  },
+  {
+   "id": "arts-litterature-b078",
+   "difficulty": 2,
+   "question": "Quel romancier américain, auteur de « Shining » et « Misery », est surnommé le maître de l'horreur ?",
+   "answer": "Stephen King",
+   "accept": [
+    "King"
+   ],
+   "choices": [
+    "Dan Brown",
+    "Edgar Allan Poe",
+    "John Grisham"
+   ],
+   "explanation": "Sa femme a repêché dans la poubelle le manuscrit de Carrie, son tout premier roman publié.",
+   "wikipedia": "Stephen King"
+  },
+  {
+   "id": "arts-litterature-b079",
+   "difficulty": 1,
+   "question": "Dans « Ça », de Stephen King, en quel personnage de cirque le monstre se déguise-t-il ?",
+   "answer": "clown",
+   "accept": [
+    "un clown"
+   ],
+   "choices": [
+    "magicien",
+    "dompteur",
+    "acrobate"
+   ],
+   "explanation": "Ce clown maléfique se fait appeler Grippe-Sou.",
+   "wikipedia": "Ça (roman)"
+  },
+  {
+   "id": "arts-litterature-b082",
+   "difficulty": 3,
+   "question": "Dans le roman « 1984 », qui « vous regarde » ?",
+   "answer": "Big Brother",
+   "accept": [],
+   "choices": [
+    "Oncle Sam",
+    "le Grand Chef",
+    "le Président"
+   ],
+   "explanation": "L'auteur, George Orwell, a écrit ce roman en 1948 et en aurait inversé les deux derniers chiffres.",
+   "wikipedia": "1984 (roman)"
+  },
+  {
+   "id": "arts-litterature-b083",
+   "difficulty": 3,
+   "question": "Que brûlent les pompiers dans le roman « Fahrenheit 451 » ?",
+   "answer": "livres",
+   "accept": [
+    "des livres",
+    "les livres"
+   ],
+   "choices": [
+    "maisons",
+    "forêts",
+    "tableaux"
+   ],
+   "explanation": "Le titre évoque la température à laquelle le papier s'enflammerait.",
+   "wikipedia": "Fahrenheit 451"
+  },
+  {
+   "id": "arts-litterature-b084",
+   "difficulty": 2,
+   "question": "De quelle planète viennent les envahisseurs dans « La Guerre des mondes » ?",
+   "answer": "Mars",
+   "accept": [],
+   "choices": [
+    "Vénus",
+    "Jupiter",
+    "Saturne"
+   ],
+   "explanation": "En 1938, son adaptation à la radio par Orson Welles a fait croire à certains auditeurs à une vraie invasion.",
+   "wikipedia": "La Guerre des mondes"
+  },
+  {
+   "id": "arts-litterature-b087",
+   "difficulty": 2,
+   "question": "Dans quel sens lit-on les pages d'un manga japonais ?",
+   "answer": "droite à gauche",
+   "accept": [
+    "de droite à gauche",
+    "de la droite vers la gauche"
+   ],
+   "choices": [
+    "gauche à droite",
+    "bas en haut",
+    "haut en bas"
+   ],
+   "explanation": "On commence donc par ce qui serait, pour nous, la dernière page du livre.",
+   "wikipedia": "Manga"
+  },
+  {
+   "id": "arts-litterature-b089",
+   "difficulty": 3,
+   "question": "Dans le manga « One Piece », quel couvre-chef porte le héros Luffy ?",
+   "answer": "chapeau de paille",
+   "accept": [
+    "chapeau",
+    "un chapeau de paille"
+   ],
+   "choices": [
+    "bandana",
+    "casquette",
+    "tricorne"
+   ],
+   "explanation": "One Piece est le manga le plus vendu au monde.",
+   "wikipedia": "One Piece"
+  },
+  {
+   "id": "arts-litterature-b090",
+   "difficulty": 3,
+   "question": "Dans le manga qui porte son nom, qu'est Naruto ?",
+   "answer": "ninja",
+   "accept": [
+    "un ninja"
+   ],
+   "choices": [
+    "samouraï",
+    "pirate",
+    "sumo"
+   ],
+   "explanation": "Dans son univers, chaque pays possède un village caché de ninjas, dirigé par un chef appelé Kage.",
+   "wikipedia": "Naruto"
+  },
+  {
+   "id": "arts-litterature-b091",
+   "difficulty": 1,
+   "question": "Quel sport pratique le héros du manga « Captain Tsubasa », alias « Olive et Tom » ?",
+   "answer": "football",
+   "accept": [
+    "foot"
+   ],
+   "choices": [
+    "basket-ball",
+    "tennis",
+    "baseball"
+   ],
+   "explanation": "Le dessin animé tiré du manga est arrivé en France en 1988, sur la chaîne La Cinq.",
+   "wikipedia": "Captain Tsubasa"
+  },
+  {
+   "id": "arts-litterature-b093",
+   "difficulty": 2,
+   "question": "Quel métier exerce Clark Kent, alias Superman ?",
+   "answer": "journaliste",
+   "accept": [
+    "reporter"
+   ],
+   "choices": [
+    "photographe",
+    "avocat",
+    "policier"
+   ],
+   "explanation": "Il travaille au Daily Planet, où une simple paire de lunettes suffit à le rendre méconnaissable.",
+   "wikipedia": "Superman"
+  },
+  {
+   "id": "arts-litterature-b094",
+   "difficulty": 2,
+   "question": "Dans quelle ville Batman combat-il le crime ?",
+   "answer": "Gotham City",
+   "accept": [
+    "Gotham"
+   ],
+   "choices": [
+    "Metropolis",
+    "Chicago",
+    "Los Angeles"
+   ],
+   "explanation": "Gotham est aussi un vieux surnom de New York.",
+   "wikipedia": "Gotham City"
+  },
+  {
+   "id": "arts-litterature-b095",
+   "difficulty": 1,
+   "question": "Quel ennemi de Batman a un visage de clown ?",
+   "answer": "Joker",
+   "accept": [
+    "le Joker"
+   ],
+   "choices": [
+    "Pingouin",
+    "Double-Face",
+    "Bouffon vert"
+   ],
+   "explanation": "Il est apparu dès 1940, dans le tout premier numéro du magazine Batman.",
+   "wikipedia": "Joker (personnage)"
+  },
+  {
+   "id": "arts-litterature-b096",
+   "difficulty": 1,
+   "question": "Quel animal a mordu Peter Parker avant qu'il ne devienne un super-héros ?",
+   "answer": "araignée",
+   "accept": [
+    "une araignée"
+   ],
+   "choices": [
+    "chauve-souris",
+    "serpent",
+    "scorpion"
+   ],
+   "explanation": "Peter Parker est élevé par son oncle Ben et sa tante May.",
+   "wikipedia": "Spider-Man"
+  },
+  {
+   "id": "arts-litterature-b097",
+   "difficulty": 1,
+   "question": "Quelle arme Captain America porte-t-il au bras ?",
+   "answer": "bouclier",
+   "accept": [
+    "un bouclier"
+   ],
+   "choices": [
+    "marteau",
+    "épée",
+    "arc"
+   ],
+   "explanation": "Le personnage a été créé avant même l'entrée en guerre des États-Unis dans la Seconde Guerre mondiale.",
+   "wikipedia": "Captain America"
+  },
+  {
+   "id": "arts-litterature-b098",
+   "difficulty": 1,
+   "question": "Quelle arme le super-héros Thor manie-t-il ?",
+   "answer": "marteau",
+   "accept": [
+    "un marteau",
+    "Mjöllnir",
+    "Mjolnir"
+   ],
+   "choices": [
+    "hache",
+    "bouclier",
+    "trident"
+   ],
+   "explanation": "Le personnage s'inspire du dieu du tonnerre de la mythologie nordique.",
+   "wikipedia": "Thor (comics)"
+  },
+  {
+   "id": "arts-litterature-b099",
+   "difficulty": 2,
+   "question": "Quel milliardaire se cache sous l'armure d'Iron Man ?",
+   "answer": "Tony Stark",
+   "accept": [
+    "Stark",
+    "Anthony Stark"
+   ],
+   "choices": [
+    "Bruce Wayne",
+    "Clark Kent",
+    "Peter Parker"
+   ],
+   "explanation": "Bruce Wayne, l'autre milliardaire des comics, est Batman.",
+   "wikipedia": "Iron Man (comics)"
+  },
+  {
+   "id": "arts-litterature-b100",
+   "difficulty": 3,
+   "question": "Quel scénariste américain a cocréé Spider-Man, Hulk et les X-Men ?",
+   "answer": "Stan Lee",
+   "accept": [
+    "Lee"
+   ],
+   "choices": [
+    "Walt Disney",
+    "Steven Spielberg",
+    "George Lucas"
+   ],
+   "explanation": "Il s'amusait à faire une courte apparition dans presque tous les films tirés de ses personnages.",
+   "wikipedia": "Stan Lee"
+  },
+  {
+   "id": "arts-litterature-b102",
+   "difficulty": 1,
+   "question": "Quels animaux ont élevé Tarzan dans la jungle ?",
+   "answer": "singes",
+   "accept": [
+    "des singes",
+    "grands singes",
+    "gorilles"
+   ],
+   "choices": [
+    "loups",
+    "lions",
+    "éléphants"
+   ],
+   "explanation": "Avant le cinéma, Tarzan est le héros d'un roman d'Edgar Rice Burroughs paru en 1912.",
+   "wikipedia": "Tarzan"
+  },
+  {
+   "id": "arts-litterature-b104",
+   "difficulty": 1,
+   "question": "Complétez le titre de ce best-seller : « Cinquante nuances de… » ?",
+   "answer": "Grey",
+   "accept": [
+    "gris"
+   ],
+   "choices": [
+    "Rose",
+    "Black",
+    "Blue"
+   ],
+   "explanation": "Grey est le nom de famille du héros, Christian.",
+   "wikipedia": "Cinquante Nuances de Grey"
+  },
+  {
+   "id": "arts-litterature-b105",
+   "difficulty": 3,
+   "question": "Quel romancier français a écrit « Et si c'était vrai… » ?",
+   "answer": "Marc Levy",
+   "accept": [
+    "Levy",
+    "Lévy"
+   ],
+   "choices": [
+    "Guillaume Musso",
+    "Michel Bussi",
+    "Bernard Werber"
+   ],
+   "explanation": "Ce premier roman a été adapté au cinéma à Hollywood, avec Reese Witherspoon.",
+   "wikipedia": "Marc Levy"
+  },
+  {
+   "id": "arts-litterature-c001",
+   "difficulty": 1,
+   "question": "Qui a peint « La Joconde » ?",
+   "answer": "Léonard de Vinci",
+   "accept": [
+    "Vinci",
+    "de Vinci",
+    "Leonard de Vinci",
+    "Léonard"
+   ],
+   "choices": [
+    "Michel-Ange",
+    "Raphaël",
+    "Botticelli"
+   ],
+   "explanation": "Volée au Louvre en 1911, elle n'a été retrouvée que deux ans plus tard, en Italie.",
+   "wikipedia": "La Joconde"
+  },
+  {
+   "id": "arts-litterature-c003",
+   "difficulty": 1,
+   "question": "Quel peintre néerlandais s'est coupé une oreille ?",
+   "answer": "Van Gogh",
+   "accept": [
+    "Vincent van Gogh"
+   ],
+   "choices": [
+    "Rembrandt",
+    "Vermeer",
+    "Gauguin"
+   ],
+   "explanation": "Le drame a eu lieu à Arles, fin 1888, après une dispute avec son ami Gauguin.",
+   "wikipedia": "Vincent van Gogh"
+  },
+  {
+   "id": "arts-litterature-c004",
+   "difficulty": 1,
+   "question": "Quelles fleurs jaunes Van Gogh a-t-il peintes dans une célèbre série de tableaux ?",
+   "answer": "tournesols",
+   "accept": [
+    "tournesol",
+    "les tournesols"
+   ],
+   "choices": [
+    "jonquilles",
+    "mimosas",
+    "boutons d'or"
+   ],
+   "explanation": "Il les a peints à Arles pour décorer la chambre de son ami Gauguin.",
+   "wikipedia": "Les Tournesols"
+  },
+  {
+   "id": "arts-litterature-c005",
+   "difficulty": 2,
+   "question": "Quel tableau de Picasso porte le nom d'une ville basque bombardée en 1937 ?",
+   "answer": "Guernica",
+   "accept": [],
+   "choices": [
+    "Bilbao",
+    "Pampelune",
+    "Saint-Sébastien"
+   ],
+   "explanation": "Peint en noir, gris et blanc, le tableau mesure près de huit mètres de large.",
+   "wikipedia": "Guernica (Picasso)"
+  },
+  {
+   "id": "arts-litterature-c006",
+   "difficulty": 2,
+   "question": "Quel peintre espagnol est célèbre pour ses montres molles ?",
+   "answer": "Dalí",
+   "accept": [
+    "Dali",
+    "Salvador Dalí",
+    "Salvador Dali"
+   ],
+   "choices": [
+    "Picasso",
+    "Miró",
+    "Goya"
+   ],
+   "explanation": "Ses montres molles lui auraient été inspirées par un camembert en train de couler.",
+   "wikipedia": "La Persistance de la mémoire"
+  },
+  {
+   "id": "arts-litterature-c007",
+   "difficulty": 2,
+   "question": "Quel peintre impressionniste a peint « Les Nymphéas » ?",
+   "answer": "Monet",
+   "accept": [
+    "Claude Monet"
+   ],
+   "choices": [
+    "Manet",
+    "Renoir",
+    "Degas"
+   ],
+   "explanation": "Il a peint environ 250 tableaux de nymphéas pendant les trente dernières années de sa vie.",
+   "wikipedia": "Les Nymphéas"
+  },
+  {
+   "id": "arts-litterature-c008",
+   "difficulty": 3,
+   "question": "Dans quel village normand peut-on visiter la maison et les jardins de Claude Monet ?",
+   "answer": "Giverny",
+   "accept": [],
+   "choices": [
+    "Honfleur",
+    "Étretat",
+    "Barbizon"
+   ],
+   "explanation": "Monet y a vécu plus de quarante ans et y a fait creuser son fameux bassin aux nénuphars.",
+   "wikipedia": "Giverny"
+  },
+  {
+   "id": "arts-litterature-c010",
+   "difficulty": 2,
+   "question": "Quel artiste a peint le plafond de la chapelle Sixtine ?",
+   "answer": "Michel-Ange",
+   "accept": [
+    "Michelangelo",
+    "Michel Ange"
+   ],
+   "choices": [
+    "Léonard de Vinci",
+    "Raphaël",
+    "Botticelli"
+   ],
+   "explanation": "Il y a travaillé quatre ans, de 1508 à 1512, perché sur un échafaudage.",
+   "wikipedia": "Plafond de la chapelle Sixtine"
+  },
+  {
+   "id": "arts-litterature-c011",
+   "difficulty": 3,
+   "question": "Dans quelle ville italienne peut-on admirer le « David » de Michel-Ange ?",
+   "answer": "Florence",
+   "accept": [],
+   "choices": [
+    "Rome",
+    "Venise",
+    "Milan"
+   ],
+   "explanation": "La statue mesure plus de cinq mètres de haut et a été tirée d'un seul bloc de marbre de Carrare.",
+   "wikipedia": "David (Michel-Ange)"
+  },
+  {
+   "id": "arts-litterature-c012",
+   "difficulty": 2,
+   "question": "Quelle sculpture de Rodin montre un homme nu assis, le menton appuyé sur la main ?",
+   "answer": "Le Penseur",
+   "accept": [
+    "Penseur"
+   ],
+   "choices": [
+    "Le Baiser",
+    "Le Rêveur",
+    "Le Philosophe"
+   ],
+   "explanation": "Il devait d'abord représenter le poète Dante, au sommet de « La Porte de l'Enfer ».",
+   "wikipedia": "Le Penseur"
+  },
+  {
+   "id": "arts-litterature-c013",
+   "difficulty": 2,
+   "question": "De quel sculpteur Camille Claudel fut-elle l'élève et la compagne ?",
+   "answer": "Rodin",
+   "accept": [
+    "Auguste Rodin"
+   ],
+   "choices": [
+    "Bartholdi",
+    "Bourdelle",
+    "Maillol"
+   ],
+   "explanation": "Camille Claudel était la sœur aînée de l'écrivain Paul Claudel.",
+   "wikipedia": "Camille Claudel"
+  },
+  {
+   "id": "arts-litterature-c014",
+   "difficulty": 1,
+   "question": "Que manque-t-il à la célèbre Vénus de Milo ?",
+   "answer": "bras",
+   "accept": [
+    "les bras",
+    "ses bras",
+    "deux bras",
+    "les deux bras"
+   ],
+   "choices": [
+    "tête",
+    "jambes",
+    "nez"
+   ],
+   "explanation": "Elle a été découverte en 1820 sur l'île grecque de Milo, d'où son nom.",
+   "wikipedia": "Vénus de Milo"
+  },
+  {
+   "id": "arts-litterature-c015",
+   "difficulty": 1,
+   "question": "Que brandit la statue de la Liberté dans sa main droite ?",
+   "answer": "flambeau",
+   "accept": [
+    "torche",
+    "flamme",
+    "un flambeau",
+    "une torche"
+   ],
+   "choices": [
+    "épée",
+    "drapeau",
+    "lance"
+   ],
+   "explanation": "Sa structure intérieure en métal a été conçue par Gustave Eiffel.",
+   "wikipedia": "Statue de la Liberté"
+  },
+  {
+   "id": "arts-litterature-c017",
+   "difficulty": 1,
+   "question": "Quel monument parisien surnomme-t-on « la Dame de fer » ?",
+   "answer": "tour Eiffel",
+   "accept": [
+    "Eiffel"
+   ],
+   "choices": [
+    "Arc de triomphe",
+    "Notre-Dame",
+    "Sacré-Cœur"
+   ],
+   "explanation": "Elle devait être démontée au bout de vingt ans : son utilité comme antenne l'a sauvée.",
+   "wikipedia": "Tour Eiffel"
+  },
+  {
+   "id": "arts-litterature-c018",
+   "difficulty": 2,
+   "question": "Combien d'étages ouverts au public la tour Eiffel compte-t-elle ?",
+   "answer": "trois",
+   "accept": [
+    "3"
+   ],
+   "choices": [
+    "deux",
+    "quatre",
+    "cinq"
+   ],
+   "explanation": "Le troisième étage abrite un petit appartement que Gustave Eiffel s'était réservé.",
+   "wikipedia": "Tour Eiffel"
+  },
+  {
+   "id": "arts-litterature-c019",
+   "difficulty": 3,
+   "question": "Quel architecte catalan a conçu la Sagrada Família et le parc Güell ?",
+   "answer": "Gaudí",
+   "accept": [
+    "Gaudi",
+    "Antoni Gaudí",
+    "Antoni Gaudi"
+   ],
+   "choices": [
+    "Dalí",
+    "Le Corbusier",
+    "Calatrava"
+   ],
+   "explanation": "Gaudí est mort en 1926, renversé par un tramway à Barcelone.",
+   "wikipedia": "Antoni Gaudí"
+  },
+  {
+   "id": "arts-litterature-c020",
+   "difficulty": 2,
+   "question": "En mémoire de qui un empereur a-t-il fait construire le Taj Mahal ?",
+   "answer": "son épouse",
+   "accept": [
+    "épouse",
+    "sa femme",
+    "femme",
+    "son epouse"
+   ],
+   "choices": [
+    "sa mère",
+    "sa fille",
+    "son père"
+   ],
+   "explanation": "L'empereur Shah Jahan l'a fait bâtir pour son épouse Mumtaz Mahal, morte en mettant au monde leur quatorzième enfant.",
+   "wikipedia": "Taj Mahal"
+  },
+  {
+   "id": "arts-litterature-c021",
+   "difficulty": 2,
+   "question": "Quel tableau d'Edvard Munch montre un personnage hurlant, les mains sur les joues ?",
+   "answer": "Le Cri",
+   "accept": [
+    "Cri"
+   ],
+   "choices": [
+    "La Peur",
+    "L'Angoisse",
+    "Le Cauchemar"
+   ],
+   "explanation": "Il en existe plusieurs versions : deux ont été volées, puis retrouvées.",
+   "wikipedia": "Le Cri"
+  },
+  {
+   "id": "arts-litterature-c022",
+   "difficulty": 3,
+   "question": "Quel peintre a réalisé « La Jeune Fille à la perle » ?",
+   "answer": "Vermeer",
+   "accept": [
+    "Johannes Vermeer"
+   ],
+   "choices": [
+    "Rembrandt",
+    "Rubens",
+    "Van Gogh"
+   ],
+   "explanation": "On ne connaît de Vermeer que moins de quarante tableaux.",
+   "wikipedia": "La Jeune Fille à la perle"
+  },
+  {
+   "id": "arts-litterature-c024",
+   "difficulty": 3,
+   "question": "Quel peintre a réalisé « La Liberté guidant le peuple » ?",
+   "answer": "Delacroix",
+   "accept": [
+    "Eugène Delacroix"
+   ],
+   "choices": [
+    "Géricault",
+    "David",
+    "Courbet"
+   ],
+   "explanation": "Le tableau évoque la révolution de 1830, et non celle de 1789 comme on le croit souvent.",
+   "wikipedia": "La Liberté guidant le peuple"
+  },
+  {
+   "id": "arts-litterature-c026",
+   "difficulty": 3,
+   "question": "Quel peintre autrichien a peint « Le Baiser » ?",
+   "answer": "Klimt",
+   "accept": [
+    "Gustav Klimt"
+   ],
+   "choices": [
+    "Schiele",
+    "Munch",
+    "Mucha"
+   ],
+   "explanation": "Le tableau est recouvert de véritables feuilles d'or.",
+   "wikipedia": "Le Baiser (Klimt)"
+  },
+  {
+   "id": "arts-litterature-c028",
+   "difficulty": 2,
+   "question": "Quel artiste américain a peint des boîtes de soupe Campbell et des portraits de Marilyn Monroe ?",
+   "answer": "Andy Warhol",
+   "accept": [
+    "Warhol"
+   ],
+   "choices": [
+    "Roy Lichtenstein",
+    "Keith Haring",
+    "Jackson Pollock"
+   ],
+   "explanation": "Il prédisait qu'à l'avenir, chacun aurait droit à ses quinze minutes de célébrité.",
+   "wikipedia": "Andy Warhol"
+  },
+  {
+   "id": "arts-litterature-c029",
+   "difficulty": 2,
+   "question": "Quel mouvement artistique Andy Warhol incarne-t-il ?",
+   "answer": "pop art",
+   "accept": [
+    "pop-art",
+    "le pop art"
+   ],
+   "choices": [
+    "street art",
+    "art déco",
+    "cubisme"
+   ],
+   "explanation": "Le pop art puise ses images dans la publicité et la société de consommation.",
+   "wikipedia": "Pop art"
+  },
+  {
+   "id": "arts-litterature-c030",
+   "difficulty": 2,
+   "question": "Quel mouvement de peinture a été lancé par Picasso et Braque ?",
+   "answer": "cubisme",
+   "accept": [
+    "le cubisme"
+   ],
+   "choices": [
+    "surréalisme",
+    "impressionnisme",
+    "fauvisme"
+   ],
+   "explanation": "Le mot vient des « petits cubes » qu'on voyait dans les tableaux de Braque.",
+   "wikipedia": "Cubisme"
+  },
+  {
+   "id": "arts-litterature-c031",
+   "difficulty": 3,
+   "question": "À quel mouvement artistique appartenaient Dalí et Magritte ?",
+   "answer": "surréalisme",
+   "accept": [
+    "le surréalisme",
+    "surrealisme"
+   ],
+   "choices": [
+    "cubisme",
+    "impressionnisme",
+    "réalisme"
+   ],
+   "explanation": "Le mouvement a été lancé à Paris en 1924 par le poète André Breton.",
+   "wikipedia": "Surréalisme"
+  },
+  {
+   "id": "arts-litterature-c032",
+   "difficulty": 1,
+   "question": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+   "answer": "vert",
+   "accept": [],
+   "choices": [
+    "violet",
+    "orange",
+    "marron"
+   ],
+   "explanation": "Au théâtre, une vieille superstition veut que le vert porte malheur aux comédiens.",
+   "wikipedia": "Vert"
+  },
+  {
+   "id": "arts-litterature-c033",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la planchette sur laquelle le peintre mélange ses couleurs ?",
+   "answer": "palette",
+   "accept": [],
+   "choices": [
+    "chevalet",
+    "ardoise",
+    "spatule"
+   ],
+   "explanation": "Le pouce passe dans un trou pour la tenir d'une seule main.",
+   "wikipedia": "Palette (peinture)"
+  },
+  {
+   "id": "arts-litterature-c034",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le support en bois sur lequel le peintre pose sa toile ?",
+   "answer": "chevalet",
+   "accept": [],
+   "choices": [
+    "trépied",
+    "pupitre",
+    "lutrin"
+   ],
+   "explanation": "Le mot vient de « cheval » : comme lui, le chevalet porte une charge.",
+   "wikipedia": "Chevalet (peinture)"
+  },
+  {
+   "id": "arts-litterature-c035",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on un tableau représentant des objets, des fruits ou des fleurs ?",
+   "answer": "nature morte",
+   "accept": [],
+   "choices": [
+    "trompe-l'œil",
+    "portrait",
+    "marine"
+   ],
+   "explanation": "Les Anglais disent « still life », c'est-à-dire « vie immobile ».",
+   "wikipedia": "Nature morte"
+  },
+  {
+   "id": "arts-litterature-c037",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on une grande peinture réalisée directement sur un mur ?",
+   "answer": "fresque",
+   "accept": [
+    "peinture murale"
+   ],
+   "choices": [
+    "mosaïque",
+    "aquarelle",
+    "tapisserie"
+   ],
+   "explanation": "Le mot vient de l'italien « a fresco » : on peint sur un enduit encore frais.",
+   "wikipedia": "Fresque"
+  },
+  {
+   "id": "arts-litterature-c038",
+   "difficulty": 2,
+   "question": "Quel art consiste à assembler de petits cubes de pierre ou de verre colorés ?",
+   "answer": "mosaïque",
+   "accept": [
+    "mosaique"
+   ],
+   "choices": [
+    "vitrail",
+    "marqueterie",
+    "fresque"
+   ],
+   "explanation": "Les Romains en couvraient le sol de leurs villas.",
+   "wikipedia": "Mosaïque"
+  },
+  {
+   "id": "arts-litterature-c039",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les fenêtres en verre coloré des églises ?",
+   "answer": "vitraux",
+   "accept": [
+    "vitrail",
+    "les vitraux"
+   ],
+   "choices": [
+    "mosaïques",
+    "fresques",
+    "icônes"
+   ],
+   "explanation": "Les morceaux de verre sont assemblés par des baguettes de plomb.",
+   "wikipedia": "Vitrail"
+  },
+  {
+   "id": "arts-litterature-c040",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on l'art de la belle écriture ?",
+   "answer": "calligraphie",
+   "accept": [],
+   "choices": [
+    "graphologie",
+    "typographie",
+    "sténographie"
+   ],
+   "explanation": "Le mot vient du grec et signifie littéralement « belle écriture ».",
+   "wikipedia": "Calligraphie"
+  },
+  {
+   "id": "arts-litterature-c041",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on un dessin qui exagère les traits d'une personne pour faire rire ?",
+   "answer": "caricature",
+   "accept": [],
+   "choices": [
+    "portrait-robot",
+    "croquis",
+    "esquisse"
+   ],
+   "explanation": "Le mot vient de l'italien « caricare », qui veut dire « charger ».",
+   "wikipedia": "Caricature"
+  },
+  {
+   "id": "arts-litterature-c043",
+   "difficulty": 2,
+   "question": "Quel artiste de rue britannique cache son identité depuis ses débuts ?",
+   "answer": "Banksy",
+   "accept": [],
+   "choices": [
+    "JR",
+    "Invader",
+    "Keith Haring"
+   ],
+   "explanation": "En 2018, l'un de ses tableaux s'est en partie autodétruit juste après avoir été vendu aux enchères.",
+   "wikipedia": "Banksy"
+  },
+  {
+   "id": "arts-litterature-c044",
+   "difficulty": 2,
+   "question": "Quelle couleur le peintre Yves Klein a-t-il rendue célèbre ?",
+   "answer": "bleu",
+   "accept": [
+    "bleu Klein",
+    "le bleu"
+   ],
+   "choices": [
+    "noir",
+    "rouge",
+    "jaune"
+   ],
+   "explanation": "Il a même déposé la formule de son bleu, connu sous les initiales IKB.",
+   "wikipedia": "Yves Klein"
+  },
+  {
+   "id": "arts-litterature-c045",
+   "difficulty": 3,
+   "question": "Quelle couleur le peintre Pierre Soulages a-t-il explorée toute sa vie ?",
+   "answer": "noir",
+   "accept": [
+    "le noir",
+    "outrenoir"
+   ],
+   "choices": [
+    "bleu",
+    "blanc",
+    "rouge"
+   ],
+   "explanation": "Il a inventé le mot « outrenoir » pour ses toiles, et a vécu jusqu'à 102 ans.",
+   "wikipedia": "Pierre Soulages"
+  },
+  {
+   "id": "arts-litterature-c046",
+   "difficulty": 3,
+   "question": "Dans quel pays Léonard de Vinci est-il mort ?",
+   "answer": "France",
+   "accept": [],
+   "choices": [
+    "Italie",
+    "Espagne",
+    "Suisse"
+   ],
+   "explanation": "Invité par François Ier, il a fini sa vie au Clos Lucé, à Amboise.",
+   "wikipedia": "Léonard de Vinci"
+  },
+  {
+   "id": "arts-litterature-c047",
+   "difficulty": 2,
+   "question": "Quel tableau de Léonard de Vinci représente le dernier repas de Jésus ?",
+   "answer": "La Cène",
+   "accept": [
+    "Cène",
+    "la Cene"
+   ],
+   "choices": [
+    "Les Noces de Cana",
+    "Le Jugement dernier",
+    "Le Banquet"
+   ],
+   "explanation": "Ce n'est pas une toile : l'œuvre est peinte sur le mur d'un réfectoire, à Milan.",
+   "wikipedia": "La Cène (Léonard de Vinci)"
+  },
+  {
+   "id": "arts-litterature-c048",
+   "difficulty": 1,
+   "question": "Que jette-t-on par tradition dans la fontaine de Trevi, à Rome ?",
+   "answer": "pièce",
+   "accept": [
+    "pièce de monnaie",
+    "une pièce",
+    "pièces",
+    "des pièces",
+    "monnaie"
+   ],
+   "choices": [
+    "fleur",
+    "bague",
+    "caillou"
+   ],
+   "explanation": "Les pièces sont ramassées régulièrement et reversées à une œuvre de charité.",
+   "wikipedia": "Fontaine de Trevi"
+  },
+  {
+   "id": "arts-litterature-c051",
+   "difficulty": 1,
+   "question": "Quelle partie de Notre-Dame de Paris s'est effondrée dans l'incendie de 2019 ?",
+   "answer": "flèche",
+   "accept": [
+    "la flèche"
+   ],
+   "choices": [
+    "tour nord",
+    "grande rosace",
+    "grand orgue"
+   ],
+   "explanation": "Cette flèche n'était pas médiévale : elle avait été ajoutée au XIXe siècle par Viollet-le-Duc.",
+   "wikipedia": "Incendie de Notre-Dame de Paris"
+  },
+  {
+   "id": "arts-litterature-c052",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on les sculptures de monstres qui crachent l'eau de pluie des cathédrales ?",
+   "answer": "gargouilles",
+   "accept": [
+    "gargouille"
+   ],
+   "choices": [
+    "chimères",
+    "griffons",
+    "cariatides"
+   ],
+   "explanation": "Le mot contient l'ancien français « goule », la gueule : c'est par là que l'eau est recrachée.",
+   "wikipedia": "Gargouille"
+  },
+  {
+   "id": "arts-litterature-c053",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le grand vitrail rond des cathédrales ?",
+   "answer": "rosace",
+   "accept": [
+    "rose"
+   ],
+   "choices": [
+    "rotonde",
+    "coupole",
+    "hublot"
+   ],
+   "explanation": "Celles de Notre-Dame de Paris mesurent environ treize mètres de diamètre.",
+   "wikipedia": "Rosace (architecture)"
+  },
+  {
+   "id": "arts-litterature-c054",
+   "difficulty": 1,
+   "question": "Quelle galerie du château de Versailles doit son nom à ses 357 miroirs ?",
+   "answer": "galerie des Glaces",
+   "accept": [
+    "Glaces",
+    "des Glaces"
+   ],
+   "choices": [
+    "galerie des Batailles",
+    "galerie d'Apollon",
+    "galerie des Lustres"
+   ],
+   "explanation": "C'est dans cette galerie qu'a été signé le traité de Versailles en 1919.",
+   "wikipedia": "Galerie des Glaces"
+  },
+  {
+   "id": "arts-litterature-c055",
+   "difficulty": 2,
+   "question": "Quel empereur a ordonné la construction de l'Arc de triomphe de Paris ?",
+   "answer": "Napoléon Ier",
+   "accept": [
+    "Napoléon",
+    "Napoléon Bonaparte",
+    "Bonaparte",
+    "Napoléon 1er",
+    "Napoleon"
+   ],
+   "choices": [
+    "Louis XIV",
+    "Napoléon III",
+    "Charlemagne"
+   ],
+   "explanation": "Il ne l'a jamais vu terminé : le monument a été achevé en 1836, quinze ans après sa mort.",
+   "wikipedia": "Arc de triomphe de l'Étoile"
+  },
+  {
+   "id": "arts-litterature-c056",
+   "difficulty": 2,
+   "question": "Qu'était le musée d'Orsay avant de devenir un musée ?",
+   "answer": "gare",
+   "accept": [
+    "une gare"
+   ],
+   "choices": [
+    "usine",
+    "hôpital",
+    "grand magasin"
+   ],
+   "explanation": "La grande horloge de la gare est toujours là, au-dessus des visiteurs.",
+   "wikipedia": "Musée d'Orsay"
+  },
+  {
+   "id": "arts-litterature-c057",
+   "difficulty": 1,
+   "question": "Sur quelle butte parisienne se dresse la basilique du Sacré-Cœur ?",
+   "answer": "Montmartre",
+   "accept": [
+    "butte Montmartre"
+   ],
+   "choices": [
+    "Montparnasse",
+    "Belleville",
+    "Chaillot"
+   ],
+   "explanation": "Sa pierre a la particularité de blanchir au contact de la pluie.",
+   "wikipedia": "Basilique du Sacré-Cœur de Montmartre"
+  },
+  {
+   "id": "arts-litterature-c058",
+   "difficulty": 2,
+   "question": "Quel château de la Loire, le plus grand de tous, a été bâti pour François Ier ?",
+   "answer": "Chambord",
+   "accept": [
+    "château de Chambord"
+   ],
+   "choices": [
+    "Chenonceau",
+    "Amboise",
+    "Blois"
+   ],
+   "explanation": "Son escalier à double hélice permet de monter et descendre sans jamais se croiser.",
+   "wikipedia": "Château de Chambord"
+  },
+  {
+   "id": "arts-litterature-c060",
+   "difficulty": 2,
+   "question": "Quel préfet a transformé Paris sous Napoléon III en perçant de grands boulevards ?",
+   "answer": "Haussmann",
+   "accept": [
+    "baron Haussmann"
+   ],
+   "choices": [
+    "Garnier",
+    "Eiffel",
+    "Vauban"
+   ],
+   "explanation": "Les immeubles « haussmanniens » donnent encore son visage à la capitale.",
+   "wikipedia": "Georges Eugène Haussmann"
+  },
+  {
+   "id": "arts-litterature-c061",
+   "difficulty": 2,
+   "question": "Quel architecte a donné son nom à l'Opéra de Paris inauguré en 1875 ?",
+   "answer": "Garnier",
+   "accept": [
+    "Charles Garnier"
+   ],
+   "choices": [
+    "Haussmann",
+    "Eiffel",
+    "Mansart"
+   ],
+   "explanation": "Le plafond de la salle a été repeint par Marc Chagall en 1964.",
+   "wikipedia": "Opéra Garnier"
+  },
+  {
+   "id": "arts-litterature-c062",
+   "difficulty": 2,
+   "question": "Quel monument de Bruxelles est formé de neuf grosses boules d'acier ?",
+   "answer": "Atomium",
+   "accept": [
+    "l'Atomium"
+   ],
+   "choices": [
+    "Manneken-Pis",
+    "Grand-Place",
+    "Berlaymont"
+   ],
+   "explanation": "Construit pour l'Exposition universelle de 1958, il représente un cristal de fer agrandi 165 milliards de fois.",
+   "wikipedia": "Atomium"
+  },
+  {
+   "id": "arts-litterature-c063",
+   "difficulty": 3,
+   "question": "Dans quelle capitale se trouve la statue de la Petite Sirène ?",
+   "answer": "Copenhague",
+   "accept": [],
+   "choices": [
+    "Stockholm",
+    "Oslo",
+    "Amsterdam"
+   ],
+   "explanation": "La statue rend hommage au conte d'Andersen et ne mesure que 1,25 mètre.",
+   "wikipedia": "La Petite Sirène (Copenhague)"
+  },
+  {
+   "id": "arts-litterature-c064",
+   "difficulty": 2,
+   "question": "Dans quelle ville se trouve la cathédrale Saint-Basile, aux bulbes multicolores ?",
+   "answer": "Moscou",
+   "accept": [],
+   "choices": [
+    "Saint-Pétersbourg",
+    "Kiev",
+    "Istanbul"
+   ],
+   "explanation": "Elle se dresse sur la place Rouge, juste à côté du Kremlin.",
+   "wikipedia": "Cathédrale Saint-Basile-le-Bienheureux de Moscou"
+  },
+  {
+   "id": "arts-litterature-c065",
+   "difficulty": 1,
+   "question": "De quelle matière sont faites les statues du musée Grévin ?",
+   "answer": "cire",
+   "accept": [
+    "la cire"
+   ],
+   "choices": [
+    "plâtre",
+    "bronze",
+    "plastique"
+   ],
+   "explanation": "Le musée parisien a ouvert ses portes en 1882.",
+   "wikipedia": "Musée Grévin"
+  },
+  {
+   "id": "arts-litterature-c067",
+   "difficulty": 2,
+   "question": "Quel photographe français est l'auteur de « La Terre vue du ciel » ?",
+   "answer": "Yann Arthus-Bertrand",
+   "accept": [
+    "Arthus-Bertrand",
+    "Arthus Bertrand"
+   ],
+   "choices": [
+    "Nicolas Hulot",
+    "Robert Doisneau",
+    "Jacques-Yves Cousteau"
+   ],
+   "explanation": "L'une de ses photos les plus connues montre un cœur dessiné par la nature en Nouvelle-Calédonie.",
+   "wikipedia": "Yann Arthus-Bertrand"
+  },
+  {
+   "id": "arts-litterature-c068",
+   "difficulty": 1,
+   "question": "Quelle marque est célèbre pour ses appareils photo à développement instantané ?",
+   "answer": "Polaroid",
+   "accept": [
+    "Polaroïd"
+   ],
+   "choices": [
+    "Kodak",
+    "Canon",
+    "Leica"
+   ],
+   "explanation": "La photo sortait de l'appareil et apparaissait sous les yeux en une minute environ.",
+   "wikipedia": "Polaroid Corporation"
+  },
+  {
+   "id": "arts-litterature-c070",
+   "difficulty": 3,
+   "question": "Quelle invention doit-on au Français Nicéphore Niépce ?",
+   "answer": "photographie",
+   "accept": [
+    "la photographie",
+    "photo",
+    "la photo",
+    "appareil photo"
+   ],
+   "choices": [
+    "cinéma",
+    "téléphone",
+    "montgolfière"
+   ],
+   "explanation": "La plus ancienne photo conservée montre la vue depuis la fenêtre de sa maison, en Bourgogne.",
+   "wikipedia": "Nicéphore Niépce"
+  },
+  {
+   "id": "arts-litterature-c071",
+   "difficulty": 1,
+   "question": "Quelle créatrice française a lancé le parfum N° 5 et la petite robe noire ?",
+   "answer": "Coco Chanel",
+   "accept": [
+    "Chanel",
+    "Gabrielle Chanel"
+   ],
+   "choices": [
+    "Christian Dior",
+    "Sonia Rykiel",
+    "Jeanne Lanvin"
+   ],
+   "explanation": "Marilyn Monroe disait ne porter pour dormir que quelques gouttes de N° 5.",
+   "wikipedia": "Coco Chanel"
+  },
+  {
+   "id": "arts-litterature-c072",
+   "difficulty": 2,
+   "question": "Quel couturier français a fait de la marinière son emblème ?",
+   "answer": "Jean-Paul Gaultier",
+   "accept": [
+    "Gaultier",
+    "Jean Paul Gaultier"
+   ],
+   "choices": [
+    "Yves Saint Laurent",
+    "Karl Lagerfeld",
+    "Pierre Cardin"
+   ],
+   "explanation": "Il a aussi dessiné le célèbre corset à seins coniques de Madonna.",
+   "wikipedia": "Jean-Paul Gaultier"
+  },
+  {
+   "id": "arts-litterature-c073",
+   "difficulty": 2,
+   "question": "Quel couturier allemand au catogan blanc a dirigé la maison Chanel pendant plus de trente ans ?",
+   "answer": "Karl Lagerfeld",
+   "accept": [
+    "Lagerfeld"
+   ],
+   "choices": [
+    "Jean-Paul Gaultier",
+    "Hugo Boss",
+    "Yves Saint Laurent"
+   ],
+   "explanation": "Sa chatte Choupette était devenue une vraie vedette des réseaux sociaux.",
+   "wikipedia": "Karl Lagerfeld"
+  },
+  {
+   "id": "arts-litterature-c074",
+   "difficulty": 1,
+   "question": "De quelle couleur est la semelle des escarpins Louboutin ?",
+   "answer": "rouge",
+   "accept": [],
+   "choices": [
+    "noire",
+    "dorée",
+    "rose"
+   ],
+   "explanation": "L'idée lui serait venue en voyant son assistante se mettre du vernis à ongles.",
+   "wikipedia": "Christian Louboutin"
+  },
+  {
+   "id": "arts-litterature-c075",
+   "difficulty": 2,
+   "question": "Quelle maison de luxe française est célèbre pour ses carrés de soie et son sac Birkin ?",
+   "answer": "Hermès",
+   "accept": [
+    "Hermes"
+   ],
+   "choices": [
+    "Louis Vuitton",
+    "Chanel",
+    "Dior"
+   ],
+   "explanation": "À ses débuts, la maison fabriquait des harnais et des selles pour les chevaux.",
+   "wikipedia": "Hermès International"
+  },
+  {
+   "id": "arts-litterature-c076",
+   "difficulty": 1,
+   "question": "Quel animal sert de logo à la marque Lacoste ?",
+   "answer": "crocodile",
+   "accept": [
+    "croco",
+    "alligator"
+   ],
+   "choices": [
+    "lézard",
+    "caméléon",
+    "requin"
+   ],
+   "explanation": "« Le Crocodile » était le surnom du champion de tennis René Lacoste.",
+   "wikipedia": "Lacoste (entreprise)"
+  },
+  {
+   "id": "arts-litterature-c077",
+   "difficulty": 1,
+   "question": "Quel pantalon en toile bleue Levi Strauss a-t-il rendu célèbre ?",
+   "answer": "jean",
+   "accept": [
+    "jeans",
+    "blue-jean",
+    "blue jean"
+   ],
+   "choices": [
+    "salopette",
+    "bermuda",
+    "jogging"
+   ],
+   "explanation": "Le mot « jean » vient de la ville italienne de Gênes.",
+   "wikipedia": "Pantalon en jeans"
+  },
+  {
+   "id": "arts-litterature-c078",
+   "difficulty": 2,
+   "question": "Quel vêtement très court la styliste Mary Quant a-t-elle popularisé dans les années 1960 ?",
+   "answer": "minijupe",
+   "accept": [
+    "mini-jupe",
+    "mini jupe"
+   ],
+   "choices": [
+    "bikini",
+    "short",
+    "débardeur"
+   ],
+   "explanation": "Elle l'aurait baptisée d'après sa voiture préférée, la Mini.",
+   "wikipedia": "Minijupe"
+  },
+  {
+   "id": "arts-litterature-c079",
+   "difficulty": 2,
+   "question": "Quelle ville italienne est considérée comme la capitale de la mode ?",
+   "answer": "Milan",
+   "accept": [
+    "Milano"
+   ],
+   "choices": [
+    "Rome",
+    "Florence",
+    "Turin"
+   ],
+   "explanation": "Prada, Armani et Versace y ont tous leur siège.",
+   "wikipedia": "Milan"
+  },
+  {
+   "id": "arts-litterature-c081",
+   "difficulty": 3,
+   "question": "Quel couturier a créé le premier smoking pour femme, en 1966 ?",
+   "answer": "Yves Saint Laurent",
+   "accept": [
+    "Saint Laurent",
+    "Saint-Laurent",
+    "YSL"
+   ],
+   "choices": [
+    "Christian Dior",
+    "Pierre Cardin",
+    "Karl Lagerfeld"
+   ],
+   "explanation": "Il avait pris la tête de la maison Dior à seulement 21 ans.",
+   "wikipedia": "Yves Saint Laurent"
+  },
+  {
+   "id": "arts-litterature-c082",
+   "difficulty": 1,
+   "question": "Comment s'appelle la longue robe traditionnelle japonaise ?",
+   "answer": "kimono",
+   "accept": [],
+   "choices": [
+    "sari",
+    "sarong",
+    "poncho"
+   ],
+   "explanation": "Le mot signifie simplement « chose que l'on porte ».",
+   "wikipedia": "Kimono"
+  },
+  {
+   "id": "arts-litterature-c083",
+   "difficulty": 1,
+   "question": "Quelle enseigne suédoise est célèbre pour ses meubles à monter soi-même ?",
+   "answer": "Ikea",
+   "accept": [
+    "IKEA"
+   ],
+   "choices": [
+    "H&M",
+    "Conforama",
+    "Volvo"
+   ],
+   "explanation": "Les deux premières lettres d'Ikea sont les initiales de son fondateur, Ingvar Kamprad.",
+   "wikipedia": "Ikea"
+  },
+  {
+   "id": "arts-litterature-c085",
+   "difficulty": 3,
+   "question": "Quel peintre français est célèbre pour ses tableaux de danseuses de l'Opéra ?",
+   "answer": "Degas",
+   "accept": [
+    "Edgar Degas"
+   ],
+   "choices": [
+    "Renoir",
+    "Toulouse-Lautrec",
+    "Monet"
+   ],
+   "explanation": "Degas a aussi sculpté : sa « Petite Danseuse de quatorze ans » est célèbre dans le monde entier.",
+   "wikipedia": "Edgar Degas"
+  },
+  {
+   "id": "arts-litterature-c086",
+   "difficulty": 3,
+   "question": "Quel peintre a réalisé les célèbres affiches du Moulin Rouge ?",
+   "answer": "Toulouse-Lautrec",
+   "accept": [
+    "Toulouse Lautrec",
+    "Lautrec",
+    "Henri de Toulouse-Lautrec"
+   ],
+   "choices": [
+    "Mucha",
+    "Degas",
+    "Renoir"
+   ],
+   "explanation": "Né à Albi dans une famille noble, il ne mesurait qu'environ 1,52 mètre.",
+   "wikipedia": "Henri de Toulouse-Lautrec"
+  },
+  {
+   "id": "arts-litterature-c087",
+   "difficulty": 3,
+   "question": "Quel peintre français est parti vivre et peindre à Tahiti ?",
+   "answer": "Gauguin",
+   "accept": [
+    "Paul Gauguin"
+   ],
+   "choices": [
+    "Van Gogh",
+    "Cézanne",
+    "Matisse"
+   ],
+   "explanation": "Il est enterré aux îles Marquises, dans le même cimetière que Jacques Brel.",
+   "wikipedia": "Paul Gauguin"
+  },
+  {
+   "id": "arts-litterature-c088",
+   "difficulty": 3,
+   "question": "Quel peintre d'Aix-en-Provence a peint des dizaines de fois la montagne Sainte-Victoire ?",
+   "answer": "Cézanne",
+   "accept": [
+    "Cezanne",
+    "Paul Cézanne"
+   ],
+   "choices": [
+    "Van Gogh",
+    "Monet",
+    "Renoir"
+   ],
+   "explanation": "Il était l'ami d'enfance de l'écrivain Émile Zola.",
+   "wikipedia": "Paul Cézanne"
+  },
+  {
+   "id": "arts-litterature-c090",
+   "difficulty": 3,
+   "question": "Quel surnom, tiré de son métier, porte le peintre Henri Rousseau ?",
+   "answer": "le Douanier",
+   "accept": [
+    "Douanier",
+    "Douanier Rousseau",
+    "le Douanier Rousseau"
+   ],
+   "choices": [
+    "le Facteur",
+    "le Notaire",
+    "le Gendarme"
+   ],
+   "explanation": "Il a peint de luxuriantes jungles sans jamais avoir quitté la France.",
+   "wikipedia": "Henri Rousseau"
+  },
+  {
+   "id": "arts-litterature-c091",
+   "difficulty": 2,
+   "question": "Dans « La Naissance de Vénus » de Botticelli, sur quoi la déesse se tient-elle debout ?",
+   "answer": "coquillage",
+   "accept": [
+    "coquille",
+    "coquille Saint-Jacques",
+    "un coquillage"
+   ],
+   "choices": [
+    "dauphin",
+    "rocher",
+    "nuage"
+   ],
+   "explanation": "Le tableau est exposé à Florence, à la galerie des Offices.",
+   "wikipedia": "La Naissance de Vénus (Botticelli)"
+  },
+  {
+   "id": "arts-litterature-c092",
+   "difficulty": 2,
+   "question": "Quelle peintre mexicaine est célèbre pour ses autoportraits aux sourcils épais ?",
+   "answer": "Frida Kahlo",
+   "accept": [
+    "Kahlo"
+   ],
+   "choices": [
+    "Niki de Saint Phalle",
+    "Tamara de Lempicka",
+    "Camille Claudel"
+   ],
+   "explanation": "Gravement blessée dans un accident de bus à 18 ans, elle a commencé à peindre alitée.",
+   "wikipedia": "Frida Kahlo"
+  },
+  {
+   "id": "arts-litterature-c093",
+   "difficulty": 1,
+   "question": "De quel pays vient l'estampe « La Grande Vague de Kanagawa » ?",
+   "answer": "Japon",
+   "accept": [],
+   "choices": [
+    "Chine",
+    "Corée",
+    "Vietnam"
+   ],
+   "explanation": "Derrière la vague d'Hokusai, on aperçoit tout petit le mont Fuji.",
+   "wikipedia": "La Grande Vague de Kanagawa"
+  },
+  {
+   "id": "arts-litterature-c094",
+   "difficulty": 2,
+   "question": "Léonard, Michel-Ange, Raphaël : quel quatrième artiste donne son nom à une Tortue Ninja ?",
+   "answer": "Donatello",
+   "accept": [],
+   "choices": [
+    "Botticelli",
+    "Picasso",
+    "Le Caravage"
+   ],
+   "explanation": "Contrairement aux trois autres, le vrai Donatello était avant tout sculpteur.",
+   "wikipedia": "Tortues Ninja"
+  },
+  {
+   "id": "arts-litterature-c095",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on la soirée d'inauguration d'une exposition d'art ?",
+   "answer": "vernissage",
+   "accept": [
+    "le vernissage"
+   ],
+   "choices": [
+    "avant-première",
+    "générale",
+    "décrochage"
+   ],
+   "explanation": "Autrefois, les peintres passaient ce jour-là une dernière couche de vernis sur leurs toiles.",
+   "wikipedia": "Vernissage"
+  },
+  {
+   "id": "arts-litterature-c096",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on une personne fortunée qui soutient financièrement les artistes ?",
+   "answer": "mécène",
+   "accept": [
+    "mecene",
+    "un mécène"
+   ],
+   "choices": [
+    "antiquaire",
+    "galeriste",
+    "brocanteur"
+   ],
+   "explanation": "Le mot vient de Mécène, un riche Romain protecteur des poètes.",
+   "wikipedia": "Mécénat"
+  },
+  {
+   "id": "arts-litterature-c097",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on une œuvre peinte en trois panneaux ?",
+   "answer": "triptyque",
+   "accept": [
+    "tryptique",
+    "triptique"
+   ],
+   "choices": [
+    "trilogie",
+    "diptyque",
+    "trio"
+   ],
+   "explanation": "Les panneaux latéraux peuvent souvent se refermer sur celui du milieu, comme des volets.",
+   "wikipedia": "Triptyque"
+  },
+  {
+   "id": "arts-litterature-c099",
+   "difficulty": 2,
+   "question": "À quelle déesse grecque le Parthénon d'Athènes était-il dédié ?",
+   "answer": "Athéna",
+   "accept": [
+    "Athena"
+   ],
+   "choices": [
+    "Aphrodite",
+    "Héra",
+    "Artémis"
+   ],
+   "explanation": "Le temple abritait une statue géante de la déesse, en or et en ivoire.",
+   "wikipedia": "Parthénon"
+  },
+  {
+   "id": "arts-litterature-c100",
+   "difficulty": 2,
+   "question": "Malgré son nom, quel est le plus vieux pont de Paris ?",
+   "answer": "Pont-Neuf",
+   "accept": [
+    "Pont Neuf",
+    "le Pont-Neuf"
+   ],
+   "choices": [
+    "pont des Arts",
+    "pont Alexandre-III",
+    "pont de l'Alma"
+   ],
+   "explanation": "Il a été achevé sous Henri IV, dont la statue à cheval trône au milieu du pont.",
+   "wikipedia": "Pont Neuf"
+  },
+  {
+   "id": "arts-litterature-c101",
+   "difficulty": 1,
+   "question": "Dans quel monument parisien reposent Victor Hugo, Voltaire et Marie Curie ?",
+   "answer": "Panthéon",
+   "accept": [
+    "le Panthéon"
+   ],
+   "choices": [
+    "Invalides",
+    "Notre-Dame",
+    "Père-Lachaise"
+   ],
+   "explanation": "Sur son fronton, on lit : « Aux grands hommes, la patrie reconnaissante ».",
+   "wikipedia": "Panthéon (Paris)"
+  },
+  {
+   "id": "arts-litterature-c102",
+   "difficulty": 2,
+   "question": "Quel métier exerçait Ferdinand Cheval, bâtisseur du « Palais idéal » ?",
+   "answer": "facteur",
+   "accept": [],
+   "choices": [
+    "maçon",
+    "douanier",
+    "berger"
+   ],
+   "explanation": "Il a ramassé des pierres pendant ses tournées et bâti seul son palais, en trente-trois ans.",
+   "wikipedia": "Palais idéal"
+  },
+  {
+   "id": "arts-litterature-c104",
+   "difficulty": 1,
+   "question": "Dans quel quartier d'affaires proche de Paris se dresse la Grande Arche ?",
+   "answer": "La Défense",
+   "accept": [
+    "Défense"
+   ],
+   "choices": [
+    "Bercy",
+    "Montparnasse",
+    "La Villette"
+   ],
+   "explanation": "Notre-Dame de Paris pourrait tenir tout entière sous l'Arche.",
+   "wikipedia": "Arche de la Défense"
+  },
+  {
+   "id": "arts-litterature-c105",
+   "difficulty": 2,
+   "question": "Dans quelle capitale se dresse la porte de Brandebourg ?",
+   "answer": "Berlin",
+   "accept": [],
+   "choices": [
+    "Vienne",
+    "Prague",
+    "Varsovie"
+   ],
+   "explanation": "Du temps du Mur, la porte se trouvait juste à la frontière entre Berlin-Est et Berlin-Ouest.",
+   "wikipedia": "Porte de Brandebourg"
+  },
+  {
+   "id": "arts-litterature-c106",
+   "difficulty": 1,
+   "question": "Quel couvre-chef rond et plat est un symbole de la France à l'étranger ?",
+   "answer": "béret",
+   "accept": [
+    "beret",
+    "béret basque"
+   ],
+   "choices": [
+    "casquette",
+    "képi",
+    "canotier"
+   ],
+   "explanation": "Bien qu'on le dise basque, le béret est né dans le Béarn voisin.",
+   "wikipedia": "Béret"
+  },
+  {
+   "id": "arts-litterature-c107",
+   "difficulty": 1,
+   "question": "Quelle partie du visage de « La Joconde » est célèbre pour son mystère ?",
+   "answer": "sourire",
+   "accept": [
+    "son sourire",
+    "le sourire",
+    "bouche"
+   ],
+   "choices": [
+    "regard",
+    "nez",
+    "front"
+   ],
+   "explanation": "Léonard de Vinci n'a jamais livré le tableau à son commanditaire : il l'a gardé jusqu'à sa mort.",
+   "wikipedia": "La Joconde"
+  },
+  {
+   "id": "arts-litterature-c108",
+   "difficulty": 1,
+   "question": "Quel peintre a donné son nom à un modèle de voiture Citroën ?",
+   "answer": "Picasso",
+   "accept": [
+    "Pablo Picasso"
+   ],
+   "choices": [
+    "Dalí",
+    "Monet",
+    "Renoir"
+   ],
+   "explanation": "La signature du peintre figurait sur la carrosserie de la Xsara Picasso.",
+   "wikipedia": "Citroën Xsara Picasso"
+  },
+  {
+   "id": "arts-litterature-c112",
+   "difficulty": 1,
+   "question": "Dans quel édifice religieux trouve-t-on un minaret ?",
+   "answer": "mosquée",
+   "accept": [
+    "une mosquée",
+    "mosquee"
+   ],
+   "choices": [
+    "synagogue",
+    "cathédrale",
+    "temple"
+   ],
+   "explanation": "C'est du haut du minaret qu'est lancé l'appel à la prière.",
+   "wikipedia": "Minaret"
+  }
+ ]
+}

@@ -331,7 +331,7 @@
         "Auvergne"
       ],
       "explanation": "On les sert brûlants, par six ou par douze, avec une pince et une petite fourchette à deux dents.",
-      "wikipedia": "Escargot de Bourgogne"
+      "wikipedia": "Helix pomatia"
     },
     {
       "id": "gastronomie-a023",
@@ -456,7 +456,7 @@
         "crème fraîche"
       ],
       "explanation": "Malgré son nom, la crème anglaise est un classique français, à base de lait, de jaunes d'œufs et de sucre.",
-      "wikipedia": "Île flottante"
+      "wikipedia": "Crème anglaise"
     },
     {
       "id": "gastronomie-a031",
@@ -667,22 +667,6 @@
     },
     {
       "id": "gastronomie-a045",
-      "difficulty": 3,
-      "question": "Quelle épice sert-on traditionnellement avec le munster ?",
-      "answer": "cumin",
-      "accept": [
-        "carvi"
-      ],
-      "choices": [
-        "paprika",
-        "curry",
-        "muscade"
-      ],
-      "explanation": "Le munster est né dans les Vosges, où des moines le fabriquaient dès le Moyen Âge.",
-      "wikipedia": "Munster (fromage)"
-    },
-    {
-      "id": "gastronomie-a046",
       "difficulty": 1,
       "question": "De quelle couleur est la pâte de la mimolette ?",
       "answer": "orange",
@@ -699,7 +683,7 @@
       "wikipedia": "Mimolette"
     },
     {
-      "id": "gastronomie-a047",
+      "id": "gastronomie-a046",
       "difficulty": 1,
       "question": "Quel fromage à pâte dure est célèbre pour ses gros trous ?",
       "answer": "emmental",
@@ -715,7 +699,7 @@
       "wikipedia": "Emmental"
     },
     {
-      "id": "gastronomie-a048",
+      "id": "gastronomie-a047",
       "difficulty": 1,
       "question": "De quelle couleur est la vache du fromage La vache qui rit ?",
       "answer": "rouge",
@@ -729,7 +713,7 @@
       "wikipedia": "La vache qui rit"
     },
     {
-      "id": "gastronomie-a049",
+      "id": "gastronomie-a048",
       "difficulty": 2,
       "question": "Quel président se demandait comment gouverner un pays qui compte 246 variétés de fromage ?",
       "answer": "de Gaulle",
@@ -746,7 +730,7 @@
       "wikipedia": "Liste de fromages français"
     },
     {
-      "id": "gastronomie-a050",
+      "id": "gastronomie-a049",
       "difficulty": 1,
       "question": "Quel ustensile sert à monter les blancs en neige ?",
       "answer": "fouet",
@@ -762,21 +746,7 @@
       "wikipedia": "Fouet (cuisine)"
     },
     {
-      "id": "gastronomie-a051",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on la grande cuillère qui sert à servir la soupe ?",
-      "answer": "louche",
-      "accept": [],
-      "choices": [
-        "écumoire",
-        "spatule",
-        "cuillère à pot"
-      ],
-      "explanation": "L'expression « à la louche » signifie « à peu près », sans mesurer précisément.",
-      "wikipedia": "Louche (ustensile)"
-    },
-    {
-      "id": "gastronomie-a052",
+      "id": "gastronomie-a050",
       "difficulty": 3,
       "question": "Quel nom d'habitant d'un pays d'Asie désigne aussi une passoire conique ?",
       "answer": "chinois",
@@ -787,10 +757,10 @@
         "mongol"
       ],
       "explanation": "Cette passoire devrait son nom à sa forme, qui rappelle un chapeau pointu.",
-      "wikipedia": "Chinois (cuisine)"
+      "wikipedia": "Chinois (ustensile)"
     },
     {
-      "id": "gastronomie-a053",
+      "id": "gastronomie-a051",
       "difficulty": 2,
       "question": "Comment appelle-t-on la cuisson d'un récipient posé dans de l'eau chaude ?",
       "answer": "bain-marie",
@@ -806,23 +776,7 @@
       "wikipedia": "Bain-marie"
     },
     {
-      "id": "gastronomie-a054",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on la cuisson d'un aliment enfermé dans du papier ?",
-      "answer": "papillote",
-      "accept": [
-        "en papillote"
-      ],
-      "choices": [
-        "bain-marie",
-        "braisage",
-        "pochage"
-      ],
-      "explanation": "Le papier enferme la vapeur : l'aliment cuit dans son propre jus.",
-      "wikipedia": "Papillote (cuisine)"
-    },
-    {
-      "id": "gastronomie-a055",
+      "id": "gastronomie-a052",
       "difficulty": 1,
       "question": "Quel ingrédient, avec l'huile, est indispensable à la mayonnaise ?",
       "answer": "jaune d'œuf",
@@ -841,7 +795,7 @@
       "wikipedia": "Mayonnaise"
     },
     {
-      "id": "gastronomie-a056",
+      "id": "gastronomie-a053",
       "difficulty": 1,
       "question": "Comment appelle-t-on un croque-monsieur surmonté d'un œuf au plat ?",
       "answer": "croque-madame",
@@ -857,7 +811,7 @@
       "wikipedia": "Croque-madame"
     },
     {
-      "id": "gastronomie-a057",
+      "id": "gastronomie-a054",
       "difficulty": 1,
       "question": "Comment appelle-t-on le steak haché servi cru, avec un jaune d'œuf ?",
       "answer": "tartare",
@@ -873,7 +827,7 @@
       "wikipedia": "Steak tartare"
     },
     {
-      "id": "gastronomie-a058",
+      "id": "gastronomie-a055",
       "difficulty": 1,
       "question": "Quelle cuisson de la viande se situe entre « saignant » et « bien cuit » ?",
       "answer": "à point",
@@ -889,7 +843,7 @@
       "wikipedia": "Cuisson des aliments"
     },
     {
-      "id": "gastronomie-a059",
+      "id": "gastronomie-a056",
       "difficulty": 1,
       "question": "Quel dessert fait-on avec du pain rassis trempé dans du lait et des œufs ?",
       "answer": "pain perdu",
@@ -903,7 +857,7 @@
       "wikipedia": "Pain perdu"
     },
     {
-      "id": "gastronomie-a060",
+      "id": "gastronomie-a057",
       "difficulty": 2,
       "question": "Comment appelle-t-on un œuf cuit sans sa coquille dans de l'eau frémissante ?",
       "answer": "poché",
@@ -920,7 +874,7 @@
       "wikipedia": "Œuf poché"
     },
     {
-      "id": "gastronomie-a061",
+      "id": "gastronomie-a058",
       "difficulty": 2,
       "question": "Quel gâteau est fait de farine, de beurre, de sucre et d'œufs en quantités égales ?",
       "answer": "quatre-quarts",
@@ -936,7 +890,7 @@
       "wikipedia": "Quatre-quarts"
     },
     {
-      "id": "gastronomie-a062",
+      "id": "gastronomie-a059",
       "difficulty": 2,
       "question": "Quel petit gâteau aux amandes a la forme d'un lingot d'or ?",
       "answer": "financier",
@@ -950,7 +904,7 @@
       "wikipedia": "Financier (pâtisserie)"
     },
     {
-      "id": "gastronomie-a063",
+      "id": "gastronomie-a060",
       "difficulty": 3,
       "question": "De quel métier saint Honoré est-il le patron ?",
       "answer": "boulanger",
@@ -968,7 +922,7 @@
       "wikipedia": "Honoré d'Amiens"
     },
     {
-      "id": "gastronomie-a064",
+      "id": "gastronomie-a061",
       "difficulty": 1,
       "question": "Quelle plante donne son goût au pastis ?",
       "answer": "anis",
@@ -985,7 +939,7 @@
       "wikipedia": "Pastis"
     },
     {
-      "id": "gastronomie-a065",
+      "id": "gastronomie-a062",
       "difficulty": 2,
       "question": "Quelle liqueur ajoute-t-on au vin blanc pour faire un kir ?",
       "answer": "crème de cassis",
@@ -1001,7 +955,7 @@
       "wikipedia": "Kir"
     },
     {
-      "id": "gastronomie-a066",
+      "id": "gastronomie-a063",
       "difficulty": 2,
       "question": "Quelle ville de Charente donne son nom à une eau-de-vie connue dans le monde entier ?",
       "answer": "Cognac",
@@ -1015,7 +969,7 @@
       "wikipedia": "Cognac (eau-de-vie)"
     },
     {
-      "id": "gastronomie-a067",
+      "id": "gastronomie-a064",
       "difficulty": 2,
       "question": "Dans quelle région de volcans puise-t-on l'eau de Volvic ?",
       "answer": "Auvergne",
@@ -1029,7 +983,7 @@
       "wikipedia": "Volvic (eau en bouteille)"
     },
     {
-      "id": "gastronomie-a068",
+      "id": "gastronomie-a065",
       "difficulty": 2,
       "question": "Près de quelle grande ville produit-on les vins du Médoc et de Saint-Émilion ?",
       "answer": "Bordeaux",
@@ -1043,7 +997,7 @@
       "wikipedia": "Vignoble de Bordeaux"
     },
     {
-      "id": "gastronomie-a069",
+      "id": "gastronomie-a066",
       "difficulty": 2,
       "question": "Combien de centilitres contient une bouteille de vin classique ?",
       "answer": "75",
@@ -1060,7 +1014,7 @@
       "wikipedia": "Bouteille de vin"
     },
     {
-      "id": "gastronomie-a070",
+      "id": "gastronomie-a067",
       "difficulty": 2,
       "question": "Comment appelle-t-on une bouteille de champagne qui contient l'équivalent de deux bouteilles ?",
       "answer": "magnum",
@@ -1074,7 +1028,7 @@
       "wikipedia": "Bouteille de champagne"
     },
     {
-      "id": "gastronomie-a071",
+      "id": "gastronomie-a068",
       "difficulty": 1,
       "question": "Comment appelle-t-on le petit fagot d'herbes qui parfume les plats mijotés ?",
       "answer": "bouquet garni",
@@ -1088,7 +1042,7 @@
       "wikipedia": "Bouquet garni"
     },
     {
-      "id": "gastronomie-a072",
+      "id": "gastronomie-a069",
       "difficulty": 1,
       "question": "Quel animal de la ferme aide traditionnellement à dénicher les truffes ?",
       "answer": "cochon",
@@ -1105,7 +1059,7 @@
       "wikipedia": "Truffe (champignon)"
     },
     {
-      "id": "gastronomie-a073",
+      "id": "gastronomie-a070",
       "difficulty": 2,
       "question": "Quel bassin de Gironde est réputé pour ses huîtres ?",
       "answer": "Arcachon",
@@ -1121,7 +1075,7 @@
       "wikipedia": "Bassin d'Arcachon"
     },
     {
-      "id": "gastronomie-a074",
+      "id": "gastronomie-a071",
       "difficulty": 1,
       "question": "Avec quel accompagnement sert-on traditionnellement les moules dans le Nord ?",
       "answer": "frites",
@@ -1137,7 +1091,7 @@
       "wikipedia": "Moules-frites"
     },
     {
-      "id": "gastronomie-a075",
+      "id": "gastronomie-a072",
       "difficulty": 2,
       "question": "Quelle volaille Henri IV voulait-il voir chaque dimanche dans la marmite des paysans ?",
       "answer": "poule",
@@ -1153,7 +1107,7 @@
       "wikipedia": "Poule au pot"
     },
     {
-      "id": "gastronomie-a076",
+      "id": "gastronomie-a073",
       "difficulty": 3,
       "question": "Quelle région de l'Ain donne son nom à la plus réputée des volailles françaises ?",
       "answer": "Bresse",
@@ -1167,7 +1121,7 @@
       "wikipedia": "Volaille de Bresse"
     },
     {
-      "id": "gastronomie-a077",
+      "id": "gastronomie-a074",
       "difficulty": 1,
       "question": "Avec quels fruits d'automne farcit-on traditionnellement la dinde de Noël ?",
       "answer": "marrons",
@@ -1185,7 +1139,7 @@
       "wikipedia": "Châtaigne"
     },
     {
-      "id": "gastronomie-a078",
+      "id": "gastronomie-a075",
       "difficulty": 2,
       "question": "Quel poisson salé est l'ingrédient principal de la brandade ?",
       "answer": "morue",
@@ -1201,7 +1155,7 @@
       "wikipedia": "Brandade de morue"
     },
     {
-      "id": "gastronomie-a079",
+      "id": "gastronomie-a076",
       "difficulty": 2,
       "question": "Quel fruit est la base de la tapenade ?",
       "answer": "olive",
@@ -1218,7 +1172,7 @@
       "wikipedia": "Tapenade"
     },
     {
-      "id": "gastronomie-a080",
+      "id": "gastronomie-a077",
       "difficulty": 2,
       "question": "Quel est l'ingrédient principal du boudin noir ?",
       "answer": "sang",
@@ -1234,21 +1188,7 @@
       "wikipedia": "Boudin noir"
     },
     {
-      "id": "gastronomie-a081",
-      "difficulty": 2,
-      "question": "Quelle ville normande a donné son nom à une célèbre recette de tripes ?",
-      "answer": "Caen",
-      "accept": [],
-      "choices": [
-        "Rouen",
-        "Le Havre",
-        "Cherbourg"
-      ],
-      "explanation": "Les tripes à la mode de Caen mijotent de très longues heures avec des carottes et du cidre.",
-      "wikipedia": "Tripes à la mode de Caen"
-    },
-    {
-      "id": "gastronomie-a082",
+      "id": "gastronomie-a078",
       "difficulty": 2,
       "question": "Quel plat aux œufs a rendu célèbre la Mère Poulard, au Mont-Saint-Michel ?",
       "answer": "omelette",
@@ -1262,7 +1202,7 @@
       "wikipedia": "Mère Poulard"
     },
     {
-      "id": "gastronomie-a083",
+      "id": "gastronomie-a079",
       "difficulty": 2,
       "question": "Quelle ville thermale a donné son nom à des pastilles et à une recette de carottes ?",
       "answer": "Vichy",
@@ -1273,10 +1213,10 @@
         "Dax"
       ],
       "explanation": "Les carottes Vichy se cuisaient à l'origine dans l'eau minérale de la ville.",
-      "wikipedia": "Carottes Vichy"
+      "wikipedia": "Pastille de Vichy"
     },
     {
-      "id": "gastronomie-a084",
+      "id": "gastronomie-a080",
       "difficulty": 1,
       "question": "Quel ingrédient fait gonfler la pâte à pain ?",
       "answer": "levure",
@@ -1293,7 +1233,7 @@
       "wikipedia": "Levure de boulanger"
     },
     {
-      "id": "gastronomie-a085",
+      "id": "gastronomie-a081",
       "difficulty": 2,
       "question": "À quelle reine attribue-t-on la phrase « Qu'ils mangent de la brioche ! » ?",
       "answer": "Marie-Antoinette",
@@ -1309,7 +1249,7 @@
       "wikipedia": "Qu'ils mangent de la brioche !"
     },
     {
-      "id": "gastronomie-a086",
+      "id": "gastronomie-a082",
       "difficulty": 3,
       "question": "Quelle actrice a donné son nom à la tarte tropézienne pendant un tournage ?",
       "answer": "Bardot",
@@ -1325,7 +1265,7 @@
       "wikipedia": "Tarte tropézienne"
     },
     {
-      "id": "gastronomie-a087",
+      "id": "gastronomie-a083",
       "difficulty": 2,
       "question": "Quel fruit sert-on « Belle-Hélène », nappé de chocolat chaud ?",
       "answer": "poire",
@@ -1339,7 +1279,7 @@
       "wikipedia": "Poire Belle-Hélène"
     },
     {
-      "id": "gastronomie-a088",
+      "id": "gastronomie-a084",
       "difficulty": 2,
       "question": "Comment appelle-t-on le verre de calvados bu au milieu d'un repas ?",
       "answer": "trou normand",
@@ -1353,7 +1293,7 @@
       "wikipedia": "Trou normand"
     },
     {
-      "id": "gastronomie-a089",
+      "id": "gastronomie-a085",
       "difficulty": 1,
       "question": "Quel petit légume au vinaigre accompagne le pâté et la raclette ?",
       "answer": "cornichon",
@@ -1369,7 +1309,7 @@
       "wikipedia": "Cornichon"
     },
     {
-      "id": "gastronomie-a090",
+      "id": "gastronomie-a086",
       "difficulty": 2,
       "question": "Quel légume râpé sert-on en rémoulade ?",
       "answer": "céleri",
@@ -1383,10 +1323,10 @@
         "betterave"
       ],
       "explanation": "La rémoulade est une mayonnaise relevée de moutarde.",
-      "wikipedia": "Céleri rémoulade"
+      "wikipedia": "Céleri-rave"
     },
     {
-      "id": "gastronomie-a091",
+      "id": "gastronomie-a087",
       "difficulty": 2,
       "question": "Quelle petite prune jaune est l'emblème de la Lorraine ?",
       "answer": "mirabelle",
@@ -1400,7 +1340,7 @@
       "wikipedia": "Mirabelle"
     },
     {
-      "id": "gastronomie-a092",
+      "id": "gastronomie-a088",
       "difficulty": 3,
       "question": "Quelle ville du Vaucluse est la capitale du melon ?",
       "answer": "Cavaillon",
@@ -1414,7 +1354,7 @@
       "wikipedia": "Melon de Cavaillon"
     },
     {
-      "id": "gastronomie-a093",
+      "id": "gastronomie-a089",
       "difficulty": 2,
       "question": "De quelle couleur sont les célèbres lentilles du Puy ?",
       "answer": "verte",
@@ -1431,7 +1371,7 @@
       "wikipedia": "Lentille verte du Puy"
     },
     {
-      "id": "gastronomie-a094",
+      "id": "gastronomie-a090",
       "difficulty": 2,
       "question": "Quelle ville des Alpes donne son nom à une noix réputée ?",
       "answer": "Grenoble",
@@ -1445,7 +1385,7 @@
       "wikipedia": "Noix de Grenoble"
     },
     {
-      "id": "gastronomie-a095",
+      "id": "gastronomie-a091",
       "difficulty": 2,
       "question": "Dans quelle région marécageuse du Sud cultive-t-on le riz français ?",
       "answer": "Camargue",
@@ -1459,7 +1399,7 @@
       "wikipedia": "Riz de Camargue"
     },
     {
-      "id": "gastronomie-a096",
+      "id": "gastronomie-a092",
       "difficulty": 1,
       "question": "Quelle capitale donne son nom au champignon le plus cultivé en France ?",
       "answer": "Paris",
@@ -1473,7 +1413,7 @@
       "wikipedia": "Agaricus bisporus"
     },
     {
-      "id": "gastronomie-a097",
+      "id": "gastronomie-a093",
       "difficulty": 3,
       "question": "Quelle herbe aromatique parfume la sauce béarnaise ?",
       "answer": "estragon",
@@ -1487,7 +1427,7 @@
       "wikipedia": "Sauce béarnaise"
     },
     {
-      "id": "gastronomie-a098",
+      "id": "gastronomie-a094",
       "difficulty": 1,
       "question": "Quel fruit à coque donne son goût à la frangipane de la galette des rois ?",
       "answer": "amande",
@@ -1503,7 +1443,7 @@
       "wikipedia": "Frangipane"
     },
     {
-      "id": "gastronomie-a099",
+      "id": "gastronomie-a095",
       "difficulty": 2,
       "question": "Quelle pâte, faite de nombreuses couches de beurre, compose le mille-feuille ?",
       "answer": "feuilletée",
@@ -1519,7 +1459,7 @@
       "wikipedia": "Pâte feuilletée"
     },
     {
-      "id": "gastronomie-a100",
+      "id": "gastronomie-a096",
       "difficulty": 2,
       "question": "Avec quelle pâte prépare-t-on les éclairs et les profiteroles ?",
       "answer": "pâte à choux",
@@ -1536,7 +1476,7 @@
       "wikipedia": "Pâte à choux"
     },
     {
-      "id": "gastronomie-a101",
+      "id": "gastronomie-a097",
       "difficulty": 2,
       "question": "Quelle ville est, avec Épernay, la capitale du champagne ?",
       "answer": "Reims",
@@ -1550,7 +1490,7 @@
       "wikipedia": "Vignoble de Champagne"
     },
     {
-      "id": "gastronomie-a102",
+      "id": "gastronomie-a098",
       "difficulty": 3,
       "question": "Quelle ville de Bourgogne vend chaque année ses vins aux enchères dans ses hospices ?",
       "answer": "Beaune",
@@ -1564,7 +1504,7 @@
       "wikipedia": "Vente des hospices de Beaune"
     },
     {
-      "id": "gastronomie-a103",
+      "id": "gastronomie-a099",
       "difficulty": 1,
       "question": "Quelle boisson obtient-on en mélangeant de la bière et de la limonade ?",
       "answer": "panaché",
@@ -1575,10 +1515,10 @@
         "diabolo"
       ],
       "explanation": "Avec un trait de grenadine en plus, le panaché devient un « monaco ».",
-      "wikipedia": "Panaché (boisson)"
+      "wikipedia": "Panaché"
     },
     {
-      "id": "gastronomie-a104",
+      "id": "gastronomie-a100",
       "difficulty": 3,
       "question": "Quel sirop ajoute-t-on au pastis pour obtenir un « perroquet » ?",
       "answer": "menthe",
@@ -1594,7 +1534,7 @@
       "wikipedia": "Pastis"
     },
     {
-      "id": "gastronomie-a105",
+      "id": "gastronomie-a101",
       "difficulty": 2,
       "question": "Quel fromage porte le nom d'un département d'Auvergne ?",
       "answer": "cantal",
@@ -1608,7 +1548,7 @@
       "wikipedia": "Cantal (fromage)"
     },
     {
-      "id": "gastronomie-a106",
+      "id": "gastronomie-a102",
       "difficulty": 2,
       "question": "Quel légume coloré est indispensable au poulet basquaise ?",
       "answer": "poivron",
@@ -1624,7 +1564,7 @@
       "wikipedia": "Poulet basquaise"
     },
     {
-      "id": "gastronomie-a107",
+      "id": "gastronomie-a103",
       "difficulty": 2,
       "question": "Quel plat de viande était le préféré de Jacques Chirac ?",
       "answer": "tête de veau",
@@ -1638,7 +1578,7 @@
       "wikipedia": "Tête de veau"
     },
     {
-      "id": "gastronomie-a108",
+      "id": "gastronomie-a104",
       "difficulty": 1,
       "question": "Quel animal vaut aux Français leur surnom anglais de « froggies » ?",
       "answer": "grenouille",
@@ -1654,7 +1594,7 @@
       "wikipedia": "Cuisses de grenouille"
     },
     {
-      "id": "gastronomie-a109",
+      "id": "gastronomie-a105",
       "difficulty": 3,
       "question": "De quelle couleur est le célèbre biscuit de Reims ?",
       "answer": "rose",
@@ -1668,7 +1608,7 @@
       "wikipedia": "Biscuit rose de Reims"
     },
     {
-      "id": "gastronomie-a110",
+      "id": "gastronomie-a106",
       "difficulty": 2,
       "question": "Dans quelle ville de l'Ouest est né le Petit Beurre LU ?",
       "answer": "Nantes",
@@ -1682,7 +1622,7 @@
       "wikipedia": "Petit Beurre"
     },
     {
-      "id": "gastronomie-a111",
+      "id": "gastronomie-a107",
       "difficulty": 2,
       "question": "Quel biscuit allongé et sucré sert à monter une charlotte ?",
       "answer": "boudoir",
@@ -1699,7 +1639,7 @@
       "wikipedia": "Charlotte (dessert)"
     },
     {
-      "id": "gastronomie-a112",
+      "id": "gastronomie-a108",
       "difficulty": 2,
       "question": "Quel agrume fait la renommée de la ville de Menton ?",
       "answer": "citron",
@@ -1715,7 +1655,7 @@
       "wikipedia": "Citron de Menton"
     },
     {
-      "id": "gastronomie-a113",
+      "id": "gastronomie-a109",
       "difficulty": 1,
       "question": "Quelle viande sert-on traditionnellement au repas de Pâques ?",
       "answer": "agneau",
@@ -1732,7 +1672,7 @@
       "wikipedia": "Agneau pascal"
     },
     {
-      "id": "gastronomie-a114",
+      "id": "gastronomie-a110",
       "difficulty": 1,
       "question": "Que trouve-t-on imprimé à l'intérieur des emballages de Carambar ?",
       "answer": "blagues",
@@ -1750,7 +1690,7 @@
       "wikipedia": "Carambar"
     },
     {
-      "id": "gastronomie-a115",
+      "id": "gastronomie-a111",
       "difficulty": 3,
       "question": "Quel vin blanc sucré du Bordelais sert-on traditionnellement avec le foie gras ?",
       "answer": "sauternes",
@@ -1764,7 +1704,7 @@
       "wikipedia": "Sauternes (AOC)"
     },
     {
-      "id": "gastronomie-a116",
+      "id": "gastronomie-a112",
       "difficulty": 1,
       "question": "Comment appelle-t-on le verre haut et étroit dans lequel on sert le champagne ?",
       "answer": "flûte",
@@ -1780,7 +1720,7 @@
       "wikipedia": "Flûte (verre)"
     },
     {
-      "id": "gastronomie-a117",
+      "id": "gastronomie-a113",
       "difficulty": 2,
       "question": "Comment appelle-t-on le petit couteau qui sert à éplucher les légumes ?",
       "answer": "économe",
@@ -1794,10 +1734,10 @@
         "zesteur"
       ],
       "explanation": "L'Économe est une marque, née en 1929 à Thiers, la capitale française du couteau.",
-      "wikipedia": "Économe (cuisine)"
+      "wikipedia": "Épluche-légumes"
     },
     {
-      "id": "gastronomie-a118",
+      "id": "gastronomie-a114",
       "difficulty": 3,
       "question": "Quel instrument de musique désigne aussi le grand fourneau d'un chef ?",
       "answer": "piano",
@@ -1811,7 +1751,7 @@
       "wikipedia": "Fourneau (cuisine)"
     },
     {
-      "id": "gastronomie-a119",
+      "id": "gastronomie-a115",
       "difficulty": 2,
       "question": "Comment appelle-t-on l'équipe des cuisiniers d'un restaurant ?",
       "answer": "brigade",
@@ -1822,10 +1762,10 @@
         "régiment"
       ],
       "explanation": "Cette organisation a été mise au point par le chef Auguste Escoffier.",
-      "wikipedia": "Brigade de cuisine"
+      "wikipedia": "Auguste Escoffier"
     },
     {
-      "id": "gastronomie-a120",
+      "id": "gastronomie-a116",
       "difficulty": 1,
       "question": "De quelle couleur est le « cordon » qui désigne un excellent cuisinier ?",
       "answer": "bleu",
@@ -1838,10 +1778,10 @@
         "or"
       ],
       "explanation": "Le cordon bleu était le ruban de l'ordre du Saint-Esprit, la plus haute distinction de l'Ancien Régime.",
-      "wikipedia": "Cordon-bleu (cuisinier)"
+      "wikipedia": "Ordre du Saint-Esprit"
     },
     {
-      "id": "gastronomie-a121",
+      "id": "gastronomie-a117",
       "difficulty": 2,
       "question": "Quelle herbe hachée parfume le beurre des escargots ?",
       "answer": "persil",
@@ -1855,7 +1795,7 @@
       "wikipedia": "Beurre d'escargot"
     },
     {
-      "id": "gastronomie-a122",
+      "id": "gastronomie-a118",
       "difficulty": 2,
       "question": "Complétez : des pommes de terre cuites avec leur peau sont dites « en robe… » ?",
       "answer": "des champs",
@@ -1874,7 +1814,7 @@
       "wikipedia": "Pomme de terre en robe des champs"
     },
     {
-      "id": "gastronomie-a123",
+      "id": "gastronomie-a119",
       "difficulty": 2,
       "question": "Combien de desserts compte la tradition provençale du repas de Noël ?",
       "answer": "treize",
@@ -1890,24 +1830,23 @@
       "wikipedia": "Treize desserts"
     },
     {
-      "id": "gastronomie-a124",
+      "id": "gastronomie-a120",
       "difficulty": 2,
-      "question": "Quel gaz fait pétiller le champagne ?",
-      "answer": "gaz carbonique",
+      "question": "Quel gâteau de mariage forme une pyramide de choux caramélisés ?",
+      "answer": "pièce montée",
       "accept": [
-        "CO2",
-        "dioxyde de carbone"
+        "croquembouche"
       ],
       "choices": [
-        "oxygène",
-        "azote",
-        "hélium"
+        "saint-honoré",
+        "religieuse",
+        "paris-brest"
       ],
-      "explanation": "Il se forme dans la bouteille, lors d'une seconde fermentation.",
-      "wikipedia": "Champagne (vin effervescent)"
+      "explanation": "Son autre nom, « croquembouche », dit bien que le caramel croque sous la dent.",
+      "wikipedia": "Croquembouche"
     },
     {
-      "id": "gastronomie-a125",
+      "id": "gastronomie-a121",
       "difficulty": 1,
       "question": "Quelle tranche de pain grillée et sèche, vendue en paquet, mange-t-on au petit-déjeuner ?",
       "answer": "biscotte",

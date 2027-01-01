@@ -1,0 +1,4133 @@
+{
+ "category": "nature",
+ "questions": [
+  {
+   "id": "nature-a001",
+   "difficulty": 1,
+   "question": "Quel animal est surnommé le roi des animaux ?",
+   "answer": "lion",
+   "accept": [],
+   "choices": [
+    "tigre",
+    "éléphant",
+    "ours"
+   ],
+   "explanation": "Le roi délègue beaucoup : ce sont surtout les lionnes qui chassent pour tout le groupe.",
+   "wikipedia": "Lion"
+  },
+  {
+   "id": "nature-a002",
+   "difficulty": 1,
+   "question": "Quel est l'animal terrestre le plus rapide du monde ?",
+   "answer": "guépard",
+   "accept": [],
+   "choices": [
+    "léopard",
+    "gazelle",
+    "lion"
+   ],
+   "explanation": "Champion de l'accélération, le guépard atteint 70 km/h en deux secondes à peine.",
+   "wikipedia": "Guépard"
+  },
+  {
+   "id": "nature-a003",
+   "difficulty": 1,
+   "question": "Quel animal de la savane est le plus haut du monde grâce à son long cou ?",
+   "answer": "girafe",
+   "accept": [],
+   "choices": [
+    "autruche",
+    "éléphant",
+    "chameau"
+   ],
+   "explanation": "Son cou immense ne compte pourtant que sept vertèbres, exactement comme le nôtre.",
+   "wikipedia": "Girafe"
+  },
+  {
+   "id": "nature-a004",
+   "difficulty": 1,
+   "question": "Quel est le plus gros animal terrestre ?",
+   "answer": "éléphant",
+   "accept": [
+    "éléphant d'Afrique"
+   ],
+   "choices": [
+    "hippopotame",
+    "rhinocéros",
+    "girafe"
+   ],
+   "explanation": "Un éléphant d'Afrique peut atteindre sept tonnes.",
+   "wikipedia": "Éléphant"
+  },
+  {
+   "id": "nature-a005",
+   "difficulty": 1,
+   "question": "Quel cousin africain du cheval porte un pelage rayé noir et blanc ?",
+   "answer": "zèbre",
+   "accept": [],
+   "choices": [
+    "okapi",
+    "gnou",
+    "antilope"
+   ],
+   "explanation": "Aucun zèbre n'a exactement les mêmes rayures qu'un autre : c'est un peu son empreinte digitale.",
+   "wikipedia": "Zèbre"
+  },
+  {
+   "id": "nature-a007",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le cri de l'éléphant ?",
+   "answer": "barrissement",
+   "accept": [
+    "barrir",
+    "barrit",
+    "il barrit",
+    "barrissement"
+   ],
+   "choices": [
+    "rugissement",
+    "brame",
+    "mugissement"
+   ],
+   "explanation": "L'éléphant émet aussi des infrasons, des sons trop graves pour être perçus par la plupart des humains.",
+   "wikipedia": "Éléphant"
+  },
+  {
+   "id": "nature-a008",
+   "difficulty": 2,
+   "question": "Quel gros animal d'Afrique porte un nom qui signifie « cheval du fleuve » ?",
+   "answer": "hippopotame",
+   "accept": [],
+   "choices": [
+    "rhinocéros",
+    "crocodile",
+    "buffle"
+   ],
+   "explanation": "Malgré son air placide, l'hippopotame est l'un des animaux les plus dangereux d'Afrique.",
+   "wikipedia": "Hippopotamidae"
+  },
+  {
+   "id": "nature-a009",
+   "difficulty": 1,
+   "question": "Quel gros animal porte une ou deux cornes sur le nez ?",
+   "answer": "rhinocéros",
+   "accept": [],
+   "choices": [
+    "hippopotame",
+    "buffle",
+    "phacochère"
+   ],
+   "explanation": "Sa corne n'est pas en os : elle est faite de kératine, comme nos ongles et nos cheveux.",
+   "wikipedia": "Rhinocéros"
+  },
+  {
+   "id": "nature-a010",
+   "difficulty": 1,
+   "question": "Quel est le plus grand oiseau du monde ?",
+   "answer": "autruche",
+   "accept": [],
+   "choices": [
+    "émeu",
+    "condor",
+    "albatros"
+   ],
+   "explanation": "Trop lourde pour voler, l'autruche se rattrape à la course : elle peut atteindre 70 km/h.",
+   "wikipedia": "Autruche"
+  },
+  {
+   "id": "nature-a011",
+   "difficulty": 2,
+   "question": "Dans Le Roi lion, quel animal est Pumbaa ?",
+   "answer": "phacochère",
+   "accept": [],
+   "choices": [
+    "sanglier",
+    "cochon",
+    "hyène"
+   ],
+   "explanation": "Dans la nature, le phacochère est courageux : il peut tenir tête à un léopard, et même à une lionne.",
+   "wikipedia": "Phacochère"
+  },
+  {
+   "id": "nature-a012",
+   "difficulty": 1,
+   "question": "Quel animal de la savane est célèbre pour son cri qui ressemble à un rire ?",
+   "answer": "hyène",
+   "accept": [],
+   "choices": [
+    "chacal",
+    "babouin",
+    "lycaon"
+   ],
+   "explanation": "Chez la hyène tachetée, ce sont les femelles qui commandent le clan.",
+   "wikipedia": "Hyène tachetée"
+  },
+  {
+   "id": "nature-a013",
+   "difficulty": 1,
+   "question": "Quel grand singe se frappe la poitrine avec les poings pour impressionner ?",
+   "answer": "gorille",
+   "accept": [],
+   "choices": [
+    "chimpanzé",
+    "orang-outan",
+    "babouin"
+   ],
+   "explanation": "Le mâle dominant est surnommé « dos argenté » à cause des poils gris qui lui poussent sur le dos.",
+   "wikipedia": "Gorille"
+  },
+  {
+   "id": "nature-a014",
+   "difficulty": 2,
+   "question": "Quel grand singe roux vit dans les forêts de Bornéo et de Sumatra ?",
+   "answer": "orang-outan",
+   "accept": [
+    "orang outan",
+    "orang-outang",
+    "orang outang"
+   ],
+   "choices": [
+    "gibbon",
+    "chimpanzé",
+    "gorille"
+   ],
+   "explanation": "Son nom vient du malais et signifie « personne de la forêt ».",
+   "wikipedia": "Orang-outan"
+  },
+  {
+   "id": "nature-a015",
+   "difficulty": 1,
+   "question": "De quelle plante le panda géant se nourrit-il presque exclusivement ?",
+   "answer": "bambou",
+   "accept": [
+    "bambous"
+   ],
+   "choices": [
+    "eucalyptus",
+    "canne à sucre",
+    "riz"
+   ],
+   "explanation": "Il passe près de quatorze heures par jour à mastiquer, et avale jusqu'à 20 kilos de bambou.",
+   "wikipedia": "Panda géant"
+  },
+  {
+   "id": "nature-a016",
+   "difficulty": 2,
+   "question": "De quel arbre le koala mange-t-il les feuilles ?",
+   "answer": "eucalyptus",
+   "accept": [],
+   "choices": [
+    "bambou",
+    "acacia",
+    "baobab"
+   ],
+   "explanation": "Ces feuilles sont si peu énergétiques que le koala dort jusqu'à vingt heures par jour.",
+   "wikipedia": "Koala"
+  },
+  {
+   "id": "nature-a017",
+   "difficulty": 1,
+   "question": "Quel animal australien se déplace en sautant, son petit dans une poche ?",
+   "answer": "kangourou",
+   "accept": [],
+   "choices": [
+    "koala",
+    "émeu",
+    "dingo"
+   ],
+   "explanation": "À la naissance, le petit kangourou mesure 2 à 3 centimètres et ne pèse qu'un gramme.",
+   "wikipedia": "Kangourou"
+  },
+  {
+   "id": "nature-a018",
+   "difficulty": 3,
+   "question": "Quel rongeur est un emblème officiel du Canada ?",
+   "answer": "castor",
+   "accept": [],
+   "choices": [
+    "marmotte",
+    "écureuil",
+    "raton laveur"
+   ],
+   "explanation": "C'est le commerce de sa fourrure qui a fait du castor un symbole du pays.",
+   "wikipedia": "Castor du Canada"
+  },
+  {
+   "id": "nature-a019",
+   "difficulty": 1,
+   "question": "Quel oiseau est l'emblème des États-Unis ?",
+   "answer": "aigle",
+   "accept": [
+    "pygargue",
+    "pygargue à tête blanche",
+    "aigle à tête blanche",
+    "aigle chauve"
+   ],
+   "choices": [
+    "faucon",
+    "condor",
+    "dindon"
+   ],
+   "explanation": "Il s'agit précisément du pygargue à tête blanche, un rapace pêcheur d'Amérique du Nord.",
+   "wikipedia": "Pygargue à tête blanche"
+  },
+  {
+   "id": "nature-a020",
+   "difficulty": 1,
+   "question": "Quel animal noir et blanc figure sur le logo du WWF ?",
+   "answer": "panda",
+   "accept": [
+    "panda géant"
+   ],
+   "choices": [
+    "manchot",
+    "zèbre",
+    "orque"
+   ],
+   "explanation": "Le logo s'inspire de Chi-Chi, un panda géant qui vivait alors au zoo de Londres.",
+   "wikipedia": "WWF"
+  },
+  {
+   "id": "nature-a021",
+   "difficulty": 1,
+   "question": "Quel est le plus gros animal du monde ?",
+   "answer": "baleine bleue",
+   "accept": [
+    "baleine",
+    "rorqual bleu"
+   ],
+   "choices": [
+    "cachalot",
+    "éléphant",
+    "requin-baleine"
+   ],
+   "explanation": "Elle peut mesurer 30 mètres de long, et se nourrit pourtant de minuscules crevettes, le krill.",
+   "wikipedia": "Baleine bleue"
+  },
+  {
+   "id": "nature-a022",
+   "difficulty": 3,
+   "question": "Quel est le plus grand poisson du monde ?",
+   "answer": "requin-baleine",
+   "accept": [
+    "requin baleine"
+   ],
+   "choices": [
+    "requin blanc",
+    "baleine bleue",
+    "raie manta"
+   ],
+   "explanation": "Ce géant est inoffensif pour l'homme : il se nourrit surtout de plancton.",
+   "wikipedia": "Requin-baleine"
+  },
+  {
+   "id": "nature-a023",
+   "difficulty": 1,
+   "question": "Combien de bras possède une pieuvre ?",
+   "answer": "huit",
+   "accept": [
+    "8"
+   ],
+   "choices": [
+    "six",
+    "dix",
+    "douze"
+   ],
+   "explanation": "Son autre nom, le poulpe, vient d'un mot grec qui signifie « plusieurs pieds ».",
+   "wikipedia": "Pieuvre"
+  },
+  {
+   "id": "nature-a024",
+   "difficulty": 1,
+   "question": "Dans la série télévisée du même nom, quel animal est Flipper ?",
+   "answer": "dauphin",
+   "accept": [
+    "grand dauphin"
+   ],
+   "choices": [
+    "phoque",
+    "orque",
+    "otarie"
+   ],
+   "explanation": "Le rôle était tenu par plusieurs dauphins, presque tous des femelles, jugées plus dociles et moins marquées de cicatrices.",
+   "wikipedia": "Flipper le dauphin"
+  },
+  {
+   "id": "nature-a025",
+   "difficulty": 2,
+   "question": "Quel animal marin noir et blanc est aussi appelé épaulard ?",
+   "answer": "orque",
+   "accept": [],
+   "choices": [
+    "cachalot",
+    "marsouin",
+    "narval"
+   ],
+   "explanation": "Malgré son surnom d'« orque tueuse », elle appartient à la famille des dauphins, dont elle est la plus grande.",
+   "wikipedia": "Orque"
+  },
+  {
+   "id": "nature-a026",
+   "difficulty": 1,
+   "question": "Quel animal marin à cinq branches porte le nom d'un astre ?",
+   "answer": "étoile de mer",
+   "accept": [
+    "étoile"
+   ],
+   "choices": [
+    "oursin",
+    "méduse",
+    "hippocampe"
+   ],
+   "explanation": "Si elle perd un bras, l'étoile de mer est capable de le faire repousser.",
+   "wikipedia": "Étoile de mer"
+  },
+  {
+   "id": "nature-a027",
+   "difficulty": 3,
+   "question": "Chez quel petit poisson est-ce le mâle qui porte les œufs ?",
+   "answer": "hippocampe",
+   "accept": [
+    "cheval de mer"
+   ],
+   "choices": [
+    "poisson-clown",
+    "saumon",
+    "requin"
+   ],
+   "explanation": "La femelle dépose ses œufs dans une poche sur le ventre du mâle, qui « accouche » ensuite des petits.",
+   "wikipedia": "Hippocampe (poisson)"
+  },
+  {
+   "id": "nature-a028",
+   "difficulty": 1,
+   "question": "Dans Le Monde de Nemo, quel poisson est Nemo ?",
+   "answer": "poisson-clown",
+   "accept": [
+    "poisson clown"
+   ],
+   "choices": [
+    "poisson rouge",
+    "poisson-chat",
+    "poisson-lune"
+   ],
+   "explanation": "Dans la nature, le poisson-clown vit à l'abri entre les tentacules d'une anémone de mer.",
+   "wikipedia": "Poisson-clown"
+  },
+  {
+   "id": "nature-a029",
+   "difficulty": 1,
+   "question": "Quel crustacé à pinces est connu pour marcher de côté ?",
+   "answer": "crabe",
+   "accept": [],
+   "choices": [
+    "homard",
+    "crevette",
+    "langouste"
+   ],
+   "explanation": "En latin, crabe se dit « cancer » : le tourteau s'appelle d'ailleurs Cancer pagurus pour les scientifiques.",
+   "wikipedia": "Crabe"
+  },
+  {
+   "id": "nature-a030",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le petit du cerf et de la biche ?",
+   "answer": "faon",
+   "accept": [],
+   "choices": [
+    "marcassin",
+    "chevreau",
+    "cabri"
+   ],
+   "explanation": "Le plus célèbre des faons s'appelle Bambi.",
+   "wikipedia": "Faon"
+  },
+  {
+   "id": "nature-a031",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le petit du sanglier ?",
+   "answer": "marcassin",
+   "accept": [],
+   "choices": [
+    "porcelet",
+    "faon",
+    "goret"
+   ],
+   "explanation": "Le marcassin se reconnaît à son pelage rayé, qu'il garde pendant ses six premiers mois.",
+   "wikipedia": "Sanglier"
+  },
+  {
+   "id": "nature-a033",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le petit du loup ?",
+   "answer": "louveteau",
+   "accept": [],
+   "choices": [
+    "renardeau",
+    "louvet",
+    "chiot"
+   ],
+   "explanation": "Devenus adultes, les jeunes loups quittent généralement la meute pour fonder la leur.",
+   "wikipedia": "Canis lupus"
+  },
+  {
+   "id": "nature-a036",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la femelle du cerf ?",
+   "answer": "biche",
+   "accept": [],
+   "choices": [
+    "chevrette",
+    "laie",
+    "daine"
+   ],
+   "explanation": "Contrairement au cerf, la biche ne porte pas de bois sur la tête.",
+   "wikipedia": "Cerf élaphe"
+  },
+  {
+   "id": "nature-a037",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le cri du cerf à la saison des amours ?",
+   "answer": "brame",
+   "accept": [
+    "bramer",
+    "brâme",
+    "il brame"
+   ],
+   "choices": [
+    "barrissement",
+    "mugissement",
+    "hennissement"
+   ],
+   "explanation": "On peut entendre bramer les cerfs de la fin de l'été jusqu'à la mi-novembre.",
+   "wikipedia": "Cerf élaphe"
+  },
+  {
+   "id": "nature-a039",
+   "difficulty": 2,
+   "question": "Quel oiseau de l'Antarctique, souvent confondu avec le pingouin, ne sait pas voler ?",
+   "answer": "manchot",
+   "accept": [
+    "manchot empereur"
+   ],
+   "choices": [
+    "albatros",
+    "cormoran",
+    "macareux"
+   ],
+   "explanation": "Le vrai pingouin vit dans l'hémisphère Nord et, lui, sait voler.",
+   "wikipedia": "Sphenisciformes"
+  },
+  {
+   "id": "nature-a040",
+   "difficulty": 2,
+   "question": "Quel mammifère marin moustachu porte deux longues défenses ?",
+   "answer": "morse",
+   "accept": [],
+   "choices": [
+    "phoque",
+    "otarie",
+    "éléphant de mer"
+   ],
+   "explanation": "Le morse se sert de ses défenses pour se hisser sur la glace.",
+   "wikipedia": "Morse (animal)"
+  },
+  {
+   "id": "nature-a041",
+   "difficulty": 3,
+   "question": "Quel animal de l'Arctique est surnommé la licorne des mers ?",
+   "answer": "narval",
+   "accept": [],
+   "choices": [
+    "espadon",
+    "béluga",
+    "dugong"
+   ],
+   "explanation": "Sa « corne » torsadée est en réalité une dent, qui peut dépasser deux mètres chez le mâle.",
+   "wikipedia": "Narval"
+  },
+  {
+   "id": "nature-a042",
+   "difficulty": 1,
+   "question": "Quel animal tire le traîneau du père Noël ?",
+   "answer": "renne",
+   "accept": [
+    "rennes"
+   ],
+   "choices": [
+    "élan",
+    "cerf",
+    "chien"
+   ],
+   "explanation": "Chez le renne, les femelles portent des bois tout comme les mâles.",
+   "wikipedia": "Rangifer tarandus"
+  },
+  {
+   "id": "nature-a043",
+   "difficulty": 2,
+   "question": "Quel est le plus grand félin du monde ?",
+   "answer": "tigre",
+   "accept": [
+    "tigre de Sibérie"
+   ],
+   "choices": [
+    "lion",
+    "jaguar",
+    "léopard"
+   ],
+   "explanation": "Le tigre est aussi un excellent nageur, capable de traverser des cours d'eau de plusieurs kilomètres de large.",
+   "wikipedia": "Tigre"
+  },
+  {
+   "id": "nature-a044",
+   "difficulty": 1,
+   "question": "Dans Le Livre de la jungle, quel félin est Bagheera ?",
+   "answer": "panthère",
+   "accept": [
+    "panthère noire",
+    "léopard"
+   ],
+   "choices": [
+    "tigre",
+    "jaguar",
+    "puma"
+   ],
+   "explanation": "Bagheera est une panthère noire, imaginée par l'écrivain Rudyard Kipling.",
+   "wikipedia": "Bagheera"
+  },
+  {
+   "id": "nature-a045",
+   "difficulty": 1,
+   "question": "Quel reptile est célèbre pour changer de couleur ?",
+   "answer": "caméléon",
+   "accept": [],
+   "choices": [
+    "iguane",
+    "gecko",
+    "salamandre"
+   ],
+   "explanation": "Ses yeux bougent indépendamment l'un de l'autre, et sa langue jaillit pour attraper les insectes.",
+   "wikipedia": "Chamaeleonidae"
+  },
+  {
+   "id": "nature-a046",
+   "difficulty": 2,
+   "question": "Quel animal d'Amérique du Sud, suspendu aux branches, est réputé pour sa lenteur ?",
+   "answer": "paresseux",
+   "accept": [
+    "aï"
+   ],
+   "choices": [
+    "koala",
+    "tatou",
+    "tapir"
+   ],
+   "explanation": "Il bouge si peu que des algues poussent dans son pelage et lui donnent un reflet vert.",
+   "wikipedia": "Paresseux"
+  },
+  {
+   "id": "nature-a047",
+   "difficulty": 1,
+   "question": "Quel oiseau tropical est reconnaissable à son énorme bec coloré ?",
+   "answer": "toucan",
+   "accept": [],
+   "choices": [
+    "perroquet",
+    "pélican",
+    "colibri"
+   ],
+   "explanation": "Malgré sa taille, ce bec est très léger, et il aide l'oiseau à réguler sa température.",
+   "wikipedia": "Toucan"
+  },
+  {
+   "id": "nature-a048",
+   "difficulty": 1,
+   "question": "Quel oiseau tropical est réputé pour répéter les mots qu'on lui apprend ?",
+   "answer": "perroquet",
+   "accept": [],
+   "choices": [
+    "toucan",
+    "colibri",
+    "paon"
+   ],
+   "explanation": "Les perruches appartiennent à la même famille que les perroquets.",
+   "wikipedia": "Perroquet"
+  },
+  {
+   "id": "nature-a049",
+   "difficulty": 2,
+   "question": "Quel est le plus petit oiseau du monde ?",
+   "answer": "colibri",
+   "accept": [
+    "oiseau-mouche",
+    "oiseau mouche",
+    "colibri d'Elena"
+   ],
+   "choices": [
+    "roitelet",
+    "moineau",
+    "mésange"
+   ],
+   "explanation": "Le colibri peut faire du surplace devant une fleur pour en aspirer le nectar.",
+   "wikipedia": "Colibri"
+  },
+  {
+   "id": "nature-a050",
+   "difficulty": 2,
+   "question": "Quel serpent se dresse et déploie son capuchon devant les charmeurs de serpents ?",
+   "answer": "cobra",
+   "accept": [
+    "naja",
+    "cobra royal"
+   ],
+   "choices": [
+    "vipère",
+    "python",
+    "boa"
+   ],
+   "explanation": "Le cobra indien est aussi appelé serpent à lunettes, à cause du dessin qui orne son capuchon.",
+   "wikipedia": "Cobra"
+  },
+  {
+   "id": "nature-a053",
+   "difficulty": 1,
+   "question": "Combien de bosses possède un dromadaire ?",
+   "answer": "une",
+   "accept": [
+    "1",
+    "une seule",
+    "un"
+   ],
+   "choices": [
+    "deux",
+    "trois",
+    "aucune"
+   ],
+   "explanation": "Sa bosse ne contient pas d'eau : c'est une réserve de graisse.",
+   "wikipedia": "Dromadaire"
+  },
+  {
+   "id": "nature-a054",
+   "difficulty": 3,
+   "question": "Quel petit renard du désert possède de très grandes oreilles ?",
+   "answer": "fennec",
+   "accept": [
+    "renard des sables"
+   ],
+   "choices": [
+    "chacal",
+    "coyote",
+    "suricate"
+   ],
+   "explanation": "Ses grandes oreilles lui servent à évacuer la chaleur.",
+   "wikipedia": "Fennec"
+  },
+  {
+   "id": "nature-a055",
+   "difficulty": 3,
+   "question": "Dans Le Roi lion, quel animal est Timon ?",
+   "answer": "suricate",
+   "accept": [],
+   "choices": [
+    "mangouste",
+    "lémurien",
+    "marmotte"
+   ],
+   "explanation": "Pendant que le groupe cherche à manger, des suricates montent la garde en hauteur, comme des sentinelles.",
+   "wikipedia": "Suricate"
+  },
+  {
+   "id": "nature-a056",
+   "difficulty": 3,
+   "question": "Quel rapace détient le record de vitesse chez les oiseaux ?",
+   "answer": "faucon pèlerin",
+   "accept": [
+    "faucon"
+   ],
+   "choices": [
+    "aigle royal",
+    "buse",
+    "épervier"
+   ],
+   "explanation": "C'est en piqué sur ses proies, presque toujours des oiseaux, qu'il bat tous les records de vitesse.",
+   "wikipedia": "Faucon pèlerin"
+  },
+  {
+   "id": "nature-a058",
+   "difficulty": 3,
+   "question": "Quel est le plus grand lézard du monde ?",
+   "answer": "dragon de Komodo",
+   "accept": [
+    "varan de Komodo",
+    "varan",
+    "komodo"
+   ],
+   "choices": [
+    "iguane",
+    "caméléon",
+    "gecko"
+   ],
+   "explanation": "Il vit sur quelques îles d'Indonésie et mesure en moyenne 2,60 mètres de long.",
+   "wikipedia": "Dragon de Komodo"
+  },
+  {
+   "id": "nature-a060",
+   "difficulty": 3,
+   "question": "Quel mammifère australien à bec de canard pond des œufs ?",
+   "answer": "ornithorynque",
+   "accept": [],
+   "choices": [
+    "kangourou",
+    "wombat",
+    "castor"
+   ],
+   "explanation": "Le mâle porte sur les pattes arrière un aiguillon venimeux.",
+   "wikipedia": "Ornithorynque"
+  },
+  {
+   "id": "nature-a061",
+   "difficulty": 1,
+   "question": "Quel mammifère volant dort la tête en bas ?",
+   "answer": "chauve-souris",
+   "accept": [
+    "chauve souris"
+   ],
+   "choices": [
+    "écureuil volant",
+    "loir",
+    "hibou"
+   ],
+   "explanation": "Pour se diriger dans le noir, elle émet des ultrasons et écoute leur écho.",
+   "wikipedia": "Chiroptera"
+  },
+  {
+   "id": "nature-a062",
+   "difficulty": 2,
+   "question": "Quel rongeur des Alpes siffle pour prévenir les autres du danger ?",
+   "answer": "marmotte",
+   "accept": [],
+   "choices": [
+    "castor",
+    "écureuil",
+    "chamois"
+   ],
+   "explanation": "La marmotte hiberne environ 200 jours par an.",
+   "wikipedia": "Marmotte"
+  },
+  {
+   "id": "nature-a065",
+   "difficulty": 1,
+   "question": "Quel animal complète l'expression « verser des larmes de… » ?",
+   "answer": "crocodile",
+   "accept": [],
+   "choices": [
+    "serpent",
+    "hyène",
+    "requin"
+   ],
+   "explanation": "Une vieille légende voulait que les crocodiles pleurent en mangeant leurs proies.",
+   "wikipedia": "Larmes de crocodile"
+  },
+  {
+   "id": "nature-a066",
+   "difficulty": 1,
+   "question": "Selon l'idée reçue, quel oiseau enfouit sa tête dans le sable quand il a peur ?",
+   "answer": "autruche",
+   "accept": [],
+   "choices": [
+    "émeu",
+    "dindon",
+    "flamant rose"
+   ],
+   "explanation": "C'est une idée reçue très ancienne : on la trouve déjà chez Pline l'Ancien, au Ier siècle.",
+   "wikipedia": "Autruche"
+  },
+  {
+   "id": "nature-a067",
+   "difficulty": 1,
+   "question": "Quel grand oiseau des lagunes doit sa couleur aux crevettes qu'il mange ?",
+   "answer": "flamant rose",
+   "accept": [
+    "flamant"
+   ],
+   "choices": [
+    "ibis",
+    "héron",
+    "cigogne"
+   ],
+   "explanation": "À la naissance, le poussin du flamant est gris.",
+   "wikipedia": "Flamant rose"
+  },
+  {
+   "id": "nature-a068",
+   "difficulty": 3,
+   "question": "Quel oiseau marin possède la plus grande envergure du monde ?",
+   "answer": "albatros",
+   "accept": [
+    "albatros hurleur"
+   ],
+   "choices": [
+    "condor",
+    "pélican",
+    "goéland"
+   ],
+   "explanation": "Ses ailes déployées peuvent dépasser trois mètres d'un bout à l'autre.",
+   "wikipedia": "Albatros hurleur"
+  },
+  {
+   "id": "nature-a069",
+   "difficulty": 1,
+   "question": "Quel oiseau pêcheur possède une grande poche sous le bec ?",
+   "answer": "pélican",
+   "accept": [],
+   "choices": [
+    "cormoran",
+    "héron",
+    "toucan"
+   ],
+   "explanation": "Cette poche extensible lui sert à emmagasiner les poissons qu'il attrape.",
+   "wikipedia": "Pélican"
+  },
+  {
+   "id": "nature-a070",
+   "difficulty": 1,
+   "question": "Quel rapace au cou déplumé se nourrit de cadavres ?",
+   "answer": "vautour",
+   "accept": [
+    "condor"
+   ],
+   "choices": [
+    "aigle",
+    "buse",
+    "faucon"
+   ],
+   "explanation": "Sa tête plonge dans les carcasses : sans plumes, elle est bien plus facile à garder propre.",
+   "wikipedia": "Vautour"
+  },
+  {
+   "id": "nature-a071",
+   "difficulty": 1,
+   "question": "Quel animal porte un dard venimeux au bout de la queue ?",
+   "answer": "scorpion",
+   "accept": [],
+   "choices": [
+    "mygale",
+    "tarentule",
+    "lézard"
+   ],
+   "explanation": "Le scorpion n'est pas un insecte mais un arachnide, avec quatre paires de pattes comme l'araignée.",
+   "wikipedia": "Scorpiones"
+  },
+  {
+   "id": "nature-a072",
+   "difficulty": 1,
+   "question": "Quel animal marin gélatineux est redouté des baigneurs pour ses piqûres ?",
+   "answer": "méduse",
+   "accept": [],
+   "choices": [
+    "anémone de mer",
+    "pieuvre",
+    "raie"
+   ],
+   "explanation": "La méduse est composée d'eau à plus de 95 % et n'a pas de cerveau.",
+   "wikipedia": "Méduse (animal)"
+  },
+  {
+   "id": "nature-a073",
+   "difficulty": 2,
+   "question": "Quel requin est la vedette du film Les Dents de la mer ?",
+   "answer": "requin blanc",
+   "accept": [
+    "grand requin blanc",
+    "grand blanc"
+   ],
+   "choices": [
+    "requin-tigre",
+    "requin-marteau",
+    "requin bleu"
+   ],
+   "explanation": "Le film de Steven Spielberg a donné au grand requin blanc une réputation de mangeur d'hommes.",
+   "wikipedia": "Grand requin blanc"
+  },
+  {
+   "id": "nature-a074",
+   "difficulty": 3,
+   "question": "Quel mammifère marin casse les coquillages sur son ventre à l'aide d'une pierre ?",
+   "answer": "loutre de mer",
+   "accept": [
+    "loutre"
+   ],
+   "choices": [
+    "phoque",
+    "castor",
+    "otarie"
+   ],
+   "explanation": "La loutre de mer dort en flottant sur le dos.",
+   "wikipedia": "Enhydra lutris"
+  },
+  {
+   "id": "nature-a075",
+   "difficulty": 2,
+   "question": "Quel rongeur est couvert de longs piquants noirs et blancs ?",
+   "answer": "porc-épic",
+   "accept": [
+    "porc épic",
+    "porc-epic"
+   ],
+   "choices": [
+    "hérisson",
+    "ragondin",
+    "castor"
+   ],
+   "explanation": "Contrairement à la légende, le porc-épic ne peut pas lancer ses piquants.",
+   "wikipedia": "Porc-épic"
+  },
+  {
+   "id": "nature-a076",
+   "difficulty": 3,
+   "question": "Quel grand cervidé est appelé orignal au Canada ?",
+   "answer": "élan",
+   "accept": [],
+   "choices": [
+    "renne",
+    "cerf",
+    "bison"
+   ],
+   "explanation": "Le plus grand élan connu, un mâle d'Alaska, mesurait 2,34 mètres à l'épaule.",
+   "wikipedia": "Alces"
+  },
+  {
+   "id": "nature-a077",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on un groupe de loups ?",
+   "answer": "meute",
+   "accept": [],
+   "choices": [
+    "horde",
+    "troupeau",
+    "harde"
+   ],
+   "explanation": "Une meute est avant tout une famille : un couple et ses petits des dernières années.",
+   "wikipedia": "Canis lupus"
+  },
+  {
+   "id": "nature-a078",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on un groupe de poissons qui nagent ensemble ?",
+   "answer": "banc",
+   "accept": [],
+   "choices": [
+    "essaim",
+    "troupeau",
+    "colonie"
+   ],
+   "explanation": "Se serrer les uns contre les autres permet de dérouter les prédateurs.",
+   "wikipedia": "Banc (zoologie)"
+  },
+  {
+   "id": "nature-a080",
+   "difficulty": 2,
+   "question": "Quel oiseau de l'île Maurice, incapable de voler, a disparu au XVIIe siècle ?",
+   "answer": "dodo",
+   "accept": [
+    "dronte"
+   ],
+   "choices": [
+    "kiwi",
+    "émeu",
+    "moa"
+   ],
+   "explanation": "Le dodo apparaît dans Alice au pays des merveilles.",
+   "wikipedia": "Dodo (oiseau)"
+  },
+  {
+   "id": "nature-a084",
+   "difficulty": 1,
+   "question": "Quel animal des Andes est connu pour cracher quand il est agacé ?",
+   "answer": "lama",
+   "accept": [],
+   "choices": [
+    "chameau",
+    "mouton",
+    "âne"
+   ],
+   "explanation": "Le lama crache surtout sur ses congénères, très rarement sur l'homme.",
+   "wikipedia": "Lama (animal)"
+  },
+  {
+   "id": "nature-a085",
+   "difficulty": 3,
+   "question": "Quel grand rapace est l'oiseau emblématique de la cordillère des Andes ?",
+   "answer": "condor",
+   "accept": [
+    "condor des Andes"
+   ],
+   "choices": [
+    "aigle",
+    "faucon",
+    "albatros"
+   ],
+   "explanation": "Avec plus de trois mètres d'envergure, c'est l'un des plus grands oiseaux volants.",
+   "wikipedia": "Condor des Andes"
+  },
+  {
+   "id": "nature-a086",
+   "difficulty": 1,
+   "question": "Quel gros bovin sauvage était chassé par les Indiens des plaines d'Amérique ?",
+   "answer": "bison",
+   "accept": [
+    "bison d'Amérique"
+   ],
+   "choices": [
+    "buffle",
+    "yack",
+    "élan"
+   ],
+   "explanation": "Buffalo Bill doit son surnom aux bisons qu'il chassait pour nourrir les ouvriers du chemin de fer.",
+   "wikipedia": "Buffalo Bill"
+  },
+  {
+   "id": "nature-a087",
+   "difficulty": 2,
+   "question": "Dans le dessin animé, quel animal poursuit sans cesse Bip Bip ?",
+   "answer": "coyote",
+   "accept": [],
+   "choices": [
+    "loup",
+    "renard",
+    "chacal"
+   ],
+   "explanation": "Bip Bip est lui aussi un vrai animal : le grand géocoucou, un oiseau coureur.",
+   "wikipedia": "Bip Bip et Coyote"
+  },
+  {
+   "id": "nature-a088",
+   "difficulty": 2,
+   "question": "Quel animal masqué d'Amérique du Nord semble laver sa nourriture avant de la manger ?",
+   "answer": "raton laveur",
+   "accept": [
+    "raton-laveur"
+   ],
+   "choices": [
+    "blaireau",
+    "castor",
+    "loutre"
+   ],
+   "explanation": "Avec son masque noir et sa queue annelée, le raton laveur a un air de petit bandit.",
+   "wikipedia": "Raton laveur"
+  },
+  {
+   "id": "nature-a089",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on les mammifères à poche comme le kangourou ?",
+   "answer": "marsupiaux",
+   "accept": [
+    "marsupial"
+   ],
+   "choices": [
+    "rongeurs",
+    "primates",
+    "ruminants"
+   ],
+   "explanation": "Le koala et le wombat sont aussi des marsupiaux.",
+   "wikipedia": "Marsupialia"
+  },
+  {
+   "id": "nature-a090",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le changement de peau du serpent ?",
+   "answer": "mue",
+   "accept": [],
+   "choices": [
+    "métamorphose",
+    "éclosion",
+    "hibernation"
+   ],
+   "explanation": "Pour muer, le serpent se frotte à des supports rugueux qui l'aident à détacher sa vieille peau.",
+   "wikipedia": "Serpentes"
+  },
+  {
+   "id": "nature-a091",
+   "difficulty": 2,
+   "question": "Quel mammifère couvert d'écailles a été soupçonné au début de la pandémie de Covid-19 ?",
+   "answer": "pangolin",
+   "accept": [],
+   "choices": [
+    "tatou",
+    "hérisson",
+    "varan"
+   ],
+   "explanation": "Son nom vient d'un mot malais qui signifie « enrouleur » : il se roule en boule.",
+   "wikipedia": "Manidae"
+  },
+  {
+   "id": "nature-a092",
+   "difficulty": 2,
+   "question": "Quel poisson possède un long rostre en forme d'épée ?",
+   "answer": "espadon",
+   "accept": [],
+   "choices": [
+    "requin-marteau",
+    "barracuda",
+    "thon"
+   ],
+   "explanation": "Son nom vient de l'italien spadone, « grande épée ».",
+   "wikipedia": "Espadon"
+  },
+  {
+   "id": "nature-a093",
+   "difficulty": 1,
+   "question": "Quel coquillage est connu pour fabriquer des perles ?",
+   "answer": "huître",
+   "accept": [
+    "huitre",
+    "huître perlière"
+   ],
+   "choices": [
+    "moule",
+    "palourde",
+    "bulot"
+   ],
+   "explanation": "La perle se forme couche après couche autour d'un corps étranger entré dans la coquille.",
+   "wikipedia": "Perle"
+  },
+  {
+   "id": "nature-a094",
+   "difficulty": 2,
+   "question": "Quel crustacé s'abrite dans la coquille vide d'un autre animal ?",
+   "answer": "bernard-l'ermite",
+   "accept": [
+    "bernard l'ermite",
+    "bernard-l'hermite",
+    "bernard l'hermite",
+    "pagure"
+   ],
+   "choices": [
+    "crabe",
+    "crevette",
+    "homard"
+   ],
+   "explanation": "Quand il grandit, il doit déménager dans une coquille plus grande.",
+   "wikipedia": "Paguroidea"
+  },
+  {
+   "id": "nature-a095",
+   "difficulty": 2,
+   "question": "Quel félin d'Europe porte des pinceaux de poils au bout des oreilles ?",
+   "answer": "lynx",
+   "accept": [],
+   "choices": [
+    "chat sauvage",
+    "puma",
+    "guépard"
+   ],
+   "explanation": "Le lynx a été réintroduit en France et en Suisse à partir d'animaux venus des Carpates.",
+   "wikipedia": "Lynx boréal"
+  },
+  {
+   "id": "nature-a096",
+   "difficulty": 2,
+   "question": "Quel animal appelait-on « goupil » au Moyen Âge ?",
+   "answer": "renard",
+   "accept": [],
+   "choices": [
+    "loup",
+    "blaireau",
+    "lièvre"
+   ],
+   "explanation": "Le Roman de Renart a eu tant de succès que le nom de son héros a remplacé le mot goupil.",
+   "wikipedia": "Roman de Renart"
+  },
+  {
+   "id": "nature-a097",
+   "difficulty": 2,
+   "question": "Quel animal est la proie favorite de l'ours polaire ?",
+   "answer": "phoque",
+   "accept": [
+    "phoques"
+   ],
+   "choices": [
+    "manchot",
+    "saumon",
+    "morse"
+   ],
+   "explanation": "Il ne croise jamais de manchots : ceux-ci vivent à l'autre bout de la planète.",
+   "wikipedia": "Ours blanc"
+  },
+  {
+   "id": "nature-b001",
+   "difficulty": 1,
+   "question": "Quel animal sauvage est l'ancêtre du chien ?",
+   "answer": "loup",
+   "accept": [
+    "loup gris"
+   ],
+   "choices": [
+    "renard",
+    "chacal",
+    "coyote"
+   ],
+   "explanation": "Le loup est la première espèce animale domestiquée par l'homme, bien avant l'invention de l'agriculture et de l'élevage.",
+   "wikipedia": "Chien"
+  },
+  {
+   "id": "nature-b002",
+   "difficulty": 1,
+   "question": "De quelle race sont les 101 chiens tachetés du dessin animé de Disney ?",
+   "answer": "dalmatien",
+   "accept": [
+    "dalmatiens"
+   ],
+   "choices": [
+    "labrador",
+    "beagle",
+    "cocker"
+   ],
+   "explanation": "Le dalmatien était autrefois un « chien de coche » : il courait devant les voitures à cheval pour leur ouvrir la voie.",
+   "wikipedia": "Dalmatien"
+  },
+  {
+   "id": "nature-b003",
+   "difficulty": 1,
+   "question": "Quelle race de chien de montagne est souvent représentée avec un tonnelet au cou ?",
+   "answer": "saint-bernard",
+   "accept": [
+    "saint bernard"
+   ],
+   "choices": [
+    "terre-neuve",
+    "berger allemand",
+    "husky"
+   ],
+   "explanation": "Le plus célèbre des saint-bernard sauveteurs s'appelait Barry ; son corps naturalisé est exposé dans un musée de Berne, en Suisse.",
+   "wikipedia": "Saint-bernard"
+  },
+  {
+   "id": "nature-b004",
+   "difficulty": 3,
+   "question": "De quelle race est Milou, le chien de Tintin ?",
+   "answer": "fox-terrier",
+   "accept": [
+    "fox terrier",
+    "fox",
+    "fox-terrier à poil dur",
+    "terrier"
+   ],
+   "choices": [
+    "caniche",
+    "bichon",
+    "teckel"
+   ],
+   "explanation": "Hergé disait de Milou qu'il était « approximativement » un fox à poil dur, « un peu bâtard tout de même ».",
+   "wikipedia": "Milou"
+  },
+  {
+   "id": "nature-b005",
+   "difficulty": 3,
+   "question": "De quelle race est Lassie, la chienne fidèle du cinéma ?",
+   "answer": "colley",
+   "accept": [
+    "collie",
+    "colley à poil long"
+   ],
+   "choices": [
+    "berger allemand",
+    "labrador",
+    "épagneul"
+   ],
+   "explanation": "Tous les chiens qui ont joué Lassie étaient des mâles, à commencer par le tout premier, nommé Pal.",
+   "wikipedia": "Lassie"
+  },
+  {
+   "id": "nature-b006",
+   "difficulty": 1,
+   "question": "Quelle race de chien bas sur pattes est surnommée « chien saucisse » ?",
+   "answer": "teckel",
+   "accept": [],
+   "choices": [
+    "basset",
+    "corgi",
+    "caniche"
+   ],
+   "explanation": "Son nom allemand, Dachshund, signifie « chien à blaireau » : il le délogeait de son terrier.",
+   "wikipedia": "Teckel"
+  },
+  {
+   "id": "nature-b007",
+   "difficulty": 1,
+   "question": "Quelle race de chien minuscule porte le nom d'un État du Mexique ?",
+   "answer": "chihuahua",
+   "accept": [],
+   "choices": [
+    "pékinois",
+    "yorkshire",
+    "carlin"
+   ],
+   "explanation": "Le chihuahua est considéré comme le plus petit chien du monde.",
+   "wikipedia": "Chihuahua (chien)"
+  },
+  {
+   "id": "nature-b008",
+   "difficulty": 1,
+   "question": "Quelle race de chien de traîneau, aux yeux souvent bleus, vient de Sibérie ?",
+   "answer": "husky",
+   "accept": [
+    "husky sibérien",
+    "husky de Sibérie"
+   ],
+   "choices": [
+    "saint-bernard",
+    "berger allemand",
+    "labrador"
+   ],
+   "explanation": "Le husky peut avoir les yeux vairons : un œil bleu et l'autre marron.",
+   "wikipedia": "Husky de Sibérie"
+  },
+  {
+   "id": "nature-b009",
+   "difficulty": 3,
+   "question": "Quelle race de petit chien aux grandes oreilles était la préférée de la reine Élisabeth II ?",
+   "answer": "corgi",
+   "accept": [
+    "welsh corgi",
+    "corgi pembroke",
+    "welsh corgi pembroke"
+   ],
+   "choices": [
+    "teckel",
+    "caniche",
+    "cocker"
+   ],
+   "explanation": "La reine en a possédé une trentaine ; le premier, Dookie, lui avait été offert par son père quand elle avait 7 ans.",
+   "wikipedia": "Welsh Corgi Pembroke"
+  },
+  {
+   "id": "nature-b010",
+   "difficulty": 1,
+   "question": "Quelle race de chien au poil frisé est souvent toilettée avec des pompons ?",
+   "answer": "caniche",
+   "accept": [],
+   "choices": [
+    "bichon",
+    "cocker",
+    "teckel"
+   ],
+   "explanation": "Le caniche était à l'origine un chien de chasse au canard, qui n'hésitait pas à se jeter à l'eau.",
+   "wikipedia": "Caniche"
+  },
+  {
+   "id": "nature-b011",
+   "difficulty": 2,
+   "question": "Quelle race de chien est la plus souvent choisie comme guide d'aveugle ?",
+   "answer": "labrador",
+   "accept": [
+    "labrador retriever"
+   ],
+   "choices": [
+    "berger allemand",
+    "caniche",
+    "dalmatien"
+   ],
+   "explanation": "Malgré son nom, le labrador descend de chiens de pêcheurs de l'île de Terre-Neuve, au Canada.",
+   "wikipedia": "Labrador retriever"
+  },
+  {
+   "id": "nature-b012",
+   "difficulty": 2,
+   "question": "Quelle race de chien, fine et élancée, est la plus rapide à la course ?",
+   "answer": "lévrier",
+   "accept": [
+    "greyhound",
+    "lévrier greyhound",
+    "lévrier anglais"
+   ],
+   "choices": [
+    "dalmatien",
+    "berger allemand",
+    "dobermann"
+   ],
+   "explanation": "Le lévrier greyhound atteint en trois secondes sa vitesse de pointe, environ 70 km/h.",
+   "wikipedia": "Lévrier greyhound"
+  },
+  {
+   "id": "nature-b013",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le bout du nez du chien ?",
+   "answer": "truffe",
+   "accept": [],
+   "choices": [
+    "mufle",
+    "groin",
+    "naseau"
+   ],
+   "explanation": "La truffe est parcourue de fines rainures qui la gardent toujours humide.",
+   "wikipedia": "Rhinarium"
+  },
+  {
+   "id": "nature-b015",
+   "difficulty": 1,
+   "question": "Quels animaux le border collie est-il réputé garder ?",
+   "answer": "moutons",
+   "accept": [
+    "mouton",
+    "brebis",
+    "troupeaux de moutons"
+   ],
+   "choices": [
+    "oies",
+    "vaches",
+    "chevaux"
+   ],
+   "explanation": "Le border collie est réputé pour son intelligence, son obéissance et sa vue perçante.",
+   "wikipedia": "Border collie"
+  },
+  {
+   "id": "nature-b016",
+   "difficulty": 3,
+   "question": "Quelle grande race de chien sauveteur en mer porte le nom d'une île canadienne ?",
+   "answer": "terre-neuve",
+   "accept": [
+    "terre neuve"
+   ],
+   "choices": [
+    "labrador",
+    "saint-bernard",
+    "husky"
+   ],
+   "explanation": "Le terre-neuve a les pattes palmées, ce qui en fait un excellent nageur.",
+   "wikipedia": "Terre-neuve (chien)"
+  },
+  {
+   "id": "nature-b018",
+   "difficulty": 3,
+   "question": "De quelle couleur est la langue du chow-chow ?",
+   "answer": "bleue",
+   "accept": [
+    "bleu",
+    "bleu-noir",
+    "bleu noir",
+    "violette"
+   ],
+   "choices": [
+    "rose",
+    "rouge",
+    "blanche"
+   ],
+   "explanation": "En chinois, le nom du chow-chow signifie « chien-lion boursouflé ».",
+   "wikipedia": "Chow-chow"
+  },
+  {
+   "id": "nature-b019",
+   "difficulty": 1,
+   "question": "Quel bruit fait un chat content quand on le caresse ?",
+   "answer": "ronronnement",
+   "accept": [
+    "ronron",
+    "ronronner",
+    "il ronronne"
+   ],
+   "choices": [
+    "miaulement",
+    "feulement",
+    "sifflement"
+   ],
+   "explanation": "Le chat ne ronronne pas seulement de plaisir : il le fait aussi quand il est stressé, blessé ou qu'il souffre.",
+   "wikipedia": "Ronronnement"
+  },
+  {
+   "id": "nature-b021",
+   "difficulty": 3,
+   "question": "Quelle race de chat n'a pas de poils ?",
+   "answer": "sphynx",
+   "accept": [
+    "sphinx"
+   ],
+   "choices": [
+    "siamois",
+    "persan",
+    "chartreux"
+   ],
+   "explanation": "Le sphynx n'est pas toujours vraiment nu : sa peau peut être couverte d'un très fin duvet.",
+   "wikipedia": "Sphynx"
+  },
+  {
+   "id": "nature-b022",
+   "difficulty": 2,
+   "question": "Quelle race de chat aux yeux bleus porte l'ancien nom de la Thaïlande ?",
+   "answer": "siamois",
+   "accept": [],
+   "choices": [
+    "persan",
+    "birman",
+    "angora"
+   ],
+   "explanation": "Les yeux du siamois sont toujours bleus et en forme d'amande.",
+   "wikipedia": "Siamois (chat)"
+  },
+  {
+   "id": "nature-b023",
+   "difficulty": 2,
+   "question": "Quelle race de chat à poil long et à face aplatie vient de l'actuel Iran ?",
+   "answer": "persan",
+   "accept": [],
+   "choices": [
+    "siamois",
+    "angora",
+    "chartreux"
+   ],
+   "explanation": "La reine Victoria appréciait tout particulièrement les persans bleus.",
+   "wikipedia": "Persan (chat)"
+  },
+  {
+   "id": "nature-b024",
+   "difficulty": 3,
+   "question": "Quelle race de chat gris-bleu porte le même nom que des moines ?",
+   "answer": "chartreux",
+   "accept": [],
+   "choices": [
+    "siamois",
+    "bénédictin",
+    "persan"
+   ],
+   "explanation": "L'écrivaine Colette et le général de Gaulle ont tous deux possédé un chartreux.",
+   "wikipedia": "Chartreux (chat)"
+  },
+  {
+   "id": "nature-b025",
+   "difficulty": 3,
+   "question": "De quel pays vient le maine coon, l'un des plus grands chats domestiques ?",
+   "answer": "États-Unis",
+   "accept": [
+    "USA",
+    "Amérique",
+    "Etats-Unis"
+   ],
+   "choices": [
+    "Canada",
+    "Norvège",
+    "Écosse"
+   ],
+   "explanation": "C'est une femelle maine coon, Cosey, qui remporta l'une des premières expositions félines américaines, au Madison Square Garden.",
+   "wikipedia": "Maine coon"
+  },
+  {
+   "id": "nature-b026",
+   "difficulty": 1,
+   "question": "De quelle couleur est le chat qui porte malheur, selon la superstition ?",
+   "answer": "noir",
+   "accept": [
+    "noire"
+   ],
+   "choices": [
+    "blanc",
+    "roux",
+    "gris"
+   ],
+   "explanation": "Au Moyen Âge, on voyait dans le chat noir un symbole du diable et un compagnon des sorcières.",
+   "wikipedia": "Chat noir"
+  },
+  {
+   "id": "nature-b027",
+   "difficulty": 1,
+   "question": "Dans quel pays de l'Antiquité le chat était-il un animal sacré ?",
+   "answer": "Égypte",
+   "accept": [
+    "Égypte antique",
+    "Égypte ancienne",
+    "Egypte"
+   ],
+   "choices": [
+    "Grèce",
+    "Chine",
+    "Inde"
+   ],
+   "explanation": "Les Égyptiens vénéraient Bastet, une déesse à tête de chat, et ont laissé des milliers de momies de chats.",
+   "wikipedia": "Bastet"
+  },
+  {
+   "id": "nature-b028",
+   "difficulty": 1,
+   "question": "Sur quoi le chat retombe-t-il toujours, d'après l'expression ?",
+   "answer": "pattes",
+   "accept": [
+    "ses pattes",
+    "les pattes",
+    "sur ses pattes"
+   ],
+   "choices": [
+    "dos",
+    "tête",
+    "queue"
+   ],
+   "explanation": "En tombant, le chat se retourne en plein vol grâce à un réflexe inné de redressement.",
+   "wikipedia": "Réflexe de redressement du chat"
+  },
+  {
+   "id": "nature-b029",
+   "difficulty": 3,
+   "question": "Quelle capitale, autrefois appelée Angora, a donné son nom à un chat à poil long ?",
+   "answer": "Ankara",
+   "accept": [],
+   "choices": [
+    "Istanbul",
+    "Téhéran",
+    "Le Caire"
+   ],
+   "explanation": "Quand la race a failli disparaître, des angoras turcs ont été recueillis et protégés au zoo d'Ankara.",
+   "wikipedia": "Angora turc"
+  },
+  {
+   "id": "nature-b031",
+   "difficulty": 1,
+   "question": "Quelle est la femelle du cheval ?",
+   "answer": "jument",
+   "accept": [],
+   "choices": [
+    "pouliche",
+    "ânesse",
+    "mule"
+   ],
+   "explanation": "La jument est aussi élevée pour son lait, notamment en Asie centrale.",
+   "wikipedia": "Jument"
+  },
+  {
+   "id": "nature-b032",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le petit de la vache ?",
+   "answer": "veau",
+   "accept": [],
+   "choices": [
+    "agneau",
+    "poulain",
+    "chevreau"
+   ],
+   "explanation": "À la naissance, un veau pèse déjà environ 45 kilos.",
+   "wikipedia": "Veau"
+  },
+  {
+   "id": "nature-b033",
+   "difficulty": 1,
+   "question": "Quel est le mâle de la chèvre ?",
+   "answer": "bouc",
+   "accept": [],
+   "choices": [
+    "bélier",
+    "chevreau",
+    "jars"
+   ],
+   "explanation": "Le bouc dégage une odeur très forte, encore plus puissante à la saison des amours.",
+   "wikipedia": "Bouc"
+  },
+  {
+   "id": "nature-b034",
+   "difficulty": 2,
+   "question": "Quel est le mâle de la brebis ?",
+   "answer": "bélier",
+   "accept": [],
+   "choices": [
+    "bouc",
+    "mouton",
+    "agneau"
+   ],
+   "explanation": "Ses cornes en spirale ont donné son nom au bélier, la poutre avec laquelle on enfonçait les portes des châteaux.",
+   "wikipedia": "Bélier"
+  },
+  {
+   "id": "nature-b035",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on le mâle de l'oie ?",
+   "answer": "jars",
+   "accept": [],
+   "choices": [
+    "oison",
+    "canard",
+    "dindon"
+   ],
+   "explanation": "Selon la légende, les oies du Capitole ont sauvé Rome en donnant l'alerte lors d'une attaque nocturne des Gaulois.",
+   "wikipedia": "Oie"
+  },
+  {
+   "id": "nature-b038",
+   "difficulty": 1,
+   "question": "Quel animal de la ferme brait ?",
+   "answer": "âne",
+   "accept": [
+    "ane",
+    "ânesse"
+   ],
+   "choices": [
+    "cheval",
+    "mouton",
+    "dindon"
+   ],
+   "explanation": "Le cri de l'âne, le fameux « hi-han », s'appelle le braiment.",
+   "wikipedia": "Âne"
+  },
+  {
+   "id": "nature-b039",
+   "difficulty": 1,
+   "question": "Quel cri le coq pousse-t-il au lever du soleil, en français ?",
+   "answer": "cocorico",
+   "accept": [],
+   "choices": [
+    "cui-cui",
+    "coin-coin",
+    "cot-cot"
+   ],
+   "explanation": "Chaque langue entend le coq à sa façon : « cock-a-doodle-do » en anglais, « kikeriki » en allemand.",
+   "wikipedia": "Coq"
+  },
+  {
+   "id": "nature-b040",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le bâtiment où logent les chevaux ?",
+   "answer": "écurie",
+   "accept": [
+    "ecurie"
+   ],
+   "choices": [
+    "étable",
+    "bergerie",
+    "porcherie"
+   ],
+   "explanation": "Dans une écurie, chaque cheval dispose en général d'un box ou d'une stalle.",
+   "wikipedia": "Écurie"
+  },
+  {
+   "id": "nature-b041",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on la cage où l'on élève des lapins ?",
+   "answer": "clapier",
+   "accept": [],
+   "choices": [
+    "poulailler",
+    "volière",
+    "terrier"
+   ],
+   "explanation": "Au Moyen Âge, les lapins étaient élevés en semi-liberté dans de vastes enclos appelés garennes.",
+   "wikipedia": "Clapier (élevage)"
+  },
+  {
+   "id": "nature-b043",
+   "difficulty": 2,
+   "question": "Combien de poches compte l'estomac de la vache ?",
+   "answer": "quatre",
+   "accept": [
+    "4"
+   ],
+   "choices": [
+    "deux",
+    "trois",
+    "sept"
+   ],
+   "explanation": "Ces quatre poches s'appellent la panse, le bonnet, le feuillet et la caillette.",
+   "wikipedia": "Ruminantia"
+  },
+  {
+   "id": "nature-b044",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les animaux qui, comme la vache, remâchent leur nourriture ?",
+   "answer": "ruminants",
+   "accept": [
+    "ruminant"
+   ],
+   "choices": [
+    "rongeurs",
+    "carnivores",
+    "omnivores"
+   ],
+   "explanation": "La girafe, le cerf, le mouton et la chèvre sont eux aussi des ruminants.",
+   "wikipedia": "Ruminantia"
+  },
+  {
+   "id": "nature-b045",
+   "difficulty": 3,
+   "question": "Quel animal fournit la laine cachemire ?",
+   "answer": "chèvre",
+   "accept": [
+    "chèvre cachemire",
+    "chevre"
+   ],
+   "choices": [
+    "mouton",
+    "lapin",
+    "lama"
+   ],
+   "explanation": "Cette chèvre des hauts plateaux d'Asie est aussi appelée chèvre du Tibet.",
+   "wikipedia": "Chèvre cachemire"
+  },
+  {
+   "id": "nature-b046",
+   "difficulty": 1,
+   "question": "Quel animal de la ferme utilise-t-on, comme le chien, pour chercher les truffes ?",
+   "answer": "cochon",
+   "accept": [
+    "porc",
+    "truie"
+   ],
+   "choices": [
+    "chèvre",
+    "mouton",
+    "âne"
+   ],
+   "explanation": "Les ramasseurs de truffes, appelés caveurs, lui préfèrent de plus en plus le chien.",
+   "wikipedia": "Truffe (champignon)"
+  },
+  {
+   "id": "nature-b047",
+   "difficulty": 1,
+   "question": "Avec l'oie, quel oiseau élève-t-on pour produire du foie gras ?",
+   "answer": "canard",
+   "accept": [],
+   "choices": [
+    "poulet",
+    "dinde",
+    "pintade"
+   ],
+   "explanation": "Aujourd'hui, la quasi-totalité du foie gras produit en France vient du canard, et non de l'oie.",
+   "wikipedia": "Foie gras"
+  },
+  {
+   "id": "nature-b048",
+   "difficulty": 3,
+   "question": "À quel pays la dinde doit-elle son nom, par erreur ?",
+   "answer": "Inde",
+   "accept": [
+    "Indes"
+   ],
+   "choices": [
+    "Turquie",
+    "Chine",
+    "Mexique"
+   ],
+   "explanation": "Venue d'Amérique, elle fut appelée « poule d'Inde » ; les Anglais, eux, l'ont nommée « turkey », comme la Turquie.",
+   "wikipedia": "Dinde domestique"
+  },
+  {
+   "id": "nature-b050",
+   "difficulty": 1,
+   "question": "Quelle est l'allure la plus rapide du cheval ?",
+   "answer": "galop",
+   "accept": [],
+   "choices": [
+    "trot",
+    "pas",
+    "amble"
+   ],
+   "explanation": "Le galop est l'une des allures naturelles du cheval, avec le pas et le trot.",
+   "wikipedia": "Allure (équitation)"
+  },
+  {
+   "id": "nature-b051",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le museau du cochon ?",
+   "answer": "groin",
+   "accept": [],
+   "choices": [
+    "truffe",
+    "mufle",
+    "hure"
+   ],
+   "explanation": "Le cochon se sert de son groin pour fouiller le sol à la recherche de nourriture.",
+   "wikipedia": "Groin"
+  },
+  {
+   "id": "nature-b052",
+   "difficulty": 2,
+   "question": "Avec le lait de quel animal fabrique-t-on le roquefort ?",
+   "answer": "brebis",
+   "accept": [],
+   "choices": [
+    "chèvre",
+    "vache",
+    "bufflonne"
+   ],
+   "explanation": "Dès 1411, le roi Charles VI réserva l'affinage de ce fromage au seul village de Roquefort-sur-Soulzon.",
+   "wikipedia": "Roquefort (fromage)"
+  },
+  {
+   "id": "nature-b053",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on un taureau castré ?",
+   "answer": "bœuf",
+   "accept": [
+    "boeuf"
+   ],
+   "choices": [
+    "veau",
+    "buffle",
+    "bison"
+   ],
+   "explanation": "Une fois castré, l'animal devient plus calme : on l'utilisait pour tirer les charrues et les chariots.",
+   "wikipedia": "Bœuf (animal)"
+  },
+  {
+   "id": "nature-b055",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on un coq castré, engraissé pour les repas de fête ?",
+   "answer": "chapon",
+   "accept": [],
+   "choices": [
+    "poularde",
+    "coquelet",
+    "pintade"
+   ],
+   "explanation": "Le chapon est une spécialité de la Bresse.",
+   "wikipedia": "Chapon"
+  },
+  {
+   "id": "nature-b056",
+   "difficulty": 1,
+   "question": "Dans quelle partie du corps le hamster stocke-t-il sa nourriture ?",
+   "answer": "joues",
+   "accept": [
+    "abajoues",
+    "bajoues",
+    "ses joues"
+   ],
+   "choices": [
+    "ventre",
+    "pattes",
+    "queue"
+   ],
+   "explanation": "Ces poches extensibles, à l'intérieur des joues, s'appellent des abajoues.",
+   "wikipedia": "Hamster"
+  },
+  {
+   "id": "nature-b057",
+   "difficulty": 2,
+   "question": "Quel autre nom porte le cochon d'Inde ?",
+   "answer": "cobaye",
+   "accept": [],
+   "choices": [
+    "hamster",
+    "chinchilla",
+    "furet"
+   ],
+   "explanation": "Le cochon d'Inde n'est pas un cochon et ne vient pas d'Inde : il est originaire des Andes, en Amérique du Sud.",
+   "wikipedia": "Cavia porcellus"
+  },
+  {
+   "id": "nature-b058",
+   "difficulty": 3,
+   "question": "De quel pays le poisson rouge est-il originaire ?",
+   "answer": "Chine",
+   "accept": [],
+   "choices": [
+    "Japon",
+    "Inde",
+    "Brésil"
+   ],
+   "explanation": "En Chine, on élève et on sélectionne ce poisson depuis les premières dynasties impériales.",
+   "wikipedia": "Carassius auratus"
+  },
+  {
+   "id": "nature-b060",
+   "difficulty": 1,
+   "question": "Quel petit oiseau de nos jardins se reconnaît à sa poitrine orangée ?",
+   "answer": "rouge-gorge",
+   "accept": [
+    "rouge gorge",
+    "rougegorge"
+   ],
+   "choices": [
+    "moineau",
+    "mésange",
+    "pinson"
+   ],
+   "explanation": "Malgré son air sympathique, le rouge-gorge défend vivement son territoire, presque toute l'année.",
+   "wikipedia": "Rouge-gorge familier"
+  },
+  {
+   "id": "nature-b061",
+   "difficulty": 1,
+   "question": "Quel oiseau noir au bec jaune siffle dans nos jardins ?",
+   "answer": "merle",
+   "accept": [
+    "merle noir"
+   ],
+   "choices": [
+    "corbeau",
+    "pie",
+    "étourneau"
+   ],
+   "explanation": "Seul le merle mâle est noir : la femelle a le plumage brun.",
+   "wikipedia": "Merle noir"
+  },
+  {
+   "id": "nature-b062",
+   "difficulty": 1,
+   "question": "Quel oiseau noir et blanc a la réputation de voler les objets brillants ?",
+   "answer": "pie",
+   "accept": [
+    "pie bavarde"
+   ],
+   "choices": [
+    "corbeau",
+    "hirondelle",
+    "geai"
+   ],
+   "explanation": "Réputation injuste : une étude de 2014 a montré que la pie n'est pas spécialement attirée par les objets brillants.",
+   "wikipedia": "Pie bavarde"
+  },
+  {
+   "id": "nature-b063",
+   "difficulty": 2,
+   "question": "Quel oiseau pond ses œufs dans le nid des autres ?",
+   "answer": "coucou",
+   "accept": [
+    "coucou gris"
+   ],
+   "choices": [
+    "pie",
+    "moineau",
+    "corbeau"
+   ],
+   "explanation": "À peine éclos, le jeune coucou pousse hors du nid les œufs et les oisillons de ses parents adoptifs.",
+   "wikipedia": "Coucou gris"
+  },
+  {
+   "id": "nature-b064",
+   "difficulty": 1,
+   "question": "Quel oiseau « ne fait pas le printemps », selon le proverbe ?",
+   "answer": "hirondelle",
+   "accept": [
+    "une hirondelle"
+   ],
+   "choices": [
+    "cigogne",
+    "alouette",
+    "coucou"
+   ],
+   "explanation": "Les hirondelles d'Europe passent l'hiver en Afrique et reviennent dès les premiers beaux jours.",
+   "wikipedia": "Hirondelle"
+  },
+  {
+   "id": "nature-b066",
+   "difficulty": 1,
+   "question": "Quel oiseau tambourine du bec sur les troncs d'arbres ?",
+   "answer": "pic",
+   "accept": [
+    "pic-vert",
+    "pivert",
+    "pic vert",
+    "pic épeiche"
+   ],
+   "choices": [
+    "merle",
+    "geai",
+    "coucou"
+   ],
+   "explanation": "Le pic vert attrape surtout des fourmis, grâce à sa langue longue et collante.",
+   "wikipedia": "Pic vert"
+  },
+  {
+   "id": "nature-b067",
+   "difficulty": 1,
+   "question": "Quel oiseau blanc symbolise la paix ?",
+   "answer": "colombe",
+   "accept": [],
+   "choices": [
+    "cygne",
+    "mouette",
+    "cigogne"
+   ],
+   "explanation": "Dans la Bible, c'est une colombe qui rapporte un rameau d'olivier à Noé après le Déluge.",
+   "wikipedia": "Colombe"
+  },
+  {
+   "id": "nature-b068",
+   "difficulty": 1,
+   "question": "Quel grand oiseau, emblème de l'Alsace, apporte les bébés selon la légende ?",
+   "answer": "cigogne",
+   "accept": [
+    "cigogne blanche"
+   ],
+   "choices": [
+    "héron",
+    "cygne",
+    "grue"
+   ],
+   "explanation": "La cigogne n'a pas vraiment de chant : elle claque du bec, on dit qu'elle craquette.",
+   "wikipedia": "Cigogne blanche"
+  },
+  {
+   "id": "nature-b069",
+   "difficulty": 1,
+   "question": "Quel oiseau dressait-on autrefois pour porter des messages ?",
+   "answer": "pigeon",
+   "accept": [
+    "pigeon voyageur"
+   ],
+   "choices": [
+    "corbeau",
+    "hirondelle",
+    "faucon"
+   ],
+   "explanation": "Les armées ont utilisé des pigeons voyageurs jusqu'à la Seconde Guerre mondiale, y compris à bord des bombardiers.",
+   "wikipedia": "Pigeon voyageur"
+  },
+  {
+   "id": "nature-b070",
+   "difficulty": 1,
+   "question": "Quel oiseau déploie sa queue en éventail pour « faire la roue » ?",
+   "answer": "paon",
+   "accept": [
+    "paon bleu"
+   ],
+   "choices": [
+    "faisan",
+    "coq",
+    "cygne"
+   ],
+   "explanation": "La femelle du paon s'appelle la paonne, ce qui se prononce « panne ».",
+   "wikipedia": "Paon"
+  },
+  {
+   "id": "nature-b071",
+   "difficulty": 1,
+   "question": "Complétez l'expression : « gai comme un… » ?",
+   "answer": "pinson",
+   "accept": [],
+   "choices": [
+    "merle",
+    "moineau",
+    "rossignol"
+   ],
+   "explanation": "Le pinson des arbres est très répandu : on le trouve dans presque toute l'Europe.",
+   "wikipedia": "Pinson des arbres"
+  },
+  {
+   "id": "nature-b072",
+   "difficulty": 2,
+   "question": "Le corbeau croasse ; quel animal coasse ?",
+   "answer": "grenouille",
+   "accept": [
+    "crapaud",
+    "la grenouille"
+   ],
+   "choices": [
+    "corneille",
+    "canard",
+    "cigale"
+   ],
+   "explanation": "Pour ne plus les confondre : il y a un « r » dans croasser, comme dans corbeau.",
+   "wikipedia": "Grenouille"
+  },
+  {
+   "id": "nature-b073",
+   "difficulty": 1,
+   "question": "En quel oiseau se transforme le vilain petit canard du conte d'Andersen ?",
+   "answer": "cygne",
+   "accept": [],
+   "choices": [
+    "oie",
+    "paon",
+    "colombe"
+   ],
+   "explanation": "Le héros d'Andersen n'a en réalité jamais été un canard : il découvre son reflet de cygne en se mirant dans l'eau.",
+   "wikipedia": "Le Vilain Petit Canard"
+  },
+  {
+   "id": "nature-b075",
+   "difficulty": 2,
+   "question": "Quel petit oiseau bleu et orange plonge dans les rivières pour attraper des poissons ?",
+   "answer": "martin-pêcheur",
+   "accept": [
+    "martin pêcheur",
+    "martin-pecheur"
+   ],
+   "choices": [
+    "héron",
+    "hirondelle",
+    "mésange bleue"
+   ],
+   "explanation": "Le martin-pêcheur creuse un terrier dans une berge pour y faire son nid.",
+   "wikipedia": "Martin-pêcheur d'Europe"
+  },
+  {
+   "id": "nature-b076",
+   "difficulty": 2,
+   "question": "Combien de pattes les insectes ont-ils ?",
+   "answer": "six",
+   "accept": [
+    "6"
+   ],
+   "choices": [
+    "huit",
+    "quatre",
+    "dix"
+   ],
+   "explanation": "C'est pourquoi l'araignée, avec ses huit pattes, n'est pas un insecte.",
+   "wikipedia": "Insecte"
+  },
+  {
+   "id": "nature-b077",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la seule abeille qui pond dans la ruche ?",
+   "answer": "reine",
+   "accept": [
+    "la reine"
+   ],
+   "choices": [
+    "ouvrière",
+    "mère",
+    "princesse"
+   ],
+   "explanation": "Une reine peut pondre jusqu'à 2 000 œufs par jour.",
+   "wikipedia": "Reine des abeilles"
+  },
+  {
+   "id": "nature-b078",
+   "difficulty": 2,
+   "question": "Quelle forme géométrique ont les alvéoles d'une ruche ?",
+   "answer": "hexagone",
+   "accept": [
+    "hexagonale",
+    "hexagonal",
+    "hexagones"
+   ],
+   "choices": [
+    "carré",
+    "cercle",
+    "triangle"
+   ],
+   "explanation": "Les alvéoles sont bâties presque entièrement avec la cire que produisent les abeilles.",
+   "wikipedia": "Alvéole d'abeille"
+  },
+  {
+   "id": "nature-b079",
+   "difficulty": 1,
+   "question": "Quel insecte rouge à points noirs est surnommé la « bête à bon Dieu » ?",
+   "answer": "coccinelle",
+   "accept": [],
+   "choices": [
+    "scarabée",
+    "papillon",
+    "libellule"
+   ],
+   "explanation": "Contrairement à la légende, le nombre de points d'une coccinelle n'indique pas son âge.",
+   "wikipedia": "Coccinellidae"
+  },
+  {
+   "id": "nature-b080",
+   "difficulty": 2,
+   "question": "Quels petits insectes la coccinelle dévore-t-elle, pour le bonheur des jardiniers ?",
+   "answer": "pucerons",
+   "accept": [
+    "puceron"
+   ],
+   "choices": [
+    "fourmis",
+    "moucherons",
+    "chenilles"
+   ],
+   "explanation": "On utilise les coccinelles comme insecticide naturel : c'est ce qu'on appelle la lutte biologique.",
+   "wikipedia": "Coccinellidae"
+  },
+  {
+   "id": "nature-b081",
+   "difficulty": 1,
+   "question": "Quel insecte chante tout l'été dans la fable de La Fontaine ?",
+   "answer": "cigale",
+   "accept": [],
+   "choices": [
+    "fourmi",
+    "grillon",
+    "sauterelle"
+   ],
+   "explanation": "Seul le mâle « chante », grâce à deux membranes situées sur son abdomen, les cymbales.",
+   "wikipedia": "Cicadidae"
+  },
+  {
+   "id": "nature-b082",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la larve du papillon ?",
+   "answer": "chenille",
+   "accept": [],
+   "choices": [
+    "asticot",
+    "têtard",
+    "chrysalide"
+   ],
+   "explanation": "Certaines chenilles, dites processionnaires, se déplacent en longues files indiennes.",
+   "wikipedia": "Chenille (lépidoptère)"
+  },
+  {
+   "id": "nature-b083",
+   "difficulty": 3,
+   "question": "De quel arbre le ver à soie mange-t-il les feuilles ?",
+   "answer": "mûrier",
+   "accept": [
+    "murier",
+    "mûrier blanc"
+   ],
+   "choices": [
+    "chêne",
+    "olivier",
+    "platane"
+   ],
+   "explanation": "Le ver à soie n'est pas un ver : c'est la chenille d'un papillon, le bombyx du mûrier.",
+   "wikipedia": "Bombyx du mûrier"
+  },
+  {
+   "id": "nature-b084",
+   "difficulty": 1,
+   "question": "Chez quel insecte la femelle dévore-t-elle parfois le mâle après l'accouplement ?",
+   "answer": "mante religieuse",
+   "accept": [
+    "mante"
+   ],
+   "choices": [
+    "sauterelle",
+    "libellule",
+    "coccinelle"
+   ],
+   "explanation": "Surnommée « le tigre de l'herbe », elle attrape ses proies vivantes avec ses pattes avant.",
+   "wikipedia": "Mante religieuse"
+  },
+  {
+   "id": "nature-b085",
+   "difficulty": 1,
+   "question": "Quel insecte transmet le paludisme en piquant ?",
+   "answer": "moustique",
+   "accept": [
+    "moustique anophèle",
+    "anophèle"
+   ],
+   "choices": [
+    "mouche",
+    "guêpe",
+    "taon"
+   ],
+   "explanation": "Seule la femelle du moustique pique : le mâle se contente du nectar des fleurs.",
+   "wikipedia": "Moustique"
+  },
+  {
+   "id": "nature-b086",
+   "difficulty": 1,
+   "question": "Quel insecte vivant en colonie ronge le bois des charpentes ?",
+   "answer": "termite",
+   "accept": [
+    "termites"
+   ],
+   "choices": [
+    "fourmi",
+    "frelon",
+    "doryphore"
+   ],
+   "explanation": "Certains termites bâtissent des termitières « cathédrales » hautes de plusieurs mètres.",
+   "wikipedia": "Termite"
+  },
+  {
+   "id": "nature-b087",
+   "difficulty": 1,
+   "question": "Quel minuscule parasite sauteur fait se gratter chiens et chats ?",
+   "answer": "puce",
+   "accept": [
+    "puces"
+   ],
+   "choices": [
+    "pou",
+    "tique",
+    "punaise"
+   ],
+   "explanation": "La puce n'a pas d'ailes, mais c'est une championne de saut.",
+   "wikipedia": "Siphonaptera"
+  },
+  {
+   "id": "nature-b088",
+   "difficulty": 1,
+   "question": "Quel petit parasite des bois transmet la maladie de Lyme ?",
+   "answer": "tique",
+   "accept": [
+    "tiques"
+   ],
+   "choices": [
+    "puce",
+    "moustique",
+    "pou"
+   ],
+   "explanation": "La tique n'est pas un insecte : c'est un acarien, le plus grand de tous.",
+   "wikipedia": "Tique"
+  },
+  {
+   "id": "nature-b089",
+   "difficulty": 1,
+   "question": "Quel animal du jardin, cousin de l'escargot, n'a pas de coquille ?",
+   "answer": "limace",
+   "accept": [],
+   "choices": [
+    "ver de terre",
+    "chenille",
+    "sangsue"
+   ],
+   "explanation": "Comme l'escargot, la limace est hermaphrodite : chaque individu est à la fois mâle et femelle.",
+   "wikipedia": "Limace"
+  },
+  {
+   "id": "nature-b090",
+   "difficulty": 1,
+   "question": "Quel petit mammifère du jardin se roule en boule pour dresser ses piquants ?",
+   "answer": "hérisson",
+   "accept": [
+    "herisson"
+   ],
+   "choices": [
+    "taupe",
+    "mulot",
+    "loir"
+   ],
+   "explanation": "Les jardiniers l'apprécient : il les débarrasse des limaces, des escargots et des insectes nuisibles.",
+   "wikipedia": "Hérisson"
+  },
+  {
+   "id": "nature-b091",
+   "difficulty": 1,
+   "question": "Quel petit mammifère presque aveugle fait des monticules de terre dans les pelouses ?",
+   "answer": "taupe",
+   "accept": [],
+   "choices": [
+    "mulot",
+    "hérisson",
+    "lapin"
+   ],
+   "explanation": "La taupe passe sa vie dans les galeries qu'elle creuse sous terre.",
+   "wikipedia": "Taupe"
+  },
+  {
+   "id": "nature-b093",
+   "difficulty": 2,
+   "question": "Quel insecte était sacré dans l'Égypte ancienne ?",
+   "answer": "scarabée",
+   "accept": [
+    "scarabée sacré",
+    "bousier"
+   ],
+   "choices": [
+    "sauterelle",
+    "abeille",
+    "libellule"
+   ],
+   "explanation": "Les Égyptiens voyaient dans la boule que roule ce bousier l'image du soleil renaissant chaque matin.",
+   "wikipedia": "Scarabée (amulette)"
+  },
+  {
+   "id": "nature-b094",
+   "difficulty": 1,
+   "question": "Quel gros cousin de la guêpe, venu d'Asie, menace les abeilles ?",
+   "answer": "frelon",
+   "accept": [
+    "frelon asiatique"
+   ],
+   "choices": [
+    "bourdon",
+    "taon",
+    "hanneton"
+   ],
+   "explanation": "Le frelon asiatique a été introduit en France vers 2004, avant de gagner le reste de l'Europe.",
+   "wikipedia": "Vespa velutina"
+  },
+  {
+   "id": "nature-b095",
+   "difficulty": 2,
+   "question": "Quelle mouche africaine transmet la maladie du sommeil ?",
+   "answer": "tsé-tsé",
+   "accept": [
+    "mouche tsé-tsé",
+    "tsé tsé",
+    "tse-tse",
+    "glossine"
+   ],
+   "choices": [
+    "taon",
+    "drosophile",
+    "mouche verte"
+   ],
+   "explanation": "Contrairement aux autres mouches, la tsé-tsé ne pond pas d'œufs : elle dépose directement une larve sur le sol.",
+   "wikipedia": "Mouche tsé-tsé"
+  },
+  {
+   "id": "nature-b096",
+   "difficulty": 1,
+   "question": "Quel parasite des cheveux pond des œufs appelés lentes ?",
+   "answer": "pou",
+   "accept": [
+    "poux"
+   ],
+   "choices": [
+    "puce",
+    "tique",
+    "acarien"
+   ],
+   "explanation": "Le pou ne saute pas et ne vole pas : il passe d'une tête à l'autre en marchant.",
+   "wikipedia": "Pou de tête"
+  },
+  {
+   "id": "nature-b097",
+   "difficulty": 3,
+   "question": "Quel légume le doryphore ravage-t-il ?",
+   "answer": "pomme de terre",
+   "accept": [
+    "patate",
+    "pommes de terre"
+   ],
+   "choices": [
+    "carotte",
+    "chou",
+    "poireau"
+   ],
+   "explanation": "Sous l'Occupation, les Français surnommaient les soldats allemands « les doryphores », parce qu'ils raflaient les pommes de terre.",
+   "wikipedia": "Doryphore"
+  },
+  {
+   "id": "nature-b098",
+   "difficulty": 1,
+   "question": "Quel petit papillon fait des trous dans les pulls en laine ?",
+   "answer": "mite",
+   "accept": [
+    "mite des vêtements",
+    "mites"
+   ],
+   "choices": [
+    "puce",
+    "punaise",
+    "moucheron"
+   ],
+   "explanation": "Ce n'est pas le papillon qui mange la laine, mais sa larve.",
+   "wikipedia": "Mite des vêtements"
+  },
+  {
+   "id": "nature-b099",
+   "difficulty": 1,
+   "question": "Quel poisson remonte les rivières pour pondre là où il est né ?",
+   "answer": "saumon",
+   "accept": [
+    "saumon atlantique"
+   ],
+   "choices": [
+    "brochet",
+    "carpe",
+    "thon"
+   ],
+   "explanation": "Le saumon retrouve sa rivière natale à l'odeur, un peu comme un chien suit une piste.",
+   "wikipedia": "Saumon"
+  },
+  {
+   "id": "nature-b100",
+   "difficulty": 3,
+   "question": "Quel poisson carnassier de nos rivières est surnommé le « requin d'eau douce » ?",
+   "answer": "brochet",
+   "accept": [],
+   "choices": [
+    "silure",
+    "truite",
+    "carpe"
+   ],
+   "explanation": "Selon les régions, on surnomme aussi le brochet « sifflet », « fusil » ou « gobe-poisson ».",
+   "wikipedia": "Esox lucius"
+  },
+  {
+   "id": "nature-b103",
+   "difficulty": 2,
+   "question": "Quel poisson de rivière peut être « fario » ou « arc-en-ciel » ?",
+   "answer": "truite",
+   "accept": [],
+   "choices": [
+    "carpe",
+    "perche",
+    "saumon"
+   ],
+   "explanation": "La truite appartient à la même famille que le saumon : les salmonidés.",
+   "wikipedia": "Truite"
+  },
+  {
+   "id": "nature-b104",
+   "difficulty": 2,
+   "question": "Quel poisson fournit les œufs du caviar ?",
+   "answer": "esturgeon",
+   "accept": [],
+   "choices": [
+    "saumon",
+    "cabillaud",
+    "thon"
+   ],
+   "explanation": "Les œufs de saumon ou de lompe n'ont pas droit au nom de caviar : ce sont des « succédanés ».",
+   "wikipedia": "Caviar"
+  },
+  {
+   "id": "nature-b107",
+   "difficulty": 1,
+   "question": "Grâce à quel organe les poissons respirent-ils sous l'eau ?",
+   "answer": "branchies",
+   "accept": [
+    "branchie",
+    "ouïes"
+   ],
+   "choices": [
+    "poumons",
+    "nageoires",
+    "écailles"
+   ],
+   "explanation": "Les branchies extraient l'oxygène dissous dans l'eau.",
+   "wikipedia": "Branchie"
+  },
+  {
+   "id": "nature-b109",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la larve de la grenouille ?",
+   "answer": "têtard",
+   "accept": [
+    "tetard"
+   ],
+   "choices": [
+    "alevin",
+    "asticot",
+    "triton"
+   ],
+   "explanation": "Le têtard a des branchies et une queue pour nager, mais pas encore de pattes.",
+   "wikipedia": "Têtard"
+  },
+  {
+   "id": "nature-b110",
+   "difficulty": 2,
+   "question": "Quel crustacé d'eau douce ressemble à un petit homard ?",
+   "answer": "écrevisse",
+   "accept": [
+    "ecrevisse"
+   ],
+   "choices": [
+    "crevette",
+    "langoustine",
+    "crabe"
+   ],
+   "explanation": "Menacée, l'écrevisse s'enfuit à reculons d'un coup de queue.",
+   "wikipedia": "Écrevisse"
+  },
+  {
+   "id": "nature-c001",
+   "difficulty": 1,
+   "question": "Quel arbre produit les glands ?",
+   "answer": "chêne",
+   "accept": [],
+   "choices": [
+    "hêtre",
+    "châtaignier",
+    "noyer"
+   ],
+   "explanation": "Les cochons en raffolent : autrefois, on les menait en forêt à l'automne pour qu'ils s'en régalent.",
+   "wikipedia": "Gland (fruit)"
+  },
+  {
+   "id": "nature-c002",
+   "difficulty": 1,
+   "question": "Quel arbre donne les marrons que l'on ramasse dans les cours d'école ?",
+   "answer": "marronnier",
+   "accept": [
+    "marronnier d'Inde"
+   ],
+   "choices": [
+    "châtaignier",
+    "noyer",
+    "platane"
+   ],
+   "explanation": "Ces marrons-là ne se mangent pas : les marrons glacés ou grillés sont en réalité de grosses châtaignes.",
+   "wikipedia": "Aesculus hippocastanum"
+  },
+  {
+   "id": "nature-c003",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on l'enveloppe piquante de la châtaigne ?",
+   "answer": "bogue",
+   "accept": [
+    "la bogue"
+   ],
+   "choices": [
+    "coque",
+    "cosse",
+    "écorce"
+   ],
+   "explanation": "Elle s'ouvre toute seule à l'automne, quand les châtaignes sont mûres.",
+   "wikipedia": "Bogue (botanique)"
+  },
+  {
+   "id": "nature-c004",
+   "difficulty": 1,
+   "question": "Avec la sève de quel arbre fabrique-t-on un célèbre sirop au Canada ?",
+   "answer": "érable",
+   "accept": [],
+   "choices": [
+    "bouleau",
+    "sapin",
+    "chêne"
+   ],
+   "explanation": "Il faut 35 à 40 litres de sève pour obtenir un seul litre de sirop.",
+   "wikipedia": "Sirop d'érable"
+  },
+  {
+   "id": "nature-c005",
+   "difficulty": 2,
+   "question": "Quel arbre de nos forêts se reconnaît à son écorce blanche ?",
+   "answer": "bouleau",
+   "accept": [],
+   "choices": [
+    "peuplier",
+    "hêtre",
+    "tilleul"
+   ],
+   "explanation": "On prête à sa sève et à son écorce de nombreuses vertus médicinales.",
+   "wikipedia": "Bouleau"
+  },
+  {
+   "id": "nature-c006",
+   "difficulty": 1,
+   "question": "Quel matériau tiré de l'écorce d'un chêne sert à fabriquer les bouchons ?",
+   "answer": "liège",
+   "accept": [],
+   "choices": [
+    "caoutchouc",
+    "balsa",
+    "résine"
+   ],
+   "explanation": "On retire l'écorce sans abattre l'arbre : elle repousse, et on peut recommencer quelques années plus tard.",
+   "wikipedia": "Liège (matériau)"
+  },
+  {
+   "id": "nature-c007",
+   "difficulty": 1,
+   "question": "Quel arbre, avec son rameau, est le symbole de la paix ?",
+   "answer": "olivier",
+   "accept": [],
+   "choices": [
+    "laurier",
+    "chêne",
+    "palmier"
+   ],
+   "explanation": "Dans la Bible, une colombe rapporte un rameau d'olivier à Noé pour lui annoncer la fin du Déluge.",
+   "wikipedia": "Rameau d'olivier"
+  },
+  {
+   "id": "nature-c008",
+   "difficulty": 1,
+   "question": "Quel arbre aux longues branches tombantes est dit « pleureur » ?",
+   "answer": "saule",
+   "accept": [
+    "saule pleureur"
+   ],
+   "choices": [
+    "peuplier",
+    "platane",
+    "tilleul"
+   ],
+   "explanation": "L'écorce de saule contient une substance proche de l'aspirine, utilisée depuis l'Antiquité contre la douleur.",
+   "wikipedia": "Saule"
+  },
+  {
+   "id": "nature-c010",
+   "difficulty": 2,
+   "question": "Quel arbre géant de Californie est le plus haut du monde ?",
+   "answer": "séquoia",
+   "accept": [
+    "sequoia"
+   ],
+   "choices": [
+    "baobab",
+    "eucalyptus",
+    "cèdre"
+   ],
+   "explanation": "Le plus grand, baptisé Hyperion, dépasse 115 mètres : plus haut que la statue de la Liberté avec son socle.",
+   "wikipedia": "Sequoia sempervirens"
+  },
+  {
+   "id": "nature-c011",
+   "difficulty": 2,
+   "question": "Quel arbre africain au tronc énorme stocke l'eau comme une citerne ?",
+   "answer": "baobab",
+   "accept": [],
+   "choices": [
+    "acacia",
+    "séquoia",
+    "palmier"
+   ],
+   "explanation": "Dans Le Petit Prince, il faut en arracher les pousses chaque matin pour qu'ils ne fassent pas éclater la planète.",
+   "wikipedia": "Baobab africain"
+  },
+  {
+   "id": "nature-c012",
+   "difficulty": 1,
+   "question": "Quelle plante géante d'Asie peut pousser de près d'un mètre par jour ?",
+   "answer": "bambou",
+   "accept": [],
+   "choices": [
+    "canne à sucre",
+    "roseau",
+    "bananier"
+   ],
+   "explanation": "Le bambou appartient à la même famille que le blé et le gazon : les graminées.",
+   "wikipedia": "Bambou"
+  },
+  {
+   "id": "nature-c013",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on les cercles du tronc qui révèlent l'âge d'un arbre ?",
+   "answer": "cernes",
+   "accept": [
+    "cerne",
+    "anneaux",
+    "anneaux de croissance"
+   ],
+   "choices": [
+    "nervures",
+    "nœuds",
+    "strates"
+   ],
+   "explanation": "Un cerne par an : large les bonnes années, étroit pendant les sécheresses.",
+   "wikipedia": "Cerne (botanique)"
+  },
+  {
+   "id": "nature-c015",
+   "difficulty": 2,
+   "question": "Avec les fleurs de quel arbre prépare-t-on une tisane réputée calmante ?",
+   "answer": "tilleul",
+   "accept": [],
+   "choices": [
+    "marronnier",
+    "platane",
+    "bouleau"
+   ],
+   "explanation": "Ses fleurs très parfumées attirent aussi les abeilles, qui en font un miel réputé.",
+   "wikipedia": "Tilia"
+  },
+  {
+   "id": "nature-c016",
+   "difficulty": 2,
+   "question": "Quel arbre au tronc tacheté borde les routes et les places du Midi ?",
+   "answer": "platane",
+   "accept": [],
+   "choices": [
+    "peuplier",
+    "tilleul",
+    "marronnier"
+   ],
+   "explanation": "Son écorce se détache par plaques, ce qui lui donne un air de tenue de camouflage.",
+   "wikipedia": "Platane"
+  },
+  {
+   "id": "nature-c017",
+   "difficulty": 1,
+   "question": "Sous quelle plante s'embrasse-t-on au Nouvel An ?",
+   "answer": "gui",
+   "accept": [],
+   "choices": [
+    "houx",
+    "lierre",
+    "sapin"
+   ],
+   "explanation": "Le gui est un parasite : il pousse sur les branches des arbres et puise dans leur sève.",
+   "wikipedia": "Gui (plante)"
+  },
+  {
+   "id": "nature-c018",
+   "difficulty": 1,
+   "question": "Quel arbuste aux feuilles piquantes et aux boules rouges décore les tables de Noël ?",
+   "answer": "houx",
+   "accept": [],
+   "choices": [
+    "gui",
+    "lierre",
+    "laurier"
+   ],
+   "explanation": "Attention, ses jolies baies rouges sont toxiques pour l'homme.",
+   "wikipedia": "Houx"
+  },
+  {
+   "id": "nature-c019",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on l'art japonais de cultiver des arbres miniatures en pot ?",
+   "answer": "bonsaï",
+   "accept": [
+    "bonsai"
+   ],
+   "choices": [
+    "ikebana",
+    "origami",
+    "haïku"
+   ],
+   "explanation": "Le mot signifie « planté dans un pot » ; cet art est né en Chine avant de conquérir le Japon.",
+   "wikipedia": "Bonsaï"
+  },
+  {
+   "id": "nature-c020",
+   "difficulty": 1,
+   "question": "Quelle fleur offre-t-on le 1er mai ?",
+   "answer": "muguet",
+   "accept": [],
+   "choices": [
+    "lilas",
+    "jonquille",
+    "violette"
+   ],
+   "explanation": "La tradition remonterait au roi Charles IX, qui en offrit autour de lui comme porte-bonheur en 1561.",
+   "wikipedia": "Muguet de mai"
+  },
+  {
+   "id": "nature-c021",
+   "difficulty": 1,
+   "question": "Quelle grande fleur jaune se tourne vers le soleil ?",
+   "answer": "tournesol",
+   "accept": [],
+   "choices": [
+    "souci",
+    "marguerite",
+    "jonquille"
+   ],
+   "explanation": "On l'appelle aussi « soleil » ou « grand-soleil », et ses graines donnent une huile très courante.",
+   "wikipedia": "Tournesol"
+  },
+  {
+   "id": "nature-c022",
+   "difficulty": 1,
+   "question": "Quelle fleur rouge pousse au milieu des champs de blé ?",
+   "answer": "coquelicot",
+   "accept": [],
+   "choices": [
+    "bleuet",
+    "pivoine",
+    "œillet"
+   ],
+   "explanation": "Au Royaume-Uni, on en vend chaque 11 novembre, jour du Souvenir, en mémoire des soldats morts à la guerre.",
+   "wikipedia": "Coquelicot"
+  },
+  {
+   "id": "nature-c024",
+   "difficulty": 1,
+   "question": "Quelle fleur dépose-t-on sur les tombes à la Toussaint ?",
+   "answer": "chrysanthème",
+   "accept": [
+    "chrysanthèmes"
+   ],
+   "choices": [
+    "œillet",
+    "dahlia",
+    "lys"
+   ],
+   "explanation": "Au Japon, c'est au contraire la fleur de l'empereur, dont le trône est appelé « trône du chrysanthème ».",
+   "wikipedia": "Chrysanthème"
+  },
+  {
+   "id": "nature-c025",
+   "difficulty": 3,
+   "question": "Quelle fleur est l'emblème de la ville de Toulouse ?",
+   "answer": "violette",
+   "accept": [],
+   "choices": [
+    "rose",
+    "lavande",
+    "mimosa"
+   ],
+   "explanation": "On en fait des bonbons, des liqueurs et des fleurs cristallisées dans le sucre.",
+   "wikipedia": "Violette de Toulouse"
+  },
+  {
+   "id": "nature-c027",
+   "difficulty": 1,
+   "question": "Quel arbre en fleurs les Japonais viennent-ils admirer chaque printemps ?",
+   "answer": "cerisier",
+   "accept": [
+    "cerisiers"
+   ],
+   "choices": [
+    "amandier",
+    "pommier",
+    "magnolia"
+   ],
+   "explanation": "Cette coutume s'appelle hanami, et la météo annonce chaque année l'avancée de la floraison à travers le pays.",
+   "wikipedia": "Hanami"
+  },
+  {
+   "id": "nature-c029",
+   "difficulty": 2,
+   "question": "Quel arbre aux petites boules jaunes fleurit en plein hiver sur la Côte d'Azur ?",
+   "answer": "mimosa",
+   "accept": [],
+   "choices": [
+    "genêt",
+    "forsythia",
+    "citronnier"
+   ],
+   "explanation": "Venu d'Australie, il s'est si bien plu sur la Côte d'Azur qu'il s'y est répandu dans la nature.",
+   "wikipedia": "Acacia dealbata"
+  },
+  {
+   "id": "nature-c030",
+   "difficulty": 2,
+   "question": "Quelle fleur blanche en étoile est le symbole des Alpes ?",
+   "answer": "edelweiss",
+   "accept": [],
+   "choices": [
+    "gentiane",
+    "arnica",
+    "narcisse"
+   ],
+   "explanation": "Son nom allemand signifie « blanc noble ».",
+   "wikipedia": "Edelweiss"
+  },
+  {
+   "id": "nature-c031",
+   "difficulty": 1,
+   "question": "Sur les feuilles de quelle plante d'étang imagine-t-on les grenouilles assises ?",
+   "answer": "nénuphar",
+   "accept": [
+    "nénufar",
+    "nénuphars"
+   ],
+   "choices": [
+    "roseau",
+    "lotus",
+    "jonc"
+   ],
+   "explanation": "Depuis 1990, on a aussi le droit de l'écrire « nénufar ».",
+   "wikipedia": "Nénuphar"
+  },
+  {
+   "id": "nature-c034",
+   "difficulty": 2,
+   "question": "De quelle fleur tire-t-on l'opium ?",
+   "answer": "pavot",
+   "accept": [],
+   "choices": [
+    "chanvre",
+    "lotus",
+    "tabac"
+   ],
+   "explanation": "Les graines de pavot que l'on met sur le pain sont, elles, sans danger.",
+   "wikipedia": "Opium"
+  },
+  {
+   "id": "nature-c035",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la poudre jaune des fleurs que transportent les abeilles ?",
+   "answer": "pollen",
+   "accept": [],
+   "choices": [
+    "nectar",
+    "sève",
+    "pistil"
+   ],
+   "explanation": "C'est aussi lui qui fait éternuer des millions de personnes au printemps : le rhume des foins.",
+   "wikipedia": "Pollen"
+  },
+  {
+   "id": "nature-c036",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les parties colorées qui entourent le cœur d'une fleur ?",
+   "answer": "pétales",
+   "accept": [
+    "pétale"
+   ],
+   "choices": [
+    "sépales",
+    "étamines",
+    "bourgeons"
+   ],
+   "explanation": "Leurs couleurs et leur parfum servent à attirer les insectes qui transportent le pollen.",
+   "wikipedia": "Pétale"
+  },
+  {
+   "id": "nature-c037",
+   "difficulty": 1,
+   "question": "Sur quelle fleur souffle-t-on pour faire s'envoler les graines ?",
+   "answer": "pissenlit",
+   "accept": [],
+   "choices": [
+    "pâquerette",
+    "bouton-d'or",
+    "chardon"
+   ],
+   "explanation": "Son nom anglais, dandelion, vient du français « dent-de-lion ».",
+   "wikipedia": "Pissenlit"
+  },
+  {
+   "id": "nature-c039",
+   "difficulty": 1,
+   "question": "Quelle plante piquante du désert stocke l'eau dans sa tige ?",
+   "answer": "cactus",
+   "accept": [],
+   "choices": [
+    "aloès",
+    "bambou",
+    "yucca"
+   ],
+   "explanation": "Ses épines sont des feuilles transformées, qui limitent l'évaporation.",
+   "wikipedia": "Cactaceae"
+  },
+  {
+   "id": "nature-c040",
+   "difficulty": 1,
+   "question": "Quelle plante pique la peau quand on la frôle, mais se mange en soupe ?",
+   "answer": "ortie",
+   "accept": [
+    "orties"
+   ],
+   "choices": [
+    "chardon",
+    "ronce",
+    "houx"
+   ],
+   "explanation": "Ses poils sont de minuscules aiguilles qui se cassent et injectent un liquide irritant.",
+   "wikipedia": "Grande ortie"
+  },
+  {
+   "id": "nature-c041",
+   "difficulty": 1,
+   "question": "La tomate est un légume en cuisine, mais qu'est-elle pour un botaniste ?",
+   "answer": "fruit",
+   "accept": [
+    "un fruit"
+   ],
+   "choices": [
+    "légume",
+    "racine",
+    "céréale"
+   ],
+   "explanation": "Pour la même raison, le concombre, la courgette et l'aubergine sont eux aussi des fruits.",
+   "wikipedia": "Tomate"
+  },
+  {
+   "id": "nature-c042",
+   "difficulty": 2,
+   "question": "Quel fruit rouge porte ses graines à l'extérieur ?",
+   "answer": "fraise",
+   "accept": [],
+   "choices": [
+    "framboise",
+    "cerise",
+    "groseille"
+   ],
+   "explanation": "Les petits grains à sa surface, les akènes, sont les vrais fruits du fraisier.",
+   "wikipedia": "Fraise"
+  },
+  {
+   "id": "nature-c043",
+   "difficulty": 2,
+   "question": "De quel continent la pomme de terre est-elle originaire ?",
+   "answer": "Amérique",
+   "accept": [
+    "Amérique du Sud"
+   ],
+   "choices": [
+    "Europe",
+    "Asie",
+    "Afrique"
+   ],
+   "explanation": "Cultivée depuis des millénaires dans les Andes, elle a été popularisée en France par Parmentier.",
+   "wikipedia": "Pomme de terre"
+  },
+  {
+   "id": "nature-c045",
+   "difficulty": 1,
+   "question": "Quel fruit jaune pousse en régimes sur une herbe géante ?",
+   "answer": "banane",
+   "accept": [],
+   "choices": [
+    "ananas",
+    "mangue",
+    "citron"
+   ],
+   "explanation": "Le bananier n'est pas un arbre : son « tronc » est fait de feuilles enroulées.",
+   "wikipedia": "Bananier"
+  },
+  {
+   "id": "nature-c046",
+   "difficulty": 1,
+   "question": "De quel fruit la Granny Smith est-elle une variété ?",
+   "answer": "pomme",
+   "accept": [],
+   "choices": [
+    "poire",
+    "prune",
+    "pêche"
+   ],
+   "explanation": "Elle doit son nom à une grand-mère australienne, Maria Ann Smith, qui la découvrit dans son jardin.",
+   "wikipedia": "Granny Smith"
+  },
+  {
+   "id": "nature-c048",
+   "difficulty": 2,
+   "question": "Quel fruit de l'apéritif pousse sous terre ?",
+   "answer": "cacahuète",
+   "accept": [
+    "arachide",
+    "cacahouète",
+    "cacahuètes"
+   ],
+   "choices": [
+    "pistache",
+    "noisette",
+    "amande"
+   ],
+   "explanation": "Après la floraison, la tige se courbe et enfonce le fruit dans le sol, où il mûrit.",
+   "wikipedia": "Arachide"
+  },
+  {
+   "id": "nature-c049",
+   "difficulty": 1,
+   "question": "Quel légume fait pleurer quand on l'épluche ?",
+   "answer": "oignon",
+   "accept": [
+    "ognon",
+    "oignons"
+   ],
+   "choices": [
+    "ail",
+    "poireau",
+    "radis"
+   ],
+   "explanation": "En le coupant, on libère des molécules volatiles très irritantes pour les yeux.",
+   "wikipedia": "Oignon"
+  },
+  {
+   "id": "nature-c050",
+   "difficulty": 1,
+   "question": "Quel légume orange est censé rendre aimable ?",
+   "answer": "carotte",
+   "accept": [
+    "carottes"
+   ],
+   "choices": [
+    "citrouille",
+    "navet",
+    "patate douce"
+   ],
+   "explanation": "Toutes les carottes ne sont pas orange : il en existe des violettes, des jaunes et des blanches.",
+   "wikipedia": "Carotte"
+  },
+  {
+   "id": "nature-c051",
+   "difficulty": 1,
+   "question": "Quel gros légume orange creuse-t-on pour Halloween ?",
+   "answer": "citrouille",
+   "accept": [
+    "potiron",
+    "courge"
+   ],
+   "choices": [
+    "pastèque",
+    "melon",
+    "aubergine"
+   ],
+   "explanation": "À l'origine, en Europe, on creusait des navets : la citrouille est une idée américaine.",
+   "wikipedia": "Halloween"
+  },
+  {
+   "id": "nature-c052",
+   "difficulty": 1,
+   "question": "Avec les fèves de quel arbre fabrique-t-on le chocolat ?",
+   "answer": "cacaoyer",
+   "accept": [
+    "cacao",
+    "cacaotier"
+   ],
+   "choices": [
+    "caféier",
+    "cocotier",
+    "caroubier"
+   ],
+   "explanation": "Les Mayas cultivaient déjà le cacaoyer, à l'ombre d'arbres plus grands.",
+   "wikipedia": "Cacaoyer"
+  },
+  {
+   "id": "nature-c053",
+   "difficulty": 1,
+   "question": "Quelle céréale pousse les pieds dans l'eau en Asie ?",
+   "answer": "riz",
+   "accept": [],
+   "choices": [
+    "blé",
+    "maïs",
+    "millet"
+   ],
+   "explanation": "Un champ de riz inondé s'appelle une rizière.",
+   "wikipedia": "Riz"
+  },
+  {
+   "id": "nature-c054",
+   "difficulty": 1,
+   "question": "Avec quelle céréale fait-on le pop-corn ?",
+   "answer": "maïs",
+   "accept": [
+    "mais"
+   ],
+   "choices": [
+    "blé",
+    "riz",
+    "orge"
+   ],
+   "explanation": "Chaque grain contient un peu d'eau : chauffée, elle se change en vapeur et fait éclater le grain.",
+   "wikipedia": "Pop-corn"
+  },
+  {
+   "id": "nature-c055",
+   "difficulty": 2,
+   "question": "De quelle racine tire-t-on la majorité du sucre produit en France ?",
+   "answer": "betterave",
+   "accept": [
+    "betterave sucrière",
+    "betterave à sucre"
+   ],
+   "choices": [
+    "canne à sucre",
+    "carotte",
+    "navet"
+   ],
+   "explanation": "Napoléon encouragea sa culture quand le blocus anglais priva la France de sucre de canne.",
+   "wikipedia": "Betterave sucrière"
+  },
+  {
+   "id": "nature-c056",
+   "difficulty": 2,
+   "question": "Quelle plante grimpante donne à la bière son amertume ?",
+   "answer": "houblon",
+   "accept": [],
+   "choices": [
+    "orge",
+    "malt",
+    "vigne"
+   ],
+   "explanation": "Les brasseurs utilisent ses fleurs femelles, regroupées en petits « cônes ».",
+   "wikipedia": "Houblon"
+  },
+  {
+   "id": "nature-c057",
+   "difficulty": 1,
+   "question": "Quel fruit à la peau brune et poilue porte le nom d'un oiseau néo-zélandais ?",
+   "answer": "kiwi",
+   "accept": [],
+   "choices": [
+    "litchi",
+    "noix de coco",
+    "mangue"
+   ],
+   "explanation": "Originaire de Chine, il s'appelait d'abord « groseille de Chine ».",
+   "wikipedia": "Kiwi"
+  },
+  {
+   "id": "nature-c058",
+   "difficulty": 1,
+   "question": "Quel légume breton mange-t-on feuille à feuille, jusqu'au cœur ?",
+   "answer": "artichaut",
+   "accept": [],
+   "choices": [
+    "chou-fleur",
+    "endive",
+    "poireau"
+   ],
+   "explanation": "Ce que l'on mange est en fait un bouton de fleur, cueilli avant qu'il ne s'ouvre.",
+   "wikipedia": "Artichaut"
+  },
+  {
+   "id": "nature-c059",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on l'endive en Belgique et dans le nord de la France ?",
+   "answer": "chicon",
+   "accept": [
+    "chicons"
+   ],
+   "choices": [
+    "chicorée",
+    "scarole",
+    "salsifis"
+   ],
+   "explanation": "On la fait pousser dans le noir, ce qui lui garde sa couleur blanche.",
+   "wikipedia": "Endive"
+  },
+  {
+   "id": "nature-c060",
+   "difficulty": 3,
+   "question": "Quelle épice est faite de l'écorce d'un arbre ?",
+   "answer": "cannelle",
+   "accept": [],
+   "choices": [
+    "vanille",
+    "muscade",
+    "safran"
+   ],
+   "explanation": "En séchant, l'écorce s'enroule sur elle-même et forme les fameux bâtons.",
+   "wikipedia": "Cannelle"
+  },
+  {
+   "id": "nature-c061",
+   "difficulty": 3,
+   "question": "Quel agrume parfume le thé Earl Grey ?",
+   "answer": "bergamote",
+   "accept": [],
+   "choices": [
+    "citron",
+    "orange",
+    "mandarine"
+   ],
+   "explanation": "On en fait aussi de petits bonbons carrés et dorés, spécialité de la ville de Nancy.",
+   "wikipedia": "Bergamote"
+  },
+  {
+   "id": "nature-c063",
+   "difficulty": 2,
+   "question": "Quelles petites graines du pin met-on dans le pesto ?",
+   "answer": "pignons",
+   "accept": [
+    "pignon",
+    "pignons de pin"
+   ],
+   "choices": [
+    "pistaches",
+    "amandes",
+    "noisettes"
+   ],
+   "explanation": "Ils se cachent sous les écailles des pommes de pin.",
+   "wikipedia": "Pignon (pin)"
+  },
+  {
+   "id": "nature-c065",
+   "difficulty": 1,
+   "question": "Quel champignon de luxe cherche-t-on avec un chien ou un cochon ?",
+   "answer": "truffe",
+   "accept": [],
+   "choices": [
+    "morille",
+    "cèpe",
+    "girolle"
+   ],
+   "explanation": "La truffe noire du Périgord est surnommée le « diamant noir » de la cuisine.",
+   "wikipedia": "Truffe (champignon)"
+  },
+  {
+   "id": "nature-c067",
+   "difficulty": 3,
+   "question": "Quel champignon jaune orangé appelle-t-on aussi « chanterelle » ?",
+   "answer": "girolle",
+   "accept": [],
+   "choices": [
+    "morille",
+    "cèpe",
+    "pleurote"
+   ],
+   "explanation": "Elle est réputée pour son léger parfum d'abricot.",
+   "wikipedia": "Cantharellus cibarius"
+  },
+  {
+   "id": "nature-c068",
+   "difficulty": 1,
+   "question": "Quelle forêt d'Amérique du Sud est surnommée « le poumon de la planète » ?",
+   "answer": "Amazonie",
+   "accept": [
+    "forêt amazonienne",
+    "Amazone"
+   ],
+   "choices": [
+    "Patagonie",
+    "Pampa",
+    "Guyane"
+   ],
+   "explanation": "Elle s'étend sur neuf pays, dont la France grâce à la Guyane.",
+   "wikipedia": "Forêt amazonienne"
+  },
+  {
+   "id": "nature-c069",
+   "difficulty": 2,
+   "question": "Quelle forêt proche de Paris est célèbre pour ses rochers d'escalade ?",
+   "answer": "Fontainebleau",
+   "accept": [
+    "forêt de Fontainebleau"
+   ],
+   "choices": [
+    "Rambouillet",
+    "Compiègne",
+    "Chantilly"
+   ],
+   "explanation": "Ses blocs de grès attirent des grimpeurs du monde entier, qui les appellent familièrement « Bleau ».",
+   "wikipedia": "Forêt de Fontainebleau"
+  },
+  {
+   "id": "nature-c070",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on l'immense forêt de conifères de Sibérie et du Canada ?",
+   "answer": "taïga",
+   "accept": [
+    "taiga"
+   ],
+   "choices": [
+    "toundra",
+    "steppe",
+    "savane"
+   ],
+   "explanation": "Plus au nord, il fait trop froid pour les arbres : la taïga laisse place à la toundra.",
+   "wikipedia": "Taïga"
+  },
+  {
+   "id": "nature-c071",
+   "difficulty": 2,
+   "question": "Quel pigment donne leur couleur verte aux feuilles ?",
+   "answer": "chlorophylle",
+   "accept": [],
+   "choices": [
+    "mélanine",
+    "carotène",
+    "hémoglobine"
+   ],
+   "explanation": "C'est elle qui capte la lumière du soleil et permet à la plante de fabriquer sa nourriture.",
+   "wikipedia": "Chlorophylle"
+  },
+  {
+   "id": "nature-c073",
+   "difficulty": 3,
+   "question": "Quelle pierre dorée des bijoux est en réalité de la résine fossile ?",
+   "answer": "ambre",
+   "accept": [],
+   "choices": [
+    "topaze",
+    "opale",
+    "jade"
+   ],
+   "explanation": "On y retrouve parfois des insectes piégés depuis des millions d'années.",
+   "wikipedia": "Ambre"
+  },
+  {
+   "id": "nature-c075",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on un retour de beau temps chaud en plein automne ?",
+   "answer": "été indien",
+   "accept": [
+    "été de la Saint-Martin"
+   ],
+   "choices": [
+    "été austral",
+    "redoux",
+    "canicule"
+   ],
+   "explanation": "L'expression vient d'Amérique du Nord, et Joe Dassin l'a rendue célèbre en France en 1975.",
+   "wikipedia": "Été indien"
+  },
+  {
+   "id": "nature-c076",
+   "difficulty": 1,
+   "question": "Combien de couleurs compte traditionnellement l'arc-en-ciel ?",
+   "answer": "sept",
+   "accept": [
+    "7"
+   ],
+   "choices": [
+    "six",
+    "cinq",
+    "neuf"
+   ],
+   "explanation": "C'est Isaac Newton qui s'est efforcé de distinguer sept couleurs dans la lumière.",
+   "wikipedia": "Arc-en-ciel"
+  },
+  {
+   "id": "nature-c078",
+   "difficulty": 3,
+   "question": "Quel volcan de l'île de La Réunion est l'un des plus actifs du monde ?",
+   "answer": "piton de la Fournaise",
+   "accept": [
+    "Fournaise",
+    "la Fournaise"
+   ],
+   "choices": [
+    "piton des Neiges",
+    "montagne Pelée",
+    "Soufrière"
+   ],
+   "explanation": "Il entre en éruption plus d'une fois par an en moyenne.",
+   "wikipedia": "Piton de la Fournaise"
+  },
+  {
+   "id": "nature-c079",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on une source qui projette de l'eau chaude vers le ciel ?",
+   "answer": "geyser",
+   "accept": [],
+   "choices": [
+    "cascade",
+    "fontaine",
+    "fumerolle"
+   ],
+   "explanation": "Le mot vient de Geysir, le nom d'une source jaillissante d'Islande.",
+   "wikipedia": "Geyser"
+  },
+  {
+   "id": "nature-c080",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les billes de glace qui tombent pendant un orage ?",
+   "answer": "grêle",
+   "accept": [
+    "grêlons",
+    "grêlon"
+   ],
+   "choices": [
+    "givre",
+    "verglas",
+    "neige"
+   ],
+   "explanation": "Les plus gros grêlons peuvent atteindre une vingtaine de centimètres de diamètre.",
+   "wikipedia": "Grêle"
+  },
+  {
+   "id": "nature-c081",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les gouttelettes qui couvrent l'herbe au petit matin ?",
+   "answer": "rosée",
+   "accept": [],
+   "choices": [
+    "givre",
+    "brume",
+    "bruine"
+   ],
+   "explanation": "Quand il gèle, la rosée est remplacée par de petits cristaux de glace : la gelée blanche.",
+   "wikipedia": "Rosée"
+  },
+  {
+   "id": "nature-c082",
+   "difficulty": 3,
+   "question": "Quel vent chaud venu du Sahara souffle sur la Méditerranée ?",
+   "answer": "sirocco",
+   "accept": [
+    "siroco"
+   ],
+   "choices": [
+    "mistral",
+    "tramontane",
+    "alizé"
+   ],
+   "explanation": "Il transporte parfois jusqu'en Europe de la poussière du désert, qui se dépose un peu partout.",
+   "wikipedia": "Sirocco"
+  },
+  {
+   "id": "nature-c083",
+   "difficulty": 1,
+   "question": "Quel nom porte la zone calme au centre d'un cyclone ?",
+   "answer": "œil",
+   "accept": [
+    "oeil",
+    "l'œil",
+    "œil du cyclone"
+   ],
+   "choices": [
+    "cœur",
+    "noyau",
+    "nombril"
+   ],
+   "explanation": "Dans l'œil, le vent tombe et le temps devient clément, avant que la tempête ne reprenne de plus belle.",
+   "wikipedia": "Œil (cyclone)"
+  },
+  {
+   "id": "nature-c084",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on les colonnes de calcaire qui pendent du plafond des grottes ?",
+   "answer": "stalactites",
+   "accept": [
+    "stalactite"
+   ],
+   "choices": [
+    "stalagmites",
+    "geysers",
+    "fossiles"
+   ],
+   "explanation": "Pour s'en souvenir : les stalactites tombent, les stalagmites montent.",
+   "wikipedia": "Stalactite"
+  },
+  {
+   "id": "nature-c086",
+   "difficulty": 2,
+   "question": "Quelle pierre précieuse est célèbre pour son bleu profond ?",
+   "answer": "saphir",
+   "accept": [],
+   "choices": [
+    "rubis",
+    "émeraude",
+    "topaze"
+   ],
+   "explanation": "Le saphir et le rubis sont en réalité le même minéral : seule la couleur change.",
+   "wikipedia": "Saphir"
+  },
+  {
+   "id": "nature-c088",
+   "difficulty": 1,
+   "question": "Quelle unité sert à peser les diamants ?",
+   "answer": "carat",
+   "accept": [
+    "carats"
+   ],
+   "choices": [
+    "once",
+    "gramme",
+    "grain"
+   ],
+   "explanation": "Un carat vaut 0,2 gramme ; le mot vient de la graine de caroubier, qui servait jadis de poids.",
+   "wikipedia": "Carat (gemmologie)"
+  },
+  {
+   "id": "nature-c089",
+   "difficulty": 2,
+   "question": "Quelle pierre verte est la plus précieuse aux yeux des Chinois ?",
+   "answer": "jade",
+   "accept": [],
+   "choices": [
+    "émeraude",
+    "turquoise",
+    "malachite"
+   ],
+   "explanation": "Les Chinois y sculptaient déjà, il y a des millénaires, des disques rituels appelés bi.",
+   "wikipedia": "Jade"
+  },
+  {
+   "id": "nature-c090",
+   "difficulty": 1,
+   "question": "Quelle pierre les hommes préhistoriques taillaient-ils pour faire leurs outils ?",
+   "answer": "silex",
+   "accept": [],
+   "choices": [
+    "granit",
+    "ardoise",
+    "marbre"
+   ],
+   "explanation": "Frappé contre un minerai de fer, il produit aussi des étincelles capables d'allumer un feu.",
+   "wikipedia": "Silex"
+  },
+  {
+   "id": "nature-c091",
+   "difficulty": 1,
+   "question": "Quelle roche gris foncé couvre les toits de Bretagne ?",
+   "answer": "ardoise",
+   "accept": [],
+   "choices": [
+    "granit",
+    "marbre",
+    "grès"
+   ],
+   "explanation": "Elle servait aussi de tableau aux écoliers, qui écrivaient dessus à la craie.",
+   "wikipedia": "Ardoise"
+  },
+  {
+   "id": "nature-c093",
+   "difficulty": 1,
+   "question": "Quel gaz rejeté par les voitures et les usines est le principal responsable du réchauffement climatique ?",
+   "answer": "CO2",
+   "accept": [
+    "dioxyde de carbone",
+    "gaz carbonique"
+   ],
+   "choices": [
+    "méthane",
+    "ozone",
+    "azote"
+   ],
+   "explanation": "Nous en rejetons aussi un peu à chaque expiration.",
+   "wikipedia": "Dioxyde de carbone"
+  },
+  {
+   "id": "nature-c096",
+   "difficulty": 2,
+   "question": "Quelle énergie utilise la chaleur du sous-sol ?",
+   "answer": "géothermie",
+   "accept": [
+    "géothermique",
+    "énergie géothermique"
+   ],
+   "choices": [
+    "biomasse",
+    "hydraulique",
+    "solaire"
+   ],
+   "explanation": "En Islande, elle chauffe notamment des serres où l'on fait pousser des légumes.",
+   "wikipedia": "Géothermie"
+  },
+  {
+   "id": "nature-c097",
+   "difficulty": 2,
+   "question": "Quelle ville a accueilli la COP21, où fut signé un accord mondial sur le climat ?",
+   "answer": "Paris",
+   "accept": [],
+   "choices": [
+    "Kyoto",
+    "Copenhague",
+    "Rio de Janeiro"
+   ],
+   "explanation": "L'accord de Paris, adopté en 2015, vise à limiter le réchauffement bien en dessous de 2 °C.",
+   "wikipedia": "Accord de Paris sur le climat"
+  },
+  {
+   "id": "nature-c098",
+   "difficulty": 1,
+   "question": "Quelle jeune Suédoise a lancé les grèves de l'école pour le climat ?",
+   "answer": "Greta Thunberg",
+   "accept": [
+    "Thunberg",
+    "Greta"
+   ],
+   "choices": [
+    "Malala Yousafzai",
+    "Camille Étienne",
+    "Emma Watson"
+   ],
+   "explanation": "Elle a commencé seule, à 15 ans, assise devant le Parlement suédois avec une pancarte.",
+   "wikipedia": "Greta Thunberg"
+  },
+  {
+   "id": "nature-c099",
+   "difficulty": 1,
+   "question": "Quel commandant au bonnet rouge a fait découvrir les océans à bord de la Calypso ?",
+   "answer": "Cousteau",
+   "accept": [
+    "Jacques-Yves Cousteau",
+    "commandant Cousteau"
+   ],
+   "choices": [
+    "Tabarly",
+    "Nicolas Hulot",
+    "Paul-Émile Victor"
+   ],
+   "explanation": "Il est aussi l'un des inventeurs du scaphandre autonome, qui permet de plonger librement avec des bouteilles.",
+   "wikipedia": "Jacques-Yves Cousteau"
+  },
+  {
+   "id": "nature-c100",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on l'engrais obtenu en laissant pourrir épluchures et déchets du jardin ?",
+   "answer": "compost",
+   "accept": [],
+   "choices": [
+    "fumier",
+    "terreau",
+    "paillis"
+   ],
+   "explanation": "De petits vers rouges, les vers de compost, se chargent de terminer le travail.",
+   "wikipedia": "Compostage (biologie)"
+  },
+  {
+   "id": "nature-c101",
+   "difficulty": 1,
+   "question": "De quelle matière est fait le « septième continent » qui flotte dans le Pacifique ?",
+   "answer": "plastique",
+   "accept": [
+    "plastiques"
+   ],
+   "choices": [
+    "glace",
+    "algues",
+    "pétrole"
+   ],
+   "explanation": "Ce ne sont pas des îles solides mais une immense soupe de petits fragments.",
+   "wikipedia": "Vortex de déchets du Pacifique nord"
+  },
+  {
+   "id": "nature-c102",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la pollution d'une côte par le pétrole d'un navire ?",
+   "answer": "marée noire",
+   "accept": [],
+   "choices": [
+    "marée verte",
+    "marée rouge",
+    "marée basse"
+   ],
+   "explanation": "En 1978, le naufrage de l'Amoco Cadiz a souillé des centaines de kilomètres de côtes bretonnes.",
+   "wikipedia": "Marée noire"
+  },
+  {
+   "id": "nature-c104",
+   "difficulty": 2,
+   "question": "Le corail ressemble à une plante ou à une pierre, mais qu'est-ce en réalité ?",
+   "answer": "animal",
+   "accept": [
+    "un animal"
+   ],
+   "choices": [
+    "algue",
+    "champignon",
+    "minéral"
+   ],
+   "explanation": "Un récif est bâti par des milliards de minuscules animaux, les polypes, cousins des méduses.",
+   "wikipedia": "Corail"
+  },
+  {
+   "id": "nature-c105",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la couche de glace qui flotte sur la mer aux pôles ?",
+   "answer": "banquise",
+   "accept": [],
+   "choices": [
+    "iceberg",
+    "glacier",
+    "calotte"
+   ],
+   "explanation": "Faite d'eau de mer gelée, elle ne fait pas monter le niveau des océans en fondant.",
+   "wikipedia": "Banquise"
+  },
+  {
+   "id": "nature-c106",
+   "difficulty": 3,
+   "question": "Quel parc américain, célèbre pour ses geysers, fut le premier parc national du monde ?",
+   "answer": "Yellowstone",
+   "accept": [],
+   "choices": [
+    "Yosemite",
+    "Grand Canyon",
+    "Everglades"
+   ],
+   "explanation": "Créé en 1872, il abrite bisons, grizzlis et loups.",
+   "wikipedia": "Parc national"
+  },
+  {
+   "id": "nature-c110",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on une collection de plantes séchées entre des feuilles de papier ?",
+   "answer": "herbier",
+   "accept": [],
+   "choices": [
+    "florilège",
+    "terrarium",
+    "arboretum"
+   ],
+   "explanation": "Celui du Muséum de Paris, avec plusieurs millions d'échantillons, est l'un des plus importants du monde.",
+   "wikipedia": "Herbier"
+  },
+  {
+   "id": "nature-c111",
+   "difficulty": 3,
+   "question": "Quel jardinier de Louis XIV a dessiné les jardins de Versailles ?",
+   "answer": "Le Nôtre",
+   "accept": [
+    "André Le Nôtre",
+    "Lenôtre",
+    "Le Notre"
+   ],
+   "choices": [
+    "Mansart",
+    "Le Vau",
+    "Le Brun"
+   ],
+   "explanation": "On lui doit aussi les jardins de Vaux-le-Vicomte, de Chantilly et de Sceaux.",
+   "wikipedia": "André Le Nôtre"
+  },
+  {
+   "id": "nature-c112",
+   "difficulty": 1,
+   "question": "Quelle huile des pâtes à tartiner est accusée de détruire les forêts d'Indonésie ?",
+   "answer": "huile de palme",
+   "accept": [
+    "palme"
+   ],
+   "choices": [
+    "huile de colza",
+    "huile de coco",
+    "huile d'arachide"
+   ],
+   "explanation": "Ces plantations menacent notamment l'orang-outan, qui vit dans ces forêts.",
+   "wikipedia": "Huile de palme"
+  },
+  {
+   "id": "nature-c113",
+   "difficulty": 3,
+   "question": "De quelle racine tropicale tire-t-on le tapioca ?",
+   "answer": "manioc",
+   "accept": [],
+   "choices": [
+    "igname",
+    "patate douce",
+    "gingembre"
+   ],
+   "explanation": "Crue, cette racine peut être toxique : il faut la laver et la cuire avant de la manger.",
+   "wikipedia": "Manioc"
+  },
+  {
+   "id": "nature-c114",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on les vents réguliers des tropiques, chers aux navigateurs ?",
+   "answer": "alizés",
+   "accept": [
+    "alizé"
+   ],
+   "choices": [
+    "moussons",
+    "siroccos",
+    "zéphyrs"
+   ],
+   "explanation": "Dès le XVe siècle, les navigateurs portugais s'en sont servis pour partir au long cours.",
+   "wikipedia": "Alizé"
+  },
+  {
+   "id": "nature-c115",
+   "difficulty": 2,
+   "question": "Quelle roche la ville italienne de Carrare a-t-elle rendue célèbre ?",
+   "answer": "marbre",
+   "accept": [],
+   "choices": [
+    "granit",
+    "ardoise",
+    "grès"
+   ],
+   "explanation": "Michel-Ange venait y choisir lui-même les blocs de ses sculptures.",
+   "wikipedia": "Marbre de Carrare"
+  },
+  {
+   "id": "nature-c116",
+   "difficulty": 1,
+   "question": "Quelle pierre bleu-vert a donné son nom à une couleur ?",
+   "answer": "turquoise",
+   "accept": [],
+   "choices": [
+    "émeraude",
+    "jade",
+    "saphir"
+   ],
+   "explanation": "Son nom vient de « pierre turque » : un malentendu, car elle ne faisait que transiter par la Turquie.",
+   "wikipedia": "Turquoise (minéral)"
+  },
+  {
+   "id": "nature-c119",
+   "difficulty": 1,
+   "question": "Quel mot désigne une période de très forte chaleur en été ?",
+   "answer": "canicule",
+   "accept": [],
+   "choices": [
+    "sécheresse",
+    "fournaise",
+    "mousson"
+   ],
+   "explanation": "Le mot vient du latin canicula, « petite chienne », surnom de l'étoile Sirius.",
+   "wikipedia": "Canicule"
+  },
+  {
+   "id": "nature-c120",
+   "difficulty": 1,
+   "question": "Quelle plante sucrée des Antilles sert à fabriquer le rhum ?",
+   "answer": "canne à sucre",
+   "accept": [
+    "canne"
+   ],
+   "choices": [
+    "betterave",
+    "agave",
+    "maïs"
+   ],
+   "explanation": "C'est une herbe géante, qui peut dépasser cinq mètres de haut.",
+   "wikipedia": "Canne à sucre"
+  },
+  {
+   "id": "nature-c121",
+   "difficulty": 2,
+   "question": "Quel arbuste aromatique couronnait les généraux romains victorieux ?",
+   "answer": "laurier",
+   "accept": [
+    "laurier-sauce"
+   ],
+   "choices": [
+    "olivier",
+    "thym",
+    "romarin"
+   ],
+   "explanation": "Les mots « lauréat » et « baccalauréat » viennent de cette couronne.",
+   "wikipedia": "Laurus nobilis"
+  }
+ ]
+}

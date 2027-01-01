@@ -1,45 +1,223 @@
 # Sélection de la banque
 
-- Candidates : **2309**
-- Retenues : **441**
+- Candidates : **3983**
+- Retenues : **2273**
 
 ## Par thème
 
 | Thème | Retenues | Facile / Moyen / Corsé |
 |---|---:|---|
-| Histoire | 82 | 25 / 47 / 10 |
-| Géographie | 86 | 29 / 34 / 23 |
-| Sciences & techniques | 90 | 37 / 40 / 13 |
-| Musique | 90 | 30 / 47 / 13 |
-| Cinéma & télévision | 93 | 28 / 50 / 15 |
+| Histoire | 289 | 74 / 153 / 62 |
+| Géographie | 266 | 103 / 110 / 53 |
+| Sciences & techniques | 257 | 129 / 91 / 37 |
+| Nature & animaux | 268 | 151 / 73 / 44 |
+| Arts & littérature | 270 | 98 / 109 / 63 |
+| Musique | 263 | 93 / 122 / 48 |
+| Cinéma & télévision | 288 | 114 / 131 / 43 |
+| Sport & jeux | 275 | 128 / 98 / 49 |
+| Langue & expressions | 97 | 69 / 26 / 2 |
 
 ## Candidates écartées, par motif
 
-- pas encore jugée par deux jurés : 1760
-- écartée par le sélectionneur : 84
-- trop difficile : 20
-- réponse peu connue du public : 3
-- propositions à revoir : 1
+- pas encore jugée : 1200
+- écartée par le sélectionneur : 361
+- trop difficile : 99
+- doublon d'une autre question : 27
+- réponse peu connue du public : 12
+- propositions à revoir : 8
+- jugée ambiguë : 1
+- jugée fausse : 1
+- peut se périmer : 1
 
 ## Même réponse, questions différentes (à relire)
 
-- **Marseille** : `cinema-tv-a048` Dans quelle ville française se déroulent les courses-poursuites du film « Taxi » ? · `musique-a091` De quelle ville vient le groupe de rap IAM ? · `histoire-a033` Quelle ville française a été fondée par des Grecs vers 600 avant J.-C. ?
+- **Angleterre** : `geographie-a108` À quel pays le tunnel sous la Manche relie-t-il la France ? · `sport-a029` Dans quel pays le football moderne a-t-il été inventé ? · `histoire-a005` Dans quel pays se trouve le site préhistorique de Stonehenge ?
+- **Athènes** : `geographie-b010` Quelle est la capitale de la Grèce ? · `histoire-a022` Dans quelle cité grecque la démocratie est-elle née ? · `sport-b004` Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes, en 1896 ?
+- **cheval** : `histoire-a027` Quel animal en bois les Grecs ont-ils utilisé pour entrer dans Troie ? · `sciences-c086` Quel animal a donné son nom à l'unité de puissance des moteurs de voiture ? · `musique-c047` De quel animal proviennent les crins d'un archet de violon ?
+- **Marseille** : `cinema-tv-c040` Dans quelle ville se déroule le feuilleton « Plus belle la vie » ? · `geographie-a011` Quelle ville est surnommée la « cité phocéenne » ? · `cinema-tv-a048` Dans quelle ville française se déroulent les courses-poursuites du film « Taxi » ? · `musique-a091` De quelle ville vient le groupe de rap IAM ? · `sport-a012` Quel a été le premier club français à remporter la Ligue des champions, en 1993 ? · `histoire-a033` Quelle ville française a été fondée par des Grecs vers 600 avant J.-C. ?
+- **juillet** : `sport-a094` Durant quel mois se court l'essentiel du Tour de France ? · `histoire-a035` Quel mois de l'année doit son nom à Jules César ?
+- **Istanbul** : `geographie-b043` Quelle grande ville turque est à cheval sur l'Europe et l'Asie ? · `histoire-a044` Sous quel nom connaît-on aujourd'hui la ville de Constantinople ?
+- **Méditerranée** : `geographie-b069` Quelle mer baigne à la fois Nice, Barcelone et Naples ? · `histoire-a047` Quelle mer les Romains appelaient-ils « Mare Nostrum » ?
+- **Lyon** : `geographie-a013` Dans quelle ville mange-t-on dans des restaurants appelés « bouchons » ? · `geographie-a012` Quelle ville était appelée la « capitale des Gaules » ? · `histoire-a056` Quelle ville française s'appelait Lugdunum à l'époque romaine ? · `sport-a045` Quel club a été sept fois de suite champion de France de football dans les années 2000 ? · `cinema-tv-a034` Dans quelle ville les frères Lumière ont-ils tourné leur tout premier film, en 1895 ?
+- **gui** : `nature-c017` Sous quelle plante s'embrasse-t-on au Nouvel An ? · `histoire-a058` Quelle plante les druides cueillaient-ils sur les chênes ?
 - **Groenland** : `histoire-a072` Quelle grande île les Vikings ont-ils baptisée « terre verte » ? · `geographie-c046` Quelle est la plus grande île du monde ?
-- **or** : `histoire-a105` En quel métal les alchimistes rêvaient-ils de transformer le plomb ? · `sciences-b074` Quel métal précieux a pour symbole chimique Au ?
-- **Égypte** : `geographie-c002` Dans quel pays se trouvent les pyramides de Gizeh ? · `musique-a048` Dans quel pays la chanteuse Dalida est-elle née ?
+- **Normandie** : `geographie-a093` Dans quelle région fabrique-t-on le camembert ? · `histoire-a073` Quelle région française doit son nom aux « hommes du Nord » ? · `cinema-tv-b110` Sur les plages de quelle région française débute « Il faut sauver le soldat Ryan » ?
+- **Jérusalem** : `geographie-c089` Quelle ville est sainte à la fois pour les juifs, les chrétiens et les musulmans ? · `histoire-a084` Quelle ville sainte les croisés voulaient-ils reprendre ?
+- **chêne** : `nature-c001` Quel arbre produit les glands ? · `histoire-a086` Sous quel arbre le roi Saint Louis rendait-il la justice ?
+- **Avignon** : `geographie-a030` Sur le pont de quelle ville « on y danse, on y danse », selon la chanson ? · `arts-litterature-a065` Quelle ville du Vaucluse accueille chaque été un célèbre festival de théâtre ? · `histoire-a102` Dans quelle ville de Provence les papes ont-ils résidé au XIVe siècle ?
+- **Louvre** : `geographie-a002` Quel musée parisien possède une pyramide de verre dans sa cour ? · `histoire-a104` Quel célèbre musée parisien était à l'origine un château fort ?
+- **or** : `histoire-a105` En quel métal les alchimistes rêvaient-ils de transformer le plomb ? · `arts-litterature-b047` Dans « Charlie et la Chocolaterie », de quelle couleur est le ticket gagnant ? · `sciences-b074` Quel métal précieux a pour symbole chimique Au ?
+- **François Ier** : `histoire-b002` Quel roi a invité Léonard de Vinci à venir finir sa vie en France ? · `geographie-a037` Quel roi a fait construire le château de Chambord ?
+- **Florence** : `histoire-b005` Dans quelle ville italienne la famille Médicis régnait-elle ? · `arts-litterature-c011` Dans quelle ville italienne peut-on admirer le « David » de Michel-Ange ?
+- **Suisse** : `histoire-b006` De quel pays viennent les gardes qui protègent le pape depuis 1506 ? · `sport-a073` Dans quel pays est né le champion de tennis Roger Federer ?
+- **Espagne** : `sciences-a068` Quel pays a donné son nom à la terrible grippe de 1918 ? · `geographie-b048` À quel pays appartiennent les îles Canaries ? · `langue-a105` Dans quel pays « bâtit »-on des châteaux quand on rêve de projets irréalisables ? · `histoire-b007` Pour quel pays naviguait Christophe Colomb quand il a atteint l'Amérique ? · `sport-a105` Quel pays accueille chaque année la Vuelta, grande course cycliste ?
+- **Portugal** : `histoire-b014` Quel pays européen a colonisé le Brésil ? · `musique-c084` De quel pays le fado est-il le chant traditionnel ?
+- **Versailles** : `geographie-a008` Quel château, près de Paris, abrite la galerie des Glaces ? · `histoire-b030` Quel château Louis XIV a-t-il fait construire pour y installer sa cour ? · `histoire-c015` Dans quel château a été signé le traité de paix de 1919 avec l'Allemagne ?
+- **Molière** : `histoire-b031` Quel auteur de comédies faisait rire Louis XIV avec ses pièces ? · `arts-litterature-a050` Quel auteur de théâtre a écrit L'Avare, Tartuffe et Dom Juan ?
+- **tulipe** : `geographie-b059` Quelle fleur est le symbole des Pays-Bas ? · `histoire-b035` Quelle fleur a provoqué une folie spéculative en Hollande au XVIIe siècle ?
+- **New York** : `cinema-tv-c001` Dans quelle ville américaine vivent les amis de la série « Friends » ? · `geographie-c007` Quelle ville américaine est surnommée « la Grosse Pomme » ? · `cinema-tv-b097` Dans quelle ville les Jets et les Sharks s'affrontent-ils dans « West Side Story » ? · `histoire-b036` Quelle ville américaine s'appelait à l'origine La Nouvelle-Amsterdam ? · `sport-a070` Dans quelle ville se joue l'US Open de tennis ?
+- **pomme de terre** : `histoire-b045` Quel légume Parmentier a-t-il fait aimer aux Français ? · `nature-b097` Quel légume le doryphore ravage-t-il ?
+- **Concorde** : `histoire-c077` Quel avion supersonique franco-britannique a décollé pour la première fois en 1969 ? · `histoire-b071` Sur quelle place parisienne Louis XVI a-t-il été guillotiné ?
+- **camembert** : `sport-c034` Au Trivial Pursuit, quel nom de fromage donne-t-on aux parts colorées à gagner ? · `histoire-b076` Quel fromage normand serait né pendant la Révolution française ?
+- **Corse** : `histoire-b077` Sur quelle île Napoléon Bonaparte est-il né ? · `geographie-a017` Quelle île est surnommée l'« île de Beauté » ? · `geographie-a068` Quelle île française est divisée en deux départements numérotés 2A et 2B ?
+- **Belgique** : `cinema-tv-a095` De quel pays viennent Benoît Poelvoorde, Virginie Efira et François Damiens ? · `histoire-b079` Dans quel pays actuel se trouve Waterloo, lieu de la dernière défaite de Napoléon ? · `geographie-b090` Quel pays voisin de la France a un drapeau noir, jaune et rouge à bandes verticales ? · `sport-a040` Quel pays a pour équipe de football les « Diables rouges » ? · `musique-c043` Dans quel pays est né Adolphe Sax, l'inventeur du saxophone ?
+- **Lourdes** : `geographie-a032` Quelle ville des Pyrénées attire des millions de pèlerins catholiques ? · `histoire-b090` Dans quelle ville des Pyrénées Bernadette Soubirous a-t-elle dit voir la Vierge en 1858 ?
+- **Nice** : `geographie-a058` Dans quelle ville se trouve la promenade des Anglais ? · `histoire-b091` Quelle ville de la Côte d'Azur n'est devenue française qu'en 1860 ?
+- **Londres** : `geographie-b003` Dans quelle ville se trouve Big Ben ? · `histoire-c032` Depuis quelle ville le général de Gaulle a-t-il lancé son appel du 18 juin 1940 ?
+- **Irlande** : `histoire-b102` Quel pays a été ravagé vers 1845 par la famine de la pomme de terre ? · `musique-b030` De quel pays vient le groupe U2 ?
+- **Autriche** : `histoire-b103` De quel pays Sissi était-elle l'impératrice ? · `histoire-c029` Dans quel pays Adolf Hitler est-il né ?
+- **Italie** : `geographie-b009` Quel pays d'Europe a la forme d'une botte ? · `geographie-a109` À quel pays le tunnel du Mont-Blanc relie-t-il la France ? · `sport-a015` Quel pays a pour équipe de football la « Squadra Azzurra » ? · `musique-c101` De quel pays vient le chant « Bella ciao » ? · `histoire-b104` Quel pays le général Garibaldi a-t-il contribué à unifier ?
+- **Afrique** : `histoire-b108` Sur quel continent l'explorateur Livingstone a-t-il été retrouvé par Stanley ? · `musique-b096` Pour quel continent la chanson « We Are the World » a-t-elle été enregistrée en 1985 ?
+- **Russie** : `sport-a007` Dans quel pays s'est jouée la Coupe du monde de football 2018, gagnée par la France ? · `histoire-b113` À quel pays les États-Unis ont-ils acheté l'Alaska en 1867 ?
+- **téléphone** : `histoire-b118` Quelle invention doit-on à Graham Bell en 1876 ? · `musique-a064` Quel groupe de rock français chante « Un autre monde » ?
+- **moutarde** : `langue-a040` Quel condiment « monte au nez » quand la colère arrive ? · `sport-c026` Au Cluedo, quel colonel fait partie des suspects ? · `histoire-c009` Quel gaz de combat de 14-18 porte le nom d'un condiment ?
+- **Arc de triomphe** : `geographie-a110` Quel monument parisien se dresse au centre de la place de l'Étoile ? · `histoire-c016` Sous quel monument parisien repose le Soldat inconnu ?
+- **Pologne** : `histoire-c030` Quel pays l'Allemagne a-t-elle envahi le 1er septembre 1939 ? · `musique-c018` Dans quel pays Frédéric Chopin est-il né ?
+- **Rome** : `geographie-b001` Quelle est la capitale de l'Italie ? · `musique-a085` Dans quelle ville italienne Étienne Daho passe-t-il un « week-end » en chanson ? · `histoire-c059` Dans quelle ville a été signé en 1957 le traité fondateur de l'Europe ?
+- **Coluche** : `histoire-c070` Quel humoriste a voulu se présenter à l'élection présidentielle de 1981 ? · `cinema-tv-a057` Quel humoriste joue le fils de Louis de Funès dans « L'Aile ou la Cuisse » ?
+- **pomme** : `sciences-a030` Quel fruit a donné son nom à la bosse visible sur le cou des hommes ? · `nature-c046` De quel fruit la Granny Smith est-elle une variété ? · `sciences-b035` Selon la légende, quel fruit tombé d'un arbre a inspiré la gravitation à Newton ? · `arts-litterature-a085` Quel fruit Guillaume Tell doit-il transpercer d'une flèche sur la tête de son fils ? · `histoire-c074` Quel fruit était l'emblème de la campagne de Jacques Chirac en 1995 ?
+- **marteau** : `histoire-c083` Quel outil accompagne la faucille sur le drapeau de l'URSS ? · `arts-litterature-b098` Quelle arme le super-héros Thor manie-t-il ?
+- **Corée** : `histoire-c085` Quel pays d'Asie est coupé en deux, Nord et Sud, depuis 1945 ? · `sport-b042` De quel pays le taekwondo est-il originaire ?
+- **Berlin** : `histoire-c091` Dans quelle ville un mur est-il tombé le 9 novembre 1989 ? · `arts-litterature-c105` Dans quelle capitale se dresse la porte de Brandebourg ?
+- **Pékin** : `geographie-c019` Quelle est la capitale de la Chine ? · `histoire-c096` Dans quelle ville se trouve la place Tian'anmen, théâtre de la répression de 1989 ?
+- **Marilyn Monroe** : `cinema-tv-b044` Quelle actrice blonde voit sa robe blanche se soulever au-dessus d'une bouche de métro ? · `histoire-c098` Quelle actrice a chanté « Happy Birthday, Mr. President » pour Kennedy ?
+- **Inde** : `histoire-c103` Quel pays Gandhi a-t-il mené à l'indépendance en 1947 ? · `geographie-c011` Dans quel pays se trouve le Taj Mahal ? · `nature-b048` À quel pays la dinde doit-elle son nom, par erreur ?
+- **Afrique du Sud** : `histoire-c107` Dans quel pays Nelson Mandela a-t-il été élu président en 1994 ? · `geographie-c056` Quel pays africain est surnommé « la nation arc-en-ciel » ? · `sport-a061` Quel pays a remporté la Coupe du monde de rugby 1995 sous les yeux de Nelson Mandela ?
+- **Paris** : `sport-b007` Quelle ville a accueilli les Jeux olympiques d'été de 2024 ? · `histoire-c115` Dans quelle ville la princesse Diana est-elle morte en 1997 ? · `nature-c097` Quelle ville a accueilli la COP21, où fut signé un accord mondial sur le climat ? · `musique-b086` Dans quelle ville se déroule la comédie musicale Le Fantôme de l'Opéra ?
+- **Everest** : `geographie-c004` Quel est le plus haut sommet du monde ? · `histoire-c116` Quel sommet a été gravi pour la première fois en 1953 ?
+- **Munich** : `geographie-b028` Dans quelle ville allemande se tient la fête de la bière ? · `histoire-c117` Dans quelle ville allemande les Jeux olympiques de 1972 ont-ils été endeuillés par une prise d'otages ?
+- **chien** : `cinema-tv-c043` Dans « Belle et Sébastien », quel animal est Belle ? · `histoire-c118` Quel animal était Laïka, premier être vivant envoyé en orbite ? · `sciences-a104` Quel animal Pavlov faisait-il saliver au son d'une cloche ? · `sport-c008` Au tarot, quel nom d'animal porte le paquet de cartes mis de côté pour le preneur ?
+- **Champs-Élysées** : `sport-a093` Sur quelle avenue parisienne le Tour de France s'achève-t-il traditionnellement ? · `geographie-a003` Quelle avenue parisienne relie la place de la Concorde à l'Arc de triomphe ?
+- **Charles de Gaulle** : `geographie-a007` Quel président a donné son nom à l'aéroport de Roissy ? · `sciences-c033` Quel général a donné son nom au porte-avions nucléaire français ?
+- **Saint-Tropez** : `geographie-a059` Quel village du Var Brigitte Bardot a-t-elle rendu célèbre dans le monde entier ? · `cinema-tv-a001` Dans quelle ville de la Côte d'Azur le gendarme Cruchot, joué par Louis de Funès, est-il muté ?
+- **13** : `geographie-a065` Quel numéro porte le département des Bouches-du-Rhône ? · `sport-c085` En combien de points se joue une partie de pétanque ?
+- **Antarctique** : `sciences-b045` Quel continent glacé entoure le pôle Sud ? · `geographie-a079` Sur quel continent se trouve la terre Adélie ?
+- **Bretagne** : `geographie-a092` De quelle région viennent les crêpes et le kouign-amann ? · `arts-litterature-b023` De quelle région française vient Bécassine ?
+- **huître** : `nature-a093` Quel coquillage est connu pour fabriquer des perles ? · `geographie-a095` Quel coquillage a fait la réputation de Cancale et de Marennes-Oléron ?
+- **ours** : `langue-a002` De quel animal ne faut-il pas vendre la peau avant de l'avoir tué ? · `geographie-a104` Quel grand animal sauvage a été réintroduit dans les Pyrénées dans les années 1990 ? · `arts-litterature-a107` Chez quels animaux Boucle d'or s'invite-t-elle pour goûter trois bols de soupe ?
+- **champagne** : `geographie-a105` Quel vin pétillant est produit autour de Reims et d'Épernay ? · `sport-b084` Quelle boisson pétillante les pilotes vainqueurs font-ils gicler sur le podium ?
+- **Madrid** : `geographie-b006` Quelle est la capitale de l'Espagne ? · `sport-a026` Dans quelle ville se trouve le stade Santiago-Bernabéu ?
+- **Pyrénées** : `geographie-b015` Quelle chaîne de montagnes sépare la France de l'Espagne ? · `sport-a108` Dans quel massif montagneux se trouve le col du Tourmalet ?
+- **Barcelone** : `geographie-b017` Dans quelle ville espagnole se trouve la Sagrada Família ? · `cinema-tv-a092` Dans quelle ville étudie le héros de « L'Auberge espagnole » ?
+- **vert** : `arts-litterature-c032` Quelle couleur obtient-on en mélangeant du bleu et du jaune ? · `geographie-b020` Sur le drapeau italien, quelle couleur remplace le bleu du drapeau français ? · `sport-a092` De quelle couleur est le maillot du meilleur sprinteur du Tour de France ? · `arts-litterature-a061` Quelle couleur est réputée porter malheur sur une scène de théâtre ? · `sport-c077` À la roulette, de quelle couleur est la case du zéro ?
+- **Sicile** : `cinema-tv-b053` De quelle île italienne la famille Corleone du « Parrain » est-elle originaire ? · `geographie-b021` Quelle île italienne a pour capitale Palerme ?
+- **Danemark** : `geographie-b029` Quel pays a pour capitale Copenhague ? · `sciences-c081` Dans quel pays les briques Lego ont-elles été inventées ?
+- **Allemagne** : `cinema-tv-c032` De quel pays vient l'inspecteur Derrick ? · `geographie-b050` Quel est le pays le plus peuplé de l'Union européenne ? · `arts-litterature-a009` De quel pays venaient les frères Grimm, auteurs de Blanche-Neige ?
+- **Monaco** : `geographie-b057` Quelle principauté est célèbre pour son casino et son Grand Prix de Formule 1 ? · `cinema-tv-b095` De quelle principauté l'actrice américaine Grace Kelly est-elle devenue princesse ? · `cinema-tv-a077` Dans quelle principauté s'installent les Tuche après avoir gagné au Loto ?
+- **orange** : `geographie-b060` Quelle couleur portent les sportifs des Pays-Bas ? · `sciences-c026` De quelle couleur est en réalité la « boîte noire » d'un avion ?
+- **trèfle** : `geographie-b061` Quelle plante à trois feuilles est le symbole de l'Irlande ? · `sport-a051` Quelle plante est l'emblème de l'équipe de rugby d'Irlande ?
+- **Milan** : `arts-litterature-c079` Quelle ville italienne est considérée comme la capitale de la mode ? · `geographie-b081` Dans quelle ville italienne se trouve l'opéra de la Scala ?
+- **Royaume-Uni** : `geographie-b088` Quel pays a quitté l'Union européenne en 2020 ? · `geographie-c079` Quel pays a rendu Hong Kong à la Chine en 1997 ?
+- **blanche** : `langue-a065` De quelle couleur est la nuit quand on n'a pas dormi ? · `sport-b036` De quelle couleur est la ceinture des débutants au judo ? · `geographie-b089` De quelle couleur est la croix du drapeau suisse ?
+- **Suède** : `musique-b017` De quel pays vient le groupe ABBA ? · `geographie-b091` Quel pays a un drapeau bleu orné d'une croix jaune ?
+- **Amsterdam** : `musique-a005` Dans quel port Jacques Brel chante-t-il « des marins qui chantent » ? · `geographie-b093` Dans quelle ville Anne Frank a-t-elle écrit son journal ?
+- **Serbie** : `sport-a074` De quel pays vient le joueur de tennis Novak Djokovic ? · `geographie-b096` Quel pays a pour capitale Belgrade ?
+- **Égypte** : `geographie-c002` Dans quel pays se trouvent les pyramides de Gizeh ? · `nature-b027` Dans quel pays de l'Antiquité le chat était-il un animal sacré ? · `musique-a048` Dans quel pays la chanteuse Dalida est-elle née ?
+- **érable** : `nature-c004` Avec la sève de quel arbre fabrique-t-on un célèbre sirop au Canada ? · `geographie-c008` De quel arbre vient la feuille rouge du drapeau du Canada ?
+- **50** : `sport-b054` Combien de mètres mesure un bassin olympique ? · `geographie-c022` Combien d'étoiles compte le drapeau des États-Unis ?
+- **Japon** : `geographie-c023` Quel pays a pour drapeau un disque rouge sur fond blanc ? · `sport-b037` Dans quel pays le judo est-il né ? · `arts-litterature-c093` De quel pays vient l'estampe « La Grande Vague de Kanagawa » ? · `cinema-tv-b038` De quel pays le monstre de cinéma Godzilla est-il originaire ? · `sciences-c022` Quel pays a mis en service le train à grande vitesse Shinkansen ?
+- **Australie** : `geographie-c027` Au large de quel pays s'étend la Grande Barrière de corail ? · `musique-c063` De quel pays le didgeridoo est-il l'instrument traditionnel ?
+- **kiwi** : `nature-c057` Quel fruit à la peau brune et poilue porte le nom d'un oiseau néo-zélandais ? · `geographie-c028` Quel oiseau incapable de voler est l'emblème de la Nouvelle-Zélande ?
+- **France** : `geographie-c032` Quel pays a offert la statue de la Liberté aux États-Unis ? · `arts-litterature-c046` Dans quel pays Léonard de Vinci est-il mort ?
+- **Hawaï** : `geographie-c038` Dans quel archipel du Pacifique se trouve la ville d'Honolulu ? · `cinema-tv-c010` Dans quel État américain le détective Magnum mène-t-il ses enquêtes ?
+- **Corée du Sud** : `musique-b063` De quel pays vient Psy, le chanteur de « Gangnam Style » ? · `cinema-tv-c021` De quel pays vient la série « Squid Game » ? · `cinema-tv-b098` De quel pays vient « Parasite », Palme d'or puis Oscar du meilleur film ? · `geographie-c065` Quel pays est surnommé le « pays du Matin calme » ?
 - **Équateur** : `sciences-b043` Quelle ligne imaginaire sépare la Terre en deux hémisphères, Nord et Sud ? · `geographie-c104` Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire ?
+- **cinq** : `sciences-a055` Combien de fruits et légumes par jour est-il recommandé de manger ? · `sport-b001` Combien d'anneaux compte le drapeau olympique ? · `musique-b056` Combien de chanteuses formaient les Spice Girls ? · `sport-b062` Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ? · `musique-c069` Combien de lignes compte une portée musicale ?
+- **crabe** : `nature-a029` Quel crustacé à pinces est connu pour marcher de côté ? · `sciences-a073` Quel crustacé a donné son nom au cancer ?
+- **rose** : `langue-a063` De quelle couleur « voit-on la vie » quand on est très optimiste ? · `sciences-a075` De quelle couleur est le ruban de la lutte contre le cancer du sein ? · `sport-a104` De quelle couleur est le maillot du leader du Tour d'Italie ?
+- **serpent** : `sciences-a090` Quel animal s'enroule autour du caducée des médecins ? · `cinema-tv-c117` Quel animal dirige-t-on dans le jeu culte des vieux téléphones Nokia ?
+- **Mars** : `sciences-b001` Quelle planète est surnommée la planète rouge ? · `arts-litterature-b084` De quelle planète viennent les envahisseurs dans « La Guerre des mondes » ?
 - **Mercure** : `sciences-b073` Quel métal est liquide à température ambiante ? · `sciences-b004` Quelle est la planète la plus proche du Soleil ?
+- **Ariane** : `sciences-b017` Quelle fusée européenne décolle de Kourou, en Guyane ? · `langue-a083` Quelle princesse grecque a donné son nom au « fil » qui aide à retrouver son chemin ?
 - **Soleil** : `musique-a042` Quel mot complète ce titre de Claude François : « Le Lundi au… » ? · `sciences-b020` Quelle étoile est la plus proche de la Terre ?
-- **lumière** : `cinema-tv-a033` Quels frères lyonnais sont considérés comme les inventeurs du cinéma ? · `sciences-b031` Qu'est-ce qui se déplace à près de 300 000 kilomètres par seconde ?
-- **Montmartre** : `cinema-tv-a022` Dans quel quartier de Paris Amélie Poulain est-elle serveuse ? · `musique-a010` Dans quel quartier de Paris se déroule « La Bohème » d'Aznavour ?
+- **lumière** : `cinema-tv-a033` Quels frères sont considérés comme les inventeurs du cinéma ? · `sciences-b031` Qu'est-ce qui se déplace à près de 300 000 kilomètres par seconde ?
+- **7** : `sciences-b058` Combien de couleurs compte-t-on traditionnellement dans l'arc-en-ciel ? · `sport-c039` Quelle somme obtient-on en additionnant deux faces opposées d'un dé ?
+- **carat** : `nature-c088` Quelle unité sert à peser les diamants ? · `sciences-b075` En quelle unité exprime-t-on la pureté de l'or ?
+- **bronze** : `sport-b006` Quel métal récompense la troisième place aux Jeux olympiques ? · `sciences-b079` Quel alliage obtient-on en mélangeant du cuivre et de l'étain ?
+- **diamant** : `sciences-b081` Quelle pierre précieuse est la plus dure des matières naturelles ? · `cinema-tv-b115` Dans le film de 1963, qu'est exactement « la Panthère rose » ?
+- **pétrole** : `sciences-b084` De quel liquide noir tire-t-on l'essence et le gazole ? · `cinema-tv-c008` Dans la série « Dallas », quelle richesse a fait la fortune de la famille Ewing ?
+- **hexagone** : `sciences-b095` Quelle figure géométrique sert de surnom à la France métropolitaine ? · `nature-b078` Quelle forme géométrique ont les alvéoles d'une ruche ?
+- **morse** : `sciences-c003` Quel code fait de points et de traits servait à envoyer les télégrammes ? · `nature-a040` Quel mammifère marin moustachu porte deux longues défenses ?
+- **lion** : `nature-a001` Quel animal est surnommé le roi des animaux ? · `sciences-c014` Quel animal est l'emblème de la marque Peugeot ? · `musique-a070` Dans une chanson d'Henri Salvador, quel animal « est mort ce soir » dans la jungle ? · `cinema-tv-b083` Quel animal rugit dans le logo de la Metro-Goldwyn-Mayer au début des films ?
+- **Éclair** : `arts-litterature-b054` Quelle forme a la cicatrice de Harry Potter ? · `sciences-c069` Quel nom de marque donne-t-on couramment à la fermeture à glissière ?
+- **jaune** : `sport-a090` De quelle couleur est le maillot du leader du Tour de France ? · `cinema-tv-b037` De quelle couleur sont les Minions ? · `musique-b001` De quelle couleur est le sous-marin chanté par les Beatles ? · `langue-a067` De quelle couleur « rit »-on quand on rit à contrecœur ?
+- **Chine** : `cinema-tv-b039` Dans quel pays se déroule le dessin animé « Mulan » ? · `sport-c041` De quel pays vient le jeu de mah-jong ? · `nature-b058` De quel pays le poisson rouge est-il originaire ?
+- **échecs** : `cinema-tv-c035` À quel jeu l'héroïne de la série « Le Jeu de la dame » est-elle imbattable ? · `sciences-c096` À quel jeu l'ordinateur Deep Blue a-t-il battu le champion du monde en 1997 ?
+- **girafe** : `nature-a003` Quel animal de la savane est le plus haut du monde grâce à son long cou ? · `langue-a023` Quel animal « peigne »-t-on quand on perd son temps à ne rien faire d'utile ?
+- **autruche** : `nature-a066` Selon l'idée reçue, quel oiseau enfouit sa tête dans le sable quand il a peur ? · `nature-a010` Quel est le plus grand oiseau du monde ?
+- **gorille** : `nature-a013` Quel grand singe se frappe la poitrine avec les poings pour impressionner ? · `musique-a008` Quel animal s'échappe de sa cage dans une célèbre chanson de Brassens ?
+- **bambou** : `nature-a015` De quelle plante le panda géant se nourrit-il presque exclusivement ? · `nature-c012` Quelle plante géante d'Asie peut pousser de près d'un mètre par jour ?
+- **manchot** : `nature-a039` Quel oiseau de l'Antarctique, souvent confondu avec le pingouin, ne sait pas voler ? · `cinema-tv-a108` Quel oiseau est le héros du documentaire « La Marche de l'empereur » ?
+- **tigre** : `arts-litterature-b044` Dans « Le Livre de la jungle », quel animal est Shere Khan ? · `nature-a043` Quel est le plus grand félin du monde ?
+- **crocodile** : `arts-litterature-c076` Quel animal sert de logo à la marque Lacoste ? · `nature-a065` Quel animal complète l'expression « verser des larmes de… » ? · `arts-litterature-b043` Quel animal a avalé la main du capitaine Crochet ?
+- **renard** : `arts-litterature-a034` Quel animal demande au Petit Prince de l'apprivoiser ? · `nature-a096` Quel animal appelait-on « goupil » au Moyen Âge ?
+- **loup** : `nature-b001` Quel animal sauvage est l'ancêtre du chien ? · `langue-a004` De quel animal « voit-on la queue » quand on parle de lui ?
+- **saint-bernard** : `nature-b003` Quelle race de chien de montagne est souvent représentée avec un tonnelet au cou ? · `cinema-tv-b102` De quelle race est le gros chien du film « Beethoven » ?
+- **truffe** : `nature-b013` Comment appelle-t-on le bout du nez du chien ? · `nature-c065` Quel champignon de luxe cherche-t-on avec un chien ou un cochon ?
+- **moutons** : `langue-a009` À quels animaux « revient »-on quand on reprend le fil de la conversation ? · `nature-b015` Quels animaux le border collie est-il réputé garder ?
+- **bleue** : `langue-a064` De quelle couleur est une très grande peur, selon l'expression ? · `arts-litterature-a011` De quelle couleur est la barbe du terrible mari des contes de Perrault ? · `musique-a077` De quelle couleur est la maison de « San Francisco » chantée par Maxime Le Forestier ? · `nature-b018` De quelle couleur est la langue du chow-chow ?
+- **États-Unis** : `nature-b025` De quel pays vient le maine coon, l'un des plus grands chats domestiques ? · `musique-a044` Dans quel pays le chanteur Joe Dassin est-il né ?
+- **noir** : `nature-b026` De quelle couleur est le chat qui porte malheur, selon la superstition ? · `langue-a066` Quelle couleur « broie »-t-on quand on a le moral en berne ? · `musique-a084` Quel mot complète ce titre de Jeanne Mas : « En rouge et… » ? · `arts-litterature-c045` Quelle couleur le peintre Pierre Soulages a-t-il explorée toute sa vie ?
+- **bouc** : `nature-b033` Quel est le mâle de la chèvre ? · `langue-a022` Quel animal dit-on « émissaire » quand il paie pour les fautes des autres ?
+- **âne** : `langue-a008` Comment finit l'expression « passer du coq à… » ? · `nature-b038` Quel animal de la ferme brait ? · `cinema-tv-b035` Quel animal très bavard accompagne l'ogre Shrek ? · `arts-litterature-a019` De quel animal la princesse d'un conte de Perrault porte-t-elle la peau pour se cacher ?
+- **quatre** : `langue-a052` En combien coupe-t-on « les cheveux » quand on complique tout ? · `arts-litterature-b010` Combien sont les frères Dalton, ennemis de Lucky Luke ? · `musique-c037` Combien de cordes compte un violon ? · `nature-b043` Combien de poches compte l'estomac de la vache ?
+- **chèvre** : `arts-litterature-a041` Dans le conte d'Alphonse Daudet, quel animal de monsieur Seguin est mangé par le loup ? · `nature-b045` Quel animal fournit la laine cachemire ?
+- **canard** : `nature-b047` Avec l'oie, quel oiseau élève-t-on pour produire du foie gras ? · `langue-a005` Quel oiseau donne son nom à un très grand froid : « un froid de… » ?
+- **pie** : `langue-a010` Comment finit l'expression « bavard comme une… » ? · `nature-b062` Quel oiseau noir et blanc a la réputation de voler les objets brillants ?
+- **cygne** : `nature-b073` En quel oiseau se transforme le vilain petit canard du conte d'Andersen ? · `langue-a025` Quel oiseau donne son nom au « chant » qui désigne la dernière œuvre d'un artiste ?
+- **six** : `musique-c038` Combien de cordes compte une guitare classique ? · `nature-b076` Combien de pattes les insectes ont-ils ?
+- **hérisson** : `nature-b090` Quel petit mammifère du jardin se roule en boule pour dresser ses piquants ? · `cinema-tv-c105` Quel animal est Sonic, la mascotte bleue de Sega ?
+- **tournesol** : `nature-c021` Quelle grande fleur jaune se tourne vers le soleil ? · `arts-litterature-b007` Quel professeur dur d'oreille invente la fusée qui emmène Tintin sur la Lune ?
+- **fraise** : `nature-c042` Quel fruit rouge porte ses graines à l'extérieur ? · `sport-a081` Quel fruit déguste-t-on traditionnellement avec de la crème à Wimbledon ?
+- **carotte** : `cinema-tv-c051` Quel légume Bugs Bunny grignote-t-il en permanence ? · `nature-c050` Quel légume orange est censé rendre aimable ?
+- **citrouille** : `nature-c051` Quel gros légume orange creuse-t-on pour Halloween ? · `arts-litterature-a005` Quel légume la marraine de Cendrillon transforme-t-elle en carrosse ?
+- **artichaut** : `nature-c058` Quel légume breton mange-t-on feuille à feuille, jusqu'au cœur ? · `langue-a032` De quel légume a-t-on « le cœur » quand on tombe amoureux trop facilement ?
+- **sept** : `nature-c076` Combien de couleurs compte traditionnellement l'arc-en-ciel ? · `cinema-tv-c058` Combien de boules de cristal faut-il réunir dans « Dragon Ball » pour appeler le dragon ? · `sport-b072` Combien de joueurs une équipe de handball aligne-t-elle sur le terrain ?
+- **allumettes** : `arts-litterature-a018` Que vend la petite fille du conte d'Andersen dans la rue enneigée ? · `cinema-tv-a042` Dans « Le Dîner de cons », avec quoi François Pignon construit-il ses maquettes ?
+- **mouton** : `arts-litterature-a033` Complétez la demande du Petit Prince : « S'il vous plaît… dessine-moi un… » ? · `langue-a018` Quel animal « de Panurge » suit bêtement ce que font les autres ?
+- **madeleine** : `langue-a072` Comme quelle femme de la Bible pleure-t-on à chaudes larmes ? · `arts-litterature-a038` Quel petit gâteau trempé dans le thé réveille les souvenirs de Marcel Proust ?
+- **George Sand** : `musique-c019` Quelle romancière française a été la compagne de Chopin ? · `arts-litterature-a044` Quelle romancière a pris un prénom d'homme pour signer La Mare au diable ?
+- **trois** : `langue-a057` Comment finit le proverbe « Jamais deux sans… » ? · `arts-litterature-a060` Combien de coups frappe-t-on traditionnellement avant le lever du rideau au théâtre ? · `arts-litterature-c018` Combien d'étages ouverts au public la tour Eiffel compte-t-elle ?
+- **Liberté** : `cinema-tv-c073` Complétez le générique : « Tom Sawyer, c'est l'Amérique, le symbole de la… » ? · `arts-litterature-a094` Quel mot Paul Éluard écrit-il « sur mes cahiers d'écolier » dans son plus célèbre poème ?
+- **douze** : `arts-litterature-a095` Combien de syllabes compte un alexandrin ? · `musique-b092` Combien de points un pays donne-t-il à sa chanson préférée à l'Eurovision ?
+- **Baloo** : `arts-litterature-a105` Dans Le Livre de la jungle, comment s'appelle l'ours ami du héros ? · `musique-b078` Quel ours chante « Il en faut peu pour être heureux » ?
+- **rouge** : `sport-a003` De quelle couleur est le carton qui exclut un joueur de football ? · `arts-litterature-b017` De quelle couleur est le bonnet du Grand Schtroumpf ? · `arts-litterature-c074` De quelle couleur est la semelle des escarpins Louboutin ? · `cinema-tv-b049` De quelle couleur sont les souliers magiques de Dorothy dans « Le Magicien d'Oz » ?
+- **Gandalf** : `cinema-tv-b063` Quel magicien à longue barbe grise guide Frodon dans « Le Seigneur des anneaux » ? · `arts-litterature-b060` Quel magicien du « Seigneur des anneaux » est d'abord « le Gris », puis « le Blanc » ?
+- **James Bond** : `musique-b109` Quel agent secret britannique a son propre thème musical depuis 1962 ? · `arts-litterature-b076` Quel agent secret britannique a été créé par le romancier Ian Fleming ?
+- **chevalet** : `arts-litterature-c034` Comment appelle-t-on le support en bois sur lequel le peintre pose sa toile ? · `sport-c028` Au Scrabble, sur quel support chaque joueur range-t-il ses lettres ?
+- **bleu** : `cinema-tv-b015` De quelle couleur est la peau des Na'vi dans « Avatar » ? · `langue-a069` De quelle couleur est, dit-on, le sang des nobles ? · `arts-litterature-c044` Quelle couleur le peintre Yves Klein a-t-il rendue célèbre ? · `musique-b009` De quelle couleur sont les chaussures en daim chantées par Elvis Presley ?
+- **Montmartre** : `arts-litterature-c057` Sur quelle butte parisienne se dresse la basilique du Sacré-Cœur ? · `cinema-tv-a022` Dans quel quartier de Paris Amélie Poulain est-elle serveuse ? · `musique-a010` Dans quel quartier de Paris se déroule « La Bohème » d'Aznavour ?
+- **Moscou** : `arts-litterature-c064` Dans quelle ville se trouve la cathédrale Saint-Basile, aux bulbes multicolores ? · `musique-a039` Dans quelle ville se déroule la chanson « Nathalie » de Gilbert Bécaud ?
+- **Athéna** : `arts-litterature-c099` À quelle déesse grecque le Parthénon d'Athènes était-il dédié ? · `cinema-tv-c059` Quelle déesse grecque les Chevaliers du Zodiaque protègent-ils ?
+- **Marcel Cerdan** : `sport-b050` Quel boxeur français, grand amour d'Édith Piaf, est mort dans un accident d'avion en 1949 ? · `musique-a003` Pour quel champion de boxe Édith Piaf a-t-elle écrit « Hymne à l'amour » ?
+- **guitare** : `musique-b035` De quel instrument Jimi Hendrix était-il un virtuose ? · `musique-a007` De quel instrument Georges Brassens s'accompagnait-il sur scène ?
+- **Céline Dion** : `cinema-tv-b013` Quelle chanteuse interprète la chanson du film « Titanic » ? · `musique-a021` Pour quelle chanteuse québécoise Goldman a-t-il écrit « Pour que tu m'aimes encore » ?
+- **mer** : `cinema-tv-c087` À quel univers l'émission « Thalassa » était-elle consacrée ? · `musique-a037` Dans une chanson de Charles Trenet, qu'est-ce qu'on « voit danser le long des golfes clairs » ?
 - **Claude François** : `musique-a040` Quel chanteur a créé « Comme d'habitude », devenue « My Way » en anglais ? · `cinema-tv-a097` De quel chanteur Benoît Poelvoorde joue-t-il le sosie dans « Podium » ?
+- **Grèce** : `sport-b005` Dans quel pays sont nés les Jeux olympiques de l'Antiquité ? · `musique-a073` De quel pays vient la chanteuse Nana Mouskouri ?
+- **lapin** : `langue-a003` Quel animal « pose »-t-on à quelqu'un quand on ne vient pas au rendez-vous ? · `musique-a088` Dans une chanson de Chantal Goya, quel animal « a tué un chasseur » ?
 - **Brigitte Bardot** : `cinema-tv-a064` Quelle actrice française était surnommée « BB » ? · `musique-a095` Quelle actrice a chanté « La Madrague » ?
+- **chemise** : `langue-a049` Quel vêtement « mouille »-t-on quand on se donne beaucoup de mal ? · `musique-a099` Dans le tube du groupe Zebda, quel vêtement faut-il « tomber » ?
+- **langue** : `langue-a092` Où a-t-on « sur le bout » un mot que l'on n'arrive pas à retrouver ? · `musique-b005` Quelle partie du corps figure sur le logo des Rolling Stones ?
+- **Canada** : `sport-b095` Dans quel pays le hockey sur glace est-il le sport d'hiver national ? · `musique-b062` De quel pays le chanteur Justin Bieber est-il originaire ?
+- **Dark Vador** : `cinema-tv-b001` Qui est le père de Luke Skywalker dans « Star Wars » ? · `musique-b108` Quel méchant de Star Wars est accompagné par la « Marche impériale » ?
+- **étoile** : `cinema-tv-b082` Quelle forme ont les plaques en l'honneur des vedettes sur le trottoir de Hollywood Boulevard ? · `musique-c031` Quel titre porte un danseur au sommet de la hiérarchie de l'Opéra de Paris ?
+- **Argentine** : `sport-a031` Avec quel pays Lionel Messi a-t-il gagné la Coupe du monde en 2022 ? · `musique-c088` De quel pays le tango est-il originaire ?
+- **Brésil** : `musique-c089` De quel pays la samba est-elle originaire ? · `sport-a016` Dans quel pays se trouve le stade Maracanã ?
+- **vin** : `langue-a038` Comment finit l'expression « mettre de l'eau dans son… » ? · `musique-c111` Quelle boisson les « Chevaliers de la Table ronde » veulent-ils goûter dans la chanson ?
+- **coq** : `sport-a014` Quel oiseau est l'emblème des équipes de France de football et de rugby ? · `cinema-tv-a101` Quel animal de basse-cour est l'emblème de la société de cinéma Pathé ?
+- **oreilles** : `cinema-tv-b025` Grâce à quelle partie de son corps l'éléphant Dumbo peut-il voler ? · `cinema-tv-c030` Dans « Star Trek », quelle partie du corps de M. Spock est pointue ?
+- **nez** : `langue-a012` D'où « tire »-t-on les vers quand on fait parler quelqu'un ? · `cinema-tv-c027` Dans « Ma sorcière bien-aimée », que remue Samantha pour jeter un sort ?
+- **singe** : `langue-a017` Avec la monnaie de quel animal paie-t-on quand on ne paie pas vraiment ? · `cinema-tv-c069` Quel animal est Babouche, le compagnon de Dora l'exploratrice ?
+- **noire** : `sport-b091` De quelle couleur sont les pistes de ski les plus difficiles ? · `cinema-tv-c081` De quelle couleur sont les boules qu'il ne faut pas tirer dans le jeu « Motus » ?
+- **11** : `sport-a002` Combien de joueurs une équipe de football aligne-t-elle sur le terrain ? · `sport-a022` À combien de mètres du but se tire un penalty ?
+- **4** : `sport-a034` Tous les combien d'années a lieu la Coupe du monde de football ? · `sport-a068` Combien de tournois composent le Grand Chelem de tennis ? · `sport-c015` Au bridge, combien de joueurs s'assoient autour de la table ?
+- **fort** : `sport-b015` Complétez la devise olympique : « Plus vite, plus haut, plus… » ? · `langue-a102` Quel mot manque dans « La raison du plus … est toujours la meilleure » ?
+- **ciel** : `langue-a103` Quel mot manque dans le proverbe « Aide-toi, le … t'aidera » ? · `sport-c066` À la marelle, on part de la case « Terre » pour arriver à quelle case ?
 
 ## Détail des candidates écartées par le jury
 
-- `histoire-a012` écartée par le sélectionneur : doublon : l'énoncé de a013 contient le mot hiéroglyphes — Comment appelle-t-on l'écriture des anciens Égyptiens ? → **hiéroglyphes**
 - `histoire-a017` trop difficile — Quel pharaon, grand bâtisseur, a fait construire les temples d'Abou Simbel ? → **Ramsès II**
-- `histoire-a018` écartée par le sélectionneur : doublon : « phare d'Alexandrie » figure dans les propositions de a015 — Dans quelle ville d'Égypte se dressait le phare classé parmi les sept merveilles du monde ? → **Alexandrie**
 - `histoire-a024` écartée par le sélectionneur : plate : un simple chiffre, aucun plaisir — Tous les combien d'années avaient lieu les Jeux olympiques de l'Antiquité ? → **quatre**
 - `histoire-a029` trop difficile — Quel philosophe grec vivait, dit-on, dans un tonneau ? → **Diogène**
 - `histoire-a030` trop difficile — Quel conquérant de l'Antiquité montait un cheval nommé Bucéphale ? → **Alexandre le Grand**
@@ -51,22 +229,93 @@
 - `histoire-a053` écartée par le sélectionneur : plate ; le mot Gaule/Gaulois est partout dans le lot (a054, a057, a060) — Comment s'appelait le territoire de la France à l'époque romaine ? → **Gaule**
 - `histoire-a059` écartée par le sélectionneur : mal tournée : énoncé alambiqué, « tout comme le mot Gaulois » — Quel oiseau se dit « gallus » en latin, tout comme le mot « Gaulois » ? → **coq**
 - `histoire-a069` écartée par le sélectionneur : l'énoncé donne la réponse (Capétiens → Capet) — Quel roi, sacré en 987, a donné son nom à la dynastie des Capétiens ? → **Hugues Capet** · Réponse soufflée par « Capétiens » : aide ceux qui connaissent le nom. · Énoncé qui donne presque la réponse (Capétiens → Capet) : facile en carré.
-- `histoire-a070` écartée par le sélectionneur : doublon : a071, a072 et a073 citent les Vikings ; trop évidente — Quel peuple venu du Nord naviguait sur des drakkars ? → **Vikings**
 - `histoire-a077` écartée par le sélectionneur : définition de dictionnaire, l'énoncé contient déjà « pont » — Comment appelle-t-on le pont mobile qui se relève à l'entrée d'un château fort ? → **pont-levis**
 - `histoire-a080` écartée par le sélectionneur : mal tournée (« fête médiévale ») ; « duel » peut se défendre — Lors de quelle fête médiévale les chevaliers s'affrontaient-ils à la lance pour le spectacle ? → **tournoi**
 - `histoire-a081` écartée par le sélectionneur : deux réponses possibles : trouvères, que l'explication reconnaît — Comment appelait-on les poètes musiciens qui chantaient l'amour au Moyen Âge ? → **troubadours**
 - `histoire-a082` écartée par le sélectionneur : deux réponses possibles : « fou » (que l'explication emploie) et bouffon — Quel personnage était chargé de faire rire le roi à la cour ? → **bouffon**
-- `histoire-a084` écartée par le sélectionneur : doublon : l'énoncé de a085 donne Jérusalem — Quelle ville sainte les croisés voulaient-ils reprendre ? → **Jérusalem**
 - `histoire-a085` trop difficile — Quel sultan a repris Jérusalem aux croisés en 1187 ? → **Saladin**
 - `histoire-a091` écartée par le sélectionneur : troisième question Jeanne d'Arc, énoncé bancal, réponse dans a092 — De quelle ville Jeanne d'Arc est-elle surnommée « la Pucelle » ? → **Orléans**
-- `histoire-a099` écartée par le sélectionneur : doublon : l'explication de a062 donne Reims, ville du sacre — Dans quelle ville les rois de France étaient-ils sacrés ? → **Reims**
 - `histoire-a100` réponse peu connue du public — Quelle duchesse d'Aquitaine fut reine de France, puis reine d'Angleterre ? → **Aliénor** · Limite : Aliénor est peu connue du grand public, à garder seulement en niveau 3 avec propositions. · Réponse à la limite du connu pour le grand public.
 - `histoire-a103` écartée par le sélectionneur : l'énoncé donne la réponse (Robert de Sorbon → Sorbonne) — Quelle université parisienne doit son nom à Robert de Sorbon, son fondateur au XIIIe siècle ? → **Sorbonne** · Réponse quasi donnée par l’énoncé (Sorbon → Sorbonne) : très facile, pas bloquant. · Énoncé qui donne presque la réponse (Sorbon → Sorbonne).
 - `histoire-a107` trop difficile — Quel palais de Grenade a été bâti par les rois musulmans d'Espagne ? → **Alhambra**
+- `histoire-b001` écartée par le sélectionneur : « renouveau » souffle Renaissance ; Moyen Âge et Antiquité s'éliminent d'eux-mêmes — Quel nom porte la période de renouveau des arts née en Italie au XVe siècle ? → **Renaissance**
+- `histoire-b004` trop difficile — Quel animal, réputé vivre dans le feu, était l'emblème de François Ier ? → **salamandre**
+- `histoire-b009` écartée par le sélectionneur : l'énoncé souffle la réponse (Amerigo → Amérique) — Quel continent porte le prénom du navigateur Amerigo Vespucci ? → **Amérique**
+- `histoire-b017` trop difficile — Quel astronome polonais a affirmé que la Terre tourne autour du Soleil ? → **Copernic** · Énoncé un peu inexact (« le premier » : Aristarque l'avait dit dans l'Antiquité) mais « polonais » lève le doute ; Galilée très tentant en carré.
+- `histoire-b020` trop difficile — Quelle reine d'Écosse a été décapitée sur ordre de sa cousine Élisabeth Ire ? → **Marie Stuart**
+- `histoire-b021` trop difficile — Quel nom portait la flotte espagnole lancée contre l'Angleterre en 1588 ? → **Invincible Armada**
+- `histoire-b028` écartée par le sélectionneur : trop évidente, et l'explication de b026 cite les Trois Mousquetaires — Dans quel corps de soldats du roi servait le vrai d'Artagnan ? → **mousquetaires**
+- `histoire-b033` écartée par le sélectionneur : Dom Pérignon est une marque de champagne : l'énoncé donne la réponse — Quel vin pétillant le moine Dom Pérignon aurait-il mis au point ? → **champagne**
+- `histoire-b034` écartée par le sélectionneur : réponse longue à taper (machine à calculer / calculatrice / pascaline), propositions peu crédibles — Quelle machine Blaise Pascal a-t-il inventée à dix-neuf ans ? → **machine à calculer**
+- `histoire-b049` écartée par le sélectionneur : Angleterre / Royaume-Uni / Grande-Bretagne se défendent ; même thème que b048 dont l'énoncé souffle le sujet — Dans quel pays est née la révolution industrielle ? → **Angleterre**
+- `histoire-b052` trop difficile — Quelle capitale européenne a été détruite par un séisme en 1755 ? → **Lisbonne** · Corsé : peu de gens connaissent le séisme de 1755, mais la réponse est une capitale connue et devinable en carré.
+- `histoire-b062` écartée par le sélectionneur : plate : devise à compléter, aucun plaisir — Complétez la devise de la République : « Liberté, Égalité, … » ? → **Fraternité**
+- `histoire-b075` propositions à revoir — Quelle unité de longueur a été créée pendant la Révolution française ? → **mètre** · Pied, yard et mile sont des unités anglo-saxonnes ou anciennes : elles s'éliminent toutes seules face à « mètre ».
+- `histoire-b081` écartée par le sélectionneur : l'énoncé donne la réponse (examen des lycéens) ; brevet et certificat s'éliminent — Quel examen, passé chaque année par les lycéens, a été créé en 1808 ? → **baccalauréat**
+- `histoire-b085` écartée par le sélectionneur : dure, et « dernier à régner » se discute avec Napoléon III, sujet des deux questions suivantes — Quel roi, renversé en 1848, fut le dernier à régner sur la France ? → **Louis-Philippe**
+- `histoire-b087` écartée par le sélectionneur : réponse anachronique : élu sous le nom de Louis-Napoléon Bonaparte, pas Napoléon III ; forme exacte pénible à taper — Qui fut le premier président de la République française, élu en 1848 ? → **Napoléon III**
+- `histoire-b095` écartée par le sélectionneur : l'énoncé donne la réponse : la tour de Paris de 1889, c'est la tour Eiffel — Quel ingénieur a donné son nom à la tour bâtie à Paris pour l'Exposition de 1889 ? → **Eiffel**
+- `histoire-b101` écartée par le sélectionneur : pointue, Royaume-Uni ou Angleterre ; l'explication donne la réponse de b099 (Victoria) — Dans quel pays le premier timbre-poste a-t-il été émis, en 1840 ? → **Royaume-Uni**
+- `histoire-b105` trop difficile — Quel chancelier a unifié l'Allemagne en 1871 ? → **Bismarck**
+- `histoire-b110` écartée par le sélectionneur : plate : « ruée » appelle « vers l'or », aucune autre réponse pensable — Quel métal précieux a provoqué une ruée vers la Californie en 1848 ? → **or**
+- `histoire-b116` trop difficile — De quel animal le mot « vaccin » tire-t-il son nom ? → **vache**
+- `histoire-b119` écartée par le sélectionneur : Benz souffle la réponse ; moto, camion, tracteur s'éliminent d'eux-mêmes — Quel véhicule l'Allemand Carl Benz a-t-il fait breveter en 1886 ? → **automobile**
+- `histoire-c014` écartée par le sélectionneur : mal tournée : « type de véhicule » pour un wagon, propositions fantaisistes — Dans quel type de véhicule a été signé l'armistice de 1918 ? → **wagon**
+- `histoire-c028` trop difficile — Quel athlète noir américain a gagné quatre médailles d'or aux Jeux de Berlin en 1936 ? → **Jesse Owens**
+- `histoire-c035` écartée par le sélectionneur : propositions défendables : partisans, francs-tireurs — Comment appelait-on les groupes de résistants cachés dans les forêts et les montagnes ? → **maquis**
+- `histoire-c037` écartée par le sélectionneur : réponse longue à taper ; la moins accessible du bloc Résistance — Quelle chanson est devenue l'hymne de la Résistance française ? → **Le Chant des partisans**
+- `histoire-c048` trop difficile — Quel président américain a été élu quatre fois de suite ? → **Roosevelt**
+- `histoire-c054` écartée par le sélectionneur : plus pointue que le reste du lot (nom de code) — Quel nom de code portait le projet américain de bombe atomique ? → **Manhattan**
+- `histoire-c060` écartée par le sélectionneur : plate ; « Ve République » figure dans l'explication de c065 — Quelle République est née en France en 1958 ? → **Cinquième**
+- `histoire-c063` écartée par le sélectionneur : l'explication de c036 donne la réponse ; réponse pénible à taper — Dans quel village de Haute-Marne le général de Gaulle est-il enterré ? → **Colombey-les-Deux-Églises**
+- `histoire-c075` écartée par le sélectionneur : plate (septennat = 7) ; l'explication de c068 donne la réponse — Combien d'années durait le mandat du président français avant le quinquennat ? → **7 ans**
+- `histoire-c079` écartée par le sélectionneur : Médecins du monde, aussi fondée par des médecins français, peut se défendre ; réponse longue à taper — Quelle organisation humanitaire a été fondée en 1971 par des médecins français ? → **Médecins sans frontières**
+- `histoire-c087` écartée par le sélectionneur : la réponse est dans l'expression même (Petit Livre rouge), aucun plaisir — De quelle couleur était le célèbre Petit Livre de Mao ? → **rouge**
+- `histoire-c108` trop difficile — Combien d'années Nelson Mandela a-t-il passées en prison ? → **27**
+- `histoire-c113` écartée par le sélectionneur : propositions qui s'éliminent toutes seules (Victoria, Marie Stuart, Elizabeth Ire) — Quelle reine a été couronnée à Londres en 1953 ? → **Elizabeth II**
+- `geographie-a005` écartée par le sélectionneur : doublon : l'énoncé de a006 donne Notre-Dame ; Sacré-Cœur et Sainte-Chapelle ne sont pas des cathédrales — Quelle cathédrale parisienne a été ravagée par un incendie en 2019 ? → **Notre-Dame**
+- `geographie-a014` trop difficile — Quelle ville du Sud-Ouest est surnommée la « Belle Endormie » ? → **Bordeaux**
+- `geographie-a020` trop difficile — Quelle ville alsacienne possède un quartier appelé la « Petite Venise » ? → **Colmar**
+- `geographie-a028` écartée par le sélectionneur : propositions ratées : aucune n'est un îlot normand — Quel célèbre îlot rocheux de Normandie est surmonté d'une abbaye ? → **Mont-Saint-Michel**
+- `geographie-a029` écartée par le sélectionneur : propositions qui s'éliminent d'elles-mêmes (Égyptiens, Grecs) ; recoupe a031 — Quel peuple de l'Antiquité a construit le pont du Gard ? → **Romains**
+- `geographie-a043` écartée par le sélectionneur : plate : propositions qui s'éliminent, redondante avec a044 et a027 — Dans quel massif se trouvent les volcans d'Auvergne ? → **Massif central**
+- `geographie-a051` trop difficile — Quelle rivière rejoint la Seine juste avant Paris ? → **Marne**
+- `geographie-a054` trop difficile — Avec quel pays la France partage-t-elle sa plus longue frontière terrestre ? → **Brésil** · Vrai (Guyane), mais question piège : presque tout le monde dira Espagne, y compris en Carré.
+- `geographie-a055` trop difficile — Combien de pays ont une frontière terrestre avec la France métropolitaine ? → **8**
+- `geographie-a062` écartée par le sélectionneur : l'énoncé donne la réponse (« oiseau rose » → flamant rose) — Quel grand oiseau rose est l'emblème de la Camargue ? → **flamant rose**
+- `geographie-a064` écartée par le sélectionneur : plate ; trop de numéros de départements dans le lot (a064 à a068) — Quel département porte le numéro 75 ? → **Paris**
+- `geographie-a067` écartée par le sélectionneur : numéro de département pointu ; même explication que a065 — Quel département porte le numéro 01 ? → **Ain**
+- `geographie-a069` jugée ambiguë — Quel est le plus vaste département français ? → **Guyane** · Gironde se défend tout autant (plus vaste de métropole, et la Guyane est officiellement une collectivité unique) ; troisième question du lot reposant sur la Guyane.
+- `geographie-a076` écartée par le sélectionneur : Nouméa n'est pas une île ; Papeete déjà citée en a075 — Sur quelle île de Polynésie française se trouve la ville de Papeete ? → **Tahiti** · Nouméa est une ville de Nouvelle-Calédonie, pas une île de Polynésie : elle s'élimine toute seule.
+- `geographie-a088` écartée par le sélectionneur : Le Croisic se défend (mêmes marais), Noirmoutier hors département ; explication qui répète l'énoncé — Quelle ville de Loire-Atlantique est célèbre pour ses marais salants ? → **Guérande**
+- `geographie-a089` écartée par le sélectionneur : plate ; choucroute reprise en proposition de a090 — De quelle région la choucroute est-elle la grande spécialité ? → **Alsace**
+- `geographie-a091` écartée par le sélectionneur : plate : « quiche lorraine », la réponse est dans l'expression toute faite — Quelle région a donné son nom à la plus célèbre des quiches ? → **Lorraine**
+- `geographie-a097` écartée par le sélectionneur : réponse floue (volaille → poulet) ; la dinde de Bresse a aussi son AOC — Quelle volaille fait la renommée de la Bresse ? → **poulet**
+- `geographie-a101` écartée par le sélectionneur : « autoroute du Sud » est l'ancien nom officiel de l'A6 : proposition défendable, réponse longue à taper — Quel surnom donne-t-on à l'autoroute qui descend de Paris vers Marseille ? → **autoroute du Soleil**
+- `geographie-a103` écartée par le sélectionneur : plate : trop évidente, propositions sans enjeu — Quel massif montagneux abrite les stations de ski de Courchevel et de Val-d'Isère ? → **Alpes**
+- `geographie-a111` écartée par le sélectionneur : propositions ratées (pyramide, sphinx, colonne) ; obélisque déjà cité en a110 — Quel monument venu d'Égypte se dresse au centre de la place de la Concorde ? → **obélisque**
+- `geographie-b002` écartée par le sélectionneur : capitale triviale, la moins intéressante de la série — Quelle est la capitale de l'Allemagne ? → **Berlin**
+- `geographie-b013` écartée par le sélectionneur : plate : évidence sans enjeu — Quelle monnaie partagent la France, l'Allemagne, l'Italie et l'Espagne ? → **euro**
+- `geographie-b016` écartée par le sélectionneur : explication douteuse : Istanbul est plus peuplée que Moscou — Quelle est la capitale de la Russie ? → **Moscou** · Explication à retoucher : Istanbul est plus peuplée que Moscou ; dire « la plus peuplée des villes entièrement situées en Europe ».
+- `geographie-b019` écartée par le sélectionneur : doublon Amsterdam avec b093, plate — Dans quel pays se trouve la ville d'Amsterdam ? → **Pays-Bas**
+- `geographie-b035` écartée par le sélectionneur : réponse pénible à taper (République tchèque / Tchéquie) — De quel pays Prague est-elle la capitale ? → **République tchèque**
+- `geographie-b039` trop difficile — Quel est le plus long fleuve d'Europe ? → **Volga**
+- `geographie-b051` écartée par le sélectionneur : l'énoncé donne la réponse, propositions qui s'éliminent — Quel est le plus grand pays du monde, à cheval sur l'Europe et l'Asie ? → **Russie**
+- `geographie-b054` trop difficile — Combien de langues nationales compte la Suisse ? → **4**
+- `geographie-b055` écartée par le sélectionneur : plate : fausse proposition gag, aucun plaisir — Quelle est la langue officielle de l'Autriche ? → **allemand**
+- `geographie-b063` trop difficile — Quelle est la capitale du pays de Galles ? → **Cardiff**
+- `geographie-b068` écartée par le sélectionneur : explication douteuse : la ligne verte de Nicosie date de 1964, pas de 1974 — Quelle île de la Méditerranée est partagée entre Grecs et Turcs ? → **Chypre** · Explication approximative : la ligne verte coupe Nicosie depuis 1964, la partition de l’île date de 1974.
+- `geographie-b079` écartée par le sélectionneur : l'énoncé donne la réponse (hamburger → Hambourg) — Quelle ville allemande a donné son nom au hamburger ? → **Hambourg**
+- `geographie-b086` écartée par le sélectionneur : plate, troisième question de monnaie, réponse ambiguë à taper (franc / franc suisse) — Quelle est la monnaie de la Suisse ? → **franc suisse**
+- `geographie-b094` écartée par le sélectionneur : plus pointue, Anvers et Hambourg défendables pour le public, explication creuse — Quelle ville des Pays-Bas possède le plus grand port d'Europe ? → **Rotterdam**
+- `geographie-b097` trop difficile — Quel pays a pour capitale Sofia ? → **Bulgarie**
+- `geographie-b098` écartée par le sélectionneur : plate : couleur de drapeau sans intérêt — Quelle couleur accompagne le blanc sur le drapeau grec ? → **bleu**
+- `geographie-b104` écartée par le sélectionneur : l'énoncé donne la réponse (bolognaise → Bologne) — Quelle ville italienne a donné son nom à la sauce bolognaise ? → **Bologne** · L’énoncé souffle presque la réponse (bolognaise → Bologne) ; acceptable en niveau 1.
+- `geographie-b108` écartée par le sélectionneur : plate : les propositions s'éliminent d'elles-mêmes — Quel océan borde le Portugal ? → **Atlantique**
+- `geographie-b109` écartée par le sélectionneur : doublon de b026/b027 (Genève, Zurich), et plate — Dans quel pays se trouvent les villes de Zurich, Genève et Bâle ? → **Suisse**
 - `geographie-c006` écartée par le sélectionneur : trop évidente, aucune hésitation possible — Dans quel pays se trouve la Grande Muraille ? → **Chine**
 - `geographie-c010` trop difficile — Quelle est la capitale de l'Australie ? → **Canberra**
 - `geographie-c017` écartée par le sélectionneur : plate, 4e question sur l'Égypte du lot — Quel fleuve traverse l'Égypte ? → **Nil**
-- `geographie-c022` écartée par le sélectionneur : réponse donnée par l'explication de c038 (Hawaï, cinquantième État) — Combien d'étoiles compte le drapeau des États-Unis ? → **50** · Beaucoup de Français croient à 52 étoiles : la proposition 52 piège fort, d où un carré à peine au-dessus du cash.
 - `geographie-c029` trop difficile — Quelle est la capitale de la Nouvelle-Zélande ? → **Wellington**
 - `geographie-c045` écartée par le sélectionneur : explication inexacte : Mosi-oa-Tunya signifie « la fumée qui gronde », pas « le tonnerre de fumée » ; propositions plates (prénoms de reines) — Quelle reine a donné son nom aux plus célèbres chutes d'Afrique ? → **Victoria**
 - `geographie-c053` écartée par le sélectionneur : la réponse est dans l'énoncé (Algérie → Alger) ; Tunis s'élimine seule — Quelle est la capitale de l'Algérie ? → **Alger**
@@ -87,7 +336,25 @@
 - `geographie-c103` écartée par le sélectionneur : plate : propositions faibles (lune, comète), détail de drapeau sans enjeu — Quel astre figure au centre du drapeau de l'Argentine ? → **soleil**
 - `geographie-c108` écartée par le sélectionneur : plate, fait doublon avec c003/c109 sur les océans — Quel océan sépare l'Amérique de l'Europe et de l'Afrique ? → **Atlantique**
 - `geographie-c109` écartée par le sélectionneur : plate : quasi-définition (Arctique = pôle Nord), 3e question sur les océans — Quel océan entoure le pôle Nord ? → **Arctique**
-- `sciences-b006` écartée par le sélectionneur : même fait que b005, dont l'explication donne la réponse — Quelle ancienne planète a été reclassée en planète naine en 2006 ? → **Pluton**
+- `sciences-a001` écartée par le sélectionneur : trop évidente, niveau maternelle, aucun plaisir — Quel organe pompe le sang dans tout le corps ? → **cœur**
+- `sciences-a008` écartée par le sélectionneur : plate : définition, propositions peu crédibles (prostate) — Dans quel organe l'urine est-elle stockée ? → **vessie**
+- `sciences-a019` écartée par le sélectionneur : doublon de a020 (annulaire/auriculaire, chacune sert de leurre à l'autre) ; a020 a la meilleure anecdote — Quel doigt porte traditionnellement l'alliance ? → **annulaire**
+- `sciences-a024` trop difficile — Quel petit rongeur a donné son nom au mot « muscle » ? → **souris**
+- `sciences-a028` écartée par le sélectionneur : plate : définition de dictionnaire (la sueur) — Quel liquide la peau sécrète-t-elle pour refroidir le corps ? → **sueur**
+- `sciences-a031` écartée par le sélectionneur : plate, et les fausses propositions (grain de beauté, vergeture) sont absurdes — Quelle cicatrice le cordon ombilical laisse-t-il au milieu du ventre ? → **nombril**
+- `sciences-a032` écartée par le sélectionneur : plate : définition de dictionnaire, redondante avec a033 sur les sens — Quel sens permet de sentir les odeurs ? → **odorat**
+- `sciences-a033` écartée par le sélectionneur : plate : définition de dictionnaire (sourd = ouïe) — Quel sens perd une personne qui devient sourde ? → **ouïe**
+- `sciences-a038` écartée par le sélectionneur : proposition « noir » défendable face à « marron » ; statistique floue — Quelle est la couleur d'yeux la plus répandue dans le monde ? → **marron**
+- `sciences-a050` écartée par le sélectionneur : plate : évidence, doublon thématique avec a047-a049 sur les dents — Quelle maladie des dents est favorisée par le sucre ? → **carie**
+- `sciences-a052` écartée par le sélectionneur : doublon de a054 : son explication (« contre le scorbut ») donne la réponse de a054, et la question est plate — Quelle vitamine fait la réputation des oranges et des kiwis ? → **vitamine C** · Recoupe a054 (vitamine C/scorbut) : l explication de a052 donne la réponse de a054.
+- `sciences-a069` écartée par le sélectionneur : trop évidente, énoncé qui dit tout ; explication sans intérêt — Quelle maladie apparue en Chine fin 2019 a provoqué des confinements dans le monde entier ? → **Covid-19**
+- `sciences-a077` écartée par le sélectionneur : la proposition « moustique tigre » de a076 donne la réponse ; doublon moustique avec a064/a076 — Quel félin a donné son nom au moustique rayé arrivé en France dans les années 2000 ? → **tigre**
+- `sciences-a078` écartée par le sélectionneur : la réponse est dans le mot « quarantaine » : aucun enjeu — Combien de jours durait à l'origine une quarantaine ? → **40** · L énoncé souffle la réponse (quarantaine = 40) ; question-devinette, acceptable.
+- `sciences-a094` écartée par le sélectionneur : plate : évidence sans plaisir (neuf mois) — Combien de mois dure une grossesse ? → **neuf**
+- `sciences-a097` écartée par le sélectionneur : plate : définition de dictionnaire d'un métier — Quel médecin soigne les enfants ? → **pédiatre**
+- `sciences-a099` trop difficile — Dans quel pays a eu lieu la première greffe du cœur, en 1967 ? → **Afrique du Sud** · Au plancher du niveau 3 : réponse connue mais fait peu su.
+- `sciences-a100` trop difficile — Combien de chromosomes contient une cellule humaine ? → **46** · Le piège 23 attire beaucoup en carré.
+- `sciences-a107` écartée par le sélectionneur : propositions ratées : gaucher, droitier, bilingue s'éliminent d'elles-mêmes — Comment appelle-t-on une personne aussi habile de la main gauche que de la droite ? → **ambidextre**
 - `sciences-b021` trop difficile — Quel gaz constitue l'essentiel du Soleil ? → **hydrogène**
 - `sciences-b040` écartée par le sélectionneur : trop évidente, et l'explication de b039 donne le 29 février — Quel mois gagne un jour les années bissextiles ? → **février**
 - `sciences-b042` écartée par le sélectionneur : trop évidente, aucun enjeu — Dans quelle direction le Soleil se lève-t-il ? → **est**
@@ -107,6 +374,140 @@
 - `sciences-b108` écartée par le sélectionneur : calcul mental (table de multiplication), pas de la culture — Combien font 7 fois 8 ? → **56**
 - `sciences-b109` écartée par le sélectionneur : comptage de zéros, plate — Combien de zéros faut-il pour écrire un milliard ? → **9**
 - `sciences-b110` écartée par le sélectionneur : conversion de chiffres romains, plate — Quel nombre la lettre L représente-t-elle en chiffres romains ? → **50**
+- `sciences-c004` écartée par le sélectionneur : doublon de c003 (son énoncé donne « morse ») ; propositions SMS/RAS/SAV s'éliminent seules — Quel signal de détresse de trois lettres s'envoie en morse ? → **SOS**
+- `sciences-c006` trop difficile — Quel ingénieur français a conçu l'armature intérieure de la statue de la Liberté ? → **Eiffel**
+- `sciences-c012` trop difficile — Quel mot Clément Ader a-t-il inventé pour désigner sa machine volante ? → **avion**
+- `sciences-c019` écartée par le sélectionneur : plate : sigle évident, propositions inventées qui s'éliminent seules — Que signifie le sigle TGV ? → **train à grande vitesse**
+- `sciences-c023` écartée par le sélectionneur : plate : aucune surprise, propositions hors sujet (EDF, SNCM) — Quelle entreprise publique fait rouler les trains en France ? → **SNCF**
+- `sciences-c032` écartée par le sélectionneur : doublon de c031 : mêmes termes de marine croisés dans les propositions — Comment appelle-t-on l'avant d'un bateau ? → **proue**
+- `sciences-c038` écartée par le sélectionneur : plate : sigle à développer, propositions fabriquées sans crédibilité — Que signifient les trois lettres « www » au début d'une adresse Internet ? → **World Wide Web**
+- `sciences-c046` écartée par le sélectionneur : plate : définition de dictionnaire — Comment appelle-t-on un programme malveillant qui infecte un ordinateur et se propage ? → **virus**
+- `sciences-c053` écartée par le sélectionneur : trop évidente : l'indice « petit rongeur » ne laisse aucun doute — Quel accessoire d'ordinateur porte le nom d'un petit rongeur ? → **souris**
+- `sciences-c055` écartée par le sélectionneur : plate : développer un sigle, fausses propositions fantaisistes — Que signifient les lettres IA en informatique ? → **intelligence artificielle**
+- `sciences-c062` écartée par le sélectionneur : paternité disputée (Dethloff en Allemagne, Arimura au Japon) : deux fausses propositions se défendent — Dans quel pays la carte à puce a-t-elle été inventée ? → **France** · Paternité contestée : brevets allemands (Dethloff/Gröttrup, 1968) et japonais (Arimura, 1970) avant Moreno (1974), et Allemagne et Japon figurent justement parmi les fausses propositions.
+- `sciences-c067` écartée par le sélectionneur : l'énoncé donne la réponse : « ondes » → micro-ondes — Quel appareil de cuisine réchauffe les plats grâce à des ondes ? → **micro-ondes**
+- `sciences-c073` écartée par le sélectionneur : plate : définition de dictionnaire, « microbes » souffle « microscope » — Quel instrument permet d'observer des microbes invisibles à l'œil nu ? → **microscope**
+- `sciences-c080` trop difficile — De quelle nationalité est Ernő Rubik, l'inventeur du célèbre cube ? → **hongroise** · Limite : on connaît le cube, pas son inventeur ; se joue en devinette au carré.
+- `sciences-c083` écartée par le sélectionneur : l'énoncé donne la réponse : Pasteur → pasteurisation — Quel procédé de conservation du lait porte le nom de Louis Pasteur ? → **pasteurisation** · L'énoncé souffle presque la réponse.
+- `sciences-c085` trop difficile — Que signifie en italien le nom du scooter Vespa ? → **guêpe**
+- `sciences-c088` écartée par le sélectionneur : plate : définition, « coussin qui se gonfle » = airbag, propositions s'éliminent — Quel coussin de sécurité se gonfle en une fraction de seconde en cas de choc en voiture ? → **airbag**
+- `sciences-c090` trop difficile — Quelle ville italienne a donné son nom au jean ? → **Gênes**
+- `sciences-c091` trop difficile — La tour Eiffel a été construite pour fêter le centenaire de quel événement ? → **Révolution française**
+- `sciences-c093` trop difficile — Quel animal de ferme a volé en montgolfière en 1783 avec un canard et un coq ? → **mouton**
+- `sciences-c095` trop difficile — Quelle ville américaine est surnommée « Motor City », la capitale de l'automobile ? → **Détroit**
+- `sciences-c098` écartée par le sélectionneur : mal tournée : « invention ronde » donne la réponse, propositions s'éliminent — Quelle invention ronde, apparue il y a plus de 5 000 ans, a révolutionné les transports ? → **roue**
+- `sciences-c099` écartée par le sélectionneur : l'énoncé donne la réponse : Apple veut dire pomme — Quel fruit croqué sert de logo à la marque Apple ? → **pomme** · Réponse soufflée par le nom de la marque : très facile.
+- `sciences-c102` écartée par le sélectionneur : plate : développer une lettre, aucun plaisir — Que signifie le « e » du mot e-mail ? → **électronique**
+- `nature-a006` écartée par le sélectionneur : plate, trop évidente ; troisième question sur un cri dans le lot — Comment appelle-t-on le cri du lion ? → **rugissement**
+- `nature-a032` écartée par le sélectionneur : plate, et propositions ratées (oursin, ourset s'éliminent d'elles-mêmes) — Comment appelle-t-on le petit de l'ours ? → **ourson**
+- `nature-a034` écartée par le sélectionneur : plate, cinquième « petit de… » de suite ; renardon/goupillon inventés, recoupe a096 — Comment appelle-t-on le petit du renard ? → **renardeau**
+- `nature-a035` écartée par le sélectionneur : l'explication cite les marcassins et donne la réponse de a031 ; « laie » est la plus pointue de la série — Comment appelle-t-on la femelle du sanglier ? → **laie**
+- `nature-a038` trop difficile — De quelle couleur est la peau de l'ours polaire, sous sa fourrure ? → **noire** · Anecdote de quiz pure : devinable seulement par contre-pied, limite pour le niveau 3.
+- `nature-a051` trop difficile — Quel est le plus grand félin du continent américain ? → **jaguar**
+- `nature-a052` écartée par le sélectionneur : deux réponses possibles : le bonobo est tout aussi proche de l'homme — Quel singe est considéré comme le plus proche cousin de l'homme ? → **chimpanzé**
+- `nature-a057` écartée par le sélectionneur : « à carapace » élimine toutes les fausses propositions — Quel reptile à carapace peut vivre plus de cent ans ? → **tortue**
+- `nature-a059` trop difficile — Combien de cœurs possède une pieuvre ? → **trois** · Anecdote de quiz pure, limite pour le niveau 3 (moins d une personne sur deux avec propositions).
+- `nature-a063` écartée par le sélectionneur : définition de dictionnaire, aucun plaisir — Comment appelle-t-on un animal qui ne mange que des végétaux ? → **herbivore**
+- `nature-a064` écartée par le sélectionneur : définition de dictionnaire ; « gourmand » s'élimine tout seul — Comment appelle-t-on un animal qui mange de tout, comme l'ours ou l'homme ? → **omnivore** · La proposition « gourmand » est une blague, pas de même nature que les autres.
+- `nature-a079` écartée par le sélectionneur : pointue et plate : vocabulaire de l'abri du castor — Comment appelle-t-on l'abri que le castor construit sur l'eau ? → **hutte** · Risque de réponse « barrage » chez le public : le castor est surtout connu pour ses barrages, « abri » seul oriente vers hutte mais à cash beaucoup diront barrage.
+- `nature-a081` écartée par le sélectionneur : l'énoncé donne la réponse (T. rex = tyrannosaure) — Quel célèbre dinosaure carnivore est surnommé le T. rex ? → **tyrannosaure**
+- `nature-a082` écartée par le sélectionneur : deux réponses possibles : l'explication dit elle-même que c'est un cachalot — Dans le célèbre roman de Herman Melville, quel animal est Moby Dick ? → **baleine**
+- `nature-a083` écartée par le sélectionneur : l'énoncé écarte lui-même la proposition « poissons » ; question scolaire — Le dauphin n'est pas un poisson : à quel grand groupe d'animaux appartient-il ? → **mammifères**
+- `nature-a098` écartée par le sélectionneur : « renard » se défend (rusé comme un renard) ; expression sans enjeu — Quel animal complète l'expression « malin comme un… » ? → **singe**
+- `nature-b014` écartée par le sélectionneur : plate ; chiffre de l'explication douteux — Quel est le sens le plus développé chez le chien ? → **odorat**
+- `nature-b017` écartée par le sélectionneur : la réponse est dans le nom (Yorkshire), sans intérêt — De quel pays vient le yorkshire, petit chien à poil long ? → **Angleterre**
+- `nature-b020` réponse peu connue du public — Comment appelle-t-on les moustaches du chat ? → **vibrisses**
+- `nature-b030` écartée par le sélectionneur : en français on dit aussi « sept vies » : proposition défendable — Selon le dicton, combien de vies le chat a-t-il ? → **neuf** · En France on dit aussi couramment que le chat a « sept vies » (tradition latine) ; « sept » est d'ailleurs la première fausse proposition.
+- `nature-b036` écartée par le sélectionneur : doublon de b035 (jars/oison se répondent dans les propositions) — Comment appelle-t-on le petit de l'oie ? → **oison**
+- `nature-b037` écartée par le sélectionneur : propositions ratées (lapinot, lapinou s'éliminent d'elles-mêmes) — Comment appelle-t-on le petit du lapin ? → **lapereau**
+- `nature-b042` écartée par le sélectionneur : deux réponses possibles (mulet ou mule) ; bardot en proposition, trop pointu — Quel animal naît de l'union d'un âne et d'une jument ? → **mulet**
+- `nature-b049` écartée par le sélectionneur : la réponse est dans l'énoncé (maréchal-ferrant → fer) — Que cloue le maréchal-ferrant sous les sabots du cheval ? → **fer**
+- `nature-b054` écartée par le sélectionneur : assez pointue, et « velle » (jeune femelle) peut se défendre — Comment appelle-t-on une jeune vache qui n'a pas encore eu de veau ? → **génisse**
+- `nature-b059` écartée par le sélectionneur : la réponse est dans le nom (canari → Canaries), plate — De quel archipel le canari tire-t-il son nom ? → **Canaries**
+- `nature-b065` propositions à revoir — Quel rapace nocturne porte des aigrettes sur la tête, contrairement à la chouette ? → **hibou** · Les trois fausses propositions sont des rapaces diurnes, alors que l'énoncé dit « nocturne » : elles s'éliminent toutes seules.
+- `nature-b074` écartée par le sélectionneur : la réponse est dans le nom (col-vert), plate — De quelle couleur est la tête du canard colvert mâle ? → **verte**
+- `nature-b092` écartée par le sélectionneur : classification scolaire, réponse donnée par b076 (araignée) et pénible — À quelle classe d'animaux, différente des insectes, appartiennent les araignées ? → **arachnides**
+- `nature-b101` écartée par le sélectionneur : « muet comme une tombe » existe aussi : fausse proposition défendable — Complétez l'expression : « muet comme une… » ? → **carpe** · « Muet comme une tombe » est une expression tout aussi courante, et « tombe » figure parmi les fausses propositions.
+- `nature-b102` écartée par le sélectionneur : lamproie, elle aussi en forme de serpent, est une proposition défendable — Quel poisson de nos rivières a un corps allongé comme celui d'un serpent ? → **anguille** · La lamproie a elle aussi un corps allongé de serpent et vit dans nos rivières : la proposition est défendable.
+- `nature-b105` réponse peu connue du public — Quel poisson géant à moustaches, présent dans nos fleuves, peut dépasser deux mètres ? → **silure**
+- `nature-b106` propositions à revoir — Comment appelle-t-on un très jeune poisson ? → **alevin** · « Civelle » désigne bien un très jeune poisson (jeune anguille) et « fretin » de petits poissons : deux fausses propositions se défendent.
+- `nature-b108` écartée par le sélectionneur : définition de dictionnaire, plate — Comment appelle-t-on l'élevage des poissons ? → **pisciculture**
+- `nature-c009` trop difficile — Quel conifère des Alpes perd toutes ses aiguilles en automne ? → **mélèze**
+- `nature-c014` trop difficile — Quel arbre tropical fournit le latex qui donne le caoutchouc naturel ? → **hévéa**
+- `nature-c023` écartée par le sélectionneur : proposition défendable : on effeuille aussi la pâquerette — Quelle fleur effeuille-t-on en disant « un peu, beaucoup, passionnément » ? → **marguerite**
+- `nature-c026` trop difficile — Quelle plante piquante est l'emblème de l'Écosse ? → **chardon**
+- `nature-c028` trop difficile — Quel légume est l'emblème du pays de Galles ? → **poireau**
+- `nature-c032` trop difficile — À quelle famille de fleurs la vanille appartient-elle ? → **orchidées**
+- `nature-c033` trop difficile — De quelle fleur tire-t-on le safran ? → **crocus**
+- `nature-c038` écartée par le sélectionneur : trop évidente, aucune hésitation possible — Combien de feuilles doit avoir un trèfle pour porter bonheur ? → **quatre**
+- `nature-c044` écartée par le sélectionneur : la réponse est dans l'énoncé (pruneau → prune) — Quel fruit fait-on sécher pour obtenir un pruneau ? → **prune**
+- `nature-c047` jugée fausse — De quel fruit la conférence et la williams sont-elles des variétés ? → **poire** · Question et réponse justes, mais l'explication se trompe de date : la conférence de la poire de Londres où elle fut primée date de 1885, pas 1895.
+- `nature-c062` trop difficile — Avec quelle plante mexicaine fabrique-t-on la tequila ? → **agave**
+- `nature-c064` écartée par le sélectionneur : réponse pénible à taper, « amanite » seule serait déjà juste — Quel champignon rouge à points blancs illustre les livres de contes ? → **amanite tue-mouches**
+- `nature-c066` écartée par le sélectionneur : l'énoncé donne la réponse (capitale française), réponse longue à taper — Quel champignon blanc très courant porte le nom de la capitale française ? → **champignon de Paris**
+- `nature-c072` écartée par le sélectionneur : plate, et le mot « sève » figure dans l'énoncé de c004 et l'explication de c017 — Comment appelle-t-on le liquide qui circule dans les plantes ? → **sève**
+- `nature-c074` écartée par le sélectionneur : plate : question de calendrier, aucun plaisir — En quel mois le printemps commence-t-il ? → **mars**
+- `nature-c077` trop difficile — Quelle échelle mesure la force du vent ? → **Beaufort**
+- `nature-c085` écartée par le sélectionneur : plate : couleur de l'émeraude, trop évidente, et c086/c089 la citent en proposition — De quelle couleur est l'émeraude ? → **vert**
+- `nature-c087` écartée par le sélectionneur : plate : troisième question de couleur de pierre du lot — De quelle couleur est l'améthyste ? → **violet**
+- `nature-c092` écartée par le sélectionneur : définition de dictionnaire, propositions qui s'éliminent d'elles-mêmes — Comment appelle-t-on les restes d'animaux ou de plantes conservés dans la roche ? → **fossiles**
+- `nature-c094` écartée par le sélectionneur : mal tournée : la serre n'est pas un « nom de jardinier », propositions farfelues — Quel phénomène, au nom de jardinier, retient la chaleur du Soleil autour de la Terre ? → **effet de serre**
+- `nature-c095` écartée par le sélectionneur : plate : « éolienne » se déduit sans culture, propositions qui s'éliminent — Quelle énergie renouvelable utilise la force du vent ? → **éolienne**
+- `nature-c103` écartée par le sélectionneur : propositions ratées (quasi-synonymes ou blague), réponse longue à taper — Que signifient les lettres AB sur les étiquettes des aliments ? → **agriculture biologique**
+- `nature-c107` écartée par le sélectionneur : définition de dictionnaire, mot abstrait sans plaisir — Quel mot désigne la variété des espèces vivantes sur Terre ? → **biodiversité**
+- `nature-c108` écartée par le sélectionneur : plate : « algues vertes », réponse devinable, sujet peu réjouissant — De quelle couleur sont les algues qui envahissent certaines plages bretonnes ? → **vertes**
+- `nature-c109` écartée par le sélectionneur : définition de dictionnaire — Comment appelle-t-on la science des plantes ? → **botanique**
+- `nature-c117` écartée par le sélectionneur : proposition défendable : la moutarde colore aussi les champs en jaune et donne une huile — Quelle plante colore les champs en jaune vif au printemps et donne une huile ? → **colza**
+- `nature-c118` écartée par le sélectionneur : recoupe c056 (orge et malt en propositions) ; blé et seigle défendables pour bière et whisky — Quelle céréale fournit le malt de la bière et du whisky ? → **orge**
+- `arts-litterature-a001` propositions à revoir — Dans la fable de La Fontaine, quel oiseau tient un fromage dans son bec ? → **corbeau** · « renard » n'est pas un oiseau : en Duo il ne reste que corbeau face à un non-oiseau, la réponse se donne toute seule.
+- `arts-litterature-a007` écartée par le sélectionneur : plate : la réponse est dans le titre, doublon Blanche-Neige avec a008 — Combien de nains recueillent Blanche-Neige dans leur maison ? → **sept**
+- `arts-litterature-a026` écartée par le sélectionneur : définition de dictionnaire, et « fable » figure dans les énoncés a001 et a002 — Comment appelle-t-on un court récit avec des animaux qui se termine par une morale ? → **fable**
+- `arts-litterature-a029` écartée par le sélectionneur : énoncé mal tourné, question piège sur un simple comptage — Avec d'Artagnan, combien de héros compte en réalité Les Trois Mousquetaires ? → **quatre**
+- `arts-litterature-a043` écartée par le sélectionneur : l'énoncé souffle la réponse (Poil de Carotte = roux) — De quelle couleur sont les cheveux du jeune héros surnommé Poil de Carotte ? → **roux** · L'énoncé souffle la réponse (carotte) : très facile, un peu plate.
+- `arts-litterature-a045` trop difficile — Quel roman Françoise Sagan a-t-elle publié à dix-huit ans ? → **Bonjour tristesse** · Corsée : réponse connue surtout des plus de 40 ans.
+- `arts-litterature-a059` écartée par le sélectionneur : définition de dictionnaire, plate — Quel genre théâtral, opposé à la comédie, se termine généralement par la mort du héros ? → **tragédie** · Farce, vaudeville et pantomime sont des genres comiques ou légers : ils s'éliminent d'eux-mêmes ; « drame » manque comme vraie tentation.
+- `arts-litterature-a068` écartée par le sélectionneur : troisième question sur Don Quichotte ; propositions non espagnoles qui s'éliminent seules — Quel écrivain espagnol a écrit Don Quichotte ? → **Cervantes**
+- `arts-litterature-a097` propositions à revoir — Comment appelle-t-on le très court poème japonais de trois vers ? → **haïku** · Origami, kabuki et ikebana ne sont pas des poèmes : propositions pas de même nature, éliminables sans connaître le haïku.
+- `arts-litterature-a098` écartée par le sélectionneur : définition de dictionnaire, plate — Comment appelle-t-on le récit qu'un auteur fait de sa propre vie ? → **autobiographie**
+- `arts-litterature-a099` écartée par le sélectionneur : plate, vocabulaire plus que culture, propositions hors sujet — Quel mot anglais désigne un livre qui se vend à un très grand nombre d'exemplaires ? → **best-seller**
+- `arts-litterature-b014` écartée par le sélectionneur : propositions ratées : toutes s'éliminent, le cri est « Houba houba » — Quel cri pousse le Marsupilami ? → **Houba**
+- `arts-litterature-b034` trop difficile — Quel dessinateur a illustré « Le Petit Nicolas » ? → **Sempé**
+- `arts-litterature-b036` écartée par le sélectionneur : plate : trop évidente — Quel animal est Babar ? → **éléphant**
+- `arts-litterature-b041` trop difficile — Quel écrivain anglais a imaginé « Alice au pays des merveilles » ? → **Lewis Carroll**
+- `arts-litterature-b049` écartée par le sélectionneur : plate : trop évidente — Quel aliment Winnie l'ourson adore-t-il par-dessus tout ? → **miel**
+- `arts-litterature-b050` trop difficile — De quel pays d'Amérique du Sud vient l'ours Paddington ? → **Pérou**
+- `arts-litterature-b056` écartée par le sélectionneur : plate (un chiffre), « huit » défendable avec L'Enfant maudit, 4e question Harry Potter — Combien de tomes compte la saga Harry Potter ? → **sept**
+- `arts-litterature-b063` écartée par le sélectionneur : pointue pour les non-fans, « Le Nord se souvient » défendable, réponse pénible à taper — Quelle est la devise de la maison Stark dans « Le Trône de fer » ? → **L'hiver vient** · Devise connue des seuls lecteurs ou spectateurs de la saga ; la formule française exacte ne dit rien au grand public, qui reste muet sans propositions.
+- `arts-litterature-b071` écartée par le sélectionneur : proposition défendable : Poirot enquête aussi dans « Le Train bleu » — Dans quel train de luxe Hercule Poirot enquête-t-il sur un crime célèbre ? → **Orient-Express**
+- `arts-litterature-b075` écartée par le sélectionneur : doublon : l'énoncé donne la réponse de b074 (Maigret) — De quel pays le romancier Georges Simenon, père de Maigret, est-il originaire ? → **Belgique**
+- `arts-litterature-b080` écartée par le sélectionneur : propositions ratées : aucune fausse région n'est en Roumanie — De quelle région de Roumanie le comte Dracula est-il originaire ? → **Transylvanie** · L'énoncé précise « région de Roumanie » : Bavière, Sibérie et Toscane s'éliminent toutes seules, le carré est donné.
+- `arts-litterature-b081` écartée par le sélectionneur : réponse pénible à taper (« le savant »), formulation floue — Dans le roman « Frankenstein », quel personnage porte ce nom ? → **le savant**
+- `arts-litterature-b085` écartée par le sélectionneur : mal tournée : « dans quel pays a été écrit » est bancal, fait peu central — Dans quel pays a été écrit le roman « La Planète des singes » ? → **France**
+- `arts-litterature-b086` écartée par le sélectionneur : plate : évidence sans plaisir — De quel pays viennent les mangas ? → **Japon**
+- `arts-litterature-b088` écartée par le sélectionneur : réponse pénible à taper (Son Goku / Sangoku / Goku) — Comment s'appelle le héros du manga « Dragon Ball » ? → **Son Goku**
+- `arts-litterature-b092` écartée par le sélectionneur : plate, propositions qui s'éliminent d'elles-mêmes — Quelle lettre Superman porte-t-il sur la poitrine ? → **S**
+- `arts-litterature-b101` écartée par le sélectionneur : proposition défendable : Disney possède Marvel — Quel éditeur de comics publie Spider-Man, les X-Men et les Avengers ? → **Marvel** · « Disney » est propriétaire de Marvel depuis 2009 : la proposition se défend à moitié et peut piéger à tort.
+- `arts-litterature-b103` trop difficile — Que signifie le mot « zorro » en espagnol ? → **renard**
+- `arts-litterature-c009` réponse peu connue du public — Quel tableau de Monet a donné son nom à l'impressionnisme ? → **Impression, soleil levant**
+- `arts-litterature-c016` écartée par le sélectionneur : plate : « Pise » suffit, aucun plaisir à répondre — Dans quel pays se trouve la tour penchée de Pise ? → **Italie**
+- `arts-litterature-c023` écartée par le sélectionneur : même fait que c003 et c022 (peintres néerlandais), moins bonne des trois — De quel pays les peintres Rembrandt et Vermeer étaient-ils originaires ? → **Pays-Bas**
+- `arts-litterature-c025` écartée par le sélectionneur : trop dure : 15 % / 40 % au jury, réponse jugée peu connue — Quel peintre a réalisé « Le Radeau de la Méduse » ? → **Géricault**
+- `arts-litterature-c027` écartée par le sélectionneur : propositions ratées : « peintre belge » élimine les trois (signalé par le jury) — Quel peintre belge a écrit « Ceci n'est pas une pipe » sous une pipe ? → **Magritte** · Dalí et Picasso ne sont pas belges et Hergé n'est pas peintre : « peintre belge » élimine les trois fausses propositions.
+- `arts-litterature-c036` écartée par le sélectionneur : l'énoncé souffle la réponse (« portrait de lui-même ») — Comment appelle-t-on le portrait qu'un artiste fait de lui-même ? → **autoportrait**
+- `arts-litterature-c042` écartée par le sélectionneur : définition plate, et explication douteuse (« jamais de bras ») — Comment appelle-t-on une sculpture qui ne représente que la tête et le haut du torse ? → **buste**
+- `arts-litterature-c050` trop difficile — Big Ben n'est pas le nom de la tour : que désigne ce surnom à l'origine ? → **cloche**
+- `arts-litterature-c059` trop difficile — Quel architecte a construit la Cité radieuse de Marseille ? → **Le Corbusier**
+- `arts-litterature-c066` trop difficile — Quel photographe a immortalisé « Le Baiser de l'hôtel de ville » ? → **Doisneau**
+- `arts-litterature-c069` écartée par le sélectionneur : plate, redite de c036 (autoportrait), propositions qui s'éliminent d'elles-mêmes — Comment appelle-t-on un autoportrait pris avec son téléphone ? → **selfie**
+- `arts-litterature-c080` écartée par le sélectionneur : l'énoncé contient « couture » ; deux fausses propositions inventées — Comment appelle-t-on la couture de luxe sur mesure, spécialité de Paris ? → **haute couture**
+- `arts-litterature-c084` écartée par le sélectionneur : trop pointue : objet peu connu, 12 % au jury — Quel designer français est célèbre pour son presse-agrumes à trois longues pattes ? → **Philippe Starck** · Réponse connue, mais l'objet l'est peu : à la limite basse du niveau 3.
+- `arts-litterature-c089` écartée par le sélectionneur : trop dure (15 % / 40 %) et piège : Monet a aussi peint un « Déjeuner sur l'herbe » — Quel peintre a fait scandale avec « Le Déjeuner sur l'herbe » ? → **Manet** · Monet a aussi peint un « Déjeuner sur l'herbe » (sans scandale) : le piège Monet/Manet est rude mais la réponse reste juste.
+- `arts-litterature-c098` écartée par le sélectionneur : plate : définition, peu de plaisir à répondre — Quelle terre le potier façonne-t-il sur son tour ? → **argile**
+- `arts-litterature-c103` trop difficile — Quel style artistique tout en courbes a donné les entrées du métro parisien vers 1900 ? → **Art nouveau**
+- `arts-litterature-c109` écartée par le sélectionneur : plate : mélange de couleurs, redite de c032 en moins bien — Quelle couleur obtient-on en mélangeant du rouge et du blanc ? → **rose**
+- `arts-litterature-c110` écartée par le sélectionneur : plate : définition de dictionnaire, réponse évidente — Avec quel outil garni de poils l'artiste peintre étale-t-il ses couleurs ? → **pinceau**
+- `arts-litterature-c111` écartée par le sélectionneur : doublon statue de la Liberté avec c015, et sans aucun enjeu — Dans quelle ville américaine se dresse la statue de la Liberté ? → **New York**
+- `arts-litterature-c113` écartée par le sélectionneur : l'énoncé souffle la réponse (« cloches » → clocher) ; beffroi peut se défendre — Comment appelle-t-on la tour d'une église qui abrite les cloches ? → **clocher**
 - `musique-a002` écartée par le sélectionneur : vocabulaire, pas de la musique ; plate — Quel oiseau le mot « piaf » désigne-t-il en argot ? → **moineau**
 - `musique-a011` écartée par le sélectionneur : proposition défendable : le père d'Aznavour est né en Géorgie — De quel pays les parents de Charles Aznavour étaient-ils originaires ? → **Arménie** · La fausse proposition « Géorgie » est en partie juste : le père d'Aznavour, Arménien, est né en Géorgie (Akhaltsikhé) et sa mère en Turquie ; remplacer Géorgie (par ex. Turquie est pire : mettre Italie ou Russie).
 - `musique-a012` écartée par le sélectionneur : chiffre précis, propositions interchangeables — Quel billet Serge Gainsbourg a-t-il brûlé en direct à la télévision ? → **500 francs**
@@ -127,10 +528,54 @@
 - `musique-a105` écartée par le sélectionneur : Roi Soleil = Louis XIV : question d'histoire évidente, pas de musique — Quel roi de France est le héros de la comédie musicale « Le Roi Soleil » ? → **Louis XIV**
 - `musique-a106` propositions à revoir — Quel mot complète ce titre de Marc Lavoine : « Elle a les yeux… » ? → **revolver** · On demande « quel mot » mais deux fausses propositions sont des groupes de mots (« de braise », « menthe à l'eau ») : pas de même nature, elles s'éliminent.
 - `musique-a110` écartée par le sélectionneur : réponse floue : Nord, Pas-de-Calais ou Nord-Pas-de-Calais (Lens est dans le Pas-de-Calais) — Quelle région minière Pierre Bachelet chante-t-il dans « Les Corons » ? → **Nord**
+- `musique-b002` écartée par le sélectionneur : plate : simple comptage, même type que b056 — Combien de musiciens formaient les Beatles ? → **quatre**
+- `musique-b008` réponse peu connue du public — Comment s'appelle la célèbre propriété d'Elvis Presley à Memphis ? → **Graceland** · Graceland : nom pas forcément entendu par un Français sur deux, à garder au niveau 3 au mieux.
+- `musique-b022` écartée par le sélectionneur : coiffure, pas de la musique ; fausses propositions qui s'éliminent d'elles-mêmes — Comment appelle-t-on les longues mèches emmêlées que portait Bob Marley ? → **dreadlocks**
+- `musique-b024` écartée par le sélectionneur : plate : trop évidente, les propositions s'éliminent — De quel instrument Elton John joue-t-il sur scène ? → **piano**
+- `musique-b028` trop difficile — Quel chanteur britannique a créé le personnage de Ziggy Stardust ? → **David Bowie**
+- `musique-b040` trop difficile — De quel pays vient le groupe de hard rock AC/DC ? → **Australie**
+- `musique-b041` écartée par le sélectionneur : le titre « Hotel California » donne la réponse — Dans quel État américain se trouve l'hôtel chanté par les Eagles ? → **Californie**
+- `musique-b054` trop difficile — De quelle île des Caraïbes vient la chanteuse Rihanna ? → **Barbade**
+- `musique-b058` écartée par le sélectionneur : réponse écrite dans l'énoncé de b057 — Complétez le nom de scène de la chanteuse de « Poker Face » : Lady… ? → **Gaga** · Dada / Mama / Baba ne sont pas crédibles : la question est déjà un cadeau, les propositions s'éliminent seules.
+- `musique-b061` écartée par le sélectionneur : plate : couleur de cheveux, aucun intérêt musical — De quelle couleur sont les cheveux du chanteur Ed Sheeran ? → **roux**
+- `musique-b069` trop difficile — Quel groupe anglais a composé « Stairway to Heaven » ? → **Led Zeppelin**
+- `musique-b074` trop difficile — Quel compositeur américain a signé la musique de Star Wars ? → **John Williams**
+- `musique-b084` écartée par le sélectionneur : « sous la pluie » donne la réponse — Quel accessoire Gene Kelly tient-il en dansant dans Chantons sous la pluie ? → **parapluie**
+- `musique-b087` écartée par le sélectionneur : question de littérature, pas de musique ; plate — Quel écrivain a écrit le roman dont est tirée la comédie musicale Les Misérables ? → **Victor Hugo**
+- `musique-b088` écartée par le sélectionneur : le titre « Cats » donne la réponse — Quels animaux sont les héros de la comédie musicale « Cats » ? → **chats**
+- `musique-b089` écartée par le sélectionneur : plate : géographie trop évidente, Broadway n'est pas un quartier — Dans quelle ville se trouve Broadway, le quartier des comédies musicales ? → **New York**
+- `musique-b093` écartée par le sélectionneur : réponse pénible à taper (Hallelujah / Alléluia) — Quel mot religieux donne son titre à la chanson la plus célèbre de Leonard Cohen ? → **Hallelujah**
+- `musique-b099` trop difficile — De quelle couleur le chanteur Johnny Cash s'habillait-il toujours sur scène ? → **noir**
+- `musique-b101` écartée par le sélectionneur : « au Real Madrid » donne la réponse ; accident daté de 1962 au lieu de 1963 — Quel sport Julio Iglesias pratiquait-il au Real Madrid avant de devenir chanteur ? → **football** · Explication douteuse : l'accident de Julio Iglesias est généralement daté de septembre 1963 (veille de ses 20 ans), pas 1962 ; retirer l'année. La question elle-même est juste (et soufflée par « Real Madrid »).
+- `musique-b103` écartée par le sélectionneur : cinéma et géographie plus que musique ; trop évidente — Dans quel pays sont tournées les comédies musicales de Bollywood ? → **Inde**
+- `musique-b105` trop difficile — À quel âge sont morts Jimi Hendrix, Janis Joplin, Jim Morrison et Kurt Cobain ? → **27 ans**
+- `musique-c006` trop difficile — Quel compositeur allemand a écrit les « Concertos brandebourgeois » ? → **Bach**
+- `musique-c022` trop difficile — Quel compositeur français a écrit « Clair de lune » et « La Mer » ? → **Debussy**
+- `musique-c024` écartée par le sélectionneur : trop pointue (instrument du canard) ; fait redondant avec c023, meilleure — Dans « Pierre et le Loup », quel animal est représenté par le hautbois ? → **canard**
+- `musique-c025` trop difficile — Quel compositeur d'opérettes a écrit « La Belle Hélène » et « La Vie parisienne » ? → **Offenbach**
+- `musique-c026` écartée par le sélectionneur : pointue : quintette de Schubert, peu connu du grand public — Quel poisson donne son titre à un célèbre quintette de Schubert ? → **truite**
+- `musique-c036` trop difficile — Comment appelle-t-on le texte d'un opéra ? → **livret**
+- `musique-c039` trop difficile — Combien de touches compte le clavier d'un piano moderne ? → **88** · Chiffre précis : quasi personne ne le sait en cash, limite pour la charte.
+- `musique-c042` trop difficile — À quelle famille d'instruments appartient le saxophone, pourtant en métal ? → **bois**
+- `musique-c045` écartée par le sélectionneur : famille discutable (la contrebasse tient de la viole) ; « harpe » s'élimine d'elle-même — Quel est le plus grand instrument de la famille du violon ? → **contrebasse**
+- `musique-c046` écartée par le sélectionneur : plate ; médiator et plectre sont le même objet — Avec quel accessoire frotte-t-on les cordes d'un violon ? → **archet**
+- `musique-c052` écartée par le sélectionneur : propositions ratées : carré, losange et cercle s'éliminent d'elles-mêmes — Quel petit instrument de percussion en métal porte le nom d'une figure géométrique ? → **triangle**
+- `musique-c057` trop difficile — Quel instrument donne le « la » aux musiciens avant un concert symphonique ? → **hautbois** · Très dur en cash ; le violon piège en carré.
+- `musique-c066` écartée par le sélectionneur : deux réponses possibles : « douze » se défend (gamme chromatique), « huit » aussi si l'on compte le do final — Combien de notes différentes compte la gamme, de do à si ? → **sept**
+- `musique-c067` écartée par le sélectionneur : plate : réciter la gamme, aucun plaisir — Quelle note de musique se trouve entre « ré » et « fa » ? → **mi**
+- `musique-c071` écartée par le sélectionneur : plate : équivalence de solfège, du calcul plus que de la culture — Quelle figure de note vaut deux noires ? → **blanche**
+- `musique-c073` écartée par le sélectionneur : solfège pointu : le public non musicien reste muet — Comment appelle-t-on le silence qui dure aussi longtemps qu'une noire ? → **soupir**
+- `musique-c075` écartée par le sélectionneur : plate : définition de dictionnaire — Comment appelle-t-on un ensemble de quatre musiciens ? → **quatuor**
+- `musique-c077` écartée par le sélectionneur : plate : définition de dictionnaire — Comment appelle-t-on une chanson douce chantée pour endormir un enfant ? → **berceuse**
+- `musique-c079` écartée par le sélectionneur : propositions ratées : origami, sudoku et manga s'éliminent d'elles-mêmes — Quel divertissement venu du Japon consiste à chanter en suivant les paroles sur un écran ? → **karaoké** · Fausses propositions (origami, sudoku, manga) s'éliminent seules, sans gravité au niveau 1.
+- `musique-c083` écartée par le sélectionneur : « hip-hop » est une réponse tout aussi valable ; explication bancale (le rap fait partie du hip-hop, il n'en « tire » pas ses origines) — Quel genre musical est né dans le Bronx, à New York, dans les années 1970 ? → **rap** · « Hip-hop » est la réponse la plus naturelle ; vérifier qu'elle est bien acceptée (elle l'a été pour moi).
+- `musique-c099` trop difficile — Dans quelle ville « La Marseillaise » a-t-elle été composée ? → **Strasbourg** · Piège classique (Marseille) : peu trouvent même en carré.
+- `musique-c100` écartée par le sélectionneur : réponse qui change selon le souverain (King/Queen), longue à taper en anglais — Quel est le titre de l'hymne national britannique ? → **God Save the King** · Le titre change avec le souverain (King/Queen) : réponse valable seulement tant que règne un roi.
+- `musique-c104` écartée par le sélectionneur : réponse contenue dans le titre de la comptine, pénible à taper ; explication sur l'explosion douteuse — Dans la comptine, que fait le meunier pendant que son moulin va trop vite ? → **il dort**
+- `musique-c105` écartée par le sélectionneur : fausse proposition « dans le pré » trop proche de « dans l'herbe », piège sans intérêt — Dans la comptine « Une souris verte », où court la souris ? → **dans l'herbe**
+- `musique-c107` écartée par le sélectionneur : réponse à l'orthographe pénible (Malbrough/Marlborough) — Dans la chanson, quel personnage « s'en va-t-en guerre » ? → **Malbrough**
 - `cinema-tv-a006` écartée par le sélectionneur : doublon : l'énoncé de a005 dit déjà que le héros est facteur — Dans « Bienvenue chez les Ch'tis », pour quelle entreprise travaille le héros muté dans le Nord ? → **La Poste**
 - `cinema-tv-a014` écartée par le sélectionneur : détail pointu d'un personnage secondaire — Dans « Les Bronzés font du ski », quelle spécialité Gigi vend-elle dans sa boutique ? → **crêpes**
-- `cinema-tv-a028` écartée par le sélectionneur : réponse donnée par les énoncés de a029 et a030 — Dans quelle ville se tient chaque année en mai le plus célèbre festival de cinéma du monde ? → **Cannes**
-- `cinema-tv-a034` écartée par le sélectionneur : doublon : l'énoncé de a033 (« frères lyonnais ») donne la réponse — Dans quelle ville les frères Lumière ont-ils tourné leur tout premier film, en 1895 ? → **Lyon** · L’énoncé donne la réponse de a033 (frères Lumière) : ne pas les enchaîner. Paris (première projection) piège beaucoup de monde.
 - `cinema-tv-a037` réponse peu connue du public — Quelle actrice lance « Atmosphère, atmosphère ! » dans « Hôtel du Nord » ? → **Arletty** · Réplique culte, mais le nom d’Arletty ne dit plus rien à une bonne moitié du public (moins de 50 ans).
 - `cinema-tv-a052` écartée par le sélectionneur : trop évidente et doublon du Grand Bleu avec a053 (meilleure) — Avec quel animal marin Jacques Mayol nage-t-il dans « Le Grand Bleu » ? → **dauphin**
 - `cinema-tv-a059` écartée par le sélectionneur : pointue, titre anglais pénible à taper — Dans « La Grande Vadrouille », quel air les aviateurs sifflent-ils pour se reconnaître aux bains turcs ? → **Tea for Two**
@@ -140,8 +585,118 @@
 - `cinema-tv-a078` écartée par le sélectionneur : chiffre sans saveur, trois/quatre se jouent à pile ou face — Combien de filles ont les Verneuil dans « Qu'est-ce qu'on a fait au Bon Dieu ? » ? → **quatre**
 - `cinema-tv-a080` écartée par le sélectionneur : réponse pointue et pénible à taper (A-38), et l'explication brouille avec la proposition A-39 — Dans « Les Douze Travaux d'Astérix », quel laissez-passer faut-il obtenir dans la maison qui rend fou ? → **A-38** · Retenir le numéro exact du laissez-passer est une affaire de fans ; la proposition A-39, citée dans le film, rend le carré cruel.
 - `cinema-tv-a081` écartée par le sélectionneur : plate : Cléopâtre dans le titre donne l'Égypte — Dans quel pays se déroule « Astérix et Obélix : Mission Cléopâtre » ? → **Égypte**
-- `cinema-tv-a100` écartée par le sélectionneur : doublon avec a099 (Godard dans l'énoncé de a099, Nouvelle Vague dans l'explication) — Quel réalisateur franco-suisse a signé « À bout de souffle » avec Jean-Paul Belmondo ? → **Godard**
 - `cinema-tv-a102` écartée par le sélectionneur : pointue, et redite de a101 (emblème d'une société de cinéma) — Quelle fleur est l'emblème de la société de cinéma Gaumont ? → **marguerite**
 - `cinema-tv-a105` écartée par le sélectionneur : anecdote biographique, pas ce qui rend de Funès célèbre — De quel pays la famille de Louis de Funès était-elle originaire ? → **Espagne**
 - `cinema-tv-a106` écartée par le sélectionneur : plate : origine régionale d'un acteur, anecdote biographique — De quelle région française Bourvil était-il originaire ? → **Normandie**
 - `cinema-tv-a111` écartée par le sélectionneur : mal tournée : chiffre à deviner dans un titre, énoncé lourd — Dans le titre d'une comédie à succès de 1985, combien d'hommes s'occupent d'un couffin ? → **trois**
+- `cinema-tv-b010` écartée par le sélectionneur : explication douteuse : il tombe dans une caisse d'un train de cirque, pas une fosse — De quels animaux l'aventurier Indiana Jones a-t-il une peur bleue ? → **serpents**
+- `cinema-tv-b016` écartée par le sélectionneur : plate : le titre donne la réponse — Quels animaux disparus sont ramenés à la vie dans « Jurassic Park » ? → **dinosaures**
+- `cinema-tv-b027` écartée par le sélectionneur : propositions ratées (Rantanplan, Milou s'éliminent), et peu cinéma — Comment s'appelle le chien de Mickey ? → **Pluto**
+- `cinema-tv-b036` écartée par le sélectionneur : « noisette » se défend : c'est ce que dit presque tout le monde — Après quel fruit Scrat, l'écureuil de « L'Âge de glace », court-il sans cesse ? → **gland**
+- `cinema-tv-b041` écartée par le sélectionneur : l'énoncé souffle la réponse (Charlot → Charlie) — Quel acteur a créé le personnage de Charlot ? → **Charlie Chaplin**
+- `cinema-tv-b045` trop difficile — Quelle actrice est l'héroïne de « Diamants sur canapé » et de « Vacances romaines » ? → **Audrey Hepburn**
+- `cinema-tv-b051` écartée par le sélectionneur : plate : géographie (où est Casablanca), pas du cinéma — Dans quel pays se déroule le film « Casablanca », avec Humphrey Bogart ? → **Maroc**
+- `cinema-tv-b055` écartée par le sélectionneur : plate : trop évidente, Rocky déjà couvert par b054 — Quel sport Rocky Balboa pratique-t-il ? → **boxe**
+- `cinema-tv-b057` réponse peu connue du public — Quelle voiture sert de machine à voyager dans le temps dans « Retour vers le futur » ? → **DeLorean**
+- `cinema-tv-b076` écartée par le sélectionneur : surnom « The Duke » trop pointu pour le public français — Quel acteur américain, grande vedette du western, était surnommé « The Duke » ? → **John Wayne**
+- `cinema-tv-b078` écartée par le sélectionneur : plate : l'énoncé donne la réponse (Zorro → Z) — Quelle lettre le justicier masqué Zorro trace-t-il de la pointe de son épée ? → **Z**
+- `cinema-tv-b079` écartée par le sélectionneur : « Hollywood » se défend en réponse libre ; explication périssable (déménagement annoncé) — Dans quelle ville américaine se déroule la cérémonie des Oscars ? → **Los Angeles**
+- `cinema-tv-b092` écartée par le sélectionneur : Chuck Norris, proposé en faux, joue aussi dans le film ; indices empilés — Quelle star du kung-fu, morte à 32 ans, joue dans « La Fureur du dragon » ? → **Bruce Lee**
+- `cinema-tv-b096` écartée par le sélectionneur : plate : titre à trou évident, propositions qui s'éliminent — Quel mot complète le titre de la comédie musicale avec Gene Kelly : « Chantons sous la… » ? → **pluie**
+- `cinema-tv-b100` écartée par le sélectionneur : énoncé mal tourné, et « jeu vidéo » se défend (suites de 2017) — Qu'est le « Jumanji » qui donne son titre au film de 1995 avec Robin Williams ? → **jeu de société**
+- `cinema-tv-b101` écartée par le sélectionneur : propositions défendables : l'orque est un dauphin, et on dit « baleine tueuse » — Quel animal marin est Willy dans « Sauvez Willy » ? → **orque**
+- `cinema-tv-b104` écartée par le sélectionneur : Cinecittà : pointu, le public reste muet — Dans quelle ville italienne se trouvent les studios de cinéma de Cinecittà ? → **Rome**
+- `cinema-tv-b105` trop difficile — Quel animal donne son nom au trophée d'or du festival de cinéma de Berlin ? → **ours**
+- `cinema-tv-b106` écartée par le sélectionneur : proposition « claquoir » juste : c'est un autre nom du clap — Comment s'appelle la petite ardoise que l'on fait claquer au début de chaque prise ? → **clap** · « claquoir » est un autre nom du clap (Wikipédia : clap, claquette ou claquoir) : cette fausse proposition est juste aussi.
+- `cinema-tv-b107` écartée par le sélectionneur : plate : définition de dictionnaire — Comment appelle-t-on la liste des noms qui défile à la fin d'un film ? → **générique**
+- `cinema-tv-b114` écartée par le sélectionneur : réponse pénible à écrire, propositions qui s'éliminent d'elles-mêmes — Quel inspecteur français très maladroit mène l'enquête dans « La Panthère rose » ? → **Clouseau**
+- `cinema-tv-c013` écartée par le sélectionneur : proposition défendable : la série s'est poursuivie à Hawaï (dernières saisons) ; et Malibu est dans le titre — Dans quel État américain les sauveteurs d'« Alerte à Malibu » surveillent-ils les plages ? → **Californie**
+- `cinema-tv-c019` écartée par le sélectionneur : explication qui répète l'énoncé ; doublon de série avec c020, meilleure — Quelle série espagnole met en scène des braqueurs en combinaison rouge et masque de Dalí ? → **La casa de papel**
+- `cinema-tv-c028` propositions à revoir — Quel duo de policiers roule dans une voiture rouge à bande blanche ? → **Starsky et Hutch** · « Bonnie et Clyde » ne sont pas des policiers et « Tango et Cash » est un film : seule Mulder et Scully reste crédible.
+- `cinema-tv-c048` écartée par le sélectionneur : plate : la réponse est dans le titre « Maya l'abeille » — Quel insecte est Maya, l'héroïne du dessin animé ? → **abeille**
+- `cinema-tv-c055` écartée par le sélectionneur : plate : la réponse est dans le nom « Peppa Pig » — Quel animal est Peppa, héroïne des tout-petits ? → **cochon**
+- `cinema-tv-c056` écartée par le sélectionneur : douteux : Maestro est un personnage, pas vraiment le narrateur ; nom peu retrouvé — Quel vieux sage à longue barbe blanche raconte « Il était une fois… la Vie » ? → **Maestro**
+- `cinema-tv-c071` écartée par le sélectionneur : plate : simple traduction de « ladybug » — Quel insecte inspire le costume de l'héroïne Ladybug ? → **coccinelle**
+- `cinema-tv-c074` écartée par le sélectionneur : plate : « Kermit la grenouille », la réponse fait partie du nom — Quel animal est Kermit dans le « Muppet Show » ? → **grenouille**
+- `cinema-tv-c082` écartée par le sélectionneur : l'énoncé donne la réponse (« prix exact ») — Dans quel jeu télévisé faut-il deviner le prix exact d'objets présentés en vitrine ? → **Le Juste Prix**
+- `cinema-tv-c091` écartée par le sélectionneur : l'énoncé donne la réponse : PPD = initiales — De quel présentateur du journal de TF1 la marionnette PPD était-elle la caricature ? → **Patrick Poivre d'Arvor**
+- `cinema-tv-c094` écartée par le sélectionneur : deux réponses possibles : « bouton » aussi juste que « buzzer » — Dans « The Voice », sur quoi les coachs appuient-ils pour retourner leur fauteuil ? → **buzzer**
+- `cinema-tv-c097` écartée par le sélectionneur : datée et réponse pénible à orthographier — Quel jeu télévisé de Guy Lux Coluche a-t-il parodié dans un sketch resté célèbre ? → **Le Schmilblick**
+- `cinema-tv-c100` écartée par le sélectionneur : plate : le titre donne la réponse, propositions qui s'éliminent seules — Quel métier exercent les célibataires de l'émission « L'amour est dans le pré » ? → **agriculteur**
+- `cinema-tv-c101` écartée par le sélectionneur : la plus pointue du lot : histoire des chaînes de 1986 — Quel homme d'affaires italien a lancé la chaîne française La Cinq en 1986 ? → **Berlusconi**
+- `cinema-tv-c104` réponse peu connue du public — Dans « The Legend of Zelda », comment s'appelle le héros en tunique verte ? → **Link**
+- `cinema-tv-c109` écartée par le sélectionneur : réponse ambiguë : URSS / Union soviétique aussi juste que Russie — Dans quel pays le jeu Tetris a-t-il été inventé ? → **Russie**
+- `cinema-tv-c112` écartée par le sélectionneur : réponse ambiguë : « singe » serait tapé autant que « gorille » — Quel animal est Donkey Kong ? → **gorille**
+- `cinema-tv-c113` écartée par le sélectionneur : pointue hors public joueur, énoncé peu évocateur — Quel héros de jeu vidéo français n'a ni bras ni jambes ? → **Rayman**
+- `cinema-tv-c114` écartée par le sélectionneur : réponse ambiguë à taper : tennis, ping-pong, tennis de table — Quel sport imite « Pong », l'un des tout premiers jeux vidéo ? → **tennis de table**
+- `cinema-tv-c116` écartée par le sélectionneur : plate et redondante avec c106 (« marque japonaise », Nintendo en proposition) — De quel pays vient l'entreprise Nintendo ? → **Japon**
+- `sport-a001` écartée par le sélectionneur : propositions qui s'éliminent d'elles-mêmes (arbitre, capitaine) — Au football, quel joueur a le droit de prendre le ballon avec les mains dans sa surface ? → **gardien**
+- `sport-a024` écartée par le sélectionneur : énoncé inexact et lourd pour décrire le hors-jeu — Quelle règle sanctionne un attaquant placé derrière les défenseurs au départ du ballon ? → **hors-jeu**
+- `sport-a025` trop difficile — Quel club anglais a pour hymne « You'll Never Walk Alone » ? → **Liverpool**
+- `sport-a030` écartée par le sélectionneur : l'indice CR7 donne la réponse, aucune fausse proposition ne commence par C.R. — Quel footballeur portugais est surnommé « CR7 » ? → **Cristiano Ronaldo**
+- `sport-a033` trop difficile — Quel pays a organisé et remporté la première Coupe du monde de football, en 1930 ? → **Uruguay**
+- `sport-a038` trop difficile — Quel Français a marqué 13 buts dans une seule Coupe du monde, en 1958 ? → **Fontaine**
+- `sport-a039` écartée par le sélectionneur : définition de dictionnaire, aucun plaisir — Comment appelle-t-on le coup de pied tiré depuis un angle du terrain ? → **corner**
+- `sport-a046` écartée par le sélectionneur : propositions qui s'éliminent d'elles-mêmes (carrée, triangulaire) — De quelle forme est un ballon de rugby ? → **ovale**
+- `sport-a050` réponse peu connue du public — Quel animal est l'emblème de l'équipe de rugby d'Afrique du Sud ? → **springbok**
+- `sport-a053` propositions à revoir — Quelle « récompense » reçoit le dernier du Tournoi des Six Nations ? → **cuillère de bois** · « lanterne rouge » désigne aussi couramment le dernier d'un classement : en Duo, les deux propositions restantes se défendent presque autant.
+- `sport-a060` réponse peu connue du public — Quel buteur anglais a offert la Coupe du monde 2003 à son pays d'un drop ? → **Wilkinson**
+- `sport-a064` écartée par le sélectionneur : trop évidente ; a047 écrit « rugby à XV » en toutes lettres — Quel sport se joue à XIII ou à XV ? → **rugby**
+- `sport-a069` trop difficile — Dans quelle ville se joue l'Open d'Australie de tennis ? → **Melbourne**
+- `sport-a086` écartée par le sélectionneur : plate, réponse pénible à taper, et l'explication de a073 la donne — Au tennis, comment appelle-t-on les jeunes qui récupèrent les balles pendant les matchs ? → **ramasseurs de balles**
+- `sport-a088` écartée par le sélectionneur : plate (chiffre), confusion possible entre 3 sets gagnants et 5 sets — Combien de sets faut-il gagner pour remporter un match masculin à Roland-Garros ? → **3**
+- `sport-a111` écartée par le sélectionneur : l'énoncé (« face au chronomètre ») donne presque la réponse, pénible à taper — Comment appelle-t-on une étape où chaque coureur part seul, face au chronomètre ? → **contre-la-montre**
+- `sport-a112` trop difficile — Quel maillot multicolore porte le champion du monde de cyclisme ? → **arc-en-ciel**
+- `sport-a113` écartée par le sélectionneur : pointue et plate ; caravane déjà en proposition dans a100 et a101 — Comment appelle-t-on le cortège publicitaire qui précède les coureurs du Tour de France ? → **caravane**
+- `sport-a114` trop difficile — Quel Normand a été le premier coureur à gagner cinq Tours de France ? → **Anquetil**
+- `sport-b010` écartée par le sélectionneur : Rio → Brésil : évidence, aucun plaisir — Dans quel pays se sont déroulés les Jeux olympiques de Rio, en 2016 ? → **Brésil**
+- `sport-b020` écartée par le sélectionneur : énoncé lourd (« à 200 mètres près »), chiffre sec — Combien de kilomètres mesure un marathon, à 200 mètres près ? → **42**
+- `sport-b022` écartée par le sélectionneur : réponse donnée par le préfixe « déca » — Combien d'épreuves compte le décathlon ? → **dix**
+- `sport-b027` écartée par le sélectionneur : l'épreuve s'appelle « 110 mètres haies » : évidence — Quels obstacles les athlètes franchissent-ils sur le 110 mètres ? → **haies**
+- `sport-b028` écartée par le sélectionneur : définition de dictionnaire, l'indice « lance » donne tout — Quel engin de lancer, en athlétisme, ressemble à une longue lance ? → **javelot**
+- `sport-b031` écartée par le sélectionneur : définition de dictionnaire ; « palet » et « frisbee » se défendent presque — Quel engin plat et rond lance-t-on en athlétisme ? → **disque**
+- `sport-b034` écartée par le sélectionneur : hors sport et trop évidente, propositions qui s'éliminent seules — Quel hymne est joué quand un athlète français reçoit une médaille d'or ? → **Marseillaise**
+- `sport-b046` écartée par le sélectionneur : réponse pénible à taper (K.-O.), propositions fantaisistes — En boxe, quelles deux lettres désignent la mise hors de combat ? → **K.-O.**
+- `sport-b051` écartée par le sélectionneur : chiffre de règlement sec, et deux minutes chez les femmes — Combien de minutes dure un round de boxe professionnelle ? → **trois**
+- `sport-b063` écartée par le sélectionneur : point de règlement sec, sans plaisir — Au basket, combien de points vaut un lancer franc réussi ? → **un**
+- `sport-b065` écartée par le sélectionneur : sigle plat, fausses propositions sans lien avec le basket — Quel sigle de trois lettres désigne le championnat américain de basket ? → **NBA**
+- `sport-b074` écartée par le sélectionneur : troisième « combien de joueurs » du lot, la plus plate — Combien de joueurs une équipe de volley-ball aligne-t-elle sur le terrain ? → **six**
+- `sport-b075` écartée par le sélectionneur : réponse contenue dans le mot « beach », aucun enjeu — Sur quelle surface se joue le beach-volley ? → **sable**
+- `sport-b080` peut se périmer — Quel pilote britannique a été sept fois champion du monde de Formule 1, surtout chez Mercedes ? → **Lewis Hamilton** · Hamilton est encore en activité : le « sept fois champion du monde » peut devenir huit.
+- `sport-b089` écartée par le sélectionneur : deux réponses possibles : palet, mais aussi puck ou rondelle — Quel petit disque les joueurs de hockey sur glace se disputent-ils ? → **palet**
+- `sport-b094` écartée par le sélectionneur : l'explication admet que « remonte-pente », proposé comme faux, est un autre nom du téléski — Quel est le surnom familier du téléski, qui tracte les skieurs en haut des pistes ? → **tire-fesses** · « remonte-pente » (1re fausse proposition) est aussi un vrai nom du téléski, l'explication le dit elle-même.
+- `sport-b100` trop difficile — Quelle navigatrice française a remporté la Route du Rhum en 1990 ? → **Florence Arthaud**
+- `sport-b107` écartée par le sélectionneur : jargon de golf, trop pointu pour le grand public — Au golf, quel mot anglais désigne un trou réussi en un coup de moins que le par ? → **birdie** · Jargon de golf : « birdie » ne dit rien à une bonne moitié du public, et les trois propositions sont du même jargon.
+- `sport-b112` écartée par le sélectionneur : l'énoncé (archipel américain du Pacifique) donne la réponse, les propositions s'éliminent seules — Dans quel archipel américain du Pacifique le surf est-il né ? → **Hawaï** · Aucune des trois fausses propositions n'est un archipel américain : elles s'éliminent toutes seules.
+- `sport-b113` écartée par le sélectionneur : définition plate ; explication douteuse (des matchs nuls existent, au Japon notamment) — Avec quel objet en bois ou en métal frappe-t-on la balle au baseball ? → **batte**
+- `sport-b115` trop difficile — Quelle gymnaste roumaine a obtenu la première note parfaite de 10 aux Jeux de 1976 ? → **Nadia Comaneci**
+- `sport-c001` trop difficile — Combien de cartes compte un jeu de tarot ? → **78**
+- `sport-c003` écartée par le sélectionneur : proposition défendable : « fou » désigne aussi le bouffon, et c'est une carte du tarot — Quelle carte à jouer représente un bouffon ? → **joker**
+- `sport-c020` écartée par le sélectionneur : explication douteuse : l'expression vient du persan, et le sens « le roi est mort » est contesté — Aux échecs, que dit-on quand le roi adverse ne peut plus échapper à la prise ? → **échec et mat**
+- `sport-c021` écartée par le sélectionneur : propositions rouge et jaune qui s'éliminent d'elles-mêmes, question sans enjeu — Aux échecs, de quelle couleur sont les pièces qui jouent en premier ? → **blanc**
+- `sport-c022` trop difficile — Aux échecs, quel coup déplace en même temps le roi et une tour ? → **roque**
+- `sport-c023` trop difficile — Combien de cases compte le damier du jeu de dames français ? → **100**
+- `sport-c037` écartée par le sélectionneur : chiffre précis que peu connaissent, et 64 en proposition est un piège d'une unité — Combien de cases compte le parcours du jeu de l'oie ? → **63**
+- `sport-c054` écartée par le sélectionneur : plate : phrase à compléter, la réponse va de soi — Dans une grille de mots croisés, les mots se lisent horizontalement et… ? → **verticalement**
+- `sport-c064` écartée par le sélectionneur : l'énoncé souffle la réponse et aucune proposition n'est une pomme de terre — Quel jouet en forme de pomme de terre est l'un des héros de Toy Story ? → **Monsieur Patate**
+- `sport-c067` écartée par le sélectionneur : proposition défendable : dans la variante avec le puits, le puits bat aussi la pierre — Au jeu de « chifoumi », qu'est-ce qui bat la pierre ? → **feuille** · Dans la variante bien connue avec le puits, le puits bat aussi la pierre : cette fausse proposition se défend.
+- `sport-c082` réponse peu connue du public — Au loto, que crie-t-on quand on a rempli une ligne de son carton ? → **Quine**
+- `sport-c089` écartée par le sélectionneur : proposition défendable : le centre a deux zones, 25 et 50 ; « la bulle » est un terme peu sûr — Aux fléchettes, combien de points rapporte le centre de la cible ? → **50**
+- `sport-c092` trop difficile — De quel pays vient le Mölkky, ce jeu de quilles en bois numérotées ? → **Finlande**
+- `sport-c098` écartée par le sélectionneur : explication douteuse : la piste traditionnelle fait 13 m, pas 13,50 m — Sous quelle grande tente se déroule un spectacle de cirque ? → **chapiteau**
+- `langue-a016` écartée par le sélectionneur : réponse libre floue (crépuscule, tombée de la nuit, soir, aube) et propositions « minuit / pleine nuit » redondantes — À quel moment de la journée est-on « entre chien et loup » ? → **crépuscule**
+- `langue-a039` écartée par le sélectionneur : plate et trop évidente, « dessert » trop proche de la bonne réponse — Comment finit l'expression « la cerise sur le… » ? → **gâteau**
+- `langue-a047` écartée par le sélectionneur : l'énoncé souffle la réponse (pied → chaussure), aucun plaisir — Que « trouve »-t-on à son pied quand on rencontre la personne idéale ? → **chaussure**
+- `langue-a048` écartée par le sélectionneur : mal tournée : « Qui l'habit ne fait pas » est une syntaxe bancale — Qui « l'habit ne fait pas », selon le proverbe ? → **moine**
+- `langue-a059` écartée par le sélectionneur : superstition hors sujet dans un lot d'expressions, explication plate — Quel objet brisé apporte sept ans de malheur, selon la superstition ? → **miroir**
+- `langue-a060` écartée par le sélectionneur : mal tournée : l'énoncé donne tout, réponse « auras » pénible, fausses propositions sans crédibilité — Comment finit le proverbe « Un tiens vaut mieux que deux tu l'… » ? → **auras**
+- `langue-a062` écartée par le sélectionneur : réponse pénible à taper (« an quarante »), expression vieillie, énoncé lourd — De quel « an » se moque-t-on quand on se désintéresse totalement d'une chose ? → **an quarante**
+- `langue-a068` écartée par le sélectionneur : fausses propositions défendables : charbon et caviar sont aussi surnommés « or noir » — Quel produit surnomme-t-on « l'or noir » ? → **pétrole**
+- `langue-a070` écartée par le sélectionneur : plate : explication tautologique (vert parce que vert), propositions sans piège — Quelle monnaie surnomme-t-on « le billet vert » ? → **dollar**
+- `langue-a076` écartée par le sélectionneur : propositions ratées (coffre, malle, porte) et l'explication contredit la réponse (une jarre) — Quel objet « de Pandore » ouvre-t-on quand on déclenche des catastrophes ? → **boîte**
+- `langue-a085` écartée par le sélectionneur : trop évidente, les fausses propositions s'éliminent d'elles-mêmes — Où mènent tous les chemins, selon le proverbe ? → **Rome**
+- `langue-a086` écartée par le sélectionneur : mal tournée : « de quoi se découvrir » obscurcit un dicton simple — De quoi ne faut-il pas « se découvrir » en avril, selon le dicton ? → **fil**
+- `langue-a088` écartée par le sélectionneur : deux réponses possibles : « l'amour fou », « l'amour éternel » se défendent, énoncé trop ouvert — Comment est l'amour, selon le dicton ? → **aveugle**
+- `langue-a090` écartée par le sélectionneur : plate : définition de dictionnaire, fausses propositions qui s'éliminent — Comment appelle-t-on la matinée où l'on reste tard au lit ? → **grasse matinée**
+- `langue-a101` écartée par le sélectionneur : mal tournée : « à quoi prend-on ses jambes », énoncé bancal — À quoi « prend »-on ses jambes quand on s'enfuit à toute vitesse ? → **cou**
+- `langue-a113` écartée par le sélectionneur : la plus pointue du lot, origine biblique discutable pour le sens actuel — En quelle matière est la « tour » où s'enferme celui qui s'isole du monde ? → **ivoire**

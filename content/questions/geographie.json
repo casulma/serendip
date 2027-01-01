@@ -2,6 +2,2732 @@
  "category": "geographie",
  "questions": [
   {
+   "id": "geographie-a001",
+   "difficulty": 1,
+   "question": "Quel fleuve traverse Paris ?",
+   "answer": "Seine",
+   "accept": [
+    "la Seine"
+   ],
+   "choices": [
+    "Marne",
+    "Loire",
+    "Oise"
+   ],
+   "explanation": "La Seine prend sa source en Côte-d'Or, en Bourgogne, sur un terrain qui appartient à la ville de Paris.",
+   "wikipedia": "Seine"
+  },
+  {
+   "id": "geographie-a002",
+   "difficulty": 1,
+   "question": "Quel musée parisien possède une pyramide de verre dans sa cour ?",
+   "answer": "Louvre",
+   "accept": [
+    "musée du Louvre"
+   ],
+   "choices": [
+    "Orsay",
+    "Centre Pompidou",
+    "Grand Palais"
+   ],
+   "explanation": "Avant d'être un musée, le Louvre était un palais où vivaient les rois de France.",
+   "wikipedia": "Musée du Louvre"
+  },
+  {
+   "id": "geographie-a003",
+   "difficulty": 1,
+   "question": "Quelle avenue parisienne relie la place de la Concorde à l'Arc de triomphe ?",
+   "answer": "Champs-Élysées",
+   "accept": [
+    "avenue des Champs-Élysées",
+    "Champs Elysées"
+   ],
+   "choices": [
+    "avenue Foch",
+    "rue de Rivoli",
+    "avenue Montaigne"
+   ],
+   "explanation": "Chaque été, c'est sur cette avenue que se termine le Tour de France.",
+   "wikipedia": "Avenue des Champs-Élysées"
+  },
+  {
+   "id": "geographie-a004",
+   "difficulty": 1,
+   "question": "Combien d'arrondissements compte Paris ?",
+   "answer": "20",
+   "accept": [
+    "vingt"
+   ],
+   "choices": [
+    "16",
+    "18",
+    "12"
+   ],
+   "explanation": "Les arrondissements sont numérotés en spirale à partir du centre, d'où leur surnom d'escargot.",
+   "wikipedia": "Arrondissements de Paris"
+  },
+  {
+   "id": "geographie-a006",
+   "difficulty": 2,
+   "question": "Sur quelle île de la Seine se trouve Notre-Dame de Paris ?",
+   "answer": "île de la Cité",
+   "accept": [
+    "Cité",
+    "la Cité"
+   ],
+   "choices": [
+    "île Saint-Louis",
+    "île aux Cygnes",
+    "île Seguin"
+   ],
+   "explanation": "L'île de la Cité est le berceau de Paris : c'est là que s'était installée la tribu gauloise des Parisii.",
+   "wikipedia": "Île de la Cité"
+  },
+  {
+   "id": "geographie-a007",
+   "difficulty": 1,
+   "question": "Quel président a donné son nom à l'aéroport de Roissy ?",
+   "answer": "Charles de Gaulle",
+   "accept": [
+    "de Gaulle",
+    "De Gaulle"
+   ],
+   "choices": [
+    "Georges Pompidou",
+    "François Mitterrand",
+    "Jacques Chirac"
+   ],
+   "explanation": "Ouvert en 1974, c'est le plus grand aéroport de France.",
+   "wikipedia": "Aéroport de Paris-Charles-de-Gaulle"
+  },
+  {
+   "id": "geographie-a008",
+   "difficulty": 1,
+   "question": "Quel château, près de Paris, abrite la galerie des Glaces ?",
+   "answer": "Versailles",
+   "accept": [
+    "château de Versailles"
+   ],
+   "choices": [
+    "Fontainebleau",
+    "Chantilly",
+    "Vincennes"
+   ],
+   "explanation": "Avant de devenir un palais, Versailles n'était qu'un modeste pavillon de chasse du roi Louis XIII.",
+   "wikipedia": "Château de Versailles"
+  },
+  {
+   "id": "geographie-a009",
+   "difficulty": 1,
+   "question": "Quelle ville de l'Oise a donné son nom à une crème fouettée ?",
+   "answer": "Chantilly",
+   "accept": [],
+   "choices": [
+    "Compiègne",
+    "Senlis",
+    "Beauvais"
+   ],
+   "explanation": "Chantilly est aussi une capitale du cheval, avec son hippodrome et ses Grandes Écuries.",
+   "wikipedia": "Chantilly"
+  },
+  {
+   "id": "geographie-a010",
+   "difficulty": 1,
+   "question": "Quelle ville est surnommée la « Ville rose » ?",
+   "answer": "Toulouse",
+   "accept": [],
+   "choices": [
+    "Albi",
+    "Montauban",
+    "Montpellier"
+   ],
+   "explanation": "Ce surnom vient de la brique de terre cuite qui a servi à bâtir la ville.",
+   "wikipedia": "Toulouse"
+  },
+  {
+   "id": "geographie-a011",
+   "difficulty": 1,
+   "question": "Quelle ville est surnommée la « cité phocéenne » ?",
+   "answer": "Marseille",
+   "accept": [],
+   "choices": [
+    "Nice",
+    "Toulon",
+    "Montpellier"
+   ],
+   "explanation": "Marseille a été fondée vers 600 avant J.-C. par des marins grecs venus de Phocée, en Asie Mineure.",
+   "wikipedia": "Marseille"
+  },
+  {
+   "id": "geographie-a012",
+   "difficulty": 2,
+   "question": "Quelle ville était appelée la « capitale des Gaules » ?",
+   "answer": "Lyon",
+   "accept": [],
+   "choices": [
+    "Paris",
+    "Marseille",
+    "Reims"
+   ],
+   "explanation": "La ville est bâtie au confluent de deux cours d'eau, le Rhône et la Saône.",
+   "wikipedia": "Lyon"
+  },
+  {
+   "id": "geographie-a013",
+   "difficulty": 1,
+   "question": "Dans quelle ville mange-t-on dans des restaurants appelés « bouchons » ?",
+   "answer": "Lyon",
+   "accept": [],
+   "choices": [
+    "Dijon",
+    "Toulouse",
+    "Bordeaux"
+   ],
+   "explanation": "Lyon est aussi la ville natale de Guignol, la célèbre marionnette.",
+   "wikipedia": "Lyon"
+  },
+  {
+   "id": "geographie-a015",
+   "difficulty": 3,
+   "question": "Quelle ville est surnommée la « capitale des Alpes » ?",
+   "answer": "Grenoble",
+   "accept": [],
+   "choices": [
+    "Chambéry",
+    "Annecy",
+    "Gap"
+   ],
+   "explanation": "Grenoble a accueilli les Jeux olympiques d'hiver de 1968.",
+   "wikipedia": "Grenoble"
+  },
+  {
+   "id": "geographie-a016",
+   "difficulty": 2,
+   "question": "Quelle ville de Haute-Savoie est surnommée la « Venise des Alpes » ?",
+   "answer": "Annecy",
+   "accept": [],
+   "choices": [
+    "Chambéry",
+    "Grenoble",
+    "Aix-les-Bains"
+   ],
+   "explanation": "La vieille ville est traversée par des canaux, et son lac est réputé pour la pureté de ses eaux.",
+   "wikipedia": "Annecy"
+  },
+  {
+   "id": "geographie-a017",
+   "difficulty": 1,
+   "question": "Quelle île est surnommée l'« île de Beauté » ?",
+   "answer": "Corse",
+   "accept": [
+    "la Corse"
+   ],
+   "choices": [
+    "La Réunion",
+    "Belle-Île",
+    "Martinique"
+   ],
+   "explanation": "La Corse est aussi une montagne dans la mer : son point culminant, le monte Cinto, dépasse 2 700 mètres.",
+   "wikipedia": "Corse"
+  },
+  {
+   "id": "geographie-a018",
+   "difficulty": 2,
+   "question": "Dans quelle ville corse est né Napoléon Bonaparte ?",
+   "answer": "Ajaccio",
+   "accept": [],
+   "choices": [
+    "Bastia",
+    "Corte",
+    "Bonifacio"
+   ],
+   "explanation": "Sa maison natale, la maison Bonaparte, se visite toujours dans la vieille ville.",
+   "wikipedia": "Ajaccio"
+  },
+  {
+   "id": "geographie-a019",
+   "difficulty": 1,
+   "question": "Quelle ville française accueille le Parlement européen ?",
+   "answer": "Strasbourg",
+   "accept": [],
+   "choices": [
+    "Lille",
+    "Lyon",
+    "Metz"
+   ],
+   "explanation": "Sa cathédrale a été le plus haut édifice du monde chrétien pendant plus de deux siècles.",
+   "wikipedia": "Strasbourg"
+  },
+  {
+   "id": "geographie-a021",
+   "difficulty": 2,
+   "question": "Quelle ville est la préfecture de la région Bretagne ?",
+   "answer": "Rennes",
+   "accept": [],
+   "choices": [
+    "Nantes",
+    "Brest",
+    "Quimper"
+   ],
+   "explanation": "Rennes est l'une des plus petites villes du monde à posséder un métro.",
+   "wikipedia": "Rennes"
+  },
+  {
+   "id": "geographie-a022",
+   "difficulty": 1,
+   "question": "Quelle grande ville du Nord organise chaque année une immense braderie ?",
+   "answer": "Lille",
+   "accept": [],
+   "choices": [
+    "Dunkerque",
+    "Roubaix",
+    "Amiens"
+   ],
+   "explanation": "La tradition veut qu'on y mange des moules-frites, et que les restaurants empilent les coquilles vides devant leur porte.",
+   "wikipedia": "Braderie de Lille"
+  },
+  {
+   "id": "geographie-a023",
+   "difficulty": 2,
+   "question": "Quelle ville du Nord est célèbre pour son carnaval ?",
+   "answer": "Dunkerque",
+   "accept": [],
+   "choices": [
+    "Lille",
+    "Calais",
+    "Boulogne-sur-Mer"
+   ],
+   "explanation": "Pendant le carnaval, on lance des harengs à la foule depuis le balcon de l'hôtel de ville.",
+   "wikipedia": "Carnaval de Dunkerque"
+  },
+  {
+   "id": "geographie-a024",
+   "difficulty": 2,
+   "question": "Dans quelle ville se trouve la place Stanislas ?",
+   "answer": "Nancy",
+   "accept": [],
+   "choices": [
+    "Metz",
+    "Strasbourg",
+    "Reims"
+   ],
+   "explanation": "Stanislas était un roi de Pologne détrôné, devenu duc de Lorraine et beau-père de Louis XV.",
+   "wikipedia": "Place Stanislas"
+  },
+  {
+   "id": "geographie-a025",
+   "difficulty": 2,
+   "question": "Quelle ville bretonne est surnommée la « cité corsaire » ?",
+   "answer": "Saint-Malo",
+   "accept": [
+    "Saint Malo"
+   ],
+   "choices": [
+    "Brest",
+    "Lorient",
+    "Concarneau"
+   ],
+   "explanation": "Le corsaire Surcouf et l'écrivain Chateaubriand sont tous deux nés à Saint-Malo.",
+   "wikipedia": "Saint-Malo"
+  },
+  {
+   "id": "geographie-a026",
+   "difficulty": 2,
+   "question": "Quel grand port se trouve à l'embouchure de la Seine ?",
+   "answer": "Le Havre",
+   "accept": [
+    "Havre"
+   ],
+   "choices": [
+    "Rouen",
+    "Cherbourg",
+    "Dieppe"
+   ],
+   "explanation": "Détruit pendant la Seconde Guerre mondiale, le centre-ville a été reconstruit en béton par l'architecte Auguste Perret.",
+   "wikipedia": "Le Havre"
+  },
+  {
+   "id": "geographie-a027",
+   "difficulty": 2,
+   "question": "Quelle ville est le berceau des pneus Michelin ?",
+   "answer": "Clermont-Ferrand",
+   "accept": [
+    "Clermont"
+   ],
+   "choices": [
+    "Lyon",
+    "Saint-Étienne",
+    "Sochaux"
+   ],
+   "explanation": "Sa cathédrale est toute noire : elle est bâtie en pierre de Volvic, une roche volcanique.",
+   "wikipedia": "Clermont-Ferrand"
+  },
+  {
+   "id": "geographie-a030",
+   "difficulty": 1,
+   "question": "Sur le pont de quelle ville « on y danse, on y danse », selon la chanson ?",
+   "answer": "Avignon",
+   "accept": [],
+   "choices": [
+    "Nantes",
+    "Lyon",
+    "Arles"
+   ],
+   "explanation": "Le vrai nom du pont est Saint-Bénézet, et il s'arrête au milieu du Rhône.",
+   "wikipedia": "Pont Saint-Bénézet"
+  },
+  {
+   "id": "geographie-a031",
+   "difficulty": 3,
+   "question": "Dans quelle ville du Gard se trouve la Maison carrée ?",
+   "answer": "Nîmes",
+   "accept": [],
+   "choices": [
+    "Arles",
+    "Orange",
+    "Avignon"
+   ],
+   "explanation": "La ville possède aussi des arènes romaines parmi les mieux conservées du monde.",
+   "wikipedia": "Nîmes"
+  },
+  {
+   "id": "geographie-a032",
+   "difficulty": 1,
+   "question": "Quelle ville des Pyrénées attire des millions de pèlerins catholiques ?",
+   "answer": "Lourdes",
+   "accept": [],
+   "choices": [
+    "Lisieux",
+    "Tarbes",
+    "Pau"
+   ],
+   "explanation": "Tout est parti des apparitions racontées en 1858 par une jeune fille de la ville, Bernadette Soubirous.",
+   "wikipedia": "Lourdes"
+  },
+  {
+   "id": "geographie-a033",
+   "difficulty": 2,
+   "question": "Près de quelle ville se trouve le parc du Futuroscope ?",
+   "answer": "Poitiers",
+   "accept": [],
+   "choices": [
+    "Clermont-Ferrand",
+    "Tours",
+    "Limoges"
+   ],
+   "explanation": "Le parc a ouvert en 1987 au milieu des champs, à une dizaine de kilomètres de la ville.",
+   "wikipedia": "Futuroscope"
+  },
+  {
+   "id": "geographie-a034",
+   "difficulty": 1,
+   "question": "Quel parc de Vendée est célèbre pour ses grands spectacles historiques ?",
+   "answer": "Puy du Fou",
+   "accept": [
+    "le Puy du Fou"
+   ],
+   "choices": [
+    "Futuroscope",
+    "Parc Astérix",
+    "Vulcania"
+   ],
+   "explanation": "Tout a commencé en 1978 par un spectacle nocturne joué par des bénévoles, la Cinéscénie.",
+   "wikipedia": "Puy du Fou"
+  },
+  {
+   "id": "geographie-a035",
+   "difficulty": 1,
+   "question": "Quel fort de Charente-Maritime, bâti en pleine mer, sert de décor à un jeu télévisé ?",
+   "answer": "Fort Boyard",
+   "accept": [
+    "Boyard"
+   ],
+   "choices": [
+    "fort de Brégançon",
+    "château d'If",
+    "fort Louvois"
+   ],
+   "explanation": "Voulu par Napoléon, le fort a été achevé si tard qu'il ne servait déjà plus à rien ; on en fit une prison.",
+   "wikipedia": "Fort Boyard (monument)"
+  },
+  {
+   "id": "geographie-a036",
+   "difficulty": 3,
+   "question": "Dans quel château, au large de Marseille, le comte de Monte-Cristo est-il emprisonné ?",
+   "answer": "château d'If",
+   "accept": [
+    "If",
+    "île d'If"
+   ],
+   "choices": [
+    "fort Boyard",
+    "fort de Brégançon",
+    "château de Vincennes"
+   ],
+   "explanation": "Le château d'If a vraiment servi de prison pendant des siècles, mais Edmond Dantès n'a jamais existé.",
+   "wikipedia": "Château d'If"
+  },
+  {
+   "id": "geographie-a037",
+   "difficulty": 3,
+   "question": "Quel roi a fait construire le château de Chambord ?",
+   "answer": "François Ier",
+   "accept": [
+    "François 1er",
+    "François 1",
+    "François premier"
+   ],
+   "choices": [
+    "Louis XIV",
+    "Henri IV",
+    "Louis XI"
+   ],
+   "explanation": "Passionné de chasse, le roi n'y a pourtant séjourné que quelques semaines durant tout son règne.",
+   "wikipedia": "Château de Chambord"
+  },
+  {
+   "id": "geographie-a038",
+   "difficulty": 3,
+   "question": "Quel château de la Loire enjambe une rivière, le Cher ?",
+   "answer": "Chenonceau",
+   "accept": [
+    "Chenonceaux",
+    "château de Chenonceau"
+   ],
+   "choices": [
+    "Chambord",
+    "Amboise",
+    "Azay-le-Rideau"
+   ],
+   "explanation": "On l'appelle le « château des Dames », car ce sont des femmes qui l'ont bâti, embelli et sauvé.",
+   "wikipedia": "Château de Chenonceau"
+  },
+  {
+   "id": "geographie-a039",
+   "difficulty": 2,
+   "question": "Quelle commune bretonne est célèbre pour ses alignements de menhirs ?",
+   "answer": "Carnac",
+   "accept": [],
+   "choices": [
+    "Quiberon",
+    "Concarneau",
+    "Vannes"
+   ],
+   "explanation": "On y compte près de 3 000 pierres dressées, plus anciennes que les pyramides d'Égypte.",
+   "wikipedia": "Alignements de Carnac"
+  },
+  {
+   "id": "geographie-a040",
+   "difficulty": 3,
+   "question": "Dans quel département se trouve la grotte de Lascaux ?",
+   "answer": "Dordogne",
+   "accept": [],
+   "choices": [
+    "Ardèche",
+    "Lot",
+    "Corrèze"
+   ],
+   "explanation": "La grotte a été découverte en 1940 par quatre adolescents ; les visiteurs n'en voient aujourd'hui que des copies.",
+   "wikipedia": "Grotte de Lascaux"
+  },
+  {
+   "id": "geographie-a041",
+   "difficulty": 2,
+   "question": "Près de quelle ville de Gironde se trouve la dune du Pilat ?",
+   "answer": "Arcachon",
+   "accept": [],
+   "choices": [
+    "Biarritz",
+    "Royan",
+    "La Rochelle"
+   ],
+   "explanation": "C'est la plus haute dune d'Europe, et elle recule chaque année de quelques mètres vers la forêt.",
+   "wikipedia": "Dune du Pilat"
+  },
+  {
+   "id": "geographie-a042",
+   "difficulty": 1,
+   "question": "Dans quelle ville se courent les 24 Heures automobiles les plus célèbres du monde ?",
+   "answer": "Le Mans",
+   "accept": [
+    "Mans"
+   ],
+   "choices": [
+    "Magny-Cours",
+    "Le Castellet",
+    "Nevers"
+   ],
+   "explanation": "La course existe depuis 1923 ; la ville est aussi célèbre pour ses rillettes.",
+   "wikipedia": "24 Heures du Mans"
+  },
+  {
+   "id": "geographie-a044",
+   "difficulty": 2,
+   "question": "Quel volcan endormi domine la ville de Clermont-Ferrand ?",
+   "answer": "puy de Dôme",
+   "accept": [
+    "Puy-de-Dôme"
+   ],
+   "choices": [
+    "puy de Sancy",
+    "mont Ventoux",
+    "puy Mary"
+   ],
+   "explanation": "Les Romains avaient bâti à son sommet un temple dédié au dieu Mercure.",
+   "wikipedia": "Puy de Dôme"
+  },
+  {
+   "id": "geographie-a045",
+   "difficulty": 2,
+   "question": "Quel massif montagneux sépare l'Alsace de la Lorraine ?",
+   "answer": "Vosges",
+   "accept": [
+    "les Vosges"
+   ],
+   "choices": [
+    "Jura",
+    "Ardennes",
+    "Alpes"
+   ],
+   "explanation": "Ses sommets arrondis portent un joli nom : les ballons.",
+   "wikipedia": "Massif des Vosges"
+  },
+  {
+   "id": "geographie-a046",
+   "difficulty": 2,
+   "question": "Quel massif français a donné son nom à une période de l'ère des dinosaures ?",
+   "answer": "Jura",
+   "accept": [],
+   "choices": [
+    "Vosges",
+    "Alpes",
+    "Ardennes"
+   ],
+   "explanation": "Le Jurassique a été nommé d'après les calcaires de ce massif, bien avant le film de Steven Spielberg.",
+   "wikipedia": "Jurassique"
+  },
+  {
+   "id": "geographie-a047",
+   "difficulty": 3,
+   "question": "Quel sommet est surnommé le « Géant de Provence » ?",
+   "answer": "Ventoux",
+   "accept": [
+    "mont Ventoux"
+   ],
+   "choices": [
+    "Sainte-Victoire",
+    "Luberon",
+    "Canigou"
+   ],
+   "explanation": "Son sommet couvert de cailloux blancs donne l'impression d'être enneigé toute l'année.",
+   "wikipedia": "Mont Ventoux"
+  },
+  {
+   "id": "geographie-a048",
+   "difficulty": 1,
+   "question": "Quel fleuve traverse Lyon avant de filer vers la Méditerranée ?",
+   "answer": "Rhône",
+   "accept": [
+    "le Rhône"
+   ],
+   "choices": [
+    "Loire",
+    "Garonne",
+    "Isère"
+   ],
+   "explanation": "Le Rhône naît en Suisse, d'un glacier, et traverse le lac Léman avant d'entrer en France.",
+   "wikipedia": "Rhône"
+  },
+  {
+   "id": "geographie-a049",
+   "difficulty": 2,
+   "question": "Quel fleuve traverse Toulouse et Bordeaux ?",
+   "answer": "Garonne",
+   "accept": [
+    "la Garonne"
+   ],
+   "choices": [
+    "Dordogne",
+    "Loire",
+    "Adour"
+   ],
+   "explanation": "La Garonne prend sa source en Espagne, dans les Pyrénées.",
+   "wikipedia": "Garonne"
+  },
+  {
+   "id": "geographie-a050",
+   "difficulty": 1,
+   "question": "Quel fleuve a donné son nom à une vallée célèbre pour ses châteaux de la Renaissance ?",
+   "answer": "Loire",
+   "accept": [
+    "la Loire"
+   ],
+   "choices": [
+    "Seine",
+    "Dordogne",
+    "Rhône"
+   ],
+   "explanation": "La Loire prend sa source en Ardèche, au pied du mont Gerbier de Jonc.",
+   "wikipedia": "Loire"
+  },
+  {
+   "id": "geographie-a052",
+   "difficulty": 3,
+   "question": "Quelle rivière de Provence est célèbre pour ses gorges aux eaux turquoise ?",
+   "answer": "Verdon",
+   "accept": [
+    "le Verdon"
+   ],
+   "choices": [
+    "Durance",
+    "Tarn",
+    "Ardèche"
+   ],
+   "explanation": "Ses gorges sont parfois surnommées le Grand Canyon de l'Europe.",
+   "wikipedia": "Gorges du Verdon"
+  },
+  {
+   "id": "geographie-a053",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les criques rocheuses de la côte entre Marseille et Cassis ?",
+   "answer": "calanques",
+   "accept": [
+    "calanque",
+    "les calanques"
+   ],
+   "choices": [
+    "fjords",
+    "abers",
+    "lagons"
+   ],
+   "explanation": "Les calanques forment un parc national depuis 2012, aux portes de la deuxième ville de France.",
+   "wikipedia": "Calanques"
+  },
+  {
+   "id": "geographie-a056",
+   "difficulty": 2,
+   "question": "Quelle île est reliée à La Rochelle par un pont ?",
+   "answer": "île de Ré",
+   "accept": [
+    "Ré"
+   ],
+   "choices": [
+    "île d'Oléron",
+    "île d'Yeu",
+    "Noirmoutier"
+   ],
+   "explanation": "Le pont, ouvert en 1988, mesure près de trois kilomètres.",
+   "wikipedia": "Île de Ré"
+  },
+  {
+   "id": "geographie-a057",
+   "difficulty": 3,
+   "question": "Quelle est la plus grande des îles bretonnes ?",
+   "answer": "Belle-Île",
+   "accept": [
+    "Belle-Île-en-Mer",
+    "Belle Ile",
+    "Belle-Ile-en-Mer"
+   ],
+   "choices": [
+    "Ouessant",
+    "île de Groix",
+    "île de Bréhat"
+   ],
+   "explanation": "La comédienne Sarah Bernhardt en était tombée amoureuse et y passait ses étés dans un ancien fortin.",
+   "wikipedia": "Belle-Île-en-Mer"
+  },
+  {
+   "id": "geographie-a058",
+   "difficulty": 1,
+   "question": "Dans quelle ville se trouve la promenade des Anglais ?",
+   "answer": "Nice",
+   "accept": [],
+   "choices": [
+    "Cannes",
+    "Biarritz",
+    "Deauville"
+   ],
+   "explanation": "Elle doit son nom aux riches Anglais qui venaient passer l'hiver à Nice au XIXe siècle.",
+   "wikipedia": "Promenade des Anglais"
+  },
+  {
+   "id": "geographie-a059",
+   "difficulty": 1,
+   "question": "Quel village du Var Brigitte Bardot a-t-elle rendu célèbre dans le monde entier ?",
+   "answer": "Saint-Tropez",
+   "accept": [
+    "Saint Tropez",
+    "St-Tropez"
+   ],
+   "choices": [
+    "Cannes",
+    "Cassis",
+    "Saint-Raphaël"
+   ],
+   "explanation": "Ce n'était qu'un petit port de pêche avant le tournage du film Et Dieu… créa la femme, en 1956.",
+   "wikipedia": "Saint-Tropez"
+  },
+  {
+   "id": "geographie-a060",
+   "difficulty": 2,
+   "question": "Quelle ville de Provence est la capitale mondiale du parfum ?",
+   "answer": "Grasse",
+   "accept": [],
+   "choices": [
+    "Nice",
+    "Cannes",
+    "Menton"
+   ],
+   "explanation": "On y cultive la rose et le jasmin pour les grands parfumeurs.",
+   "wikipedia": "Grasse"
+  },
+  {
+   "id": "geographie-a061",
+   "difficulty": 3,
+   "question": "Quelle ville de la Côte d'Azur organise chaque hiver une fête du Citron ?",
+   "answer": "Menton",
+   "accept": [],
+   "choices": [
+    "Nice",
+    "Antibes",
+    "Grasse"
+   ],
+   "explanation": "Pour la fête, on construit des chars et des sculptures géantes avec des tonnes d'agrumes.",
+   "wikipedia": "Fête du Citron"
+  },
+  {
+   "id": "geographie-a063",
+   "difficulty": 2,
+   "question": "Quel département breton porte un nom qui signifie « fin de la terre » ?",
+   "answer": "Finistère",
+   "accept": [],
+   "choices": [
+    "Morbihan",
+    "Côtes-d'Armor",
+    "Manche"
+   ],
+   "explanation": "En breton, il s'appelle Penn-ar-Bed, qui peut se traduire par « bout du monde »… ou par « début du monde ».",
+   "wikipedia": "Finistère"
+  },
+  {
+   "id": "geographie-a065",
+   "difficulty": 1,
+   "question": "Quel numéro porte le département des Bouches-du-Rhône ?",
+   "answer": "13",
+   "accept": [
+    "treize"
+   ],
+   "choices": [
+    "83",
+    "31",
+    "69"
+   ],
+   "explanation": "Les numéros suivent l'ordre alphabétique des départements : les Bouches-du-Rhône arrivent en treizième position.",
+   "wikipedia": "Bouches-du-Rhône"
+  },
+  {
+   "id": "geographie-a066",
+   "difficulty": 1,
+   "question": "Quel département d'Île-de-France est surnommé le « neuf-trois » ?",
+   "answer": "Seine-Saint-Denis",
+   "accept": [
+    "Seine Saint Denis"
+   ],
+   "choices": [
+    "Val-de-Marne",
+    "Hauts-de-Seine",
+    "Val-d'Oise"
+   ],
+   "explanation": "Le département a été créé en 1968, quand l'ancien département de la Seine a été découpé.",
+   "wikipedia": "Seine-Saint-Denis"
+  },
+  {
+   "id": "geographie-a068",
+   "difficulty": 1,
+   "question": "Quelle île française est divisée en deux départements numérotés 2A et 2B ?",
+   "answer": "Corse",
+   "accept": [
+    "la Corse"
+   ],
+   "choices": [
+    "Guadeloupe",
+    "La Réunion",
+    "Martinique"
+   ],
+   "explanation": "Jusqu'en 1976, l'île ne formait qu'un seul département, qui portait le numéro 20.",
+   "wikipedia": "Corse"
+  },
+  {
+   "id": "geographie-a070",
+   "difficulty": 1,
+   "question": "Dans quel département d'outre-mer décollent les fusées Ariane ?",
+   "answer": "Guyane",
+   "accept": [
+    "la Guyane",
+    "Guyane française"
+   ],
+   "choices": [
+    "Guadeloupe",
+    "La Réunion",
+    "Martinique"
+   ],
+   "explanation": "La base de Kourou est proche de l'équateur, ce qui donne un élan supplémentaire aux fusées.",
+   "wikipedia": "Centre spatial guyanais"
+  },
+  {
+   "id": "geographie-a071",
+   "difficulty": 2,
+   "question": "Sur quelle île se trouve le piton de la Fournaise ?",
+   "answer": "La Réunion",
+   "accept": [
+    "Réunion",
+    "île de la Réunion"
+   ],
+   "choices": [
+    "Martinique",
+    "Guadeloupe",
+    "Tahiti"
+   ],
+   "explanation": "C'est l'un des volcans les plus actifs du monde : il entre en éruption presque chaque année.",
+   "wikipedia": "Piton de la Fournaise"
+  },
+  {
+   "id": "geographie-a072",
+   "difficulty": 2,
+   "question": "Dans quel océan se trouve l'île de La Réunion ?",
+   "answer": "Indien",
+   "accept": [
+    "océan Indien"
+   ],
+   "choices": [
+    "Pacifique",
+    "Atlantique",
+    "Arctique"
+   ],
+   "explanation": "L'île s'est appelée île Bourbon, du nom de la famille royale, avant de devenir La Réunion.",
+   "wikipedia": "La Réunion"
+  },
+  {
+   "id": "geographie-a073",
+   "difficulty": 2,
+   "question": "Sur quelle île des Antilles se trouve la montagne Pelée ?",
+   "answer": "Martinique",
+   "accept": [
+    "la Martinique"
+   ],
+   "choices": [
+    "Guadeloupe",
+    "La Réunion",
+    "Saint-Martin"
+   ],
+   "explanation": "En 1902, l'éruption du volcan a détruit la ville de Saint-Pierre en quelques minutes.",
+   "wikipedia": "Montagne Pelée"
+  },
+  {
+   "id": "geographie-a074",
+   "difficulty": 2,
+   "question": "Quelle île française des Antilles a la forme d'un papillon ?",
+   "answer": "Guadeloupe",
+   "accept": [
+    "la Guadeloupe"
+   ],
+   "choices": [
+    "Martinique",
+    "Saint-Barthélemy",
+    "Saint-Martin"
+   ],
+   "explanation": "Les deux ailes du papillon s'appellent Basse-Terre et Grande-Terre.",
+   "wikipedia": "Guadeloupe"
+  },
+  {
+   "id": "geographie-a075",
+   "difficulty": 2,
+   "question": "Quelle est la capitale de la Nouvelle-Calédonie ?",
+   "answer": "Nouméa",
+   "accept": [
+    "Noumea"
+   ],
+   "choices": [
+    "Papeete",
+    "Cayenne",
+    "Saint-Denis"
+   ],
+   "explanation": "La Nouvelle-Calédonie est entourée de l'un des plus grands lagons du monde.",
+   "wikipedia": "Nouméa"
+  },
+  {
+   "id": "geographie-a077",
+   "difficulty": 2,
+   "question": "Quelle île de l'océan Indien est devenue le 101e département français en 2011 ?",
+   "answer": "Mayotte",
+   "accept": [],
+   "choices": [
+    "La Réunion",
+    "Maurice",
+    "Madagascar"
+   ],
+   "explanation": "Mayotte fait partie de l'archipel des Comores, entre l'Afrique et Madagascar.",
+   "wikipedia": "Mayotte"
+  },
+  {
+   "id": "geographie-a078",
+   "difficulty": 3,
+   "question": "Quel archipel français se trouve tout près des côtes du Canada ?",
+   "answer": "Saint-Pierre-et-Miquelon",
+   "accept": [
+    "Saint Pierre et Miquelon",
+    "Saint-Pierre et Miquelon"
+   ],
+   "choices": [
+    "Wallis-et-Futuna",
+    "Kerguelen",
+    "Saint-Barthélemy"
+   ],
+   "explanation": "L'archipel n'est qu'à environ 25 kilomètres de l'île canadienne de Terre-Neuve.",
+   "wikipedia": "Saint-Pierre-et-Miquelon"
+  },
+  {
+   "id": "geographie-a079",
+   "difficulty": 2,
+   "question": "Sur quel continent se trouve la terre Adélie ?",
+   "answer": "Antarctique",
+   "accept": [
+    "l'Antarctique"
+   ],
+   "choices": [
+    "Océanie",
+    "Amérique",
+    "Afrique"
+   ],
+   "explanation": "L'explorateur Dumont d'Urville lui a donné le prénom de sa femme, Adèle.",
+   "wikipedia": "Terre Adélie"
+  },
+  {
+   "id": "geographie-a080",
+   "difficulty": 1,
+   "question": "Quelle ville de la Drôme est la capitale du nougat ?",
+   "answer": "Montélimar",
+   "accept": [
+    "Montelimar"
+   ],
+   "choices": [
+    "Valence",
+    "Avignon",
+    "Aix-en-Provence"
+   ],
+   "explanation": "Le nougat de Montélimar est fait de miel, d'amandes et de pistaches.",
+   "wikipedia": "Nougat de Montélimar"
+  },
+  {
+   "id": "geographie-a081",
+   "difficulty": 1,
+   "question": "Quelle ville de Bourgogne est célèbre pour sa moutarde ?",
+   "answer": "Dijon",
+   "accept": [],
+   "choices": [
+    "Beaune",
+    "Mâcon",
+    "Auxerre"
+   ],
+   "explanation": "Dijon est aussi la patrie du kir, mélange de vin blanc et de crème de cassis.",
+   "wikipedia": "Dijon"
+  },
+  {
+   "id": "geographie-a082",
+   "difficulty": 2,
+   "question": "Quelle ville de Provence est célèbre pour ses calissons ?",
+   "answer": "Aix-en-Provence",
+   "accept": [
+    "Aix",
+    "Aix en Provence"
+   ],
+   "choices": [
+    "Montélimar",
+    "Avignon",
+    "Marseille"
+   ],
+   "explanation": "Le calisson est fait d'amandes et de melon confit, sous un glaçage blanc.",
+   "wikipedia": "Calisson"
+  },
+  {
+   "id": "geographie-a083",
+   "difficulty": 2,
+   "question": "Quelle ville du Nord a donné son nom à des bonbons appelés « bêtises » ?",
+   "answer": "Cambrai",
+   "accept": [],
+   "choices": [
+    "Valenciennes",
+    "Arras",
+    "Douai"
+   ],
+   "explanation": "La légende raconte qu'un apprenti confiseur se serait trompé dans la recette.",
+   "wikipedia": "Bêtise de Cambrai"
+  },
+  {
+   "id": "geographie-a084",
+   "difficulty": 2,
+   "question": "Quelle ville du Lot-et-Garonne est célèbre pour ses pruneaux ?",
+   "answer": "Agen",
+   "accept": [],
+   "choices": [
+    "Cahors",
+    "Périgueux",
+    "Montauban"
+   ],
+   "explanation": "Le pruneau est une prune séchée, de la variété appelée prune d'Ente.",
+   "wikipedia": "pruneau"
+  },
+  {
+   "id": "geographie-a085",
+   "difficulty": 1,
+   "question": "Quelle ville du Pays basque est célèbre pour son jambon ?",
+   "answer": "Bayonne",
+   "accept": [],
+   "choices": [
+    "Biarritz",
+    "Pau",
+    "Saint-Jean-de-Luz"
+   ],
+   "explanation": "Bayonne est aussi connue pour son chocolat et pour ses fêtes, où tout le monde s'habille en rouge et blanc.",
+   "wikipedia": "Bayonne"
+  },
+  {
+   "id": "geographie-a086",
+   "difficulty": 2,
+   "question": "Quel village basque a donné son nom à un piment rouge ?",
+   "answer": "Espelette",
+   "accept": [],
+   "choices": [
+    "Biarritz",
+    "Hendaye",
+    "Saint-Jean-de-Luz"
+   ],
+   "explanation": "À l'automne, les piments sèchent en guirlandes sur les façades des maisons.",
+   "wikipedia": "Piment d'Espelette"
+  },
+  {
+   "id": "geographie-a087",
+   "difficulty": 1,
+   "question": "Quelle ville du Limousin est célèbre pour sa porcelaine ?",
+   "answer": "Limoges",
+   "accept": [],
+   "choices": [
+    "Quimper",
+    "Baccarat",
+    "Aubusson"
+   ],
+   "explanation": "Tout vient du kaolin, une argile blanche découverte près de la ville au XVIIIe siècle.",
+   "wikipedia": "Porcelaine de Limoges"
+  },
+  {
+   "id": "geographie-a090",
+   "difficulty": 2,
+   "question": "Quelle spécialité alsacienne ressemble à une fine pizza à la crème et aux lardons ?",
+   "answer": "tarte flambée",
+   "accept": [
+    "flammekueche",
+    "flammeküche",
+    "flammenkueche",
+    "flammekuche"
+   ],
+   "choices": [
+    "choucroute",
+    "bretzel",
+    "baeckeoffe"
+   ],
+   "explanation": "Son nom alsacien, flammekueche, signifie « gâteau aux flammes » : elle cuisait au milieu des flammes du four à bois.",
+   "wikipedia": "Tarte flambée"
+  },
+  {
+   "id": "geographie-a092",
+   "difficulty": 1,
+   "question": "De quelle région viennent les crêpes et le kouign-amann ?",
+   "answer": "Bretagne",
+   "accept": [
+    "la Bretagne"
+   ],
+   "choices": [
+    "Normandie",
+    "Vendée",
+    "Alsace"
+   ],
+   "explanation": "En breton, kouign-amann signifie tout simplement « gâteau au beurre ».",
+   "wikipedia": "Kouign-amann"
+  },
+  {
+   "id": "geographie-a093",
+   "difficulty": 1,
+   "question": "Dans quelle région fabrique-t-on le camembert ?",
+   "answer": "Normandie",
+   "accept": [
+    "la Normandie"
+   ],
+   "choices": [
+    "Bretagne",
+    "Auvergne",
+    "Savoie"
+   ],
+   "explanation": "Camembert est aussi le nom d'un petit village de l'Orne.",
+   "wikipedia": "Camembert (fromage)"
+  },
+  {
+   "id": "geographie-a094",
+   "difficulty": 1,
+   "question": "Quel plat savoyard prépare-t-on avec des pommes de terre et du reblochon ?",
+   "answer": "tartiflette",
+   "accept": [
+    "la tartiflette"
+   ],
+   "choices": [
+    "raclette",
+    "fondue",
+    "gratin dauphinois"
+   ],
+   "explanation": "Loin d'être une recette ancestrale, elle a été lancée dans les années 1980 pour vendre davantage de reblochon.",
+   "wikipedia": "Tartiflette"
+  },
+  {
+   "id": "geographie-a095",
+   "difficulty": 1,
+   "question": "Quel coquillage a fait la réputation de Cancale et de Marennes-Oléron ?",
+   "answer": "huître",
+   "accept": [
+    "huitre",
+    "huîtres",
+    "huitres",
+    "l'huître"
+   ],
+   "choices": [
+    "moule",
+    "coquille Saint-Jacques",
+    "bulot"
+   ],
+   "explanation": "Celui qui élève des huîtres s'appelle un ostréiculteur.",
+   "wikipedia": "Huître"
+  },
+  {
+   "id": "geographie-a096",
+   "difficulty": 1,
+   "question": "Quelle boisson anisée est l'apéritif emblématique de Marseille ?",
+   "answer": "pastis",
+   "accept": [
+    "le pastis"
+   ],
+   "choices": [
+    "anisette",
+    "absinthe",
+    "ouzo"
+   ],
+   "explanation": "En provençal, le mot pastis signifie « mélange ».",
+   "wikipedia": "Pastis"
+  },
+  {
+   "id": "geographie-a098",
+   "difficulty": 1,
+   "question": "Quel jeu de boules est né en Provence ?",
+   "answer": "pétanque",
+   "accept": [
+    "la pétanque"
+   ],
+   "choices": [
+    "boule lyonnaise",
+    "bowling",
+    "croquet"
+   ],
+   "explanation": "Son nom vient du provençal « pès tancats », pieds joints : on lance sans prendre d'élan.",
+   "wikipedia": "Pétanque"
+  },
+  {
+   "id": "geographie-a099",
+   "difficulty": 1,
+   "question": "Quel sport joue-t-on contre un mur appelé fronton, au Pays basque ?",
+   "answer": "pelote",
+   "accept": [
+    "pelote basque",
+    "la pelote"
+   ],
+   "choices": [
+    "pétanque",
+    "squash",
+    "jeu de paume"
+   ],
+   "explanation": "On y joue à main nue, avec une raquette de bois ou avec un long gant d'osier, la chistera.",
+   "wikipedia": "Pelote basque"
+  },
+  {
+   "id": "geographie-a100",
+   "difficulty": 2,
+   "question": "Quelle ville de Charente-Maritime accueille le festival des Francofolies ?",
+   "answer": "La Rochelle",
+   "accept": [
+    "Rochelle"
+   ],
+   "choices": [
+    "Rochefort",
+    "Royan",
+    "Saintes"
+   ],
+   "explanation": "L'entrée du Vieux-Port est gardée par deux tours médiévales.",
+   "wikipedia": "Francofolies"
+  },
+  {
+   "id": "geographie-a102",
+   "difficulty": 2,
+   "question": "Quelle route nationale, surnommée la route des vacances, Charles Trenet a-t-il chantée ?",
+   "answer": "Nationale 7",
+   "accept": [
+    "N7",
+    "RN7",
+    "7",
+    "route nationale 7"
+   ],
+   "choices": [
+    "Nationale 6",
+    "Nationale 10",
+    "Nationale 20"
+   ],
+   "explanation": "Elle reliait Paris à Menton, à la frontière italienne, sur près de 1 000 kilomètres.",
+   "wikipedia": "Route nationale 7 (France métropolitaine)"
+  },
+  {
+   "id": "geographie-a104",
+   "difficulty": 1,
+   "question": "Quel grand animal sauvage a été réintroduit dans les Pyrénées dans les années 1990 ?",
+   "answer": "ours",
+   "accept": [
+    "ours brun",
+    "l'ours"
+   ],
+   "choices": [
+    "loup",
+    "lynx",
+    "bison"
+   ],
+   "explanation": "Les ours relâchés venaient de Slovénie.",
+   "wikipedia": "Ours dans les Pyrénées"
+  },
+  {
+   "id": "geographie-a105",
+   "difficulty": 1,
+   "question": "Quel vin pétillant est produit autour de Reims et d'Épernay ?",
+   "answer": "champagne",
+   "accept": [
+    "le champagne"
+   ],
+   "choices": [
+    "crémant",
+    "cidre",
+    "clairette"
+   ],
+   "explanation": "La légende attribue son invention à un moine, dom Pérignon.",
+   "wikipedia": "Champagne (AOC)"
+  },
+  {
+   "id": "geographie-a106",
+   "difficulty": 1,
+   "question": "Quelle soupe de poissons est la grande spécialité de Marseille ?",
+   "answer": "bouillabaisse",
+   "accept": [
+    "la bouillabaisse"
+   ],
+   "choices": [
+    "bourride",
+    "paella",
+    "aïoli"
+   ],
+   "explanation": "C'était à l'origine un plat de pêcheurs, préparé avec les poissons invendus.",
+   "wikipedia": "Bouillabaisse"
+  },
+  {
+   "id": "geographie-a107",
+   "difficulty": 1,
+   "question": "Quelle boisson à base de pommes accompagne traditionnellement les crêpes en Bretagne ?",
+   "answer": "cidre",
+   "accept": [
+    "le cidre"
+   ],
+   "choices": [
+    "chouchen",
+    "poiré",
+    "calvados"
+   ],
+   "explanation": "En Bretagne, on le boit traditionnellement dans une bolée, une sorte de bol.",
+   "wikipedia": "Cidre"
+  },
+  {
+   "id": "geographie-a108",
+   "difficulty": 1,
+   "question": "À quel pays le tunnel sous la Manche relie-t-il la France ?",
+   "answer": "Angleterre",
+   "accept": [
+    "Royaume-Uni",
+    "Grande-Bretagne",
+    "l'Angleterre"
+   ],
+   "choices": [
+    "Irlande",
+    "Belgique",
+    "Pays-Bas"
+   ],
+   "explanation": "Inauguré en 1994, il mesure environ 50 kilomètres, dont la plus grande partie sous la mer.",
+   "wikipedia": "Tunnel sous la Manche"
+  },
+  {
+   "id": "geographie-a109",
+   "difficulty": 1,
+   "question": "À quel pays le tunnel du Mont-Blanc relie-t-il la France ?",
+   "answer": "Italie",
+   "accept": [
+    "l'Italie"
+   ],
+   "choices": [
+    "Suisse",
+    "Autriche",
+    "Espagne"
+   ],
+   "explanation": "Le tunnel relie Chamonix à Courmayeur, dans le Val d'Aoste.",
+   "wikipedia": "Tunnel du Mont-Blanc"
+  },
+  {
+   "id": "geographie-a110",
+   "difficulty": 1,
+   "question": "Quel monument parisien se dresse au centre de la place de l'Étoile ?",
+   "answer": "Arc de triomphe",
+   "accept": [
+    "Arc de triomphe de l'Étoile",
+    "l'Arc de triomphe"
+   ],
+   "choices": [
+    "obélisque",
+    "colonne Vendôme",
+    "Panthéon"
+   ],
+   "explanation": "Voulu par Napoléon pour célébrer ses victoires, il abrite depuis 1921 la tombe du Soldat inconnu.",
+   "wikipedia": "Arc de triomphe de l'Étoile"
+  },
+  {
+   "id": "geographie-b001",
+   "difficulty": 1,
+   "question": "Quelle est la capitale de l'Italie ?",
+   "answer": "Rome",
+   "accept": [],
+   "choices": [
+    "Milan",
+    "Naples",
+    "Venise"
+   ],
+   "explanation": "Rome abrite un autre État en plein cœur de la ville : le Vatican, le plus petit pays du monde.",
+   "wikipedia": "Rome"
+  },
+  {
+   "id": "geographie-b003",
+   "difficulty": 1,
+   "question": "Dans quelle ville se trouve Big Ben ?",
+   "answer": "Londres",
+   "accept": [],
+   "choices": [
+    "Manchester",
+    "Édimbourg",
+    "Dublin"
+   ],
+   "explanation": "Big Ben est en réalité le surnom de la grosse cloche, et non celui de la tour de l'horloge.",
+   "wikipedia": "Big Ben"
+  },
+  {
+   "id": "geographie-b004",
+   "difficulty": 1,
+   "question": "Dans quelle ville italienne se déplace-t-on en gondole ?",
+   "answer": "Venise",
+   "accept": [],
+   "choices": [
+    "Florence",
+    "Naples",
+    "Gênes"
+   ],
+   "explanation": "Les gondoles sont traditionnellement peintes en noir.",
+   "wikipedia": "Gondole"
+  },
+  {
+   "id": "geographie-b005",
+   "difficulty": 1,
+   "question": "Quelle est la capitale du Portugal ?",
+   "answer": "Lisbonne",
+   "accept": [],
+   "choices": [
+    "Porto",
+    "Madrid",
+    "Faro"
+   ],
+   "explanation": "Lisbonne a été en grande partie détruite par un terrible tremblement de terre en 1755.",
+   "wikipedia": "Lisbonne"
+  },
+  {
+   "id": "geographie-b006",
+   "difficulty": 1,
+   "question": "Quelle est la capitale de l'Espagne ?",
+   "answer": "Madrid",
+   "accept": [],
+   "choices": [
+    "Barcelone",
+    "Séville",
+    "Lisbonne"
+   ],
+   "explanation": "À plus de 650 mètres d'altitude, Madrid est la deuxième plus haute capitale d'Europe, après Andorre-la-Vieille.",
+   "wikipedia": "Madrid"
+  },
+  {
+   "id": "geographie-b007",
+   "difficulty": 1,
+   "question": "Dans quelle ville peut-on voir le Manneken-Pis ?",
+   "answer": "Bruxelles",
+   "accept": [],
+   "choices": [
+    "Bruges",
+    "Anvers",
+    "Amsterdam"
+   ],
+   "explanation": "La statuette mesure à peine 55 centimètres et reçoit régulièrement de nouveaux costumes.",
+   "wikipedia": "Manneken-Pis"
+  },
+  {
+   "id": "geographie-b008",
+   "difficulty": 1,
+   "question": "Dans quelle ville italienne se trouve la célèbre tour penchée ?",
+   "answer": "Pise",
+   "accept": [],
+   "choices": [
+    "Florence",
+    "Bologne",
+    "Sienne"
+   ],
+   "explanation": "La tour a commencé à pencher dès sa construction, à cause d'un sol trop meuble.",
+   "wikipedia": "Tour de Pise"
+  },
+  {
+   "id": "geographie-b009",
+   "difficulty": 1,
+   "question": "Quel pays d'Europe a la forme d'une botte ?",
+   "answer": "Italie",
+   "accept": [],
+   "choices": [
+    "Grèce",
+    "Portugal",
+    "Norvège"
+   ],
+   "explanation": "La botte italienne est complétée par deux grandes îles : la Sicile et la Sardaigne.",
+   "wikipedia": "Italie"
+  },
+  {
+   "id": "geographie-b010",
+   "difficulty": 1,
+   "question": "Quelle est la capitale de la Grèce ?",
+   "answer": "Athènes",
+   "accept": [],
+   "choices": [
+    "Thessalonique",
+    "Sparte",
+    "Olympie"
+   ],
+   "explanation": "La ville doit son nom à la déesse Athéna.",
+   "wikipedia": "Athènes"
+  },
+  {
+   "id": "geographie-b011",
+   "difficulty": 1,
+   "question": "Quelle mer sépare la France de l'Angleterre ?",
+   "answer": "Manche",
+   "accept": [
+    "la Manche"
+   ],
+   "choices": [
+    "mer du Nord",
+    "mer d'Irlande",
+    "mer Baltique"
+   ],
+   "explanation": "Les Britanniques l'appellent « English Channel », le chenal anglais.",
+   "wikipedia": "Manche (mer)"
+  },
+  {
+   "id": "geographie-b012",
+   "difficulty": 1,
+   "question": "Quelle est la monnaie du Royaume-Uni ?",
+   "answer": "livre sterling",
+   "accept": [
+    "livre"
+   ],
+   "choices": [
+    "euro",
+    "dollar",
+    "couronne"
+   ],
+   "explanation": "La livre sterling est la plus ancienne monnaie encore en circulation.",
+   "wikipedia": "Livre sterling"
+  },
+  {
+   "id": "geographie-b014",
+   "difficulty": 2,
+   "question": "Quel est le plus petit pays du monde ?",
+   "answer": "Vatican",
+   "accept": [
+    "cité du Vatican"
+   ],
+   "choices": [
+    "Monaco",
+    "Saint-Marin",
+    "Liechtenstein"
+   ],
+   "explanation": "Le Vatican est gardé par des soldats suisses en uniforme coloré.",
+   "wikipedia": "Vatican"
+  },
+  {
+   "id": "geographie-b015",
+   "difficulty": 1,
+   "question": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+   "answer": "Pyrénées",
+   "accept": [],
+   "choices": [
+    "Alpes",
+    "Massif central",
+    "Jura"
+   ],
+   "explanation": "Le point culminant des Pyrénées, le pic d'Aneto, se trouve côté espagnol.",
+   "wikipedia": "Pyrénées"
+  },
+  {
+   "id": "geographie-b017",
+   "difficulty": 1,
+   "question": "Dans quelle ville espagnole se trouve la Sagrada Família ?",
+   "answer": "Barcelone",
+   "accept": [],
+   "choices": [
+    "Madrid",
+    "Séville",
+    "Valence"
+   ],
+   "explanation": "La construction de cette basilique imaginée par Gaudí a commencé en 1882.",
+   "wikipedia": "Sagrada Família"
+  },
+  {
+   "id": "geographie-b018",
+   "difficulty": 2,
+   "question": "Quel fleuve traverse Londres ?",
+   "answer": "Tamise",
+   "accept": [],
+   "choices": [
+    "Seine",
+    "Rhin",
+    "Danube"
+   ],
+   "explanation": "La Tamise est soumise aux marées jusque dans Londres.",
+   "wikipedia": "Tamise"
+  },
+  {
+   "id": "geographie-b020",
+   "difficulty": 1,
+   "question": "Sur le drapeau italien, quelle couleur remplace le bleu du drapeau français ?",
+   "answer": "vert",
+   "accept": [],
+   "choices": [
+    "orange",
+    "jaune",
+    "noir"
+   ],
+   "explanation": "Le drapeau italien s'inspire directement du drapeau tricolore français.",
+   "wikipedia": "Drapeau de l'Italie"
+  },
+  {
+   "id": "geographie-b021",
+   "difficulty": 2,
+   "question": "Quelle île italienne a pour capitale Palerme ?",
+   "answer": "Sicile",
+   "accept": [],
+   "choices": [
+    "Sardaigne",
+    "Corse",
+    "Capri"
+   ],
+   "explanation": "La Sicile est la plus grande île de la Méditerranée.",
+   "wikipedia": "Sicile"
+  },
+  {
+   "id": "geographie-b022",
+   "difficulty": 2,
+   "question": "Quelle est la capitale de l'Irlande ?",
+   "answer": "Dublin",
+   "accept": [],
+   "choices": [
+    "Belfast",
+    "Cork",
+    "Édimbourg"
+   ],
+   "explanation": "La célèbre bière Guinness est brassée à Dublin même.",
+   "wikipedia": "Dublin"
+  },
+  {
+   "id": "geographie-b023",
+   "difficulty": 3,
+   "question": "Quelle est la capitale de l'Écosse ?",
+   "answer": "Édimbourg",
+   "accept": [],
+   "choices": [
+    "Glasgow",
+    "Belfast",
+    "Cardiff"
+   ],
+   "explanation": "Glasgow est pourtant la ville la plus peuplée d'Écosse.",
+   "wikipedia": "Édimbourg"
+  },
+  {
+   "id": "geographie-b024",
+   "difficulty": 1,
+   "question": "Dans quel pays se trouve le Loch Ness ?",
+   "answer": "Écosse",
+   "accept": [
+    "Royaume-Uni"
+   ],
+   "choices": [
+    "Irlande",
+    "pays de Galles",
+    "Norvège"
+   ],
+   "explanation": "Le monstre qui hanterait le lac est affectueusement surnommé Nessie.",
+   "wikipedia": "Loch Ness"
+  },
+  {
+   "id": "geographie-b025",
+   "difficulty": 2,
+   "question": "Quelle est la capitale de l'Autriche ?",
+   "answer": "Vienne",
+   "accept": [],
+   "choices": [
+    "Salzbourg",
+    "Zurich",
+    "Budapest"
+   ],
+   "explanation": "Vienne est célèbre pour ses valses et pour son chœur de petits chanteurs.",
+   "wikipedia": "Vienne (Autriche)"
+  },
+  {
+   "id": "geographie-b026",
+   "difficulty": 3,
+   "question": "Quelle est la capitale de la Suisse ?",
+   "answer": "Berne",
+   "accept": [],
+   "choices": [
+    "Genève",
+    "Zurich",
+    "Lausanne"
+   ],
+   "explanation": "Selon la légende, la ville doit son nom à un ours, « Bär » en allemand.",
+   "wikipedia": "Berne"
+  },
+  {
+   "id": "geographie-b027",
+   "difficulty": 2,
+   "question": "Quelle ville suisse est célèbre pour son jet d'eau ?",
+   "answer": "Genève",
+   "accept": [],
+   "choices": [
+    "Lausanne",
+    "Zurich",
+    "Berne"
+   ],
+   "explanation": "Le jet d'eau de Genève s'élève à 140 mètres de haut.",
+   "wikipedia": "Jet d'eau de Genève"
+  },
+  {
+   "id": "geographie-b028",
+   "difficulty": 2,
+   "question": "Dans quelle ville allemande se tient la fête de la bière ?",
+   "answer": "Munich",
+   "accept": [],
+   "choices": [
+    "Berlin",
+    "Cologne",
+    "Francfort"
+   ],
+   "explanation": "Malgré son nom, l'Oktoberfest commence en septembre.",
+   "wikipedia": "Oktoberfest"
+  },
+  {
+   "id": "geographie-b029",
+   "difficulty": 2,
+   "question": "Quel pays a pour capitale Copenhague ?",
+   "answer": "Danemark",
+   "accept": [],
+   "choices": [
+    "Suède",
+    "Norvège",
+    "Finlande"
+   ],
+   "explanation": "Le Danemark est aussi le pays des briques Lego.",
+   "wikipedia": "Danemark"
+  },
+  {
+   "id": "geographie-b030",
+   "difficulty": 2,
+   "question": "Quelle est la capitale de la Suède ?",
+   "answer": "Stockholm",
+   "accept": [],
+   "choices": [
+    "Oslo",
+    "Copenhague",
+    "Helsinki"
+   ],
+   "explanation": "La ville s'étend sur quatorze îles.",
+   "wikipedia": "Stockholm"
+  },
+  {
+   "id": "geographie-b031",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on les vallées étroites envahies par la mer en Norvège ?",
+   "answer": "fjords",
+   "accept": [
+    "fjord"
+   ],
+   "choices": [
+    "calanques",
+    "lagunes",
+    "rias"
+   ],
+   "explanation": "Les fjords ont été creusés par des glaciers.",
+   "wikipedia": "Fjord"
+  },
+  {
+   "id": "geographie-b032",
+   "difficulty": 2,
+   "question": "Quelle statue du port de Copenhague représente une héroïne d'Andersen ?",
+   "answer": "Petite Sirène",
+   "accept": [
+    "La Petite Sirène",
+    "sirène"
+   ],
+   "choices": [
+    "Reine des neiges",
+    "Petite Fille aux allumettes",
+    "Poucette"
+   ],
+   "explanation": "En 1964, la tête de la statue a été sciée et volée.",
+   "wikipedia": "La Petite Sirène (Copenhague)"
+  },
+  {
+   "id": "geographie-b033",
+   "difficulty": 3,
+   "question": "Quel pays nordique est surnommé le « pays des mille lacs » ?",
+   "answer": "Finlande",
+   "accept": [],
+   "choices": [
+    "Suède",
+    "Norvège",
+    "Islande"
+   ],
+   "explanation": "La Finlande compte en réalité près de 188 000 lacs.",
+   "wikipedia": "Finlande"
+  },
+  {
+   "id": "geographie-b034",
+   "difficulty": 2,
+   "question": "Quelle est la capitale de la Pologne ?",
+   "answer": "Varsovie",
+   "accept": [],
+   "choices": [
+    "Cracovie",
+    "Prague",
+    "Budapest"
+   ],
+   "explanation": "Presque entièrement détruite pendant la Seconde Guerre mondiale, la vieille ville a été reconstruite à l'identique.",
+   "wikipedia": "Varsovie"
+  },
+  {
+   "id": "geographie-b036",
+   "difficulty": 2,
+   "question": "Quelle est la capitale de la Hongrie ?",
+   "answer": "Budapest",
+   "accept": [],
+   "choices": [
+    "Bucarest",
+    "Prague",
+    "Vienne"
+   ],
+   "explanation": "Budapest est née en 1873 de la fusion de plusieurs villes, dont Buda et Pest.",
+   "wikipedia": "Budapest"
+  },
+  {
+   "id": "geographie-b037",
+   "difficulty": 3,
+   "question": "Quelle est la capitale de la Roumanie ?",
+   "answer": "Bucarest",
+   "accept": [],
+   "choices": [
+    "Budapest",
+    "Sofia",
+    "Belgrade"
+   ],
+   "explanation": "Bucarest a été surnommée le « Petit Paris ».",
+   "wikipedia": "Bucarest"
+  },
+  {
+   "id": "geographie-b038",
+   "difficulty": 2,
+   "question": "Quel fleuve traverse Vienne, Budapest et Belgrade ?",
+   "answer": "Danube",
+   "accept": [],
+   "choices": [
+    "Rhin",
+    "Elbe",
+    "Volga"
+   ],
+   "explanation": "Le Danube traverse ou longe dix pays d'Europe.",
+   "wikipedia": "Danube"
+  },
+  {
+   "id": "geographie-b040",
+   "difficulty": 1,
+   "question": "Quel est le plus haut sommet des Alpes ?",
+   "answer": "mont Blanc",
+   "accept": [],
+   "choices": [
+    "Cervin",
+    "mont Rose",
+    "Grand Paradis"
+   ],
+   "explanation": "Sa première ascension date de 1786.",
+   "wikipedia": "Mont Blanc"
+  },
+  {
+   "id": "geographie-b041",
+   "difficulty": 1,
+   "question": "Quel pays a pour capitale Kiev ?",
+   "answer": "Ukraine",
+   "accept": [],
+   "choices": [
+    "Russie",
+    "Biélorussie",
+    "Pologne"
+   ],
+   "explanation": "L'Ukraine est le plus vaste des pays entièrement situés en Europe.",
+   "wikipedia": "Ukraine"
+  },
+  {
+   "id": "geographie-b042",
+   "difficulty": 2,
+   "question": "Quel détroit sépare l'Espagne du Maroc ?",
+   "answer": "Gibraltar",
+   "accept": [
+    "détroit de Gibraltar"
+   ],
+   "choices": [
+    "Bosphore",
+    "Messine",
+    "Bonifacio"
+   ],
+   "explanation": "À son point le plus étroit, le détroit ne mesure qu'environ 14 kilomètres de large.",
+   "wikipedia": "Détroit de Gibraltar"
+  },
+  {
+   "id": "geographie-b043",
+   "difficulty": 2,
+   "question": "Quelle grande ville turque est à cheval sur l'Europe et l'Asie ?",
+   "answer": "Istanbul",
+   "accept": [],
+   "choices": [
+    "Ankara",
+    "Izmir",
+    "Antalya"
+   ],
+   "explanation": "Les deux rives de la ville sont séparées par le détroit du Bosphore.",
+   "wikipedia": "Istanbul"
+  },
+  {
+   "id": "geographie-b044",
+   "difficulty": 1,
+   "question": "Sur quelle montagne de Grèce vivaient les dieux de la mythologie ?",
+   "answer": "Olympe",
+   "accept": [
+    "mont Olympe"
+   ],
+   "choices": [
+    "Parnasse",
+    "Etna",
+    "Ararat"
+   ],
+   "explanation": "L'Olympe est le plus haut sommet de Grèce.",
+   "wikipedia": "Mont Olympe"
+  },
+  {
+   "id": "geographie-b045",
+   "difficulty": 2,
+   "question": "Quelle est la plus grande île de Grèce ?",
+   "answer": "Crète",
+   "accept": [],
+   "choices": [
+    "Rhodes",
+    "Corfou",
+    "Santorin"
+   ],
+   "explanation": "Selon la légende, c'est en Crète que vivait le Minotaure, enfermé dans son labyrinthe.",
+   "wikipedia": "Crète"
+  },
+  {
+   "id": "geographie-b046",
+   "difficulty": 3,
+   "question": "Dans quelle ville espagnole se trouve le palais de l'Alhambra ?",
+   "answer": "Grenade",
+   "accept": [],
+   "choices": [
+    "Séville",
+    "Cordoue",
+    "Tolède"
+   ],
+   "explanation": "Son nom vient de l'arabe et signifie « la Rouge ».",
+   "wikipedia": "Alhambra (Grenade)"
+  },
+  {
+   "id": "geographie-b047",
+   "difficulty": 2,
+   "question": "Quel archipel espagnol comprend Majorque et Ibiza ?",
+   "answer": "Baléares",
+   "accept": [
+    "îles Baléares"
+   ],
+   "choices": [
+    "Canaries",
+    "Açores",
+    "Cyclades"
+   ],
+   "explanation": "La capitale de l'archipel est Palma.",
+   "wikipedia": "Îles Baléares"
+  },
+  {
+   "id": "geographie-b048",
+   "difficulty": 1,
+   "question": "À quel pays appartiennent les îles Canaries ?",
+   "answer": "Espagne",
+   "accept": [],
+   "choices": [
+    "Portugal",
+    "Maroc",
+    "Italie"
+   ],
+   "explanation": "Le sommet des Canaries, le Teide, est le point culminant de l'Espagne.",
+   "wikipedia": "Îles Canaries"
+  },
+  {
+   "id": "geographie-b049",
+   "difficulty": 2,
+   "question": "Quel vin doux tire son nom d'une ville du Portugal ?",
+   "answer": "porto",
+   "accept": [],
+   "choices": [
+    "madère",
+    "xérès",
+    "marsala"
+   ],
+   "explanation": "Le porto est produit dans la vallée du Douro.",
+   "wikipedia": "Porto (DOC)"
+  },
+  {
+   "id": "geographie-b050",
+   "difficulty": 2,
+   "question": "Quel est le pays le plus peuplé de l'Union européenne ?",
+   "answer": "Allemagne",
+   "accept": [],
+   "choices": [
+    "France",
+    "Italie",
+    "Espagne"
+   ],
+   "explanation": "L'Allemagne compte plus de 80 millions d'habitants.",
+   "wikipedia": "Allemagne"
+  },
+  {
+   "id": "geographie-b052",
+   "difficulty": 2,
+   "question": "Combien d'étoiles compte le drapeau européen ?",
+   "answer": "12",
+   "accept": [
+    "douze"
+   ],
+   "choices": [
+    "27",
+    "15",
+    "10"
+   ],
+   "explanation": "Le nombre d'étoiles n'a rien à voir avec le nombre de pays membres : douze symbolise la perfection.",
+   "wikipedia": "Drapeau européen"
+  },
+  {
+   "id": "geographie-b053",
+   "difficulty": 2,
+   "question": "Quelle langue parle-t-on en Flandre, dans le nord de la Belgique ?",
+   "answer": "néerlandais",
+   "accept": [
+    "flamand"
+   ],
+   "choices": [
+    "allemand",
+    "anglais",
+    "wallon"
+   ],
+   "explanation": "La Belgique a trois langues officielles : le néerlandais, le français et l'allemand.",
+   "wikipedia": "Belgique"
+  },
+  {
+   "id": "geographie-b056",
+   "difficulty": 2,
+   "question": "Quel petit pays est niché dans les Pyrénées, entre la France et l'Espagne ?",
+   "answer": "Andorre",
+   "accept": [],
+   "choices": [
+    "Monaco",
+    "Liechtenstein",
+    "Saint-Marin"
+   ],
+   "explanation": "Le président de la République française est l'un des deux coprinces d'Andorre.",
+   "wikipedia": "Andorre"
+  },
+  {
+   "id": "geographie-b057",
+   "difficulty": 1,
+   "question": "Quelle principauté est célèbre pour son casino et son Grand Prix de Formule 1 ?",
+   "answer": "Monaco",
+   "accept": [],
+   "choices": [
+    "Andorre",
+    "Liechtenstein",
+    "Luxembourg"
+   ],
+   "explanation": "Monaco est le deuxième plus petit État du monde, après le Vatican.",
+   "wikipedia": "Monaco"
+  },
+  {
+   "id": "geographie-b058",
+   "difficulty": 2,
+   "question": "Quel pays voisin de la France est un grand-duché ?",
+   "answer": "Luxembourg",
+   "accept": [],
+   "choices": [
+    "Belgique",
+    "Monaco",
+    "Andorre"
+   ],
+   "explanation": "C'est le seul grand-duché encore existant au monde.",
+   "wikipedia": "Luxembourg"
+  },
+  {
+   "id": "geographie-b059",
+   "difficulty": 1,
+   "question": "Quelle fleur est le symbole des Pays-Bas ?",
+   "answer": "tulipe",
+   "accept": [],
+   "choices": [
+    "rose",
+    "jonquille",
+    "edelweiss"
+   ],
+   "explanation": "Au XVIIe siècle, la « tulipomanie » y a fait flamber puis s'effondrer le prix des bulbes.",
+   "wikipedia": "Tulipomanie"
+  },
+  {
+   "id": "geographie-b060",
+   "difficulty": 2,
+   "question": "Quelle couleur portent les sportifs des Pays-Bas ?",
+   "answer": "orange",
+   "accept": [],
+   "choices": [
+    "rouge",
+    "bleu",
+    "jaune"
+   ],
+   "explanation": "L'orange est la couleur historique du pays : elle vient du nom de Guillaume d'Orange-Nassau, père de l'indépendance.",
+   "wikipedia": "Équipe des Pays-Bas de football"
+  },
+  {
+   "id": "geographie-b061",
+   "difficulty": 1,
+   "question": "Quelle plante à trois feuilles est le symbole de l'Irlande ?",
+   "answer": "trèfle",
+   "accept": [],
+   "choices": [
+    "chardon",
+    "houx",
+    "ortie"
+   ],
+   "explanation": "Saint Patrick s'en serait servi pour expliquer la Trinité aux Irlandais.",
+   "wikipedia": "Trèfle irlandais"
+  },
+  {
+   "id": "geographie-b062",
+   "difficulty": 1,
+   "question": "Comment s'appelle la jupe traditionnelle des Écossais ?",
+   "answer": "kilt",
+   "accept": [],
+   "choices": [
+    "tartan",
+    "sari",
+    "paréo"
+   ],
+   "explanation": "Le tartan est le tissu à carreaux dont est fait le kilt.",
+   "wikipedia": "Kilt"
+  },
+  {
+   "id": "geographie-b064",
+   "difficulty": 2,
+   "question": "Dans quelle ville anglaise sont nés les Beatles ?",
+   "answer": "Liverpool",
+   "accept": [],
+   "choices": [
+    "Manchester",
+    "Londres",
+    "Birmingham"
+   ],
+   "explanation": "L'aéroport de la ville porte le nom de John Lennon.",
+   "wikipedia": "Liverpool"
+  },
+  {
+   "id": "geographie-b065",
+   "difficulty": 1,
+   "question": "Quel palais de Londres est la résidence officielle du souverain britannique ?",
+   "answer": "Buckingham",
+   "accept": [
+    "palais de Buckingham",
+    "Buckingham Palace"
+   ],
+   "choices": [
+    "Windsor",
+    "Westminster",
+    "Kensington"
+   ],
+   "explanation": "La relève de la garde y attire chaque jour des foules de touristes.",
+   "wikipedia": "Palais de Buckingham"
+  },
+  {
+   "id": "geographie-b066",
+   "difficulty": 3,
+   "question": "Quel site préhistorique anglais est formé d'un cercle de pierres dressées ?",
+   "answer": "Stonehenge",
+   "accept": [],
+   "choices": [
+    "Carnac",
+    "Lascaux",
+    "Altamira"
+   ],
+   "explanation": "Certaines de ses pierres proviennent du pays de Galles.",
+   "wikipedia": "Stonehenge"
+  },
+  {
+   "id": "geographie-b067",
+   "difficulty": 2,
+   "question": "Quel pays a pour capitale Reykjavik ?",
+   "answer": "Islande",
+   "accept": [],
+   "choices": [
+    "Norvège",
+    "Groenland",
+    "Finlande"
+   ],
+   "explanation": "Reykjavik est la capitale la plus septentrionale du monde.",
+   "wikipedia": "Reykjavik"
+  },
+  {
+   "id": "geographie-b069",
+   "difficulty": 1,
+   "question": "Quelle mer baigne à la fois Nice, Barcelone et Naples ?",
+   "answer": "Méditerranée",
+   "accept": [
+    "mer Méditerranée"
+   ],
+   "choices": [
+    "Adriatique",
+    "mer Noire",
+    "mer Égée"
+   ],
+   "explanation": "Son nom signifie « au milieu des terres ».",
+   "wikipedia": "Mer Méditerranée"
+  },
+  {
+   "id": "geographie-b070",
+   "difficulty": 3,
+   "question": "Quelle mer sépare l'Italie de la Croatie ?",
+   "answer": "Adriatique",
+   "accept": [
+    "mer Adriatique"
+   ],
+   "choices": [
+    "mer Égée",
+    "mer Ionienne",
+    "mer Tyrrhénienne"
+   ],
+   "explanation": "Venise se trouve tout au nord de cette mer.",
+   "wikipedia": "Mer Adriatique"
+  },
+  {
+   "id": "geographie-b071",
+   "difficulty": 3,
+   "question": "Quelle est la capitale de la Croatie ?",
+   "answer": "Zagreb",
+   "accept": [],
+   "choices": [
+    "Split",
+    "Dubrovnik",
+    "Belgrade"
+   ],
+   "explanation": "Zagreb possède un musée de la Cravate, et même un musée de la Gueule de bois.",
+   "wikipedia": "Zagreb"
+  },
+  {
+   "id": "geographie-b072",
+   "difficulty": 2,
+   "question": "Quel ancien pays réunissait la Serbie, la Croatie et la Slovénie ?",
+   "answer": "Yougoslavie",
+   "accept": [],
+   "choices": [
+    "URSS",
+    "Tchécoslovaquie",
+    "Autriche-Hongrie"
+   ],
+   "explanation": "Son nom signifie « pays des Slaves du Sud ».",
+   "wikipedia": "Yougoslavie"
+  },
+  {
+   "id": "geographie-b073",
+   "difficulty": 3,
+   "question": "Quelle chaîne de montagnes russe marque la limite entre l'Europe et l'Asie ?",
+   "answer": "Oural",
+   "accept": [],
+   "choices": [
+    "Caucase",
+    "Carpates",
+    "Himalaya"
+   ],
+   "explanation": "Un fleuve du même nom prolonge cette frontière jusqu'à la mer Caspienne.",
+   "wikipedia": "Oural"
+  },
+  {
+   "id": "geographie-b074",
+   "difficulty": 3,
+   "question": "Quelle ville russe s'est appelée Leningrad ?",
+   "answer": "Saint-Pétersbourg",
+   "accept": [],
+   "choices": [
+    "Moscou",
+    "Volgograd",
+    "Kiev"
+   ],
+   "explanation": "Fondée par le tsar Pierre le Grand, elle a été la capitale de l'Empire russe pendant deux siècles.",
+   "wikipedia": "Saint-Pétersbourg"
+  },
+  {
+   "id": "geographie-b075",
+   "difficulty": 2,
+   "question": "Quelle forteresse de Moscou abrite le pouvoir russe ?",
+   "answer": "Kremlin",
+   "accept": [],
+   "choices": [
+    "place Rouge",
+    "Ermitage",
+    "Bolchoï"
+   ],
+   "explanation": "À l'époque soviétique, des étoiles rouges ont été installées au sommet de ses tours.",
+   "wikipedia": "Kremlin de Moscou"
+  },
+  {
+   "id": "geographie-b076",
+   "difficulty": 2,
+   "question": "Quel massif allemand a donné son nom à un gâteau au chocolat et aux cerises ?",
+   "answer": "Forêt-Noire",
+   "accept": [
+    "forêt noire"
+   ],
+   "choices": [
+    "Ardennes",
+    "Vosges",
+    "Jura"
+   ],
+   "explanation": "C'est dans la Forêt-Noire que le Danube prend sa source.",
+   "wikipedia": "Forêt-Noire"
+  },
+  {
+   "id": "geographie-b077",
+   "difficulty": 2,
+   "question": "Quel fleuve sert de frontière entre la France et l'Allemagne ?",
+   "answer": "Rhin",
+   "accept": [],
+   "choices": [
+    "Danube",
+    "Moselle",
+    "Meuse"
+   ],
+   "explanation": "Le Rhin prend sa source dans les Alpes suisses et se jette dans la mer du Nord.",
+   "wikipedia": "Rhin"
+  },
+  {
+   "id": "geographie-b078",
+   "difficulty": 1,
+   "question": "Quelle ville allemande a donné son nom à une célèbre eau de toilette ?",
+   "answer": "Cologne",
+   "accept": [],
+   "choices": [
+    "Munich",
+    "Hambourg",
+    "Berlin"
+   ],
+   "explanation": "L'eau de Cologne a été créée par un parfumeur d'origine italienne.",
+   "wikipedia": "Eau de Cologne"
+  },
+  {
+   "id": "geographie-b080",
+   "difficulty": 2,
+   "question": "Quel grand lac la France partage-t-elle avec la Suisse ?",
+   "answer": "Léman",
+   "accept": [
+    "lac Léman",
+    "lac de Genève"
+   ],
+   "choices": [
+    "lac de Constance",
+    "lac Majeur",
+    "lac d'Annecy"
+   ],
+   "explanation": "Le Rhône traverse le lac d'un bout à l'autre.",
+   "wikipedia": "Léman"
+  },
+  {
+   "id": "geographie-b081",
+   "difficulty": 2,
+   "question": "Dans quelle ville italienne se trouve l'opéra de la Scala ?",
+   "answer": "Milan",
+   "accept": [],
+   "choices": [
+    "Rome",
+    "Venise",
+    "Naples"
+   ],
+   "explanation": "La Scala a été inaugurée en 1778, et Verdi y a créé plusieurs de ses opéras.",
+   "wikipedia": "La Scala"
+  },
+  {
+   "id": "geographie-b082",
+   "difficulty": 2,
+   "question": "De quelle ville italienne la pizza est-elle originaire ?",
+   "answer": "Naples",
+   "accept": [],
+   "choices": [
+    "Rome",
+    "Milan",
+    "Palerme"
+   ],
+   "explanation": "La pizza Margherita porte le prénom d'une reine d'Italie.",
+   "wikipedia": "Pizza"
+  },
+  {
+   "id": "geographie-b083",
+   "difficulty": 3,
+   "question": "Dans quelle ville italienne se déroule l'histoire de Roméo et Juliette ?",
+   "answer": "Vérone",
+   "accept": [],
+   "choices": [
+    "Venise",
+    "Florence",
+    "Rome"
+   ],
+   "explanation": "On y visite la « maison de Juliette » et son célèbre balcon.",
+   "wikipedia": "Vérone"
+  },
+  {
+   "id": "geographie-b084",
+   "difficulty": 2,
+   "question": "Dans quelle fontaine de Rome les touristes jettent-ils une pièce ?",
+   "answer": "Trevi",
+   "accept": [
+    "fontaine de Trevi"
+   ],
+   "choices": [
+    "Navone",
+    "Médicis",
+    "Neptune"
+   ],
+   "explanation": "Selon la tradition, celui qui y jette une pièce est assuré de revenir à Rome.",
+   "wikipedia": "Fontaine de Trevi"
+  },
+  {
+   "id": "geographie-b085",
+   "difficulty": 3,
+   "question": "Quelle petite république est entièrement enclavée dans l'Italie ?",
+   "answer": "Saint-Marin",
+   "accept": [],
+   "choices": [
+    "Monaco",
+    "Andorre",
+    "Liechtenstein"
+   ],
+   "explanation": "Saint-Marin se présente comme la plus ancienne république du monde.",
+   "wikipedia": "Saint-Marin"
+  },
+  {
+   "id": "geographie-b087",
+   "difficulty": 2,
+   "question": "Quelle monnaie l'Allemagne utilisait-elle avant l'euro ?",
+   "answer": "mark",
+   "accept": [
+    "deutsche mark",
+    "Deutschemark"
+   ],
+   "choices": [
+    "florin",
+    "schilling",
+    "franc"
+   ],
+   "explanation": "Le mark a été créé en 1948, en Allemagne de l'Ouest.",
+   "wikipedia": "Deutsche Mark"
+  },
+  {
+   "id": "geographie-b088",
+   "difficulty": 1,
+   "question": "Quel pays a quitté l'Union européenne en 2020 ?",
+   "answer": "Royaume-Uni",
+   "accept": [
+    "Grande-Bretagne",
+    "Angleterre"
+   ],
+   "choices": [
+    "Irlande",
+    "Norvège",
+    "Suisse"
+   ],
+   "explanation": "Ce départ a été baptisé « Brexit », contraction des mots anglais « British » et « exit ».",
+   "wikipedia": "Brexit"
+  },
+  {
+   "id": "geographie-b089",
+   "difficulty": 1,
+   "question": "De quelle couleur est la croix du drapeau suisse ?",
+   "answer": "blanche",
+   "accept": [
+    "blanc"
+   ],
+   "choices": [
+    "rouge",
+    "noire",
+    "jaune"
+   ],
+   "explanation": "Le drapeau suisse a une particularité très rare : il est carré.",
+   "wikipedia": "Drapeau et armoiries de la Suisse"
+  },
+  {
+   "id": "geographie-b090",
+   "difficulty": 2,
+   "question": "Quel pays voisin de la France a un drapeau noir, jaune et rouge à bandes verticales ?",
+   "answer": "Belgique",
+   "accept": [],
+   "choices": [
+    "Allemagne",
+    "Espagne",
+    "Luxembourg"
+   ],
+   "explanation": "À l'origine, en 1830, ses trois bandes étaient horizontales.",
+   "wikipedia": "Drapeau de la Belgique"
+  },
+  {
+   "id": "geographie-b091",
+   "difficulty": 3,
+   "question": "Quel pays a un drapeau bleu orné d'une croix jaune ?",
+   "answer": "Suède",
+   "accept": [],
+   "choices": [
+    "Finlande",
+    "Norvège",
+    "Danemark"
+   ],
+   "explanation": "Cette croix décalée, dite scandinave, se retrouve sur les drapeaux de tous les pays nordiques.",
+   "wikipedia": "Drapeau de la Suède"
+  },
+  {
+   "id": "geographie-b092",
+   "difficulty": 2,
+   "question": "Dans quelle région du nord de l'Europe situe-t-on le village du père Noël ?",
+   "answer": "Laponie",
+   "accept": [],
+   "choices": [
+    "Sibérie",
+    "Groenland",
+    "Islande"
+   ],
+   "explanation": "La ville finlandaise de Rovaniemi abrite le village du père Noël, sur le cercle polaire.",
+   "wikipedia": "Rovaniemi"
+  },
+  {
+   "id": "geographie-b093",
+   "difficulty": 2,
+   "question": "Dans quelle ville Anne Frank a-t-elle écrit son journal ?",
+   "answer": "Amsterdam",
+   "accept": [],
+   "choices": [
+    "Berlin",
+    "Rotterdam",
+    "Bruxelles"
+   ],
+   "explanation": "La maison où elle se cachait est devenue un musée.",
+   "wikipedia": "Maison Anne Frank"
+  },
+  {
+   "id": "geographie-b095",
+   "difficulty": 3,
+   "question": "Dans quelle ville autrichienne Mozart est-il né ?",
+   "answer": "Salzbourg",
+   "accept": [],
+   "choices": [
+    "Vienne",
+    "Innsbruck",
+    "Graz"
+   ],
+   "explanation": "Le nom de la ville signifie « château du sel ».",
+   "wikipedia": "Salzbourg"
+  },
+  {
+   "id": "geographie-b096",
+   "difficulty": 3,
+   "question": "Quel pays a pour capitale Belgrade ?",
+   "answer": "Serbie",
+   "accept": [],
+   "choices": [
+    "Croatie",
+    "Bulgarie",
+    "Bosnie"
+   ],
+   "explanation": "Belgrade était auparavant la capitale de la Yougoslavie.",
+   "wikipedia": "Belgrade"
+  },
+  {
+   "id": "geographie-b099",
+   "difficulty": 2,
+   "question": "Quelle grande île italienne se trouve juste au sud de la Corse ?",
+   "answer": "Sardaigne",
+   "accept": [],
+   "choices": [
+    "Sicile",
+    "île d'Elbe",
+    "Capri"
+   ],
+   "explanation": "Les sardines lui devraient leur nom.",
+   "wikipedia": "Sardaigne"
+  },
+  {
+   "id": "geographie-b100",
+   "difficulty": 2,
+   "question": "Quel pont de Venise doit son nom aux plaintes des prisonniers ?",
+   "answer": "pont des Soupirs",
+   "accept": [
+    "Soupirs"
+   ],
+   "choices": [
+    "pont du Rialto",
+    "pont des Larmes",
+    "pont du Diable"
+   ],
+   "explanation": "Il reliait le palais des Doges à la prison.",
+   "wikipedia": "Pont des Soupirs"
+  },
+  {
+   "id": "geographie-b101",
+   "difficulty": 3,
+   "question": "Quel petit pays insulaire se trouve entre la Sicile et l'Afrique ?",
+   "answer": "Malte",
+   "accept": [],
+   "choices": [
+    "Chypre",
+    "Crète",
+    "Sardaigne"
+   ],
+   "explanation": "Malte est le dixième plus petit pays du monde.",
+   "wikipedia": "Malte"
+  },
+  {
+   "id": "geographie-b102",
+   "difficulty": 3,
+   "question": "Quelle est la capitale de l'Irlande du Nord ?",
+   "answer": "Belfast",
+   "accept": [],
+   "choices": [
+    "Dublin",
+    "Cork",
+    "Glasgow"
+   ],
+   "explanation": "C'est dans les chantiers navals de Belfast qu'a été construit le Titanic.",
+   "wikipedia": "Belfast"
+  },
+  {
+   "id": "geographie-b103",
+   "difficulty": 2,
+   "question": "Quelle ville italienne a donné son nom au parmesan ?",
+   "answer": "Parme",
+   "accept": [],
+   "choices": [
+    "Padoue",
+    "Pise",
+    "Palerme"
+   ],
+   "explanation": "La région de Parme est aussi réputée pour son jambon, le prosciutto.",
+   "wikipedia": "Parme"
+  },
+  {
+   "id": "geographie-b105",
+   "difficulty": 3,
+   "question": "Quel fleuve traverse Rome ?",
+   "answer": "Tibre",
+   "accept": [],
+   "choices": [
+    "Pô",
+    "Arno",
+    "Rubicon"
+   ],
+   "explanation": "Selon la légende, Romulus et Remus furent abandonnés sur le Tibre dans une corbeille.",
+   "wikipedia": "Tibre"
+  },
+  {
+   "id": "geographie-b106",
+   "difficulty": 3,
+   "question": "Quelle ville belge est surnommée la « Venise du Nord » ?",
+   "answer": "Bruges",
+   "accept": [],
+   "choices": [
+    "Gand",
+    "Anvers",
+    "Liège"
+   ],
+   "explanation": "Son centre historique est classé au patrimoine mondial de l'Unesco.",
+   "wikipedia": "Bruges"
+  },
+  {
+   "id": "geographie-b107",
+   "difficulty": 1,
+   "question": "Quelle danse est typique de l'Andalousie ?",
+   "answer": "flamenco",
+   "accept": [],
+   "choices": [
+    "tango",
+    "fado",
+    "salsa"
+   ],
+   "explanation": "Le flamenco est inscrit au patrimoine culturel immatériel de l'humanité.",
+   "wikipedia": "Flamenco"
+  },
+  {
+   "id": "geographie-b110",
+   "difficulty": 3,
+   "question": "Quel pays scandinave ne fait pas partie de l'Union européenne ?",
+   "answer": "Norvège",
+   "accept": [],
+   "choices": [
+    "Suède",
+    "Danemark",
+    "Finlande"
+   ],
+   "explanation": "Les Norvégiens ont refusé l'adhésion par référendum à deux reprises.",
+   "wikipedia": "Norvège"
+  },
+  {
    "id": "geographie-c001",
    "difficulty": 1,
    "question": "Quelle est la capitale du Japon ?",
@@ -264,6 +2990,22 @@
    ],
    "explanation": "Situé en Tanzanie, tout près de l'équateur, il porte pourtant des neiges à son sommet.",
    "wikipedia": "Kilimandjaro"
+  },
+  {
+   "id": "geographie-c022",
+   "difficulty": 2,
+   "question": "Combien d'étoiles compte le drapeau des États-Unis ?",
+   "answer": "50",
+   "accept": [
+    "cinquante"
+   ],
+   "choices": [
+    "52",
+    "51",
+    "48"
+   ],
+   "explanation": "Une étoile par État ; les treize bandes rappellent les treize colonies d'origine.",
+   "wikipedia": "Drapeau des États-Unis"
   },
   {
    "id": "geographie-c023",
@@ -685,20 +3427,6 @@
    "wikipedia": "Marrakech"
   },
   {
-   "id": "geographie-c055",
-   "difficulty": 2,
-   "question": "Quelle est la capitale du Sénégal ?",
-   "answer": "Dakar",
-   "accept": [],
-   "choices": [
-    "Abidjan",
-    "Bamako",
-    "Saint-Louis"
-   ],
-   "explanation": "Dakar occupe la presqu'île du Cap-Vert, le point le plus à l'ouest de l'Afrique continentale.",
-   "wikipedia": "Dakar"
-  },
-  {
    "id": "geographie-c056",
    "difficulty": 2,
    "question": "Quel pays africain est surnommé « la nation arc-en-ciel » ?",
@@ -1027,20 +3755,6 @@
    ],
    "explanation": "Son nom signifie « ville du lion ».",
    "wikipedia": "Singapour"
-  },
-  {
-   "id": "geographie-c085",
-   "difficulty": 3,
-   "question": "Quelle est la capitale de la Turquie ?",
-   "answer": "Ankara",
-   "accept": [],
-   "choices": [
-    "Istanbul",
-    "Izmir",
-    "Antalya"
-   ],
-   "explanation": "La ville s'appelait autrefois Angora : elle a donné son nom à la laine et au chat angoras.",
-   "wikipedia": "Ankara"
   },
   {
    "id": "geographie-c086",

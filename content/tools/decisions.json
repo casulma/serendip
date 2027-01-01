@@ -1,12 +1,67 @@
 {
   "drop": {},
   "keep": [
+    "arts-litterature-a003",
+    "arts-litterature-a012",
+    "arts-litterature-a013",
+    "arts-litterature-a039",
+    "arts-litterature-a050",
+    "arts-litterature-a055",
+    "arts-litterature-a076",
+    "arts-litterature-a105",
+    "arts-litterature-b018",
+    "arts-litterature-b033",
+    "arts-litterature-c002",
+    "arts-litterature-c029",
+    "cinema-tv-a028",
+    "cinema-tv-a034",
+    "cinema-tv-a100",
+    "geographie-a048",
+    "geographie-a072",
+    "geographie-b014",
+    "geographie-b096",
+    "geographie-c022",
+    "histoire-a012",
+    "histoire-a018",
+    "histoire-a070",
+    "histoire-a084",
+    "histoire-a099",
+    "histoire-b008",
+    "histoire-b038",
+    "histoire-b059",
+    "histoire-b071",
+    "histoire-c004",
+    "histoire-c027",
+    "histoire-c049",
+    "histoire-c052",
+    "histoire-c074",
+    "histoire-c091",
+    "histoire-c103",
+    "histoire-c107",
+    "langue-a111",
+    "musique-b020",
+    "musique-b042",
+    "musique-b060",
+    "musique-b068",
+    "nature-a036",
+    "nature-a041",
+    "nature-b016",
+    "nature-b080",
+    "nature-b097",
+    "sciences-b006",
+    "sport-a004",
+    "sport-a007",
+    "sport-a032",
+    "sport-a059",
+    "sport-a067",
+    "sport-a068",
+    "sport-a093",
+    "sport-c024",
     "sport-c065",
     "sport-c068",
+    "sport-c069",
     "sport-c072",
-    "sport-c075",
-    "sport-c024",
-    "sport-c069"
+    "sport-c075"
   ],
   "patch": {
     "sport-c065": {
@@ -29,6 +84,68 @@
     },
     "sport-c056": {
       "explanation": "Le jeu est sorti au Japon en 1980. Ses quatre fantômes s'appellent Blinky, Pinky, Inky et Clyde."
+    },
+    "geographie-b016": {
+      "explanation": "Avec plus de douze millions d'habitants, Moscou est la plus grande ville entièrement située en Europe."
+    },
+    "geographie-b068": {
+      "explanation": "Sa capitale, Nicosie, est coupée en deux par une « ligne verte » ; l'île elle-même est divisée depuis 1974."
+    },
+    "histoire-b017": {
+      "question": "Quel astronome polonais a affirmé que la Terre tourne autour du Soleil ?"
+    },
+    "histoire-c049": {
+      "explanation": "Plus d'un million de personnes y ont été assassinées, en très grande majorité des Juifs. Le 27 janvier est devenu journée de la mémoire."
+    },
+    "histoire-c074": {
+      "explanation": "Un pommier ornait la couverture de son livre de campagne ; les Guignols de l'info ont fait le reste avec « Mangez des pommes ! »."
+    },
+    "histoire-c091": {
+      "explanation": "Élevé à partir d'août 1961, le Mur a coupé la ville en deux pendant 28 ans."
+    },
+    "histoire-c085": {
+      "question": "Quel pays d'Asie est coupé en deux, Nord et Sud, depuis 1945 ?",
+      "explanation": "Après la guerre de 1950-1953, aucun traité de paix n'a été signé : les deux Corées sont toujours officiellement en guerre."
+    },
+    "nature-a024": {
+      "explanation": "Le rôle était tenu par plusieurs dauphins, presque tous des femelles, jugées plus dociles et moins marquées de cicatrices."
+    },
+    "nature-a041": {
+      "explanation": "Sa « corne » torsadée est en réalité une dent, qui peut dépasser deux mètres chez le mâle."
+    },
+    "nature-c047": {
+      "explanation": "La conférence doit son nom à un premier prix remporté à la conférence britannique de la poire, à Londres, en 1885."
+    },
+    "nature-c110": {
+      "explanation": "Celui du Muséum de Paris, avec plusieurs millions d'échantillons, est l'un des plus importants du monde."
+    },
+    "nature-b097": {
+      "explanation": "Sous l'Occupation, les Français surnommaient les soldats allemands « les doryphores », parce qu'ils raflaient les pommes de terre."
+    },
+    "sport-a004": {
+      "explanation": "En finale au Stade de France, les Bleus ont battu le Brésil 3 à 0, avec deux buts de la tête de Zinédine Zidane."
+    },
+    "sport-a093": {
+      "explanation": "L'arrivée s'y juge depuis 1975. Seule exception : en 2024, le Tour s'est achevé à Nice à cause des Jeux olympiques."
+    },
+    "geographie-c045": {
+      "explanation": "L'explorateur Livingstone les a baptisées ainsi ; leur nom local signifie « la fumée qui gronde »."
+    },
+    "cinema-tv-a033": {
+      "question": "Quels frères sont considérés comme les inventeurs du cinéma ?"
+    },
+    "sciences-c025": {
+      "question": "Quel constructeur américain a créé le 747, surnommé « Jumbo Jet » ?"
+    },
+    "cinema-tv-b010": {
+      "explanation": "Cette phobie lui vient de sa jeunesse : il est tombé un jour au milieu de serpents, dans un train de cirque."
+    },
+    "nature-c008": {
+      "choices": [
+        "peuplier",
+        "platane",
+        "tilleul"
+      ]
     }
   }
 }
