@@ -1,0 +1,49 @@
+[
+  { "lot": "histoire-a", "category": "histoire", "scope": "De la Préhistoire à la fin du Moyen Âge : Égypte, Grèce et Rome, les Gaulois, Charlemagne, les chevaliers et les châteaux forts, les croisades, Jeanne d'Arc, les grands rois." },
+  { "lot": "histoire-b", "category": "histoire", "scope": "De la Renaissance à 1900 : François Ier, Henri IV, Louis XIV et Versailles, les grandes découvertes, la Révolution française, Napoléon, le XIXe siècle, les grandes inventions de l'époque." },
+  { "lot": "histoire-c", "category": "histoire", "scope": "Le XXe siècle : les deux guerres mondiales, de Gaulle, la guerre froide, la conquête spatiale, les présidents de la Ve République (hors personnes en fonction), les grands événements mondiaux, les grandes figures (Gandhi, Mandela, Kennedy…)." },
+
+  { "lot": "geographie-a", "category": "geographie", "scope": "La France : villes, régions, fleuves, montagnes, îles, monuments, départements et numéros célèbres, outre-mer, surnoms de villes, spécialités locales connues de tous." },
+  { "lot": "geographie-b", "category": "geographie", "scope": "L'Europe : pays, capitales, monuments, fleuves, îles, drapeaux, villes célèbres, monnaies, langues, voisins de la France." },
+  { "lot": "geographie-c", "category": "geographie", "scope": "Le monde hors d'Europe : continents, pays, capitales, merveilles et monuments, océans, déserts, fleuves, sommets, drapeaux, grandes villes." },
+
+  { "lot": "sciences-a", "category": "sciences", "scope": "Le corps humain, la santé et la médecine du quotidien : organes, os, sens, maladies courantes, vaccins, alimentation, grands médecins et découvertes connus de tous." },
+  { "lot": "sciences-b", "category": "sciences", "scope": "La Terre, l'espace et les sciences de tous les jours : système solaire, astronautes, météo, volcans et séismes, physique et chimie du quotidien (eau, air, métaux, électricité), unités, maths simples, formes géométriques." },
+  { "lot": "sciences-c", "category": "sciences", "scope": "Inventions et techniques : inventeurs et savants archi-connus, transports (train, avion, voiture, bateau), numérique et Internet, objets techniques du quotidien, grandes constructions." },
+
+  { "lot": "nature-a", "category": "nature", "scope": "Les animaux sauvages : savane, jungle, océans, pôles, records (le plus grand, le plus rapide…), cris, petits des animaux, régimes alimentaires, animaux emblèmes de pays." },
+  { "lot": "nature-b", "category": "nature", "scope": "Les animaux proches de nous : chiens, chats, ferme, oiseaux de nos jardins, insectes et petites bêtes, poissons d'eau douce, races célèbres, vocabulaire (mâle, femelle, petit, habitat)." },
+  { "lot": "nature-c", "category": "nature", "scope": "Le monde végétal et la planète : arbres, fleurs, fruits et légumes côté botanique, champignons, forêts, saisons, phénomènes naturels, pierres précieuses, environnement et écologie." },
+
+  { "lot": "arts-litterature-a", "category": "arts-litterature", "scope": "Les grands classiques de la littérature : romans archi-connus français et étrangers, fables de La Fontaine, contes, théâtre (Molière, Shakespeare…), poésie apprise à l'école, héros et personnages célèbres." },
+  { "lot": "arts-litterature-b", "category": "arts-litterature", "scope": "Lectures populaires : bande dessinée (Astérix, Tintin, Lucky Luke, Gaston…), littérature jeunesse, Harry Potter, romans policiers, science-fiction et fantasy célèbres, mangas très connus, super-héros de comics." },
+  { "lot": "arts-litterature-c", "category": "arts-litterature", "scope": "Les beaux-arts : peintres et tableaux archi-connus, sculptures, monuments et architecture célèbres, grands musées, photographie, mode et design connus de tous, vocabulaire de l'art." },
+
+  { "lot": "musique-a", "category": "musique", "scope": "La chanson française des années 1950 à 2015 : Piaf, Brel, Brassens, Aznavour, Gainsbourg, Johnny, Sardou, Goldman, Balavoine, Cabrel, Renaud, Mylène Farmer, Céline Dion, Stromae… Chansons et refrains que tout le monde connaît." },
+  { "lot": "musique-b", "category": "musique", "scope": "Les stars internationales : Beatles, Rolling Stones, Elvis, Michael Jackson, Madonna, Queen, ABBA, Bob Marley, stars pop et rock mondiales jusqu'aux années 2010, comédies musicales, musiques de films célèbres, Eurovision." },
+  { "lot": "musique-c", "category": "musique", "scope": "Classique, instruments et vocabulaire : grands compositeurs par leurs œuvres les plus célèbres, opéras et ballets connus, instruments, solfège de collège, genres musicaux, danses, hymnes et chansons traditionnelles." },
+
+  { "lot": "cinema-tv-a", "category": "cinema-tv", "scope": "Le cinéma français : comédies cultes (de Funès, Bourvil, Les Bronzés, Le Père Noël est une ordure, Les Visiteurs, Astérix, Bienvenue chez les Ch'tis, Intouchables…), acteurs et actrices populaires, répliques cultes, Festival de Cannes, César." },
+  { "lot": "cinema-tv-b", "category": "cinema-tv", "scope": "Le cinéma international : blockbusters et sagas (Star Wars, Harry Potter, James Bond, Indiana Jones, Titanic, Jurassic Park, Marvel…), Disney et Pixar, grands acteurs et réalisateurs, Oscars, westerns et classiques connus de tous." },
+  { "lot": "cinema-tv-c", "category": "cinema-tv", "scope": "Le petit écran et les jeux vidéo : séries cultes françaises et étrangères, dessins animés et génériques d'enfance, émissions et animateurs historiques, personnages et consoles de jeux vidéo célèbres." },
+
+  { "lot": "sport-a", "category": "sport", "scope": "Football, rugby, tennis et cyclisme : règles de base, vocabulaire, grandes compétitions, champions et équipes archi-connus, Coupes du monde, Tour de France, Roland-Garros." },
+  { "lot": "sport-b", "category": "sport", "scope": "Jeux olympiques et autres sports : athlétisme, natation, basket, handball, judo, boxe, Formule 1, sports d'hiver, voile, golf… Règles, vocabulaire, symboles olympiques, champions archi-connus." },
+  { "lot": "sport-c", "category": "sport", "scope": "Jeux et loisirs : jeux de cartes, échecs, dames, jeux de société classiques (Monopoly, Scrabble, Cluedo…), jouets célèbres, jeux de cour de récré, casino, pétanque, loisirs et hobbies." },
+
+  { "lot": "langue-a", "category": "langue", "scope": "Expressions et proverbes : compléter un proverbe ou une expression, dire ce qu'elle signifie, retrouver l'animal, la couleur ou la partie du corps d'une expression connue." },
+  { "lot": "langue-b", "category": "langue", "scope": "Vocabulaire et orthographe : synonymes et contraires, noms d'habitants, de collectionneurs ou de phobies très connus, féminins et pluriels, grammaire de l'école, ponctuation, sigles et abréviations courants." },
+  { "lot": "langue-c", "category": "langue", "scope": "Origine des mots et langues du monde : mots venus d'autres langues, mots tirés de noms propres (poubelle, sandwich, silhouette…), argot et verlan, langues parlées dans les grands pays, alphabets, mots d'anglais, d'espagnol ou d'italien que tout le monde connaît." },
+
+  { "lot": "mythologie-a", "category": "mythologie", "scope": "Mythologie grecque et romaine : dieux de l'Olympe, héros (Hercule, Ulysse, Achille…), monstres, guerre de Troie, expressions issues des mythes, planètes et jours de la semaine." },
+  { "lot": "mythologie-b", "category": "mythologie", "scope": "Religions : grands récits de la Bible (Adam et Ève, Noé, Moïse, Jésus…), fêtes religieuses du calendrier, saints très connus, lieux saints, vocabulaire de base des grandes religions (christianisme, judaïsme, islam, bouddhisme, hindouisme)." },
+  { "lot": "mythologie-c", "category": "mythologie", "scope": "Légendes et croyances : créatures fantastiques (vampires, loups-garous, dragons, licornes, fées…), Égypte ancienne et Vikings par leurs dieux les plus connus, roi Arthur, folklore (Père Noël, petite souris), superstitions, signes du zodiaque." },
+
+  { "lot": "gastronomie-a", "category": "gastronomie", "scope": "La cuisine française : plats et spécialités régionales connus de tous, fromages, pains et viennoiseries, desserts et pâtisseries, vins et boissons, ingrédients de recettes classiques, gestes et ustensiles de cuisine." },
+  { "lot": "gastronomie-b", "category": "gastronomie", "scope": "Les cuisines du monde et les produits : plats emblématiques des pays (pizza, paella, sushi, couscous…), boissons, épices, fruits et légumes, chocolat, café et thé, ingrédients principaux de plats connus." },
+  { "lot": "gastronomie-c", "category": "gastronomie", "scope": "La vie quotidienne : objets de la maison et leurs inventeurs quand ils sont célèbres, vêtements et mode, fêtes et traditions du calendrier, anniversaires de mariage connus, couleurs, savoir-vivre, jours, mois et saisons." },
+
+  { "lot": "societe-a", "category": "societe", "scope": "La France et ses institutions : symboles de la République, président, gouvernement, Parlement, élections, mairie, école, justice, code de la route, numéros d'urgence, jours fériés, vie pratique et citoyenne." },
+  { "lot": "societe-b", "category": "societe", "scope": "Le monde : Union européenne, ONU et grandes organisations, pays et régimes, monnaies, grands dirigeants historiques, prix Nobel, drapeaux et hymnes, grandes causes et associations connues." },
+  { "lot": "societe-c", "category": "societe", "scope": "Économie, entreprises et médias : marques et entreprises archi-connues (origine, fondateur, logo, slogan historique), métiers, argent et banque au quotidien, journaux, radios et chaînes de télévision, sigles courants." }
+]

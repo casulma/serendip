@@ -1,25 +1,47 @@
-# Charte de rédaction des questions Serendip
+# Charte des questions Serendip (v3)
 
-Style visé : **Questions pour un champion** / quiz de culture générale de bonne tenue.
-Une question = un énoncé clair, **une seule bonne réponse courte**, que l'on tape au clavier.
-Les questions sont rédigées par Claude puis vérifiées automatiquement contre l'article Wikipédia FR cité
-(la réponse, ou une variante acceptée, doit apparaître dans l'article).
+Le modèle, ce sont les **jeux télévisés de culture générale** : *Les 12 Coups de midi*, *Tout le monde veut prendre sa place*, *Qui veut gagner des millions ?*, *Questions pour un champion*. Des questions plus ou moins dures, mais **toujours possibles** : devant sa télé, on a l'impression qu'on aurait pu répondre.
 
-## Format (JSON, un ou plusieurs fichiers par catégorie : `content/questions/<categorie>.json`, `<categorie>-2.json`…)
+## La règle d'or
+
+> Quand le joueur découvre la réponse, il doit se dire « ah oui, bien sûr ! » ou « je l'avais sur le bout de la langue » — jamais « connais pas ».
+
+Ce qui rend une question dure, c'est **le chemin** vers la réponse, jamais l'obscurité de la réponse. Une question dure porte sur quelque chose que tout le monde connaît, vu sous un angle moins évident.
+
+## Les quatre exigences
+
+1. **Une réponse connue de tous.** Un nom, un lieu, un objet, un mot que n'importe quel adulte a déjà entendu : à l'école, à la télé, dans la vie courante. Si un Français sur deux n'a jamais entendu la réponse, la question est à jeter, quel que soit son niveau.
+2. **Un énoncé court.** Une seule phrase, 8 à 15 mots en général, 22 au plus. Un seul indice, pas d'empilement (« Quel écrivain, né à…, auteur de…, prix… »).
+3. **Un fait central.** On interroge sur ce qui rend la chose célèbre, ou sur un détail amusant et devinable. Pas sur une anecdote de spécialiste.
+4. **Une réponse facile à donner.** 1 à 3 mots, simples à écrire. Le nom de famille seul suffit toujours pour une personne.
+
+## Les trois niveaux
+
+Tous les niveaux respectent les quatre exigences. Le niveau mesure seulement la part du public qui trouve **sans aide**.
+
+| Niveau | Nom | Repère | Exemples |
+|---|---|---|---|
+| 1 | Facile | 8 personnes sur 10 trouvent | « Quelle est la capitale de l'Italie ? » · « Combien de pattes a une araignée ? » · « Qui a peint La Joconde ? » |
+| 2 | Moyen | 1 personne sur 2 trouve | « Quel est le plus long fleuve de France ? » · « Quel peintre espagnol a peint Guernica ? » · « Dans quel pays se trouve le Machu Picchu ? » |
+| 3 | Corsé | 1 personne sur 4 trouve seule, mais une sur deux avec quatre propositions | « Quelle est la capitale de l'Australie ? » · « Quel est le seul mammifère capable de voler ? » |
+
+Il n'y a **pas de niveau « expert »**. Une question que seuls les passionnés de quiz trouvent n'a pas sa place, même au niveau 3.
+
+## Format (`content/candidates/<lot>.json`, puis `content/questions/<categorie>.json`)
 
 ```json
 {
-  "category": "histoire",
+  "category": "geographie",
   "questions": [
     {
-      "id": "histoire-001",
+      "id": "geographie-b001",
       "difficulty": 1,
-      "question": "Quel roi de France fut surnommé le Roi-Soleil ?",
-      "answer": "Louis XIV",
-      "accept": ["Louis 14"],
-      "choices": ["Louis XIII", "Louis XV", "Henri IV"],
-      "explanation": "Louis XIV se fit représenter en Apollon, dieu du Soleil, dès le Ballet royal de la nuit en 1653.",
-      "wikipedia": "Louis XIV"
+      "question": "Quelle est la capitale de l'Italie ?",
+      "answer": "Rome",
+      "accept": [],
+      "choices": ["Milan", "Naples", "Venise"],
+      "explanation": "Rome abrite aussi un autre État en plein cœur de la ville : le Vatican, le plus petit pays du monde.",
+      "wikipedia": "Rome"
     }
   ]
 }
@@ -27,42 +49,28 @@ Les questions sont rédigées par Claude puis vérifiées automatiquement contre
 
 | Champ | Règle |
 |---|---|
-| `id` | `<categorie>-<numéro sur 3 chiffres>`, unique, sans trou |
-| `difficulty` | 1 = facile : un adulte qui n'est pas fan de quiz trouve **et tape** la réponse environ 7 fois sur 10 ; 2 = bon joueur ; 3 = expert. Viser ≈ 40 % / 40 % / 20 % par catégorie. En cas de doute, choisir le niveau le plus difficile |
-| `question` | 8 à 30 mots, se termine par « ? ». Ne contient pas la réponse ni un mot de la réponse |
-| `answer` | 1 à 4 mots, forme la plus attendue (« Louis XIV », « Canberra », « l'ornithorynque » → écrire « ornithorynque ») |
-| `accept` | variantes réellement acceptables (orthographe, nom seul, abréviation, chiffres/lettres). Peut être vide |
-| `choices` | exactement 3 fausses réponses **plausibles, de même nature** que la réponse (même type, même époque, même ordre de grandeur) |
-| `explanation` | 1 à 2 phrases (15 à 45 mots) qui **apprennent quelque chose en plus**, pas une reformulation |
-| `wikipedia` | titre **exact** d'un article de Wikipédia en français où figure la réponse |
-
-## Ce qu'on veut
-- **De la variété** : chaque question doit pouvoir surprendre ou faire dire « ah oui ! ».
-- Des formulations à la QPUC : « Quel… », « Qui… », « Comment appelle-t-on… », « Dans quelle ville… », « Je suis… » est permis.
-- Des faits **stables et vérifiables**, connus des encyclopédies.
-- Un équilibre entre le très connu (difficulté 1) et le pointu mais juste (3).
+| `id` | `<categorie>-<lettre du lot><3 chiffres>` |
+| `difficulty` | 1, 2 ou 3 : proposition du rédacteur. Le niveau final est fixé par le jury |
+| `question` | Une phrase, finit par « ? », 22 mots au plus. Ne contient pas la réponse |
+| `answer` | 1 à 3 mots (4 au plus), la forme la plus courante. Sans article : « tour Eiffel », « kangourou » |
+| `accept` | Autres formes justes : autre nom, orthographe admise, chiffres et lettres. Le nom de famille seul et les fautes de frappe sont déjà acceptés par l'appli |
+| `choices` | 3 fausses réponses **plausibles et de même nature**. La première est la plus tentante : c'est elle qui reste en « Duo » |
+| `explanation` | Une phrase (32 mots au plus) : un détail qui fait sourire ou qu'on a envie de répéter. Vérifiée dans l'article |
+| `wikipedia` | Titre exact d'un article de Wikipédia en français où figure la réponse |
 
 ## Ce qu'on ne veut pas
-- **Pas de dates de naissance**, pas de « en quelle année est né… ». Les dates en général : au plus 1 question sur 15, et seulement des dates marquantes (1789, 1969…).
-- Pas de nombres trop précis (population, superficie, records chiffrés qui changent).
-- Rien de daté ou qui peut changer : « actuel », « en 2023 », records en cours, palmarès récents, personnes en fonction.
-- Pas de questions pièges, ambiguës, ou dont la réponse dépend d'une convention discutable.
-- Pas de doublon (même fait sous deux formes).
-- Pas de contenu choquant, ni de people ou télé-réalité.
 
-## Catégories et objectif (5 754 questions)
+- Une réponse que le grand public n'a jamais entendue (Persépolis, Talos, le Deccan, Hispaniola).
+- Un énoncé qui empile les indices savants pour « aider ».
+- Les dates : pas de date de naissance, et une année comme réponse dans 1 question sur 20 au plus, parmi les dates que tout le monde a apprises (1789, 1515, 1918, 1969…).
+- Les chiffres précis (populations, superficies, records qui changent).
+- L'actualité et ce qui peut changer : personnes en fonction, records en cours, « le dernier en date ».
+- Les questions pièges où deux réponses se défendent, et les énoncés ambigus.
+- Deux questions sur le même fait.
 
-| Catégorie (`category`) | Libellé | Questions |
-|---|---|---:|
-| `histoire` | Histoire | 745 |
-| `geographie` | Géographie | 800 |
-| `sciences` | Sciences & techniques | 560 |
-| `nature` | Nature & animaux | 500 |
-| `arts-litterature` | Arts & littérature | 610 |
-| `musique` | Musique | 410 |
-| `cinema-tv` | Cinéma & télévision | 422 |
-| `sport` | Sport & jeux | 432 |
-| `langue` | Langue & expressions | 390 |
-| `mythologie` | Mythologies & religions | 310 |
-| `gastronomie` | Gastronomie & vie quotidienne | 300 |
-| `societe` | Société, politique & économie | 275 |
+## Comment la banque est fabriquée
+
+1. **Rédaction** par lots thématiques (`content/tools/lots.json`), avec surproduction.
+2. **Vérification** : format (`content/tools/validate.cjs`) et Wikipédia (`content/tools/wikicheck.cjs`).
+3. **Jury à l'aveugle** : deux jurés indépendants répondent sans voir la réponse, puis estiment la part du public qui trouverait. Une question où un juré donne une autre réponse est ambiguë : elle est écartée ou corrigée. Une question jugée trop pointue est écartée.
+4. **Sélection** (`content/src/select.ts`) : seules les questions validées par le jury entrent dans `content/questions/`, avec le niveau fixé par le jury.
