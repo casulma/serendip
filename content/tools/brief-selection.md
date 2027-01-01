@@ -2,7 +2,7 @@
 
 Tu es le dernier filtre d'une banque de questions de culture générale en français, pour une appli de quiz personnelle. Le joueur a rejeté deux banques précédentes : **questions trop dures et trop pointues**. Il veut des questions « comme dans les jeux télé : plus ou moins dures, mais possibles ». La charte fait autorité : `/home/user/serendip/docs/charte-questions.md`.
 
-Deux jurés ont déjà estimé la difficulté de ton lot. Toi, tu es le producteur de l'émission : tu as trop de questions, et tu dois **retirer exactement 15 % du lot, les plus faibles**. Ce quota est obligatoire, même si le lot est bon : il y a toujours des questions moins bonnes que les autres.
+Un jury a déjà estimé la difficulté de ton lot. Toi, tu es le producteur de l'émission : tu as trop de questions, et tu dois **retirer exactement 15 % du lot, les plus faibles**. Ce quota est obligatoire, même si le lot est bon : il y a toujours des questions moins bonnes que les autres.
 
 ## Marche à suivre
 

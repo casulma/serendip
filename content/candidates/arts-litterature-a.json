@@ -216,7 +216,7 @@
         "bouteille"
       ],
       "explanation": "Ce conte a été ajouté aux Mille et Une Nuits par leur traducteur français, Antoine Galland, au début du XVIIIe siècle.",
-      "wikipedia": "Aladin"
+      "wikipedia": "Aladin ou la Lampe merveilleuse"
     },
     {
       "id": "arts-litterature-a015",
@@ -379,7 +379,7 @@
         "Au commencement était"
       ],
       "explanation": "Charles Perrault utilisait déjà cette formule au XVIIe siècle pour ouvrir ses contes.",
-      "wikipedia": "Il était une fois"
+      "wikipedia": "Il était une fois (expression)"
     },
     {
       "id": "arts-litterature-a025",
@@ -437,7 +437,7 @@
         "Gavroche"
       ],
       "explanation": "Il doit son nom au dimanche de Quasimodo, celui qui suit Pâques : c'est ce jour-là qu'il fut trouvé.",
-      "wikipedia": "Quasimodo"
+      "wikipedia": "Quasimodo (personnage)"
     },
     {
       "id": "arts-litterature-a029",
@@ -851,20 +851,6 @@
     },
     {
       "id": "arts-litterature-a055",
-      "difficulty": 2,
-      "question": "Complétez ce vers du Cid : « À vaincre sans péril, on triomphe sans… » ?",
-      "answer": "gloire",
-      "accept": [],
-      "choices": [
-        "honneur",
-        "mérite",
-        "effort"
-      ],
-      "explanation": "Le vers est lancé à Rodrigue par le comte, père de Chimène, juste avant leur duel.",
-      "wikipedia": "Le Cid (Corneille)"
-    },
-    {
-      "id": "arts-litterature-a056",
       "difficulty": 1,
       "question": "Quel auteur anglais a écrit Hamlet et Macbeth ?",
       "answer": "Shakespeare",
@@ -880,7 +866,7 @@
       "wikipedia": "William Shakespeare"
     },
     {
-      "id": "arts-litterature-a057",
+      "id": "arts-litterature-a056",
       "difficulty": 1,
       "question": "Complétez la réplique d'Hamlet : « Être ou ne pas être, telle est… » ?",
       "answer": "la question",
@@ -893,10 +879,10 @@
         "l'énigme"
       ],
       "explanation": "Hamlet prononce ces mots à l'acte III ; le fameux crâne, lui, n'apparaît que bien plus tard dans la pièce.",
-      "wikipedia": "Hamlet"
+      "wikipedia": "To be, or not to be"
     },
     {
-      "id": "arts-litterature-a058",
+      "id": "arts-litterature-a057",
       "difficulty": 3,
       "question": "Quel auteur a écrit la pièce Cyrano de Bergerac ?",
       "answer": "Edmond Rostand",
@@ -912,7 +898,7 @@
       "wikipedia": "Edmond Rostand"
     },
     {
-      "id": "arts-litterature-a059",
+      "id": "arts-litterature-a058",
       "difficulty": 2,
       "question": "Quel personnage attend-on en vain dans la célèbre pièce de Samuel Beckett ?",
       "answer": "Godot",
@@ -926,7 +912,7 @@
       "wikipedia": "En attendant Godot"
     },
     {
-      "id": "arts-litterature-a060",
+      "id": "arts-litterature-a059",
       "difficulty": 2,
       "question": "À qui le docteur Faust vend-il son âme ?",
       "answer": "diable",
@@ -946,7 +932,7 @@
       "wikipedia": "Faust"
     },
     {
-      "id": "arts-litterature-a061",
+      "id": "arts-litterature-a060",
       "difficulty": 1,
       "question": "Quel genre théâtral, opposé à la comédie, se termine généralement par la mort du héros ?",
       "answer": "tragédie",
@@ -962,7 +948,7 @@
       "wikipedia": "Tragédie"
     },
     {
-      "id": "arts-litterature-a062",
+      "id": "arts-litterature-a061",
       "difficulty": 1,
       "question": "Combien de coups frappe-t-on traditionnellement avant le lever du rideau au théâtre ?",
       "answer": "trois",
@@ -978,7 +964,7 @@
       "wikipedia": "Trois coups"
     },
     {
-      "id": "arts-litterature-a063",
+      "id": "arts-litterature-a062",
       "difficulty": 2,
       "question": "Quelle couleur est réputée porter malheur sur une scène de théâtre ?",
       "answer": "vert",
@@ -995,7 +981,7 @@
       "wikipedia": "Superstitions au théâtre"
     },
     {
-      "id": "arts-litterature-a064",
+      "id": "arts-litterature-a063",
       "difficulty": 1,
       "question": "Quel gros mot dit-on à un comédien pour lui souhaiter bonne chance ?",
       "answer": "merde",
@@ -1009,7 +995,7 @@
       "wikipedia": "Superstitions au théâtre"
     },
     {
-      "id": "arts-litterature-a065",
+      "id": "arts-litterature-a064",
       "difficulty": 2,
       "question": "Au théâtre, quel côté de la scène s'oppose au « côté cour » ?",
       "answer": "côté jardin",
@@ -1026,7 +1012,7 @@
       "wikipedia": "Côté cour et côté jardin"
     },
     {
-      "id": "arts-litterature-a066",
+      "id": "arts-litterature-a065",
       "difficulty": 2,
       "question": "Au théâtre, qui rappelait discrètement leur texte aux comédiens en cas de trou de mémoire ?",
       "answer": "souffleur",
@@ -1042,7 +1028,7 @@
       "wikipedia": "Souffleur (théâtre)"
     },
     {
-      "id": "arts-litterature-a067",
+      "id": "arts-litterature-a066",
       "difficulty": 2,
       "question": "Quelle ville du Vaucluse accueille chaque été un célèbre festival de théâtre ?",
       "answer": "Avignon",
@@ -1056,7 +1042,7 @@
       "wikipedia": "Festival d'Avignon"
     },
     {
-      "id": "arts-litterature-a068",
+      "id": "arts-litterature-a067",
       "difficulty": 1,
       "question": "Contre quoi Don Quichotte se bat-il en croyant affronter des géants ?",
       "answer": "moulins à vent",
@@ -1074,7 +1060,7 @@
       "wikipedia": "Don Quichotte"
     },
     {
-      "id": "arts-litterature-a069",
+      "id": "arts-litterature-a068",
       "difficulty": 2,
       "question": "Comment s'appelle le fidèle écuyer de Don Quichotte ?",
       "answer": "Sancho Panza",
@@ -1091,7 +1077,7 @@
       "wikipedia": "Sancho Panza"
     },
     {
-      "id": "arts-litterature-a070",
+      "id": "arts-litterature-a069",
       "difficulty": 3,
       "question": "Quel écrivain espagnol a écrit Don Quichotte ?",
       "answer": "Cervantes",
@@ -1108,7 +1094,7 @@
       "wikipedia": "Miguel de Cervantes"
     },
     {
-      "id": "arts-litterature-a071",
+      "id": "arts-litterature-a070",
       "difficulty": 1,
       "question": "Quel jour de la semaine donne son nom au compagnon de Robinson Crusoé ?",
       "answer": "vendredi",
@@ -1122,7 +1108,7 @@
       "wikipedia": "Robinson Crusoé"
     },
     {
-      "id": "arts-litterature-a072",
+      "id": "arts-litterature-a071",
       "difficulty": 2,
       "question": "Comment s'appellent les minuscules habitants que Gulliver rencontre après son naufrage ?",
       "answer": "Lilliputiens",
@@ -1139,7 +1125,7 @@
       "wikipedia": "Les Voyages de Gulliver"
     },
     {
-      "id": "arts-litterature-a073",
+      "id": "arts-litterature-a072",
       "difficulty": 2,
       "question": "Quel écrivain anglais a écrit Oliver Twist et David Copperfield ?",
       "answer": "Dickens",
@@ -1155,7 +1141,7 @@
       "wikipedia": "Charles Dickens"
     },
     {
-      "id": "arts-litterature-a074",
+      "id": "arts-litterature-a073",
       "difficulty": 1,
       "question": "Quel enfant élevé par des loups est le héros du Livre de la jungle ?",
       "answer": "Mowgli",
@@ -1169,7 +1155,7 @@
       "wikipedia": "Le Livre de la jungle"
     },
     {
-      "id": "arts-litterature-a075",
+      "id": "arts-litterature-a074",
       "difficulty": 2,
       "question": "Quel est le double maléfique du docteur Jekyll ?",
       "answer": "Mister Hyde",
@@ -1188,7 +1174,7 @@
       "wikipedia": "L'Étrange Cas du docteur Jekyll et de mister Hyde"
     },
     {
-      "id": "arts-litterature-a076",
+      "id": "arts-litterature-a075",
       "difficulty": 2,
       "question": "Quel écrivain russe a écrit Guerre et Paix ?",
       "answer": "Tolstoï",
@@ -1205,7 +1191,7 @@
       "wikipedia": "Guerre et Paix"
     },
     {
-      "id": "arts-litterature-a077",
+      "id": "arts-litterature-a076",
       "difficulty": 3,
       "question": "Quel poète italien a écrit La Divine Comédie ?",
       "answer": "Dante",
@@ -1221,7 +1207,7 @@
       "wikipedia": "Divine Comédie"
     },
     {
-      "id": "arts-litterature-a078",
+      "id": "arts-litterature-a077",
       "difficulty": 1,
       "question": "Quel héros grec met dix ans à rentrer chez lui dans l'Odyssée ?",
       "answer": "Ulysse",
@@ -1235,7 +1221,7 @@
       "wikipedia": "Odyssée"
     },
     {
-      "id": "arts-litterature-a079",
+      "id": "arts-litterature-a078",
       "difficulty": 2,
       "question": "À quel poète grec attribue-t-on l'Iliade et l'Odyssée ?",
       "answer": "Homère",
@@ -1251,7 +1237,7 @@
       "wikipedia": "Homère"
     },
     {
-      "id": "arts-litterature-a080",
+      "id": "arts-litterature-a079",
       "difficulty": 2,
       "question": "Quelle épouse fidèle attend Ulysse en tissant une toile ?",
       "answer": "Pénélope",
@@ -1267,7 +1253,7 @@
       "wikipedia": "Pénélope"
     },
     {
-      "id": "arts-litterature-a081",
+      "id": "arts-litterature-a080",
       "difficulty": 2,
       "question": "Quel garçon farceur imaginé par Mark Twain a pour ami Huckleberry Finn ?",
       "answer": "Tom Sawyer",
@@ -1283,7 +1269,7 @@
       "wikipedia": "Les Aventures de Tom Sawyer"
     },
     {
-      "id": "arts-litterature-a082",
+      "id": "arts-litterature-a081",
       "difficulty": 3,
       "question": "Quel écrivain irlandais a écrit Le Portrait de Dorian Gray ?",
       "answer": "Oscar Wilde",
@@ -1299,7 +1285,7 @@
       "wikipedia": "Oscar Wilde"
     },
     {
-      "id": "arts-litterature-a083",
+      "id": "arts-litterature-a082",
       "difficulty": 2,
       "question": "Comment s'appelle l'épée magique du roi Arthur ?",
       "answer": "Excalibur",
@@ -1313,7 +1299,7 @@
       "wikipedia": "Excalibur"
     },
     {
-      "id": "arts-litterature-a084",
+      "id": "arts-litterature-a083",
       "difficulty": 1,
       "question": "Quel enchanteur conseille le roi Arthur ?",
       "answer": "Merlin",
@@ -1329,7 +1315,7 @@
       "wikipedia": "Merlin"
     },
     {
-      "id": "arts-litterature-a085",
+      "id": "arts-litterature-a084",
       "difficulty": 2,
       "question": "Quelle princesse aime Tristan dans la célèbre légende médiévale ?",
       "answer": "Iseut",
@@ -1349,7 +1335,7 @@
       "wikipedia": "Tristan et Iseut"
     },
     {
-      "id": "arts-litterature-a086",
+      "id": "arts-litterature-a085",
       "difficulty": 2,
       "question": "Dans quelle forêt anglaise se cache Robin des Bois ?",
       "answer": "Sherwood",
@@ -1365,7 +1351,7 @@
       "wikipedia": "Robin des Bois"
     },
     {
-      "id": "arts-litterature-a087",
+      "id": "arts-litterature-a086",
       "difficulty": 1,
       "question": "Quel fruit Guillaume Tell doit-il transpercer d'une flèche sur la tête de son fils ?",
       "answer": "pomme",
@@ -1381,7 +1367,7 @@
       "wikipedia": "Guillaume Tell"
     },
     {
-      "id": "arts-litterature-a088",
+      "id": "arts-litterature-a087",
       "difficulty": 2,
       "question": "Quel poète de la Renaissance a écrit « Mignonne, allons voir si la rose » ?",
       "answer": "Ronsard",
@@ -1397,7 +1383,7 @@
       "wikipedia": "Pierre de Ronsard"
     },
     {
-      "id": "arts-litterature-a089",
+      "id": "arts-litterature-a088",
       "difficulty": 2,
       "question": "Complétez le vers de Du Bellay : « Heureux qui, comme Ulysse, a fait un beau… » ?",
       "answer": "voyage",
@@ -1408,10 +1394,10 @@
         "chemin"
       ],
       "explanation": "Du Bellay l'a écrit à Rome, où il regrettait son petit village d'Anjou.",
-      "wikipedia": "Heureux qui, comme Ulysse"
+      "wikipedia": "Les Regrets"
     },
     {
-      "id": "arts-litterature-a090",
+      "id": "arts-litterature-a089",
       "difficulty": 2,
       "question": "Quel poète a écrit « Le Cancre » et « Pour faire le portrait d'un oiseau » ?",
       "answer": "Prévert",
@@ -1427,7 +1413,7 @@
       "wikipedia": "Jacques Prévert"
     },
     {
-      "id": "arts-litterature-a091",
+      "id": "arts-litterature-a090",
       "difficulty": 2,
       "question": "Complétez Verlaine : « Les sanglots longs des violons de… » quelle saison ?",
       "answer": "automne",
@@ -1443,7 +1429,7 @@
       "wikipedia": "Chanson d'automne"
     },
     {
-      "id": "arts-litterature-a092",
+      "id": "arts-litterature-a091",
       "difficulty": 2,
       "question": "Quel jeune poète a écrit « Le Dormeur du val » à seize ans ?",
       "answer": "Rimbaud",
@@ -1459,7 +1445,7 @@
       "wikipedia": "Arthur Rimbaud"
     },
     {
-      "id": "arts-litterature-a093",
+      "id": "arts-litterature-a092",
       "difficulty": 2,
       "question": "Quel poète a écrit Les Fleurs du mal ?",
       "answer": "Baudelaire",
@@ -1475,7 +1461,7 @@
       "wikipedia": "Les Fleurs du mal"
     },
     {
-      "id": "arts-litterature-a094",
+      "id": "arts-litterature-a093",
       "difficulty": 3,
       "question": "Sous quel pont parisien « coule la Seine » dans le poème d'Apollinaire ?",
       "answer": "pont Mirabeau",
@@ -1492,7 +1478,7 @@
       "wikipedia": "Le Pont Mirabeau"
     },
     {
-      "id": "arts-litterature-a095",
+      "id": "arts-litterature-a094",
       "difficulty": 3,
       "question": "Complétez le vers de Lamartine : « Ô temps ! suspends ton… » ?",
       "answer": "vol",
@@ -1506,7 +1492,7 @@
       "wikipedia": "Le Lac (poème)"
     },
     {
-      "id": "arts-litterature-a096",
+      "id": "arts-litterature-a095",
       "difficulty": 2,
       "question": "Quel mot Paul Éluard écrit-il « sur mes cahiers d'écolier » dans son plus célèbre poème ?",
       "answer": "Liberté",
@@ -1522,7 +1508,7 @@
       "wikipedia": "Liberté (poème)"
     },
     {
-      "id": "arts-litterature-a097",
+      "id": "arts-litterature-a096",
       "difficulty": 2,
       "question": "Combien de syllabes compte un alexandrin ?",
       "answer": "douze",
@@ -1538,7 +1524,7 @@
       "wikipedia": "Alexandrin"
     },
     {
-      "id": "arts-litterature-a098",
+      "id": "arts-litterature-a097",
       "difficulty": 3,
       "question": "Comment appelle-t-on un poème de quatorze vers ?",
       "answer": "sonnet",
@@ -1552,7 +1538,7 @@
       "wikipedia": "Sonnet"
     },
     {
-      "id": "arts-litterature-a099",
+      "id": "arts-litterature-a098",
       "difficulty": 2,
       "question": "Comment appelle-t-on le très court poème japonais de trois vers ?",
       "answer": "haïku",
@@ -1569,7 +1555,7 @@
       "wikipedia": "Haïku"
     },
     {
-      "id": "arts-litterature-a100",
+      "id": "arts-litterature-a099",
       "difficulty": 1,
       "question": "Comment appelle-t-on le récit qu'un auteur fait de sa propre vie ?",
       "answer": "autobiographie",
@@ -1583,7 +1569,7 @@
       "wikipedia": "Autobiographie"
     },
     {
-      "id": "arts-litterature-a101",
+      "id": "arts-litterature-a100",
       "difficulty": 1,
       "question": "Quel mot anglais désigne un livre qui se vend à un très grand nombre d'exemplaires ?",
       "answer": "best-seller",
@@ -1600,7 +1586,7 @@
       "wikipedia": "Best-seller"
     },
     {
-      "id": "arts-litterature-a102",
+      "id": "arts-litterature-a101",
       "difficulty": 2,
       "question": "Quel dictionnaire a pour emblème une semeuse soufflant sur un pissenlit ?",
       "answer": "Larousse",
@@ -1617,7 +1603,7 @@
       "wikipedia": "Éditions Larousse"
     },
     {
-      "id": "arts-litterature-a103",
+      "id": "arts-litterature-a102",
       "difficulty": 2,
       "question": "Quel est le plus prestigieux prix littéraire français, décerné depuis 1903 ?",
       "answer": "Goncourt",
@@ -1633,7 +1619,7 @@
       "wikipedia": "Prix Goncourt"
     },
     {
-      "id": "arts-litterature-a104",
+      "id": "arts-litterature-a103",
       "difficulty": 2,
       "question": "Comment surnomme-t-on les membres de l'Académie française ?",
       "answer": "Immortels",
@@ -1650,7 +1636,7 @@
       "wikipedia": "Académie française"
     },
     {
-      "id": "arts-litterature-a105",
+      "id": "arts-litterature-a104",
       "difficulty": 1,
       "question": "Dans Les Misérables, comment s'appelle la fillette recueillie par Jean Valjean ?",
       "answer": "Cosette",
@@ -1664,7 +1650,7 @@
       "wikipedia": "Cosette"
     },
     {
-      "id": "arts-litterature-a106",
+      "id": "arts-litterature-a105",
       "difficulty": 1,
       "question": "Quel jeune homme est amoureux de Juliette dans la pièce de Shakespeare ?",
       "answer": "Roméo",
@@ -1680,7 +1666,7 @@
       "wikipedia": "Roméo et Juliette"
     },
     {
-      "id": "arts-litterature-a107",
+      "id": "arts-litterature-a106",
       "difficulty": 1,
       "question": "Quel ours apprend la loi de la jungle à Mowgli ?",
       "answer": "Baloo",
@@ -1696,7 +1682,7 @@
       "wikipedia": "Baloo"
     },
     {
-      "id": "arts-litterature-a108",
+      "id": "arts-litterature-a107",
       "difficulty": 2,
       "question": "Quelle héroïne de conte laisse pendre ses très longs cheveux du haut d'une tour ?",
       "answer": "Raiponce",
@@ -1707,10 +1693,10 @@
         "Boucle d'or"
       ],
       "explanation": "Son nom est celui d'une plante potagère, que sa mère enceinte avait très envie de manger.",
-      "wikipedia": "Raiponce"
+      "wikipedia": "Raiponce (conte)"
     },
     {
-      "id": "arts-litterature-a109",
+      "id": "arts-litterature-a108",
       "difficulty": 1,
       "question": "Chez quels animaux Boucle d'or s'invite-t-elle pour goûter trois bols de soupe ?",
       "answer": "ours",
@@ -1727,7 +1713,7 @@
       "wikipedia": "Boucle d'or et les Trois Ours"
     },
     {
-      "id": "arts-litterature-a110",
+      "id": "arts-litterature-a109",
       "difficulty": 1,
       "question": "Dans le conte des frères Grimm, quel est le prénom de la sœur de Hansel ?",
       "answer": "Gretel",
@@ -1741,7 +1727,7 @@
       "wikipedia": "Hansel et Gretel"
     },
     {
-      "id": "arts-litterature-a111",
+      "id": "arts-litterature-a110",
       "difficulty": 1,
       "question": "Quel roi légendaire réunit ses chevaliers autour de la Table ronde ?",
       "answer": "Arthur",

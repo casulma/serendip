@@ -140,7 +140,7 @@
     },
     {
       "id": "nature-a010",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quel est le plus grand oiseau du monde ?",
       "answer": "autruche",
       "accept": [],
@@ -668,7 +668,7 @@
         "jaguar",
         "puma"
       ],
-      "explanation": "Bagheera est une panthère noire, créée par Rudyard Kipling dans son roman de 1894.",
+      "explanation": "Bagheera est une panthère noire, imaginée par l'écrivain Rudyard Kipling.",
       "wikipedia": "Bagheera"
     },
     {
@@ -703,7 +703,7 @@
     },
     {
       "id": "nature-a047",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quel oiseau tropical est reconnaissable à son énorme bec coloré ?",
       "answer": "toucan",
       "accept": [],
@@ -845,15 +845,15 @@
     {
       "id": "nature-a056",
       "difficulty": 3,
-      "question": "Quel rapace est l'oiseau le plus rapide du monde ?",
+      "question": "Quel rapace détient le record de vitesse chez les oiseaux ?",
       "answer": "faucon pèlerin",
       "accept": [
         "faucon"
       ],
       "choices": [
         "aigle royal",
-        "martinet",
-        "hirondelle"
+        "buse",
+        "épervier"
       ],
       "explanation": "C'est en piqué sur ses proies, presque toujours des oiseaux, qu'il bat tous les records de vitesse.",
       "wikipedia": "Faucon pèlerin"
@@ -982,36 +982,20 @@
     },
     {
       "id": "nature-a065",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on un animal qui se nourrit de cadavres ?",
-      "answer": "charognard",
-      "accept": [
-        "nécrophage"
-      ],
-      "choices": [
-        "prédateur",
-        "parasite",
-        "carnassier"
-      ],
-      "explanation": "Le vautour et la hyène sont les charognards les plus célèbres.",
-      "wikipedia": "Charognard"
-    },
-    {
-      "id": "nature-a066",
       "difficulty": 1,
       "question": "Quel animal complète l'expression « verser des larmes de… » ?",
       "answer": "crocodile",
       "accept": [],
       "choices": [
         "serpent",
-        "clown",
-        "joie"
+        "hyène",
+        "requin"
       ],
       "explanation": "Une vieille légende voulait que les crocodiles pleurent en mangeant leurs proies.",
       "wikipedia": "Larmes de crocodile"
     },
     {
-      "id": "nature-a067",
+      "id": "nature-a066",
       "difficulty": 1,
       "question": "Selon l'idée reçue, quel oiseau enfouit sa tête dans le sable quand il a peur ?",
       "answer": "autruche",
@@ -1025,7 +1009,7 @@
       "wikipedia": "Autruche"
     },
     {
-      "id": "nature-a068",
+      "id": "nature-a067",
       "difficulty": 1,
       "question": "Quel grand oiseau des lagunes doit sa couleur aux crevettes qu'il mange ?",
       "answer": "flamant rose",
@@ -1041,7 +1025,7 @@
       "wikipedia": "Flamant rose"
     },
     {
-      "id": "nature-a069",
+      "id": "nature-a068",
       "difficulty": 3,
       "question": "Quel oiseau marin possède la plus grande envergure du monde ?",
       "answer": "albatros",
@@ -1057,7 +1041,7 @@
       "wikipedia": "Albatros hurleur"
     },
     {
-      "id": "nature-a070",
+      "id": "nature-a069",
       "difficulty": 2,
       "question": "Quel oiseau pêcheur possède une grande poche sous le bec ?",
       "answer": "pélican",
@@ -1071,7 +1055,7 @@
       "wikipedia": "Pélican"
     },
     {
-      "id": "nature-a071",
+      "id": "nature-a070",
       "difficulty": 2,
       "question": "Quel rapace au cou déplumé se nourrit de cadavres ?",
       "answer": "vautour",
@@ -1087,7 +1071,7 @@
       "wikipedia": "Vautour"
     },
     {
-      "id": "nature-a072",
+      "id": "nature-a071",
       "difficulty": 1,
       "question": "Quel animal porte un dard venimeux au bout de la queue ?",
       "answer": "scorpion",
@@ -1101,7 +1085,7 @@
       "wikipedia": "Scorpiones"
     },
     {
-      "id": "nature-a073",
+      "id": "nature-a072",
       "difficulty": 1,
       "question": "Quel animal marin gélatineux est redouté des baigneurs pour ses piqûres ?",
       "answer": "méduse",
@@ -1115,7 +1099,7 @@
       "wikipedia": "Méduse (animal)"
     },
     {
-      "id": "nature-a074",
+      "id": "nature-a073",
       "difficulty": 2,
       "question": "Quel requin est la vedette du film Les Dents de la mer ?",
       "answer": "requin blanc",
@@ -1132,7 +1116,7 @@
       "wikipedia": "Grand requin blanc"
     },
     {
-      "id": "nature-a075",
+      "id": "nature-a074",
       "difficulty": 3,
       "question": "Quel mammifère marin casse les coquillages sur son ventre à l'aide d'une pierre ?",
       "answer": "loutre de mer",
@@ -1148,7 +1132,7 @@
       "wikipedia": "Enhydra lutris"
     },
     {
-      "id": "nature-a076",
+      "id": "nature-a075",
       "difficulty": 2,
       "question": "Quel rongeur est couvert de longs piquants noirs et blancs ?",
       "answer": "porc-épic",
@@ -1165,7 +1149,7 @@
       "wikipedia": "Porc-épic"
     },
     {
-      "id": "nature-a077",
+      "id": "nature-a076",
       "difficulty": 3,
       "question": "Quel grand cervidé est appelé orignal au Canada ?",
       "answer": "élan",
@@ -1179,7 +1163,7 @@
       "wikipedia": "Alces"
     },
     {
-      "id": "nature-a078",
+      "id": "nature-a077",
       "difficulty": 1,
       "question": "Comment appelle-t-on un groupe de loups ?",
       "answer": "meute",
@@ -1193,7 +1177,7 @@
       "wikipedia": "Canis lupus"
     },
     {
-      "id": "nature-a079",
+      "id": "nature-a078",
       "difficulty": 1,
       "question": "Comment appelle-t-on un groupe de poissons qui nagent ensemble ?",
       "answer": "banc",
@@ -1207,7 +1191,7 @@
       "wikipedia": "Banc (zoologie)"
     },
     {
-      "id": "nature-a080",
+      "id": "nature-a079",
       "difficulty": 3,
       "question": "Comment appelle-t-on l'abri que le castor construit sur l'eau ?",
       "answer": "hutte",
@@ -1221,7 +1205,7 @@
       "wikipedia": "Castor (genre)"
     },
     {
-      "id": "nature-a081",
+      "id": "nature-a080",
       "difficulty": 2,
       "question": "Quel oiseau de l'île Maurice, incapable de voler, a disparu au XVIIe siècle ?",
       "answer": "dodo",
@@ -1237,7 +1221,7 @@
       "wikipedia": "Dodo (oiseau)"
     },
     {
-      "id": "nature-a082",
+      "id": "nature-a081",
       "difficulty": 1,
       "question": "Quel célèbre dinosaure carnivore est surnommé le T. rex ?",
       "answer": "tyrannosaure",
@@ -1255,8 +1239,8 @@
       "wikipedia": "Tyrannosaurus"
     },
     {
-      "id": "nature-a083",
-      "difficulty": 2,
+      "id": "nature-a082",
+      "difficulty": 1,
       "question": "Dans le célèbre roman de Herman Melville, quel animal est Moby Dick ?",
       "answer": "baleine",
       "accept": [
@@ -1273,9 +1257,9 @@
       "wikipedia": "Moby-Dick"
     },
     {
-      "id": "nature-a084",
+      "id": "nature-a083",
       "difficulty": 1,
-      "question": "À quelle classe d'animaux appartient le dauphin ?",
+      "question": "Le dauphin n'est pas un poisson : à quel grand groupe d'animaux appartient-il ?",
       "answer": "mammifères",
       "accept": [
         "mammifère",
@@ -1290,7 +1274,7 @@
       "wikipedia": "Dauphin"
     },
     {
-      "id": "nature-a085",
+      "id": "nature-a084",
       "difficulty": 1,
       "question": "Quel animal des Andes est connu pour cracher quand il est agacé ?",
       "answer": "lama",
@@ -1304,7 +1288,7 @@
       "wikipedia": "Lama (animal)"
     },
     {
-      "id": "nature-a086",
+      "id": "nature-a085",
       "difficulty": 2,
       "question": "Quel grand rapace est l'oiseau emblématique de la cordillère des Andes ?",
       "answer": "condor",
@@ -1320,7 +1304,7 @@
       "wikipedia": "Condor des Andes"
     },
     {
-      "id": "nature-a087",
+      "id": "nature-a086",
       "difficulty": 2,
       "question": "Quel gros bovin sauvage était chassé par les Indiens des plaines d'Amérique ?",
       "answer": "bison",
@@ -1336,8 +1320,8 @@
       "wikipedia": "Buffalo Bill"
     },
     {
-      "id": "nature-a088",
-      "difficulty": 2,
+      "id": "nature-a087",
+      "difficulty": 1,
       "question": "Dans le dessin animé, quel animal poursuit sans cesse Bip Bip ?",
       "answer": "coyote",
       "accept": [],
@@ -1350,7 +1334,7 @@
       "wikipedia": "Bip Bip et Coyote"
     },
     {
-      "id": "nature-a089",
+      "id": "nature-a088",
       "difficulty": 2,
       "question": "Quel animal masqué d'Amérique du Nord semble laver sa nourriture avant de la manger ?",
       "answer": "raton laveur",
@@ -1366,7 +1350,7 @@
       "wikipedia": "Raton laveur"
     },
     {
-      "id": "nature-a090",
+      "id": "nature-a089",
       "difficulty": 2,
       "question": "Comment appelle-t-on les mammifères à poche comme le kangourou ?",
       "answer": "marsupiaux",
@@ -1382,7 +1366,7 @@
       "wikipedia": "Marsupialia"
     },
     {
-      "id": "nature-a091",
+      "id": "nature-a090",
       "difficulty": 2,
       "question": "Comment appelle-t-on le changement de peau du serpent ?",
       "answer": "mue",
@@ -1392,11 +1376,11 @@
         "éclosion",
         "hibernation"
       ],
-      "explanation": "Le serpent abandonne sa vieille peau d'une seule pièce.",
+      "explanation": "Pour muer, le serpent se frotte à des supports rugueux qui l'aident à détacher sa vieille peau.",
       "wikipedia": "Serpentes"
     },
     {
-      "id": "nature-a092",
+      "id": "nature-a091",
       "difficulty": 2,
       "question": "Quel mammifère couvert d'écailles a été soupçonné au début de la pandémie de Covid-19 ?",
       "answer": "pangolin",
@@ -1410,7 +1394,7 @@
       "wikipedia": "Manidae"
     },
     {
-      "id": "nature-a093",
+      "id": "nature-a092",
       "difficulty": 2,
       "question": "Quel poisson possède un long rostre en forme d'épée ?",
       "answer": "espadon",
@@ -1424,7 +1408,7 @@
       "wikipedia": "Espadon"
     },
     {
-      "id": "nature-a094",
+      "id": "nature-a093",
       "difficulty": 1,
       "question": "Quel coquillage est connu pour fabriquer des perles ?",
       "answer": "huître",
@@ -1441,7 +1425,7 @@
       "wikipedia": "Perle"
     },
     {
-      "id": "nature-a095",
+      "id": "nature-a094",
       "difficulty": 3,
       "question": "Quel crustacé s'abrite dans la coquille vide d'un autre animal ?",
       "answer": "bernard-l'ermite",
@@ -1460,7 +1444,7 @@
       "wikipedia": "Paguroidea"
     },
     {
-      "id": "nature-a096",
+      "id": "nature-a095",
       "difficulty": 2,
       "question": "Quel félin d'Europe porte des pinceaux de poils au bout des oreilles ?",
       "answer": "lynx",
@@ -1474,7 +1458,7 @@
       "wikipedia": "Lynx boréal"
     },
     {
-      "id": "nature-a097",
+      "id": "nature-a096",
       "difficulty": 3,
       "question": "Quel animal appelait-on « goupil » au Moyen Âge ?",
       "answer": "renard",
@@ -1488,7 +1472,7 @@
       "wikipedia": "Roman de Renart"
     },
     {
-      "id": "nature-a098",
+      "id": "nature-a097",
       "difficulty": 2,
       "question": "Quel animal est la proie favorite de l'ours polaire ?",
       "answer": "phoque",
@@ -1504,7 +1488,7 @@
       "wikipedia": "Ours blanc"
     },
     {
-      "id": "nature-a099",
+      "id": "nature-a098",
       "difficulty": 1,
       "question": "Quel animal complète l'expression « malin comme un… » ?",
       "answer": "singe",

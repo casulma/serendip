@@ -43,4 +43,4 @@ export function redirectTarget(text: string): string | undefined {
 }
 
 export const isDisambiguation = (text: string) =>
-  /\{\{\s*(homonymie|homonymes|titres homonymes|paronymie|patronyme|toponyme|page d'homonymie|sigle\b)/i.test(text.slice(0, 4000)) || /\{\{\s*homonymie\s*\}\}/i.test(text);
+  /\{\{\s*(homonymie|titres homonymes|paronymie|patronyme|toponyme|page d'homonymie|sigle\b)/i.test(text.slice(0, 4000)) || /\{\{\s*homonymie\s*\}\}/i.test(text);

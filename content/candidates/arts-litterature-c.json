@@ -619,20 +619,6 @@
     {
       "id": "arts-litterature-c039",
       "difficulty": 1,
-      "question": "Quel art japonais consiste à plier du papier ?",
-      "answer": "origami",
-      "accept": [],
-      "choices": [
-        "bonsaï",
-        "karaoké",
-        "sudoku"
-      ],
-      "explanation": "La figure la plus célèbre est la grue, un oiseau porte-bonheur au Japon.",
-      "wikipedia": "Origami"
-    },
-    {
-      "id": "arts-litterature-c040",
-      "difficulty": 1,
       "question": "Comment appelle-t-on les fenêtres en verre coloré des églises ?",
       "answer": "vitraux",
       "accept": [
@@ -648,7 +634,7 @@
       "wikipedia": "Vitrail"
     },
     {
-      "id": "arts-litterature-c041",
+      "id": "arts-litterature-c040",
       "difficulty": 2,
       "question": "Comment appelle-t-on l'art de la belle écriture ?",
       "answer": "calligraphie",
@@ -662,7 +648,7 @@
       "wikipedia": "Calligraphie"
     },
     {
-      "id": "arts-litterature-c042",
+      "id": "arts-litterature-c041",
       "difficulty": 1,
       "question": "Comment appelle-t-on un dessin qui exagère les traits d'une personne pour faire rire ?",
       "answer": "caricature",
@@ -676,7 +662,7 @@
       "wikipedia": "Caricature"
     },
     {
-      "id": "arts-litterature-c043",
+      "id": "arts-litterature-c042",
       "difficulty": 2,
       "question": "Comment appelle-t-on une sculpture qui ne représente que la tête et le haut du torse ?",
       "answer": "buste",
@@ -690,7 +676,7 @@
       "wikipedia": "Buste"
     },
     {
-      "id": "arts-litterature-c044",
+      "id": "arts-litterature-c043",
       "difficulty": 2,
       "question": "Quel artiste de rue britannique cache son identité depuis ses débuts ?",
       "answer": "Banksy",
@@ -704,7 +690,7 @@
       "wikipedia": "Banksy"
     },
     {
-      "id": "arts-litterature-c045",
+      "id": "arts-litterature-c044",
       "difficulty": 2,
       "question": "Quelle couleur le peintre Yves Klein a-t-il rendue célèbre ?",
       "answer": "bleu",
@@ -721,7 +707,7 @@
       "wikipedia": "Yves Klein"
     },
     {
-      "id": "arts-litterature-c046",
+      "id": "arts-litterature-c045",
       "difficulty": 2,
       "question": "Quelle couleur le peintre Pierre Soulages a-t-il explorée toute sa vie ?",
       "answer": "noir",
@@ -738,7 +724,7 @@
       "wikipedia": "Pierre Soulages"
     },
     {
-      "id": "arts-litterature-c047",
+      "id": "arts-litterature-c046",
       "difficulty": 3,
       "question": "Dans quel pays Léonard de Vinci est-il mort ?",
       "answer": "France",
@@ -752,7 +738,7 @@
       "wikipedia": "Léonard de Vinci"
     },
     {
-      "id": "arts-litterature-c048",
+      "id": "arts-litterature-c047",
       "difficulty": 2,
       "question": "Quel tableau de Léonard de Vinci représente le dernier repas de Jésus ?",
       "answer": "La Cène",
@@ -769,7 +755,7 @@
       "wikipedia": "La Cène (Léonard de Vinci)"
     },
     {
-      "id": "arts-litterature-c049",
+      "id": "arts-litterature-c048",
       "difficulty": 1,
       "question": "Que jette-t-on par tradition dans la fontaine de Trevi, à Rome ?",
       "answer": "pièce",
@@ -789,7 +775,7 @@
       "wikipedia": "Fontaine de Trevi"
     },
     {
-      "id": "arts-litterature-c050",
+      "id": "arts-litterature-c049",
       "difficulty": 1,
       "question": "Dans quelle ville italienne se trouve le pont des Soupirs ?",
       "answer": "Venise",
@@ -803,7 +789,7 @@
       "wikipedia": "Pont des Soupirs"
     },
     {
-      "id": "arts-litterature-c051",
+      "id": "arts-litterature-c050",
       "difficulty": 3,
       "question": "Big Ben n'est pas le nom de la tour : que désigne ce surnom à l'origine ?",
       "answer": "cloche",
@@ -820,7 +806,7 @@
       "wikipedia": "Big Ben"
     },
     {
-      "id": "arts-litterature-c052",
+      "id": "arts-litterature-c051",
       "difficulty": 1,
       "question": "Quelle partie de Notre-Dame de Paris s'est effondrée dans l'incendie de 2019 ?",
       "answer": "flèche",
@@ -836,7 +822,7 @@
       "wikipedia": "Incendie de Notre-Dame de Paris"
     },
     {
-      "id": "arts-litterature-c053",
+      "id": "arts-litterature-c052",
       "difficulty": 2,
       "question": "Comment appelle-t-on les sculptures de monstres qui crachent l'eau de pluie des cathédrales ?",
       "answer": "gargouilles",
@@ -852,7 +838,7 @@
       "wikipedia": "Gargouille"
     },
     {
-      "id": "arts-litterature-c054",
+      "id": "arts-litterature-c053",
       "difficulty": 2,
       "question": "Comment appelle-t-on le grand vitrail rond des cathédrales ?",
       "answer": "rosace",
@@ -868,7 +854,7 @@
       "wikipedia": "Rosace (architecture)"
     },
     {
-      "id": "arts-litterature-c055",
+      "id": "arts-litterature-c054",
       "difficulty": 1,
       "question": "Quelle galerie du château de Versailles doit son nom à ses 357 miroirs ?",
       "answer": "galerie des Glaces",
@@ -885,7 +871,7 @@
       "wikipedia": "Galerie des Glaces"
     },
     {
-      "id": "arts-litterature-c056",
+      "id": "arts-litterature-c055",
       "difficulty": 2,
       "question": "Quel empereur a ordonné la construction de l'Arc de triomphe de Paris ?",
       "answer": "Napoléon Ier",
@@ -905,7 +891,7 @@
       "wikipedia": "Arc de triomphe de l'Étoile"
     },
     {
-      "id": "arts-litterature-c057",
+      "id": "arts-litterature-c056",
       "difficulty": 2,
       "question": "Qu'était le musée d'Orsay avant de devenir un musée ?",
       "answer": "gare",
@@ -921,21 +907,7 @@
       "wikipedia": "Musée d'Orsay"
     },
     {
-      "id": "arts-litterature-c058",
-      "difficulty": 1,
-      "question": "De quelle matière est faite la pyramide installée dans la cour du Louvre ?",
-      "answer": "verre",
-      "accept": [],
-      "choices": [
-        "marbre",
-        "pierre",
-        "plastique"
-      ],
-      "explanation": "Inaugurée en 1989, elle sert d'entrée principale au musée.",
-      "wikipedia": "Pyramide du Louvre"
-    },
-    {
-      "id": "arts-litterature-c059",
+      "id": "arts-litterature-c057",
       "difficulty": 1,
       "question": "Sur quelle butte parisienne se dresse la basilique du Sacré-Cœur ?",
       "answer": "Montmartre",
@@ -951,7 +923,7 @@
       "wikipedia": "Basilique du Sacré-Cœur de Montmartre"
     },
     {
-      "id": "arts-litterature-c060",
+      "id": "arts-litterature-c058",
       "difficulty": 2,
       "question": "Quel château de la Loire, le plus grand de tous, a été bâti pour François Ier ?",
       "answer": "Chambord",
@@ -967,7 +939,7 @@
       "wikipedia": "Château de Chambord"
     },
     {
-      "id": "arts-litterature-c061",
+      "id": "arts-litterature-c059",
       "difficulty": 3,
       "question": "Quel architecte a construit la Cité radieuse de Marseille ?",
       "answer": "Le Corbusier",
@@ -983,7 +955,7 @@
       "wikipedia": "Cité radieuse de Marseille"
     },
     {
-      "id": "arts-litterature-c062",
+      "id": "arts-litterature-c060",
       "difficulty": 2,
       "question": "Quel préfet a transformé Paris sous Napoléon III en perçant de grands boulevards ?",
       "answer": "Haussmann",
@@ -999,7 +971,7 @@
       "wikipedia": "Georges Eugène Haussmann"
     },
     {
-      "id": "arts-litterature-c063",
+      "id": "arts-litterature-c061",
       "difficulty": 2,
       "question": "Quel architecte a donné son nom à l'Opéra de Paris inauguré en 1875 ?",
       "answer": "Garnier",
@@ -1015,7 +987,7 @@
       "wikipedia": "Opéra Garnier"
     },
     {
-      "id": "arts-litterature-c064",
+      "id": "arts-litterature-c062",
       "difficulty": 2,
       "question": "Quel monument de Bruxelles est formé de neuf grosses boules d'acier ?",
       "answer": "Atomium",
@@ -1031,7 +1003,7 @@
       "wikipedia": "Atomium"
     },
     {
-      "id": "arts-litterature-c065",
+      "id": "arts-litterature-c063",
       "difficulty": 2,
       "question": "Dans quelle capitale se trouve la statue de la Petite Sirène ?",
       "answer": "Copenhague",
@@ -1042,10 +1014,10 @@
         "Amsterdam"
       ],
       "explanation": "La statue rend hommage au conte d'Andersen et ne mesure que 1,25 mètre.",
-      "wikipedia": "La Petite Sirène (statue)"
+      "wikipedia": "La Petite Sirène (Copenhague)"
     },
     {
-      "id": "arts-litterature-c066",
+      "id": "arts-litterature-c064",
       "difficulty": 2,
       "question": "Dans quelle ville se trouve la cathédrale Saint-Basile, aux bulbes multicolores ?",
       "answer": "Moscou",
@@ -1059,7 +1031,7 @@
       "wikipedia": "Cathédrale Saint-Basile-le-Bienheureux de Moscou"
     },
     {
-      "id": "arts-litterature-c067",
+      "id": "arts-litterature-c065",
       "difficulty": 1,
       "question": "De quelle matière sont faites les statues du musée Grévin ?",
       "answer": "cire",
@@ -1075,7 +1047,7 @@
       "wikipedia": "Musée Grévin"
     },
     {
-      "id": "arts-litterature-c068",
+      "id": "arts-litterature-c066",
       "difficulty": 3,
       "question": "Quel photographe a immortalisé « Le Baiser de l'hôtel de ville » ?",
       "answer": "Doisneau",
@@ -1091,7 +1063,7 @@
       "wikipedia": "Le Baiser de l'hôtel de ville"
     },
     {
-      "id": "arts-litterature-c069",
+      "id": "arts-litterature-c067",
       "difficulty": 2,
       "question": "Quel photographe français est l'auteur de « La Terre vue du ciel » ?",
       "answer": "Yann Arthus-Bertrand",
@@ -1108,7 +1080,7 @@
       "wikipedia": "Yann Arthus-Bertrand"
     },
     {
-      "id": "arts-litterature-c070",
+      "id": "arts-litterature-c068",
       "difficulty": 1,
       "question": "Quelle marque est célèbre pour ses appareils photo à développement instantané ?",
       "answer": "Polaroid",
@@ -1124,7 +1096,7 @@
       "wikipedia": "Polaroid Corporation"
     },
     {
-      "id": "arts-litterature-c071",
+      "id": "arts-litterature-c069",
       "difficulty": 1,
       "question": "Comment appelle-t-on un autoportrait pris avec son téléphone ?",
       "answer": "selfie",
@@ -1138,7 +1110,7 @@
       "wikipedia": "Selfie"
     },
     {
-      "id": "arts-litterature-c072",
+      "id": "arts-litterature-c070",
       "difficulty": 2,
       "question": "Quelle invention doit-on au Français Nicéphore Niépce ?",
       "answer": "photographie",
@@ -1157,7 +1129,7 @@
       "wikipedia": "Nicéphore Niépce"
     },
     {
-      "id": "arts-litterature-c073",
+      "id": "arts-litterature-c071",
       "difficulty": 1,
       "question": "Quelle créatrice française a lancé le parfum N° 5 et la petite robe noire ?",
       "answer": "Coco Chanel",
@@ -1174,7 +1146,7 @@
       "wikipedia": "Coco Chanel"
     },
     {
-      "id": "arts-litterature-c074",
+      "id": "arts-litterature-c072",
       "difficulty": 2,
       "question": "Quel couturier français a fait de la marinière son emblème ?",
       "answer": "Jean-Paul Gaultier",
@@ -1191,7 +1163,7 @@
       "wikipedia": "Jean-Paul Gaultier"
     },
     {
-      "id": "arts-litterature-c075",
+      "id": "arts-litterature-c073",
       "difficulty": 2,
       "question": "Quel couturier allemand au catogan blanc a dirigé la maison Chanel pendant plus de trente ans ?",
       "answer": "Karl Lagerfeld",
@@ -1207,7 +1179,7 @@
       "wikipedia": "Karl Lagerfeld"
     },
     {
-      "id": "arts-litterature-c076",
+      "id": "arts-litterature-c074",
       "difficulty": 1,
       "question": "De quelle couleur est la semelle des escarpins Louboutin ?",
       "answer": "rouge",
@@ -1221,7 +1193,7 @@
       "wikipedia": "Christian Louboutin"
     },
     {
-      "id": "arts-litterature-c077",
+      "id": "arts-litterature-c075",
       "difficulty": 2,
       "question": "Quelle maison de luxe française est célèbre pour ses carrés de soie et son sac Birkin ?",
       "answer": "Hermès",
@@ -1237,7 +1209,7 @@
       "wikipedia": "Hermès International"
     },
     {
-      "id": "arts-litterature-c078",
+      "id": "arts-litterature-c076",
       "difficulty": 1,
       "question": "Quel animal sert de logo à la marque Lacoste ?",
       "answer": "crocodile",
@@ -1254,7 +1226,7 @@
       "wikipedia": "Lacoste (entreprise)"
     },
     {
-      "id": "arts-litterature-c079",
+      "id": "arts-litterature-c077",
       "difficulty": 1,
       "question": "Quel pantalon en toile bleue Levi Strauss a-t-il rendu célèbre ?",
       "answer": "jean",
@@ -1272,7 +1244,7 @@
       "wikipedia": "Pantalon en jeans"
     },
     {
-      "id": "arts-litterature-c080",
+      "id": "arts-litterature-c078",
       "difficulty": 2,
       "question": "Quel vêtement très court la styliste Mary Quant a-t-elle popularisé dans les années 1960 ?",
       "answer": "minijupe",
@@ -1289,7 +1261,7 @@
       "wikipedia": "Minijupe"
     },
     {
-      "id": "arts-litterature-c081",
+      "id": "arts-litterature-c079",
       "difficulty": 2,
       "question": "Quelle ville italienne est considérée comme la capitale de la mode ?",
       "answer": "Milan",
@@ -1305,7 +1277,7 @@
       "wikipedia": "Milan"
     },
     {
-      "id": "arts-litterature-c082",
+      "id": "arts-litterature-c080",
       "difficulty": 1,
       "question": "Comment appelle-t-on la couture de luxe sur mesure, spécialité de Paris ?",
       "answer": "haute couture",
@@ -1321,7 +1293,7 @@
       "wikipedia": "Haute couture"
     },
     {
-      "id": "arts-litterature-c083",
+      "id": "arts-litterature-c081",
       "difficulty": 3,
       "question": "Quel couturier a créé le premier smoking pour femme, en 1966 ?",
       "answer": "Yves Saint Laurent",
@@ -1339,7 +1311,7 @@
       "wikipedia": "Yves Saint Laurent"
     },
     {
-      "id": "arts-litterature-c084",
+      "id": "arts-litterature-c082",
       "difficulty": 1,
       "question": "Comment s'appelle la longue robe traditionnelle japonaise ?",
       "answer": "kimono",
@@ -1353,7 +1325,7 @@
       "wikipedia": "Kimono"
     },
     {
-      "id": "arts-litterature-c085",
+      "id": "arts-litterature-c083",
       "difficulty": 1,
       "question": "Quelle enseigne suédoise est célèbre pour ses meubles à monter soi-même ?",
       "answer": "Ikea",
@@ -1369,7 +1341,7 @@
       "wikipedia": "Ikea"
     },
     {
-      "id": "arts-litterature-c086",
+      "id": "arts-litterature-c084",
       "difficulty": 3,
       "question": "Quel designer français est célèbre pour son presse-agrumes à trois longues pattes ?",
       "answer": "Philippe Starck",
@@ -1385,7 +1357,7 @@
       "wikipedia": "Juicy Salif"
     },
     {
-      "id": "arts-litterature-c087",
+      "id": "arts-litterature-c085",
       "difficulty": 3,
       "question": "Quel peintre français est célèbre pour ses tableaux de danseuses de l'Opéra ?",
       "answer": "Degas",
@@ -1401,7 +1373,7 @@
       "wikipedia": "Edgar Degas"
     },
     {
-      "id": "arts-litterature-c088",
+      "id": "arts-litterature-c086",
       "difficulty": 2,
       "question": "Quel peintre a réalisé les célèbres affiches du Moulin Rouge ?",
       "answer": "Toulouse-Lautrec",
@@ -1419,7 +1391,7 @@
       "wikipedia": "Henri de Toulouse-Lautrec"
     },
     {
-      "id": "arts-litterature-c089",
+      "id": "arts-litterature-c087",
       "difficulty": 2,
       "question": "Quel peintre français est parti vivre et peindre à Tahiti ?",
       "answer": "Gauguin",
@@ -1435,7 +1407,7 @@
       "wikipedia": "Paul Gauguin"
     },
     {
-      "id": "arts-litterature-c090",
+      "id": "arts-litterature-c088",
       "difficulty": 2,
       "question": "Quel peintre d'Aix-en-Provence a peint des dizaines de fois la montagne Sainte-Victoire ?",
       "answer": "Cézanne",
@@ -1452,7 +1424,7 @@
       "wikipedia": "Paul Cézanne"
     },
     {
-      "id": "arts-litterature-c091",
+      "id": "arts-litterature-c089",
       "difficulty": 3,
       "question": "Quel peintre a fait scandale avec « Le Déjeuner sur l'herbe » ?",
       "answer": "Manet",
@@ -1469,7 +1441,7 @@
       "wikipedia": "Le Déjeuner sur l'herbe"
     },
     {
-      "id": "arts-litterature-c092",
+      "id": "arts-litterature-c090",
       "difficulty": 2,
       "question": "Quel surnom, tiré de son métier, porte le peintre Henri Rousseau ?",
       "answer": "le Douanier",
@@ -1487,7 +1459,7 @@
       "wikipedia": "Henri Rousseau"
     },
     {
-      "id": "arts-litterature-c093",
+      "id": "arts-litterature-c091",
       "difficulty": 2,
       "question": "Dans « La Naissance de Vénus » de Botticelli, sur quoi la déesse se tient-elle debout ?",
       "answer": "coquillage",
@@ -1505,7 +1477,7 @@
       "wikipedia": "La Naissance de Vénus (Botticelli)"
     },
     {
-      "id": "arts-litterature-c094",
+      "id": "arts-litterature-c092",
       "difficulty": 2,
       "question": "Quelle peintre mexicaine est célèbre pour ses autoportraits aux sourcils épais ?",
       "answer": "Frida Kahlo",
@@ -1521,7 +1493,7 @@
       "wikipedia": "Frida Kahlo"
     },
     {
-      "id": "arts-litterature-c095",
+      "id": "arts-litterature-c093",
       "difficulty": 1,
       "question": "De quel pays vient l'estampe « La Grande Vague de Kanagawa » ?",
       "answer": "Japon",
@@ -1535,7 +1507,7 @@
       "wikipedia": "La Grande Vague de Kanagawa"
     },
     {
-      "id": "arts-litterature-c096",
+      "id": "arts-litterature-c094",
       "difficulty": 2,
       "question": "Léonard, Michel-Ange, Raphaël : quel quatrième artiste donne son nom à une Tortue Ninja ?",
       "answer": "Donatello",
@@ -1549,7 +1521,7 @@
       "wikipedia": "Tortues Ninja"
     },
     {
-      "id": "arts-litterature-c097",
+      "id": "arts-litterature-c095",
       "difficulty": 2,
       "question": "Comment appelle-t-on la soirée d'inauguration d'une exposition d'art ?",
       "answer": "vernissage",
@@ -1565,7 +1537,7 @@
       "wikipedia": "Vernissage"
     },
     {
-      "id": "arts-litterature-c098",
+      "id": "arts-litterature-c096",
       "difficulty": 2,
       "question": "Comment appelle-t-on une personne fortunée qui soutient financièrement les artistes ?",
       "answer": "mécène",
@@ -1582,7 +1554,7 @@
       "wikipedia": "Mécénat"
     },
     {
-      "id": "arts-litterature-c099",
+      "id": "arts-litterature-c097",
       "difficulty": 2,
       "question": "Comment appelle-t-on une œuvre peinte en trois panneaux ?",
       "answer": "triptyque",
@@ -1599,21 +1571,7 @@
       "wikipedia": "Triptyque"
     },
     {
-      "id": "arts-litterature-c100",
-      "difficulty": 3,
-      "question": "Comment appelle-t-on le bâtonnet de charbon de bois utilisé pour dessiner ?",
-      "answer": "fusain",
-      "accept": [],
-      "choices": [
-        "pastel",
-        "craie",
-        "mine"
-      ],
-      "explanation": "Le fusain est aussi le nom de l'arbuste dont on carbonise le bois.",
-      "wikipedia": "Fusain (dessin)"
-    },
-    {
-      "id": "arts-litterature-c101",
+      "id": "arts-litterature-c098",
       "difficulty": 1,
       "question": "Quelle terre le potier façonne-t-il sur son tour ?",
       "answer": "argile",
@@ -1631,21 +1589,7 @@
       "wikipedia": "Poterie"
     },
     {
-      "id": "arts-litterature-c102",
-      "difficulty": 2,
-      "question": "Pour quelle pierre blanche la ville italienne de Carrare est-elle célèbre ?",
-      "answer": "marbre",
-      "accept": [],
-      "choices": [
-        "granit",
-        "ardoise",
-        "calcaire"
-      ],
-      "explanation": "Michel-Ange venait y choisir lui-même ses blocs.",
-      "wikipedia": "Marbre de Carrare"
-    },
-    {
-      "id": "arts-litterature-c103",
+      "id": "arts-litterature-c099",
       "difficulty": 2,
       "question": "À quelle déesse grecque le Parthénon d'Athènes était-il dédié ?",
       "answer": "Athéna",
@@ -1661,7 +1605,7 @@
       "wikipedia": "Parthénon"
     },
     {
-      "id": "arts-litterature-c104",
+      "id": "arts-litterature-c100",
       "difficulty": 2,
       "question": "Malgré son nom, quel est le plus vieux pont de Paris ?",
       "answer": "Pont-Neuf",
@@ -1678,7 +1622,7 @@
       "wikipedia": "Pont Neuf"
     },
     {
-      "id": "arts-litterature-c105",
+      "id": "arts-litterature-c101",
       "difficulty": 2,
       "question": "Dans quel monument parisien reposent Victor Hugo, Voltaire et Marie Curie ?",
       "answer": "Panthéon",
@@ -1694,7 +1638,7 @@
       "wikipedia": "Panthéon (Paris)"
     },
     {
-      "id": "arts-litterature-c106",
+      "id": "arts-litterature-c102",
       "difficulty": 2,
       "question": "Quel métier exerçait Ferdinand Cheval, bâtisseur du « Palais idéal » ?",
       "answer": "facteur",
@@ -1708,7 +1652,7 @@
       "wikipedia": "Palais idéal"
     },
     {
-      "id": "arts-litterature-c107",
+      "id": "arts-litterature-c103",
       "difficulty": 3,
       "question": "Quel style artistique tout en courbes a donné les entrées du métro parisien vers 1900 ?",
       "answer": "Art nouveau",
@@ -1724,7 +1668,7 @@
       "wikipedia": "Art nouveau"
     },
     {
-      "id": "arts-litterature-c108",
+      "id": "arts-litterature-c104",
       "difficulty": 2,
       "question": "Dans quel quartier d'affaires proche de Paris se dresse la Grande Arche ?",
       "answer": "La Défense",
@@ -1740,7 +1684,7 @@
       "wikipedia": "Arche de la Défense"
     },
     {
-      "id": "arts-litterature-c109",
+      "id": "arts-litterature-c105",
       "difficulty": 1,
       "question": "Dans quelle capitale se dresse la porte de Brandebourg ?",
       "answer": "Berlin",
@@ -1754,7 +1698,7 @@
       "wikipedia": "Porte de Brandebourg"
     },
     {
-      "id": "arts-litterature-c110",
+      "id": "arts-litterature-c106",
       "difficulty": 1,
       "question": "Quel couvre-chef rond et plat est un symbole de la France à l'étranger ?",
       "answer": "béret",
@@ -1771,7 +1715,7 @@
       "wikipedia": "Béret"
     },
     {
-      "id": "arts-litterature-c111",
+      "id": "arts-litterature-c107",
       "difficulty": 1,
       "question": "Quelle partie du visage de « La Joconde » est célèbre pour son mystère ?",
       "answer": "sourire",
@@ -1789,7 +1733,7 @@
       "wikipedia": "La Joconde"
     },
     {
-      "id": "arts-litterature-c112",
+      "id": "arts-litterature-c108",
       "difficulty": 1,
       "question": "Quel peintre a donné son nom à un modèle de voiture Citroën ?",
       "answer": "Picasso",
@@ -1805,7 +1749,7 @@
       "wikipedia": "Citroën Xsara Picasso"
     },
     {
-      "id": "arts-litterature-c113",
+      "id": "arts-litterature-c109",
       "difficulty": 1,
       "question": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?",
       "answer": "rose",
@@ -1819,7 +1763,7 @@
       "wikipedia": "Rose (couleur)"
     },
     {
-      "id": "arts-litterature-c114",
+      "id": "arts-litterature-c110",
       "difficulty": 1,
       "question": "Avec quel outil garni de poils l'artiste peintre étale-t-il ses couleurs ?",
       "answer": "pinceau",
@@ -1836,7 +1780,7 @@
       "wikipedia": "Pinceau"
     },
     {
-      "id": "arts-litterature-c115",
+      "id": "arts-litterature-c111",
       "difficulty": 1,
       "question": "Dans quelle ville américaine se dresse la statue de la Liberté ?",
       "answer": "New York",
@@ -1852,7 +1796,7 @@
       "wikipedia": "Statue de la Liberté"
     },
     {
-      "id": "arts-litterature-c116",
+      "id": "arts-litterature-c112",
       "difficulty": 1,
       "question": "Dans quel édifice religieux trouve-t-on un minaret ?",
       "answer": "mosquée",
@@ -1869,7 +1813,7 @@
       "wikipedia": "Minaret"
     },
     {
-      "id": "arts-litterature-c117",
+      "id": "arts-litterature-c113",
       "difficulty": 1,
       "question": "Comment appelle-t-on la tour d'une église qui abrite les cloches ?",
       "answer": "clocher",

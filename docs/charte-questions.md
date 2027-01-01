@@ -72,5 +72,6 @@ Il n'y a **pas de niveau « expert »**. Une question que seuls les passionnés 
 
 1. **Rédaction** par lots thématiques (`content/tools/lots.json`), avec surproduction.
 2. **Vérification** : format (`content/tools/validate.cjs`) et Wikipédia (`content/tools/wikicheck.cjs`).
-3. **Jury à l'aveugle** : deux jurés indépendants répondent sans voir la réponse, puis estiment la part du public qui trouverait. Une question où un juré donne une autre réponse est ambiguë : elle est écartée ou corrigée. Une question jugée trop pointue est écartée.
-4. **Sélection** (`content/src/select.ts`) : seules les questions validées par le jury entrent dans `content/questions/`, avec le niveau fixé par le jury.
+3. **Jury à l'aveugle** : un juré (deux pour les premiers lots) répond sans voir la réponse, puis estime la part du public qui trouverait. Une question où le juré donne une autre réponse est ambiguë : elle est écartée. Une question jugée trop pointue ou trop dure aussi.
+4. **Sélectionneur** : il retire les 15 % les plus faibles de chaque lot (doublons, énoncés qui soufflent la réponse, questions plates).
+5. **Sélection** (`content/src/select.ts`) : seules les questions validées par le jury entrent dans `content/questions/`, avec le niveau fixé par le jury.

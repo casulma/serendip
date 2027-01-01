@@ -148,7 +148,7 @@
     {
       "id": "arts-litterature-b010",
       "difficulty": 1,
-      "question": "Combien de frères Dalton poursuivent Lucky Luke ?",
+      "question": "Combien sont les frères Dalton, ennemis de Lucky Luke ?",
       "answer": "quatre",
       "accept": [
         "4"
@@ -159,7 +159,7 @@
         "deux"
       ],
       "explanation": "Du plus petit au plus grand : Joe, Jack, William et Averell.",
-      "wikipedia": "Les Dalton (Lucky Luke)"
+      "wikipedia": "Frères Dalton (Lucky Luke)"
     },
     {
       "id": "arts-litterature-b011",
@@ -230,16 +230,18 @@
     },
     {
       "id": "arts-litterature-b015",
-      "difficulty": 1,
-      "question": "Quel sorcier rêve d'attraper les Schtroumpfs ?",
-      "answer": "Gargamel",
-      "accept": [],
-      "choices": [
-        "Azraël",
-        "Grossbouf",
-        "Merlin"
+      "difficulty": 2,
+      "question": "Comment s'appelle le chat du sorcier Gargamel, l'ennemi des Schtroumpfs ?",
+      "answer": "Azraël",
+      "accept": [
+        "Azrael"
       ],
-      "explanation": "Son chat, presque aussi méchant que lui, s'appelle Azraël.",
+      "choices": [
+        "Lucifer",
+        "Grosminet",
+        "Belzébuth"
+      ],
+      "explanation": "Ce chat roux rêve surtout de croquer les Schtroumpfs, quand son maître veut en faire de l'or.",
       "wikipedia": "Gargamel"
     },
     {
@@ -292,7 +294,7 @@
     },
     {
       "id": "arts-litterature-b019",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "De quelle race est le chien Bill, dans la BD « Boule et Bill » ?",
       "answer": "cocker",
       "accept": [
@@ -363,7 +365,7 @@
         "Auvergne"
       ],
       "explanation": "Née en 1905, elle est l'une des toutes premières héroïnes de la bande dessinée française.",
-      "wikipedia": "Bécassine"
+      "wikipedia": "Bécassine (bande dessinée)"
     },
     {
       "id": "arts-litterature-b024",
@@ -382,44 +384,6 @@
     {
       "id": "arts-litterature-b025",
       "difficulty": 2,
-      "question": "Quel métier exerce Corto Maltese, le héros de Hugo Pratt ?",
-      "answer": "marin",
-      "accept": [
-        "capitaine",
-        "navigateur"
-      ],
-      "choices": [
-        "détective",
-        "pilote d'avion",
-        "journaliste"
-      ],
-      "explanation": "Corto Maltese est né à Malte, ce qui explique son nom.",
-      "wikipedia": "Corto Maltese"
-    },
-    {
-      "id": "arts-litterature-b026",
-      "difficulty": 2,
-      "question": "Quel sport pratique Michel Vaillant, héros de BD créé par Jean Graton ?",
-      "answer": "course automobile",
-      "accept": [
-        "sport automobile",
-        "automobile",
-        "Formule 1",
-        "F1",
-        "pilote automobile",
-        "pilote de course"
-      ],
-      "choices": [
-        "cyclisme",
-        "football",
-        "boxe"
-      ],
-      "explanation": "De vrais pilotes, comme Jacky Ickx ou Alain Prost, apparaissent dans ses albums.",
-      "wikipedia": "Michel Vaillant"
-    },
-    {
-      "id": "arts-litterature-b027",
-      "difficulty": 2,
       "question": "Quelle ville de Charente accueille chaque année un grand festival de bande dessinée ?",
       "answer": "Angoulême",
       "accept": [
@@ -434,7 +398,7 @@
       "wikipedia": "Festival international de la bande dessinée d'Angoulême"
     },
     {
-      "id": "arts-litterature-b028",
+      "id": "arts-litterature-b026",
       "difficulty": 1,
       "question": "Dans une BD, comment appelle-t-on l'espace où sont écrites les paroles des personnages ?",
       "answer": "bulle",
@@ -451,7 +415,7 @@
       "wikipedia": "Phylactère"
     },
     {
-      "id": "arts-litterature-b029",
+      "id": "arts-litterature-b027",
       "difficulty": 2,
       "question": "Quel art est surnommé le « neuvième art » ?",
       "answer": "bande dessinée",
@@ -468,24 +432,7 @@
       "wikipedia": "Bande dessinée"
     },
     {
-      "id": "arts-litterature-b030",
-      "difficulty": 3,
-      "question": "Quel nombre, écrit en chiffres romains, sert de nom à un célèbre héros de BD amnésique ?",
-      "answer": "XIII",
-      "accept": [
-        "13",
-        "treize"
-      ],
-      "choices": [
-        "VII",
-        "XX",
-        "IX"
-      ],
-      "explanation": "Ce nombre est tatoué sur sa clavicule, seul indice dont il dispose pour retrouver son identité.",
-      "wikipedia": "XIII (bande dessinée)"
-    },
-    {
-      "id": "arts-litterature-b031",
+      "id": "arts-litterature-b028",
       "difficulty": 1,
       "question": "Quel chien de BD dort sur le toit de sa niche ?",
       "answer": "Snoopy",
@@ -499,23 +446,7 @@
       "wikipedia": "Snoopy"
     },
     {
-      "id": "arts-litterature-b032",
-      "difficulty": 2,
-      "question": "Quel petit garçon malchanceux est le maître de Snoopy ?",
-      "answer": "Charlie Brown",
-      "accept": [
-        "Charlie"
-      ],
-      "choices": [
-        "Linus",
-        "Calvin",
-        "Dennis"
-      ],
-      "explanation": "Charles Schulz a dessiné lui-même tous les épisodes de Peanuts pendant près de cinquante ans.",
-      "wikipedia": "Charlie Brown"
-    },
-    {
-      "id": "arts-litterature-b033",
+      "id": "arts-litterature-b029",
       "difficulty": 1,
       "question": "Quel plat italien le chat Garfield adore-t-il ?",
       "answer": "lasagnes",
@@ -528,11 +459,11 @@
         "raviolis"
       ],
       "explanation": "Garfield partage sa maison avec son maître Jon et un chien pas très malin, Odie.",
-      "wikipedia": "Garfield"
+      "wikipedia": "Garfield (bande dessinée)"
     },
     {
-      "id": "arts-litterature-b034",
-      "difficulty": 2,
+      "id": "arts-litterature-b030",
+      "difficulty": 3,
       "question": "Quel jour de la semaine le chat Garfield déteste-t-il ?",
       "answer": "lundi",
       "accept": [],
@@ -542,26 +473,10 @@
         "mercredi"
       ],
       "explanation": "Curieux pour un chat qui ne travaille pas et passe ses journées à dormir et à manger.",
-      "wikipedia": "Garfield (comic strip)"
+      "wikipedia": "Garfield (personnage)"
     },
     {
-      "id": "arts-litterature-b035",
-      "difficulty": 1,
-      "question": "Quel légume donne sa force à Popeye ?",
-      "answer": "épinards",
-      "accept": [
-        "épinard"
-      ],
-      "choices": [
-        "brocolis",
-        "petits pois",
-        "carottes"
-      ],
-      "explanation": "La fiancée de ce marin à la pipe s'appelle Olive, et son rival Brutus.",
-      "wikipedia": "Popeye"
-    },
-    {
-      "id": "arts-litterature-b036",
+      "id": "arts-litterature-b031",
       "difficulty": 1,
       "question": "Quel canard richissime est l'oncle de Donald ?",
       "answer": "Picsou",
@@ -578,7 +493,7 @@
       "wikipedia": "Balthazar Picsou"
     },
     {
-      "id": "arts-litterature-b037",
+      "id": "arts-litterature-b032",
       "difficulty": 1,
       "question": "Complétez le trio des neveux de Donald : Riri, Fifi et… ?",
       "answer": "Loulou",
@@ -592,40 +507,7 @@
       "wikipedia": "Riri, Fifi et Loulou"
     },
     {
-      "id": "arts-litterature-b038",
-      "difficulty": 2,
-      "question": "Dans la BD « Calvin et Hobbes », quel animal est Hobbes ?",
-      "answer": "tigre",
-      "accept": [
-        "tigre en peluche"
-      ],
-      "choices": [
-        "ours",
-        "lion",
-        "chat"
-      ],
-      "explanation": "Les deux héros portent les noms d'un théologien et d'un philosophe : Jean Calvin et Thomas Hobbes.",
-      "wikipedia": "Calvin et Hobbes"
-    },
-    {
-      "id": "arts-litterature-b039",
-      "difficulty": 2,
-      "question": "Quel animal est Petit Tonnerre, le fidèle compagnon du jeune Sioux Yakari ?",
-      "answer": "cheval",
-      "accept": [
-        "poney",
-        "mustang"
-      ],
-      "choices": [
-        "bison",
-        "aigle",
-        "loup"
-      ],
-      "explanation": "Yakari a un don précieux : il comprend et parle le langage des animaux.",
-      "wikipedia": "Yakari"
-    },
-    {
-      "id": "arts-litterature-b040",
+      "id": "arts-litterature-b033",
       "difficulty": 2,
       "question": "Quel scénariste d'Astérix a aussi écrit « Le Petit Nicolas » ?",
       "answer": "Goscinny",
@@ -641,8 +523,8 @@
       "wikipedia": "René Goscinny"
     },
     {
-      "id": "arts-litterature-b041",
-      "difficulty": 2,
+      "id": "arts-litterature-b034",
+      "difficulty": 3,
       "question": "Quel dessinateur a illustré « Le Petit Nicolas » ?",
       "answer": "Sempé",
       "accept": [
@@ -657,7 +539,7 @@
       "wikipedia": "Jean-Jacques Sempé"
     },
     {
-      "id": "arts-litterature-b042",
+      "id": "arts-litterature-b035",
       "difficulty": 1,
       "question": "Quelle héroïne de livres pour enfants va « à la plage » ou « à la ferme » ?",
       "answer": "Martine",
@@ -668,10 +550,10 @@
         "Heidi"
       ],
       "explanation": "Son petit chien s'appelle Patapouf, et la série compte soixante albums.",
-      "wikipedia": "Martine (série de livres)"
+      "wikipedia": "Martine (série)"
     },
     {
-      "id": "arts-litterature-b043",
+      "id": "arts-litterature-b036",
       "difficulty": 1,
       "question": "Quel animal est Babar ?",
       "answer": "éléphant",
@@ -687,7 +569,7 @@
       "wikipedia": "Babar"
     },
     {
-      "id": "arts-litterature-b044",
+      "id": "arts-litterature-b037",
       "difficulty": 2,
       "question": "Quel métier exerce Oui-Oui au Pays des jouets ?",
       "answer": "chauffeur de taxi",
@@ -705,7 +587,7 @@
       "wikipedia": "Oui-Oui"
     },
     {
-      "id": "arts-litterature-b045",
+      "id": "arts-litterature-b038",
       "difficulty": 1,
       "question": "Dans « Le Club des Cinq », quel animal est Dagobert ?",
       "answer": "chien",
@@ -721,7 +603,7 @@
       "wikipedia": "Le Club des cinq"
     },
     {
-      "id": "arts-litterature-b046",
+      "id": "arts-litterature-b039",
       "difficulty": 2,
       "question": "Quelle comtesse a écrit « Les Malheurs de Sophie » ?",
       "answer": "Ségur",
@@ -739,37 +621,7 @@
       "wikipedia": "Comtesse de Ségur"
     },
     {
-      "id": "arts-litterature-b047",
-      "difficulty": 1,
-      "question": "Quelle partie du visage de Pinocchio s'allonge quand il ment ?",
-      "answer": "nez",
-      "accept": [
-        "le nez"
-      ],
-      "choices": [
-        "oreilles",
-        "menton",
-        "langue"
-      ],
-      "explanation": "Dans le roman d'origine, Pinocchio est taillé dans une bûche qui parle, rit et pleure.",
-      "wikipedia": "Pinocchio"
-    },
-    {
-      "id": "arts-litterature-b048",
-      "difficulty": 2,
-      "question": "Dans quel pays a été écrit le roman « Les Aventures de Pinocchio » ?",
-      "answer": "Italie",
-      "accept": [],
-      "choices": [
-        "France",
-        "Allemagne",
-        "Espagne"
-      ],
-      "explanation": "Son auteur, Carlo Collodi, l'a d'abord publié en feuilleton dans un journal pour enfants.",
-      "wikipedia": "Les Aventures de Pinocchio"
-    },
-    {
-      "id": "arts-litterature-b049",
+      "id": "arts-litterature-b040",
       "difficulty": 1,
       "question": "Quel animal toujours en retard Alice suit-elle jusqu'au pays des merveilles ?",
       "answer": "lapin blanc",
@@ -786,8 +638,8 @@
       "wikipedia": "Les Aventures d'Alice au pays des merveilles"
     },
     {
-      "id": "arts-litterature-b050",
-      "difficulty": 2,
+      "id": "arts-litterature-b041",
+      "difficulty": 3,
       "question": "Quel écrivain anglais a imaginé « Alice au pays des merveilles » ?",
       "answer": "Lewis Carroll",
       "accept": [
@@ -802,7 +654,7 @@
       "wikipedia": "Lewis Carroll"
     },
     {
-      "id": "arts-litterature-b051",
+      "id": "arts-litterature-b042",
       "difficulty": 1,
       "question": "Quelle petite fée accompagne Peter Pan ?",
       "answer": "Clochette",
@@ -819,7 +671,7 @@
       "wikipedia": "Fée Clochette"
     },
     {
-      "id": "arts-litterature-b052",
+      "id": "arts-litterature-b043",
       "difficulty": 1,
       "question": "Quel animal a avalé la main du capitaine Crochet ?",
       "answer": "crocodile",
@@ -835,23 +687,24 @@
       "wikipedia": "Capitaine Crochet"
     },
     {
-      "id": "arts-litterature-b053",
-      "difficulty": 1,
-      "question": "Dans « Le Livre de la jungle », quel animal est Bagheera ?",
-      "answer": "panthère noire",
+      "id": "arts-litterature-b044",
+      "difficulty": 2,
+      "question": "Dans « Le Livre de la jungle », quel animal est Shere Khan ?",
+      "answer": "tigre",
       "accept": [
-        "panthère"
+        "un tigre",
+        "tigre du Bengale"
       ],
       "choices": [
-        "tigre",
-        "ours",
-        "loup"
+        "panthère",
+        "lion",
+        "serpent"
       ],
-      "explanation": "Le tigre de l'histoire, c'est Shere Khan, l'ennemi juré de Mowgli.",
-      "wikipedia": "Bagheera"
+      "explanation": "Le serpent de l'histoire s'appelle Kaa, et la panthère noire Bagheera.",
+      "wikipedia": "Shere Khan"
     },
     {
-      "id": "arts-litterature-b054",
+      "id": "arts-litterature-b045",
       "difficulty": 2,
       "question": "Quel écrivain britannique a écrit « Le Livre de la jungle » ?",
       "answer": "Kipling",
@@ -867,21 +720,7 @@
       "wikipedia": "Rudyard Kipling"
     },
     {
-      "id": "arts-litterature-b055",
-      "difficulty": 1,
-      "question": "Dans quel pays vit Heidi, la petite fille des montagnes ?",
-      "answer": "Suisse",
-      "accept": [],
-      "choices": [
-        "Autriche",
-        "Allemagne",
-        "Norvège"
-      ],
-      "explanation": "Le roman a été écrit par une Suisse, Johanna Spyri, en 1880.",
-      "wikipedia": "Heidi"
-    },
-    {
-      "id": "arts-litterature-b056",
+      "id": "arts-litterature-b046",
       "difficulty": 2,
       "question": "De quel pays vient Fifi Brindacier, la fillette aux nattes rousses ?",
       "answer": "Suède",
@@ -895,24 +734,7 @@
       "wikipedia": "Fifi Brindacier"
     },
     {
-      "id": "arts-litterature-b057",
-      "difficulty": 1,
-      "question": "Grâce à quel objet la nounou Mary Poppins vole-t-elle dans les airs ?",
-      "answer": "parapluie",
-      "accept": [
-        "un parapluie",
-        "ombrelle"
-      ],
-      "choices": [
-        "balai",
-        "tapis",
-        "chapeau"
-      ],
-      "explanation": "Avant le film de Disney, Mary Poppins est l'héroïne de romans de la Britannique Pamela Travers.",
-      "wikipedia": "Mary Poppins"
-    },
-    {
-      "id": "arts-litterature-b058",
+      "id": "arts-litterature-b047",
       "difficulty": 1,
       "question": "Dans « Charlie et la Chocolaterie », de quelle couleur est le ticket gagnant ?",
       "answer": "or",
@@ -930,7 +752,7 @@
       "wikipedia": "Charlie et la Chocolaterie"
     },
     {
-      "id": "arts-litterature-b059",
+      "id": "arts-litterature-b048",
       "difficulty": 2,
       "question": "Quel écrivain a imaginé « Charlie et la Chocolaterie » ?",
       "answer": "Roald Dahl",
@@ -946,7 +768,7 @@
       "wikipedia": "Roald Dahl"
     },
     {
-      "id": "arts-litterature-b060",
+      "id": "arts-litterature-b049",
       "difficulty": 1,
       "question": "Quel aliment Winnie l'ourson adore-t-il par-dessus tout ?",
       "answer": "miel",
@@ -962,7 +784,7 @@
       "wikipedia": "Winnie l'ourson"
     },
     {
-      "id": "arts-litterature-b061",
+      "id": "arts-litterature-b050",
       "difficulty": 3,
       "question": "De quel pays d'Amérique du Sud vient l'ours Paddington ?",
       "answer": "Pérou",
@@ -976,7 +798,7 @@
       "wikipedia": "Ours Paddington"
     },
     {
-      "id": "arts-litterature-b062",
+      "id": "arts-litterature-b051",
       "difficulty": 1,
       "question": "Quelles sont les deux couleurs du pull rayé du héros de « Où est Charlie ? » ?",
       "answer": "rouge et blanc",
@@ -993,72 +815,7 @@
       "wikipedia": "Où est Charlie ?"
     },
     {
-      "id": "arts-litterature-b063",
-      "difficulty": 2,
-      "question": "Le long de quel fleuve américain Tom Sawyer vit-il ses aventures ?",
-      "answer": "Mississippi",
-      "accept": [
-        "le Mississippi"
-      ],
-      "choices": [
-        "Colorado",
-        "Missouri",
-        "Hudson"
-      ],
-      "explanation": "Mark Twain connaissait bien ce fleuve : il y avait été pilote de bateau à vapeur.",
-      "wikipedia": "Les Aventures de Tom Sawyer"
-    },
-    {
-      "id": "arts-litterature-b064",
-      "difficulty": 1,
-      "question": "Quelle fête le Grinch veut-il voler ?",
-      "answer": "Noël",
-      "accept": [],
-      "choices": [
-        "Halloween",
-        "Pâques",
-        "Nouvel An"
-      ],
-      "explanation": "Ce grincheux vert et poilu a été inventé en 1957 par l'auteur américain Dr. Seuss.",
-      "wikipedia": "Le Grincheux qui voulait gâcher Noël"
-    },
-    {
-      "id": "arts-litterature-b065",
-      "difficulty": 2,
-      "question": "Sur le dos de quel oiseau Nils Holgersson traverse-t-il la Suède ?",
-      "answer": "oie",
-      "accept": [
-        "jars",
-        "une oie",
-        "oie sauvage"
-      ],
-      "choices": [
-        "cigogne",
-        "cygne",
-        "aigle"
-      ],
-      "explanation": "Le livre était au départ une commande : un manuel de géographie pour les écoliers suédois.",
-      "wikipedia": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède"
-    },
-    {
-      "id": "arts-litterature-b066",
-      "difficulty": 3,
-      "question": "Quel animal est Geronimo Stilton, héros de nombreux romans pour enfants ?",
-      "answer": "souris",
-      "accept": [
-        "une souris",
-        "rat"
-      ],
-      "choices": [
-        "chat",
-        "lapin",
-        "ours"
-      ],
-      "explanation": "Il dirige un journal, L'Écho du rongeur, et son nom de famille est celui d'un fromage anglais.",
-      "wikipedia": "Geronimo Stilton"
-    },
-    {
-      "id": "arts-litterature-b067",
+      "id": "arts-litterature-b052",
       "difficulty": 1,
       "question": "Quel capitaine commande le sous-marin Nautilus ?",
       "answer": "Nemo",
@@ -1074,7 +831,7 @@
       "wikipedia": "Capitaine Nemo"
     },
     {
-      "id": "arts-litterature-b068",
+      "id": "arts-litterature-b053",
       "difficulty": 1,
       "question": "En combien de jours Phileas Fogg parie-t-il de faire le tour du monde ?",
       "answer": "80",
@@ -1092,23 +849,7 @@
       "wikipedia": "Le Tour du monde en quatre-vingts jours"
     },
     {
-      "id": "arts-litterature-b069",
-      "difficulty": 1,
-      "question": "Complétez ce titre de Jules Verne : « Voyage au centre de la… » ?",
-      "answer": "Terre",
-      "accept": [
-        "la Terre"
-      ],
-      "choices": [
-        "Lune",
-        "mer",
-        "jungle"
-      ],
-      "explanation": "Les héros y descendent par le cratère d'un volcan d'Islande et ressortent par le Stromboli, en Italie.",
-      "wikipedia": "Voyage au centre de la Terre"
-    },
-    {
-      "id": "arts-litterature-b070",
+      "id": "arts-litterature-b054",
       "difficulty": 1,
       "question": "Quelle forme a la cicatrice de Harry Potter ?",
       "answer": "éclair",
@@ -1124,7 +865,7 @@
       "wikipedia": "Harry Potter (personnage)"
     },
     {
-      "id": "arts-litterature-b071",
+      "id": "arts-litterature-b055",
       "difficulty": 1,
       "question": "Quel sport les élèves de Poudlard pratiquent-ils sur des balais volants ?",
       "answer": "Quidditch",
@@ -1138,7 +879,7 @@
       "wikipedia": "Quidditch"
     },
     {
-      "id": "arts-litterature-b072",
+      "id": "arts-litterature-b056",
       "difficulty": 2,
       "question": "Combien de tomes compte la saga Harry Potter ?",
       "answer": "sept",
@@ -1154,7 +895,7 @@
       "wikipedia": "Harry Potter"
     },
     {
-      "id": "arts-litterature-b073",
+      "id": "arts-litterature-b057",
       "difficulty": 1,
       "question": "Quelle romancière britannique a écrit Harry Potter ?",
       "answer": "J. K. Rowling",
@@ -1172,7 +913,7 @@
       "wikipedia": "J. K. Rowling"
     },
     {
-      "id": "arts-litterature-b074",
+      "id": "arts-litterature-b058",
       "difficulty": 2,
       "question": "Quel écrivain britannique a écrit « Le Seigneur des anneaux » ?",
       "answer": "Tolkien",
@@ -1189,7 +930,7 @@
       "wikipedia": "J. R. R. Tolkien"
     },
     {
-      "id": "arts-litterature-b075",
+      "id": "arts-litterature-b059",
       "difficulty": 1,
       "question": "Quelle créature du « Seigneur des anneaux » appelle l'anneau « mon précieux » ?",
       "answer": "Gollum",
@@ -1203,7 +944,7 @@
       "wikipedia": "Gollum"
     },
     {
-      "id": "arts-litterature-b076",
+      "id": "arts-litterature-b060",
       "difficulty": 2,
       "question": "Quel magicien du « Seigneur des anneaux » est d'abord « le Gris », puis « le Blanc » ?",
       "answer": "Gandalf",
@@ -1217,7 +958,7 @@
       "wikipedia": "Gandalf"
     },
     {
-      "id": "arts-litterature-b077",
+      "id": "arts-litterature-b061",
       "difficulty": 2,
       "question": "Comment s'appelle le hobbit héros du roman « Le Hobbit » ?",
       "answer": "Bilbo",
@@ -1231,12 +972,12 @@
         "Sam",
         "Pippin"
       ],
-      "explanation": "C'est lui qui trouve l'anneau, bien avant de le léguer à son jeune cousin Frodon.",
+      "explanation": "C'est lui qui trouve l'anneau, bien avant de le léguer à son héritier Frodon.",
       "wikipedia": "Le Hobbit"
     },
     {
-      "id": "arts-litterature-b078",
-      "difficulty": 2,
+      "id": "arts-litterature-b062",
+      "difficulty": 3,
       "question": "Par quel meuble les enfants entrent-ils dans le monde de Narnia ?",
       "answer": "armoire",
       "accept": [
@@ -1253,7 +994,7 @@
       "wikipedia": "Le Lion, la Sorcière blanche et l'Armoire magique"
     },
     {
-      "id": "arts-litterature-b079",
+      "id": "arts-litterature-b063",
       "difficulty": 2,
       "question": "Quelle est la devise de la maison Stark dans « Le Trône de fer » ?",
       "answer": "L'hiver vient",
@@ -1270,7 +1011,7 @@
       "wikipedia": "Le Trône de fer"
     },
     {
-      "id": "arts-litterature-b080",
+      "id": "arts-litterature-b064",
       "difficulty": 1,
       "question": "Dans la saga « Twilight », quelle créature est Edward Cullen ?",
       "answer": "vampire",
@@ -1286,7 +1027,7 @@
       "wikipedia": "Twilight"
     },
     {
-      "id": "arts-litterature-b081",
+      "id": "arts-litterature-b065",
       "difficulty": 2,
       "question": "Quelle arme l'héroïne de « Hunger Games », Katniss, manie-t-elle à la perfection ?",
       "answer": "arc",
@@ -1300,26 +1041,10 @@
         "lance"
       ],
       "explanation": "Katniss se porte volontaire pour les jeux afin de prendre la place de sa petite sœur.",
-      "wikipedia": "Hunger Games"
+      "wikipedia": "Hunger Games (série littéraire)"
     },
     {
-      "id": "arts-litterature-b082",
-      "difficulty": 3,
-      "question": "De quel dieu grec le jeune Percy Jackson est-il le fils ?",
-      "answer": "Poséidon",
-      "accept": [
-        "Poseidon"
-      ],
-      "choices": [
-        "Zeus",
-        "Hadès",
-        "Apollon"
-      ],
-      "explanation": "Percy est le diminutif de Persée, le héros grec qui a tranché la tête de Méduse.",
-      "wikipedia": "Percy Jackson"
-    },
-    {
-      "id": "arts-litterature-b083",
+      "id": "arts-litterature-b066",
       "difficulty": 1,
       "question": "Quel docteur est le fidèle ami de Sherlock Holmes ?",
       "answer": "Watson",
@@ -1336,7 +1061,7 @@
       "wikipedia": "Docteur Watson"
     },
     {
-      "id": "arts-litterature-b084",
+      "id": "arts-litterature-b067",
       "difficulty": 2,
       "question": "Dans quelle rue de Londres habite Sherlock Holmes ?",
       "answer": "Baker Street",
@@ -1352,23 +1077,7 @@
       "wikipedia": "221B Baker Street"
     },
     {
-      "id": "arts-litterature-b085",
-      "difficulty": 2,
-      "question": "De quel instrument de musique joue Sherlock Holmes ?",
-      "answer": "violon",
-      "accept": [
-        "le violon"
-      ],
-      "choices": [
-        "piano",
-        "flûte",
-        "violoncelle"
-      ],
-      "explanation": "Le détective possède même un stradivarius.",
-      "wikipedia": "Sherlock Holmes"
-    },
-    {
-      "id": "arts-litterature-b086",
+      "id": "arts-litterature-b068",
       "difficulty": 2,
       "question": "Quel écrivain britannique a créé Sherlock Holmes ?",
       "answer": "Conan Doyle",
@@ -1385,7 +1094,7 @@
       "wikipedia": "Arthur Conan Doyle"
     },
     {
-      "id": "arts-litterature-b087",
+      "id": "arts-litterature-b069",
       "difficulty": 1,
       "question": "Quelle romancière britannique est surnommée « la reine du crime » ?",
       "answer": "Agatha Christie",
@@ -1401,7 +1110,7 @@
       "wikipedia": "Agatha Christie"
     },
     {
-      "id": "arts-litterature-b088",
+      "id": "arts-litterature-b070",
       "difficulty": 2,
       "question": "De quelle nationalité est le détective Hercule Poirot ?",
       "answer": "belge",
@@ -1418,7 +1127,7 @@
       "wikipedia": "Hercule Poirot"
     },
     {
-      "id": "arts-litterature-b089",
+      "id": "arts-litterature-b071",
       "difficulty": 1,
       "question": "Dans quel train de luxe Hercule Poirot enquête-t-il sur un crime célèbre ?",
       "answer": "Orient-Express",
@@ -1435,7 +1144,7 @@
       "wikipedia": "Le Crime de l'Orient-Express"
     },
     {
-      "id": "arts-litterature-b090",
+      "id": "arts-litterature-b072",
       "difficulty": 2,
       "question": "Quelle vieille demoiselle anglaise résout des enquêtes chez Agatha Christie ?",
       "answer": "Miss Marple",
@@ -1452,7 +1161,7 @@
       "wikipedia": "Miss Marple"
     },
     {
-      "id": "arts-litterature-b091",
+      "id": "arts-litterature-b073",
       "difficulty": 1,
       "question": "Quel héros de roman est surnommé « le gentleman cambrioleur » ?",
       "answer": "Arsène Lupin",
@@ -1468,7 +1177,7 @@
       "wikipedia": "Arsène Lupin"
     },
     {
-      "id": "arts-litterature-b092",
+      "id": "arts-litterature-b074",
       "difficulty": 2,
       "question": "Quel commissaire fumeur de pipe est le héros des romans de Georges Simenon ?",
       "answer": "Maigret",
@@ -1485,7 +1194,7 @@
       "wikipedia": "Commissaire Maigret"
     },
     {
-      "id": "arts-litterature-b093",
+      "id": "arts-litterature-b075",
       "difficulty": 3,
       "question": "De quel pays le romancier Georges Simenon, père de Maigret, est-il originaire ?",
       "answer": "Belgique",
@@ -1499,21 +1208,7 @@
       "wikipedia": "Georges Simenon"
     },
     {
-      "id": "arts-litterature-b094",
-      "difficulty": 2,
-      "question": "De quelle couleur est la chambre du célèbre « Mystère » de Gaston Leroux ?",
-      "answer": "jaune",
-      "accept": [],
-      "choices": [
-        "rouge",
-        "verte",
-        "noire"
-      ],
-      "explanation": "L'enquête est menée par un jeune reporter, Joseph Rouletabille.",
-      "wikipedia": "Le Mystère de la chambre jaune"
-    },
-    {
-      "id": "arts-litterature-b095",
+      "id": "arts-litterature-b076",
       "difficulty": 1,
       "question": "Quel agent secret britannique a été créé par le romancier Ian Fleming ?",
       "answer": "James Bond",
@@ -1530,7 +1225,7 @@
       "wikipedia": "James Bond"
     },
     {
-      "id": "arts-litterature-b096",
+      "id": "arts-litterature-b077",
       "difficulty": 2,
       "question": "Quel romancier américain a écrit « Da Vinci Code » ?",
       "answer": "Dan Brown",
@@ -1546,23 +1241,7 @@
       "wikipedia": "Da Vinci Code"
     },
     {
-      "id": "arts-litterature-b097",
-      "difficulty": 3,
-      "question": "Quelle romancière américaine était surnommée « la reine du suspense » ?",
-      "answer": "Mary Higgins Clark",
-      "accept": [
-        "Higgins Clark"
-      ],
-      "choices": [
-        "Agatha Christie",
-        "Patricia Cornwell",
-        "Danielle Steel"
-      ],
-      "explanation": "Son premier grand succès, La Maison du guet, date de 1975.",
-      "wikipedia": "Mary Higgins Clark"
-    },
-    {
-      "id": "arts-litterature-b098",
+      "id": "arts-litterature-b078",
       "difficulty": 1,
       "question": "Quel romancier américain, auteur de « Shining » et « Misery », est le maître de l'horreur ?",
       "answer": "Stephen King",
@@ -1578,7 +1257,7 @@
       "wikipedia": "Stephen King"
     },
     {
-      "id": "arts-litterature-b099",
+      "id": "arts-litterature-b079",
       "difficulty": 1,
       "question": "Dans le roman « Ça » de Stephen King, de quel personnage de cirque le monstre prend-il l'apparence ?",
       "answer": "clown",
@@ -1594,7 +1273,7 @@
       "wikipedia": "Ça (roman)"
     },
     {
-      "id": "arts-litterature-b100",
+      "id": "arts-litterature-b080",
       "difficulty": 2,
       "question": "De quelle région de Roumanie le comte Dracula est-il originaire ?",
       "answer": "Transylvanie",
@@ -1608,9 +1287,9 @@
       "wikipedia": "Dracula"
     },
     {
-      "id": "arts-litterature-b101",
+      "id": "arts-litterature-b081",
       "difficulty": 3,
-      "question": "Dans le roman de Mary Shelley, Frankenstein est le nom de qui ?",
+      "question": "Dans le roman « Frankenstein », quel personnage porte ce nom ?",
       "answer": "savant",
       "accept": [
         "le savant",
@@ -1631,7 +1310,7 @@
       "wikipedia": "Frankenstein ou le Prométhée moderne"
     },
     {
-      "id": "arts-litterature-b102",
+      "id": "arts-litterature-b082",
       "difficulty": 2,
       "question": "Dans le roman « 1984 », qui « vous regarde » ?",
       "answer": "Big Brother",
@@ -1645,8 +1324,8 @@
       "wikipedia": "1984 (roman)"
     },
     {
-      "id": "arts-litterature-b103",
-      "difficulty": 2,
+      "id": "arts-litterature-b083",
+      "difficulty": 3,
       "question": "Que brûlent les pompiers dans le roman « Fahrenheit 451 » ?",
       "answer": "livres",
       "accept": [
@@ -1662,7 +1341,7 @@
       "wikipedia": "Fahrenheit 451"
     },
     {
-      "id": "arts-litterature-b104",
+      "id": "arts-litterature-b084",
       "difficulty": 2,
       "question": "De quelle planète viennent les envahisseurs dans « La Guerre des mondes » ?",
       "answer": "Mars",
@@ -1676,7 +1355,7 @@
       "wikipedia": "La Guerre des mondes"
     },
     {
-      "id": "arts-litterature-b105",
+      "id": "arts-litterature-b085",
       "difficulty": 3,
       "question": "Dans quel pays a été écrit le roman « La Planète des singes » ?",
       "answer": "France",
@@ -1690,43 +1369,7 @@
       "wikipedia": "La Planète des singes"
     },
     {
-      "id": "arts-litterature-b106",
-      "difficulty": 2,
-      "question": "À quelles machines l'écrivain Isaac Asimov a-t-il consacré ses plus célèbres nouvelles ?",
-      "answer": "robots",
-      "accept": [
-        "robot",
-        "les robots"
-      ],
-      "choices": [
-        "fusées",
-        "sous-marins",
-        "ordinateurs"
-      ],
-      "explanation": "Il a imaginé trois lois que tout robot doit respecter, la première étant de ne jamais blesser un humain.",
-      "wikipedia": "Isaac Asimov"
-    },
-    {
-      "id": "arts-litterature-b107",
-      "difficulty": 2,
-      "question": "Quels animaux géants vivent sous le sable de la planète Dune ?",
-      "answer": "vers",
-      "accept": [
-        "ver",
-        "vers géants",
-        "vers des sables",
-        "vers de sable"
-      ],
-      "choices": [
-        "scorpions",
-        "serpents",
-        "fourmis"
-      ],
-      "explanation": "Les habitants du désert, les Fremen, savent les chevaucher.",
-      "wikipedia": "Dune (roman)"
-    },
-    {
-      "id": "arts-litterature-b108",
+      "id": "arts-litterature-b086",
       "difficulty": 1,
       "question": "De quel pays viennent les mangas ?",
       "answer": "Japon",
@@ -1740,7 +1383,7 @@
       "wikipedia": "Manga"
     },
     {
-      "id": "arts-litterature-b109",
+      "id": "arts-litterature-b087",
       "difficulty": 2,
       "question": "Dans quel sens lit-on les pages d'un manga japonais ?",
       "answer": "droite à gauche",
@@ -1757,7 +1400,7 @@
       "wikipedia": "Manga"
     },
     {
-      "id": "arts-litterature-b110",
+      "id": "arts-litterature-b088",
       "difficulty": 1,
       "question": "Comment s'appelle le héros du manga « Dragon Ball » ?",
       "answer": "Son Goku",
@@ -1777,7 +1420,7 @@
       "wikipedia": "Son Goku"
     },
     {
-      "id": "arts-litterature-b111",
+      "id": "arts-litterature-b089",
       "difficulty": 2,
       "question": "Dans le manga « One Piece », quel couvre-chef porte le héros Luffy ?",
       "answer": "chapeau de paille",
@@ -1794,7 +1437,7 @@
       "wikipedia": "One Piece"
     },
     {
-      "id": "arts-litterature-b112",
+      "id": "arts-litterature-b090",
       "difficulty": 2,
       "question": "Dans le manga qui porte son nom, qu'est Naruto ?",
       "answer": "ninja",
@@ -1810,7 +1453,7 @@
       "wikipedia": "Naruto"
     },
     {
-      "id": "arts-litterature-b113",
+      "id": "arts-litterature-b091",
       "difficulty": 1,
       "question": "Quel sport pratique le héros du manga « Captain Tsubasa », alias « Olive et Tom » ?",
       "answer": "football",
@@ -1826,21 +1469,23 @@
       "wikipedia": "Captain Tsubasa"
     },
     {
-      "id": "arts-litterature-b114",
-      "difficulty": 2,
-      "question": "De quelle planète Superman est-il originaire ?",
-      "answer": "Krypton",
-      "accept": [],
+      "id": "arts-litterature-b092",
+      "difficulty": 1,
+      "question": "Quelle lettre Superman porte-t-il sur la poitrine ?",
+      "answer": "S",
+      "accept": [
+        "la lettre S"
+      ],
       "choices": [
-        "Mars",
-        "Vulcain",
-        "Saturne"
+        "M",
+        "Z",
+        "X"
       ],
       "explanation": "Un fragment de sa planète natale, la kryptonite, est la seule chose capable de l'affaiblir.",
       "wikipedia": "Superman"
     },
     {
-      "id": "arts-litterature-b115",
+      "id": "arts-litterature-b093",
       "difficulty": 2,
       "question": "Quel métier exerce Clark Kent, alias Superman ?",
       "answer": "journaliste",
@@ -1856,7 +1501,7 @@
       "wikipedia": "Superman"
     },
     {
-      "id": "arts-litterature-b116",
+      "id": "arts-litterature-b094",
       "difficulty": 1,
       "question": "Dans quelle ville Batman combat-il le crime ?",
       "answer": "Gotham City",
@@ -1872,23 +1517,7 @@
       "wikipedia": "Gotham City"
     },
     {
-      "id": "arts-litterature-b117",
-      "difficulty": 2,
-      "question": "Comment s'appelle le majordome de Batman ?",
-      "answer": "Alfred",
-      "accept": [
-        "Alfred Pennyworth"
-      ],
-      "choices": [
-        "Nestor",
-        "Jarvis",
-        "Robin"
-      ],
-      "explanation": "Il est l'un des très rares à savoir que Batman est en réalité le milliardaire Bruce Wayne.",
-      "wikipedia": "Alfred Pennyworth"
-    },
-    {
-      "id": "arts-litterature-b118",
+      "id": "arts-litterature-b095",
       "difficulty": 1,
       "question": "Quel ennemi de Batman a un visage de clown ?",
       "answer": "Joker",
@@ -1904,7 +1533,7 @@
       "wikipedia": "Joker (personnage)"
     },
     {
-      "id": "arts-litterature-b119",
+      "id": "arts-litterature-b096",
       "difficulty": 1,
       "question": "Quel animal a mordu Peter Parker avant qu'il ne devienne un super-héros ?",
       "answer": "araignée",
@@ -1920,23 +1549,7 @@
       "wikipedia": "Spider-Man"
     },
     {
-      "id": "arts-litterature-b120",
-      "difficulty": 1,
-      "question": "De quelle couleur devient Bruce Banner quand il se transforme en Hulk ?",
-      "answer": "vert",
-      "accept": [
-        "verte"
-      ],
-      "choices": [
-        "rouge",
-        "bleu",
-        "gris"
-      ],
-      "explanation": "Dans sa toute première aventure, en 1962, Hulk était gris.",
-      "wikipedia": "Hulk"
-    },
-    {
-      "id": "arts-litterature-b121",
+      "id": "arts-litterature-b097",
       "difficulty": 1,
       "question": "Quelle arme Captain America porte-t-il au bras ?",
       "answer": "bouclier",
@@ -1952,7 +1565,7 @@
       "wikipedia": "Captain America"
     },
     {
-      "id": "arts-litterature-b122",
+      "id": "arts-litterature-b098",
       "difficulty": 1,
       "question": "Quelle arme le super-héros Thor manie-t-il ?",
       "answer": "marteau",
@@ -1970,7 +1583,7 @@
       "wikipedia": "Thor (comics)"
     },
     {
-      "id": "arts-litterature-b123",
+      "id": "arts-litterature-b099",
       "difficulty": 2,
       "question": "Quel milliardaire se cache sous l'armure d'Iron Man ?",
       "answer": "Tony Stark",
@@ -1984,28 +1597,10 @@
         "Peter Parker"
       ],
       "explanation": "Bruce Wayne, l'autre milliardaire des comics, est Batman.",
-      "wikipedia": "Iron Man"
+      "wikipedia": "Iron Man (comics)"
     },
     {
-      "id": "arts-litterature-b124",
-      "difficulty": 2,
-      "question": "Quel handicap a le super-héros Daredevil ?",
-      "answer": "aveugle",
-      "accept": [
-        "cécité",
-        "il est aveugle",
-        "non-voyant"
-      ],
-      "choices": [
-        "sourd",
-        "muet",
-        "paralysé"
-      ],
-      "explanation": "Dans la vie civile, Daredevil est avocat à New York.",
-      "wikipedia": "Daredevil"
-    },
-    {
-      "id": "arts-litterature-b125",
+      "id": "arts-litterature-b100",
       "difficulty": 2,
       "question": "Quel scénariste américain a cocréé Spider-Man, Hulk et les X-Men ?",
       "answer": "Stan Lee",
@@ -2021,7 +1616,7 @@
       "wikipedia": "Stan Lee"
     },
     {
-      "id": "arts-litterature-b126",
+      "id": "arts-litterature-b101",
       "difficulty": 2,
       "question": "Quel éditeur de comics publie Spider-Man, les X-Men et les Avengers ?",
       "answer": "Marvel",
@@ -2037,24 +1632,7 @@
       "wikipedia": "Marvel Comics"
     },
     {
-      "id": "arts-litterature-b127",
-      "difficulty": 2,
-      "question": "Quel mutant des X-Men possède des griffes en métal rétractables ?",
-      "answer": "Wolverine",
-      "accept": [
-        "Serval",
-        "Logan"
-      ],
-      "choices": [
-        "Cyclope",
-        "Magnéto",
-        "Dents-de-sabre"
-      ],
-      "explanation": "Dans les premières traductions françaises, il s'appelait Serval.",
-      "wikipedia": "Wolverine"
-    },
-    {
-      "id": "arts-litterature-b128",
+      "id": "arts-litterature-b102",
       "difficulty": 1,
       "question": "Quels animaux ont élevé Tarzan dans la jungle ?",
       "answer": "singes",
@@ -2072,7 +1650,7 @@
       "wikipedia": "Tarzan"
     },
     {
-      "id": "arts-litterature-b129",
+      "id": "arts-litterature-b103",
       "difficulty": 2,
       "question": "Que signifie le mot « zorro » en espagnol ?",
       "answer": "renard",
@@ -2088,7 +1666,7 @@
       "wikipedia": "Zorro"
     },
     {
-      "id": "arts-litterature-b130",
+      "id": "arts-litterature-b104",
       "difficulty": 1,
       "question": "Complétez le titre de ce best-seller : « Cinquante nuances de… » ?",
       "answer": "Grey",
@@ -2104,7 +1682,7 @@
       "wikipedia": "Cinquante Nuances de Grey"
     },
     {
-      "id": "arts-litterature-b131",
+      "id": "arts-litterature-b105",
       "difficulty": 3,
       "question": "Quel romancier français a écrit « Et si c'était vrai… » ?",
       "answer": "Marc Levy",

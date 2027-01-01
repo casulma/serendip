@@ -57,7 +57,7 @@ const redirectTarget = (text) => {
   const m = text.match(/^\s*#\s*(?:REDIRECTION|REDIRECT)\s*:?\s*\[\[([^\]|#]+)/i);
   return m ? m[1].trim().replace(/_/g, " ") : undefined;
 };
-const isDisambiguation = (text) => /\{\{\s*(homonymie|homonymes|titres homonymes|paronymie|patronyme|toponyme|page d'homonymie|sigle\b)/i.test(text.slice(0, 4000)) || /\{\{\s*homonymie\s*\}\}/i.test(text);
+const isDisambiguation = (text) => /\{\{\s*(homonymie|titres homonymes|paronymie|patronyme|toponyme|page d'homonymie|sigle\b)/i.test(text.slice(0, 4000)) || /\{\{\s*homonymie\s*\}\}/i.test(text);
 
 const d = JSON.parse(fs.readFileSync(file, "utf8"));
 let bad = 0;

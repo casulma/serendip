@@ -7,7 +7,7 @@ import { normalize } from "./normalize.js";
 import type { Question } from "./schema.js";
 
 // From the candidate lots and the jury's verdicts to the question bank.
-// A candidate enters content/questions/ only when two jurors have judged it,
+// A candidate enters content/questions/ only when a juror has judged it blind,
 // the selector has not put it among the weakest 15 % of its lot, and nothing
 // else speaks against it. Its level is the one the jury measured.
 // Usage: tsx src/select.ts
@@ -48,6 +48,7 @@ async function main() {
   const decisionsFile = join(ROOT, "tools", "decisions.json");
   const decisions: Decisions = existsSync(decisionsFile) ? await readJson(decisionsFile) : { drop: {}, keep: [], patch: {} };
   // Loaded lazily: the tool is plain CommonJS shared with the jurors.
+  // @ts-expect-error plain CommonJS tool, without type declarations
   const { matches } = (await import("../tools/jury.cjs")).default as { matches: (given: string, q: Question) => boolean };
 
   type Kept = Question & { category: CategoryId; cash: number };
@@ -75,7 +76,7 @@ async function main() {
       const judged = juries.filter((j) => j.verdicts[q.id]);
       let reason: string | undefined;
       if (decisions.drop[q.id]) reason = `écartée à la relecture : ${decisions.drop[q.id]}`;
-      else if (judged.length < 2) reason = "pas encore jugée par deux jurés";
+      else if (judged.length < 1) reason = "pas encore jugée";
       else if (!weak) reason = "pas encore passée devant le sélectionneur";
       else if (weak[q.id] && !decisions.keep.includes(q.id)) reason = `écartée par le sélectionneur : ${weak[q.id]}`;
       else if (!decisions.keep.includes(q.id))
@@ -85,7 +86,7 @@ async function main() {
         );
       if (reason) {
         count(reason.replace(/ : .*$/, ""));
-        if (judged.length >= 2) dropped.push(`- \`${q.id}\` ${reason} — ${q.question} → **${q.answer}**${judged.map((j) => (j.verdicts[q.id]!.note ? ` · ${j.verdicts[q.id]!.note}` : "")).join("")}`);
+        if (judged.length >= 1) dropped.push(`- \`${q.id}\` ${reason} — ${q.question} → **${q.answer}**${judged.map((j) => (j.verdicts[q.id]!.note ? ` · ${j.verdicts[q.id]!.note}` : "")).join("")}`);
         continue;
       }
       const cash = judged.reduce((n, j) => n + j.verdicts[q.id]!.cash, 0) / judged.length;

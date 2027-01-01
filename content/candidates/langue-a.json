@@ -178,9 +178,9 @@
         "du nez"
       ],
       "choices": [
-        "pomme",
-        "bec",
-        "sac"
+        "bouche",
+        "oreilles",
+        "gorge"
       ],
       "explanation": "Tirer les vers du nez, c'est faire avouer à quelqu'un ce qu'il voulait garder pour lui.",
       "wikipedia": "Liste d'idiotismes animaliers en français"
@@ -642,7 +642,7 @@
     {
       "id": "langue-a041",
       "difficulty": 2,
-      "question": "D'où « tire »-t-on les marrons quand on profite du travail d'un autre ?",
+      "question": "D'où « tire »-t-on les marrons, dans l'expression née d'une fable de La Fontaine ?",
       "answer": "feu",
       "accept": [
         "du feu"
@@ -1122,7 +1122,7 @@
       "accept": [],
       "choices": [
         "rouge",
-        "or",
+        "vert",
         "violet"
       ],
       "explanation": "Les nobles, qui ne travaillaient pas au soleil, avaient la peau si claire qu'on voyait leurs veines bleues.",
@@ -1699,7 +1699,7 @@
       "choices": [
         "Écosse",
         "Italie",
-        "Bavière"
+        "Allemagne"
       ],
       "explanation": "Bâtir des châteaux en Espagne, c'est faire des projets qui ne se réaliseront jamais.",
       "wikipedia": "Château en Espagne"
@@ -1720,7 +1720,7 @@
     },
     {
       "id": "langue-a107",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Comment finit la formule « Après moi, le… » ?",
       "answer": "déluge",
       "accept": [

@@ -223,7 +223,7 @@
         "cigogne",
         "canard"
       ],
-      "explanation": "En latin, le même mot, gallus, désigne à la fois le coq et le Gaulois.",
+      "explanation": "Le coq figure aussi sur la grille du palais de l'Élysée, côté jardin.",
       "wikipedia": "Coq gaulois"
     },
     {
@@ -669,24 +669,6 @@
     },
     {
       "id": "sport-a043",
-      "difficulty": 3,
-      "question": "Dans quel club italien Michel Platini a-t-il remporté ses trois Ballons d'or ?",
-      "answer": "Juventus",
-      "accept": [
-        "Juventus Turin",
-        "Juve",
-        "Juventus de Turin"
-      ],
-      "choices": [
-        "AC Milan",
-        "Inter Milan",
-        "Naples"
-      ],
-      "explanation": "La Juventus de Turin est surnommée « la Vieille Dame ».",
-      "wikipedia": "Juventus Football Club"
-    },
-    {
-      "id": "sport-a044",
       "difficulty": 2,
       "question": "Quel club de football a pour surnom « les Canaris » ?",
       "answer": "Nantes",
@@ -702,7 +684,7 @@
       "wikipedia": "Football Club de Nantes"
     },
     {
-      "id": "sport-a045",
+      "id": "sport-a044",
       "difficulty": 2,
       "question": "Quel club de football du Nord a pour surnom « les Sang et Or » ?",
       "answer": "Lens",
@@ -719,7 +701,7 @@
       "wikipedia": "Racing Club de Lens"
     },
     {
-      "id": "sport-a046",
+      "id": "sport-a045",
       "difficulty": 2,
       "question": "Quel club a été sept fois de suite champion de France de football dans les années 2000 ?",
       "answer": "Lyon",
@@ -736,7 +718,7 @@
       "wikipedia": "Olympique lyonnais"
     },
     {
-      "id": "sport-a047",
+      "id": "sport-a046",
       "difficulty": 1,
       "question": "De quelle forme est un ballon de rugby ?",
       "answer": "ovale",
@@ -750,7 +732,7 @@
       "wikipedia": "Ballon de rugby"
     },
     {
-      "id": "sport-a048",
+      "id": "sport-a047",
       "difficulty": 2,
       "question": "Combien de points vaut un essai au rugby à XV ?",
       "answer": "5",
@@ -767,7 +749,7 @@
       "wikipedia": "Essai (rugby)"
     },
     {
-      "id": "sport-a049",
+      "id": "sport-a048",
       "difficulty": 1,
       "question": "Quel pays a pour équipe de rugby les All Blacks ?",
       "answer": "Nouvelle-Zélande",
@@ -783,7 +765,7 @@
       "wikipedia": "Équipe de Nouvelle-Zélande de rugby à XV"
     },
     {
-      "id": "sport-a050",
+      "id": "sport-a049",
       "difficulty": 1,
       "question": "Comment s'appelle la danse guerrière des All Blacks avant chaque match ?",
       "answer": "haka",
@@ -797,7 +779,7 @@
       "wikipedia": "Haka"
     },
     {
-      "id": "sport-a051",
+      "id": "sport-a050",
       "difficulty": 2,
       "question": "Quel animal est l'emblème de l'équipe de rugby d'Afrique du Sud ?",
       "answer": "springbok",
@@ -815,7 +797,7 @@
       "wikipedia": "Équipe d'Afrique du Sud de rugby à XV"
     },
     {
-      "id": "sport-a052",
+      "id": "sport-a051",
       "difficulty": 2,
       "question": "Quelle plante est l'emblème de l'équipe de rugby d'Irlande ?",
       "answer": "trèfle",
@@ -829,7 +811,7 @@
       "wikipedia": "Équipe d'Irlande de rugby à XV"
     },
     {
-      "id": "sport-a053",
+      "id": "sport-a052",
       "difficulty": 3,
       "question": "Quel légume est l'emblème du pays de Galles, arboré par ses supporters de rugby ?",
       "answer": "poireau",
@@ -843,7 +825,7 @@
       "wikipedia": "Poireau"
     },
     {
-      "id": "sport-a054",
+      "id": "sport-a053",
       "difficulty": 2,
       "question": "Quelle « récompense » reçoit le dernier du Tournoi des Six Nations ?",
       "answer": "cuillère de bois",
@@ -860,7 +842,7 @@
       "wikipedia": "Cuillère de bois"
     },
     {
-      "id": "sport-a055",
+      "id": "sport-a054",
       "difficulty": 2,
       "question": "Comment appelle-t-on le fait de battre tous ses adversaires dans le Tournoi des Six Nations ?",
       "answer": "Grand Chelem",
@@ -874,7 +856,7 @@
       "wikipedia": "Grand Chelem (rugby à XV)"
     },
     {
-      "id": "sport-a056",
+      "id": "sport-a055",
       "difficulty": 2,
       "question": "Quel rugbyman français barbu et chevelu était surnommé « l'homme des cavernes » ?",
       "answer": "Chabal",
@@ -890,7 +872,7 @@
       "wikipedia": "Sébastien Chabal"
     },
     {
-      "id": "sport-a057",
+      "id": "sport-a056",
       "difficulty": 2,
       "question": "Quel rugbyman toulousain a été élu meilleur joueur du monde en 2021 ?",
       "answer": "Dupont",
@@ -906,7 +888,7 @@
       "wikipedia": "Antoine Dupont"
     },
     {
-      "id": "sport-a058",
+      "id": "sport-a057",
       "difficulty": 1,
       "question": "Au rugby, comment appelle-t-on la phase où les avants se poussent, épaule contre épaule ?",
       "answer": "mêlée",
@@ -923,7 +905,7 @@
       "wikipedia": "Mêlée (rugby à XV)"
     },
     {
-      "id": "sport-a059",
+      "id": "sport-a058",
       "difficulty": 1,
       "question": "Au rugby, dans quelle direction est-il interdit de passer le ballon à la main ?",
       "answer": "vers l'avant",
@@ -941,7 +923,7 @@
       "wikipedia": "Rugby à XV"
     },
     {
-      "id": "sport-a060",
+      "id": "sport-a059",
       "difficulty": 2,
       "question": "Au rugby, quel mot anglais désigne un coup de pied tombé ?",
       "answer": "drop",
@@ -958,7 +940,7 @@
       "wikipedia": "Drop (rugby)"
     },
     {
-      "id": "sport-a061",
+      "id": "sport-a060",
       "difficulty": 3,
       "question": "Quel buteur anglais a offert la Coupe du monde 2003 à son pays d'un drop ?",
       "answer": "Wilkinson",
@@ -974,7 +956,7 @@
       "wikipedia": "Jonny Wilkinson"
     },
     {
-      "id": "sport-a062",
+      "id": "sport-a061",
       "difficulty": 2,
       "question": "Quel pays a remporté la Coupe du monde de rugby 1995 sous les yeux de Nelson Mandela ?",
       "answer": "Afrique du Sud",
@@ -988,7 +970,7 @@
       "wikipedia": "Coupe du monde de rugby à XV 1995"
     },
     {
-      "id": "sport-a063",
+      "id": "sport-a062",
       "difficulty": 2,
       "question": "Quel bouclier reçoit le champion de France de rugby ?",
       "answer": "Brennus",
@@ -1004,7 +986,7 @@
       "wikipedia": "Bouclier de Brennus"
     },
     {
-      "id": "sport-a064",
+      "id": "sport-a063",
       "difficulty": 1,
       "question": "Quelle lettre de l'alphabet forment les poteaux de rugby ?",
       "answer": "H",
@@ -1018,7 +1000,7 @@
       "wikipedia": "Rugby à XV"
     },
     {
-      "id": "sport-a065",
+      "id": "sport-a064",
       "difficulty": 1,
       "question": "Quel sport se joue à XIII ou à XV ?",
       "answer": "rugby",
@@ -1032,24 +1014,7 @@
       "wikipedia": "Rugby"
     },
     {
-      "id": "sport-a066",
-      "difficulty": 2,
-      "question": "Combien de points rapporte une pénalité réussie au rugby à XV ?",
-      "answer": "3",
-      "accept": [
-        "trois",
-        "3 points"
-      ],
-      "choices": [
-        "2",
-        "5",
-        "1"
-      ],
-      "explanation": "C'est autant qu'un drop, mais moins qu'un essai.",
-      "wikipedia": "Rugby à XV"
-    },
-    {
-      "id": "sport-a067",
+      "id": "sport-a065",
       "difficulty": 2,
       "question": "Dans quelle ville se trouve le Stade de France ?",
       "answer": "Saint-Denis",
@@ -1065,23 +1030,7 @@
       "wikipedia": "Stade de France"
     },
     {
-      "id": "sport-a068",
-      "difficulty": 2,
-      "question": "Quelles sont les deux couleurs du Stade toulousain ?",
-      "answer": "rouge et noir",
-      "accept": [
-        "noir et rouge"
-      ],
-      "choices": [
-        "jaune et bleu",
-        "rouge et blanc",
-        "bleu et blanc"
-      ],
-      "explanation": "Le Stade toulousain est le club le plus titré du rugby français.",
-      "wikipedia": "Stade toulousain"
-    },
-    {
-      "id": "sport-a069",
+      "id": "sport-a066",
       "difficulty": 1,
       "question": "Sur quelle surface se joue le tournoi de Roland-Garros ?",
       "answer": "terre battue",
@@ -1097,7 +1046,7 @@
       "wikipedia": "Terre battue"
     },
     {
-      "id": "sport-a070",
+      "id": "sport-a067",
       "difficulty": 1,
       "question": "Sur quelle surface se joue le tournoi de Wimbledon ?",
       "answer": "gazon",
@@ -1114,7 +1063,7 @@
       "wikipedia": "Tournoi de Wimbledon"
     },
     {
-      "id": "sport-a071",
+      "id": "sport-a068",
       "difficulty": 2,
       "question": "Combien de tournois composent le Grand Chelem de tennis ?",
       "answer": "4",
@@ -1130,7 +1079,7 @@
       "wikipedia": "Grand Chelem de tennis"
     },
     {
-      "id": "sport-a072",
+      "id": "sport-a069",
       "difficulty": 2,
       "question": "Dans quelle ville se joue l'Open d'Australie de tennis ?",
       "answer": "Melbourne",
@@ -1144,7 +1093,7 @@
       "wikipedia": "Open d'Australie"
     },
     {
-      "id": "sport-a073",
+      "id": "sport-a070",
       "difficulty": 2,
       "question": "Dans quelle ville se joue l'US Open de tennis ?",
       "answer": "New York",
@@ -1160,24 +1109,7 @@
       "wikipedia": "US Open de tennis"
     },
     {
-      "id": "sport-a074",
-      "difficulty": 2,
-      "question": "Quel était le métier de Roland Garros ?",
-      "answer": "aviateur",
-      "accept": [
-        "pilote",
-        "pilote d'avion"
-      ],
-      "choices": [
-        "joueur de tennis",
-        "architecte",
-        "médecin"
-      ],
-      "explanation": "Il a réussi la première traversée de la Méditerranée en avion, en 1913.",
-      "wikipedia": "Roland Garros"
-    },
-    {
-      "id": "sport-a075",
+      "id": "sport-a071",
       "difficulty": 1,
       "question": "Quel joueur espagnol a remporté quatorze fois Roland-Garros ?",
       "answer": "Nadal",
@@ -1193,7 +1125,7 @@
       "wikipedia": "Rafael Nadal"
     },
     {
-      "id": "sport-a076",
+      "id": "sport-a072",
       "difficulty": 1,
       "question": "Quel Français a gagné Roland-Garros en 1983 avant de devenir chanteur ?",
       "answer": "Noah",
@@ -1209,7 +1141,7 @@
       "wikipedia": "Yannick Noah"
     },
     {
-      "id": "sport-a077",
+      "id": "sport-a073",
       "difficulty": 1,
       "question": "Dans quel pays est né le champion de tennis Roger Federer ?",
       "answer": "Suisse",
@@ -1223,7 +1155,7 @@
       "wikipedia": "Roger Federer"
     },
     {
-      "id": "sport-a078",
+      "id": "sport-a074",
       "difficulty": 2,
       "question": "De quel pays vient le joueur de tennis Novak Djokovic ?",
       "answer": "Serbie",
@@ -1237,7 +1169,7 @@
       "wikipedia": "Novak Djokovic"
     },
     {
-      "id": "sport-a079",
+      "id": "sport-a075",
       "difficulty": 1,
       "question": "Au tennis, quel score annonce-t-on après 30 ?",
       "answer": "40",
@@ -1253,7 +1185,7 @@
       "wikipedia": "Tennis"
     },
     {
-      "id": "sport-a080",
+      "id": "sport-a076",
       "difficulty": 1,
       "question": "Au tennis, comment appelle-t-on un service que l'adversaire ne touche même pas ?",
       "answer": "ace",
@@ -1267,7 +1199,7 @@
       "wikipedia": "Ace (tennis)"
     },
     {
-      "id": "sport-a081",
+      "id": "sport-a077",
       "difficulty": 2,
       "question": "Quel nom anglais donne-t-on au jeu décisif, joué à six jeux partout ?",
       "answer": "tie-break",
@@ -1284,7 +1216,7 @@
       "wikipedia": "Jeu décisif"
     },
     {
-      "id": "sport-a082",
+      "id": "sport-a078",
       "difficulty": 1,
       "question": "Quel nom de famille portent Serena et Venus, stars du tennis américain ?",
       "answer": "Williams",
@@ -1298,7 +1230,7 @@
       "wikipedia": "Serena Williams"
     },
     {
-      "id": "sport-a083",
+      "id": "sport-a079",
       "difficulty": 2,
       "question": "Quelle Française a été numéro un mondiale de tennis en 2004 ?",
       "answer": "Mauresmo",
@@ -1314,7 +1246,7 @@
       "wikipedia": "Amélie Mauresmo"
     },
     {
-      "id": "sport-a084",
+      "id": "sport-a080",
       "difficulty": 2,
       "question": "Quel tournoi de tennis oblige les joueurs à s'habiller en blanc ?",
       "answer": "Wimbledon",
@@ -1324,11 +1256,11 @@
         "US Open",
         "Open d'Australie"
       ],
-      "explanation": "La règle s'applique jusqu'aux sous-vêtements.",
+      "explanation": "À Wimbledon, la règle du blanc est si stricte qu'elle s'applique jusqu'aux sous-vêtements des joueurs.",
       "wikipedia": "Tournoi de Wimbledon"
     },
     {
-      "id": "sport-a085",
+      "id": "sport-a081",
       "difficulty": 2,
       "question": "Quel fruit déguste-t-on traditionnellement avec de la crème à Wimbledon ?",
       "answer": "fraise",
@@ -1344,7 +1276,7 @@
       "wikipedia": "Tournoi de Wimbledon"
     },
     {
-      "id": "sport-a086",
+      "id": "sport-a082",
       "difficulty": 2,
       "question": "Quelle compétition de tennis par équipes a pour trophée un saladier d'argent ?",
       "answer": "Coupe Davis",
@@ -1358,7 +1290,7 @@
       "wikipedia": "Coupe Davis"
     },
     {
-      "id": "sport-a087",
+      "id": "sport-a083",
       "difficulty": 2,
       "question": "Quel Suédois au bandeau dans les cheveux a gagné six fois Roland-Garros ?",
       "answer": "Borg",
@@ -1375,7 +1307,7 @@
       "wikipedia": "Björn Borg"
     },
     {
-      "id": "sport-a088",
+      "id": "sport-a084",
       "difficulty": 2,
       "question": "Quel joueur de tennis américain était célèbre pour ses colères contre les arbitres ?",
       "answer": "McEnroe",
@@ -1392,7 +1324,7 @@
       "wikipedia": "John McEnroe"
     },
     {
-      "id": "sport-a089",
+      "id": "sport-a085",
       "difficulty": 2,
       "question": "Quelle championne de tennis allemande a épousé Andre Agassi ?",
       "answer": "Steffi Graf",
@@ -1408,7 +1340,7 @@
       "wikipedia": "Steffi Graf"
     },
     {
-      "id": "sport-a090",
+      "id": "sport-a086",
       "difficulty": 1,
       "question": "Au tennis, comment appelle-t-on les jeunes qui récupèrent les balles pendant les matchs ?",
       "answer": "ramasseurs de balles",
@@ -1426,7 +1358,7 @@
       "wikipedia": "Ramasseur de balles"
     },
     {
-      "id": "sport-a091",
+      "id": "sport-a087",
       "difficulty": 2,
       "question": "Quel coup de tennis fait passer la balle par-dessus un adversaire monté au filet ?",
       "answer": "lob",
@@ -1440,7 +1372,7 @@
       "wikipedia": "Lob (tennis)"
     },
     {
-      "id": "sport-a092",
+      "id": "sport-a088",
       "difficulty": 2,
       "question": "Combien de sets faut-il gagner pour remporter un match masculin à Roland-Garros ?",
       "answer": "3",
@@ -1456,7 +1388,7 @@
       "wikipedia": "Internationaux de France de tennis"
     },
     {
-      "id": "sport-a093",
+      "id": "sport-a089",
       "difficulty": 1,
       "question": "Quel champion de tennis surnommé « le Crocodile » a créé une célèbre marque de polos ?",
       "answer": "Lacoste",
@@ -1472,7 +1404,7 @@
       "wikipedia": "René Lacoste"
     },
     {
-      "id": "sport-a094",
+      "id": "sport-a090",
       "difficulty": 1,
       "question": "De quelle couleur est le maillot du leader du Tour de France ?",
       "answer": "jaune",
@@ -1486,7 +1418,7 @@
       "wikipedia": "Maillot jaune"
     },
     {
-      "id": "sport-a095",
+      "id": "sport-a091",
       "difficulty": 1,
       "question": "Quel motif orne le maillot du meilleur grimpeur du Tour de France ?",
       "answer": "pois",
@@ -1504,7 +1436,7 @@
       "wikipedia": "Maillot à pois"
     },
     {
-      "id": "sport-a096",
+      "id": "sport-a092",
       "difficulty": 2,
       "question": "De quelle couleur est le maillot du meilleur sprinteur du Tour de France ?",
       "answer": "vert",
@@ -1518,7 +1450,7 @@
       "wikipedia": "Maillot vert"
     },
     {
-      "id": "sport-a097",
+      "id": "sport-a093",
       "difficulty": 1,
       "question": "Sur quelle avenue parisienne le Tour de France s'achève-t-il traditionnellement ?",
       "answer": "Champs-Élysées",
@@ -1536,7 +1468,7 @@
       "wikipedia": "Tour de France"
     },
     {
-      "id": "sport-a098",
+      "id": "sport-a094",
       "difficulty": 1,
       "question": "Durant quel mois se court l'essentiel du Tour de France ?",
       "answer": "juillet",
@@ -1546,11 +1478,11 @@
         "août",
         "mai"
       ],
-      "explanation": "Le Tour se déroule sur trois semaines.",
+      "explanation": "Le Tour dure trois semaines et compte une vingtaine d'étapes.",
       "wikipedia": "Tour de France"
     },
     {
-      "id": "sport-a099",
+      "id": "sport-a095",
       "difficulty": 2,
       "question": "Quel Breton surnommé « le Blaireau » a gagné cinq Tours de France ?",
       "answer": "Hinault",
@@ -1566,7 +1498,7 @@
       "wikipedia": "Bernard Hinault"
     },
     {
-      "id": "sport-a100",
+      "id": "sport-a096",
       "difficulty": 1,
       "question": "Quel coureur surnommé « Poupou » était l'éternel second du Tour de France ?",
       "answer": "Poulidor",
@@ -1582,7 +1514,7 @@
       "wikipedia": "Raymond Poulidor"
     },
     {
-      "id": "sport-a101",
+      "id": "sport-a097",
       "difficulty": 2,
       "question": "Quel Belge surnommé « le Cannibale » a gagné cinq Tours de France ?",
       "answer": "Merckx",
@@ -1598,7 +1530,7 @@
       "wikipedia": "Eddy Merckx"
     },
     {
-      "id": "sport-a102",
+      "id": "sport-a098",
       "difficulty": 1,
       "question": "Quel Américain s'est vu retirer ses sept Tours de France pour dopage ?",
       "answer": "Armstrong",
@@ -1614,7 +1546,7 @@
       "wikipedia": "Lance Armstrong"
     },
     {
-      "id": "sport-a103",
+      "id": "sport-a099",
       "difficulty": 2,
       "question": "Quel nom donne-t-on au dernier du classement général du Tour de France ?",
       "answer": "lanterne rouge",
@@ -1628,7 +1560,7 @@
       "wikipedia": "Lanterne rouge"
     },
     {
-      "id": "sport-a104",
+      "id": "sport-a100",
       "difficulty": 2,
       "question": "Comment appelle-t-on le véhicule qui ramasse les coureurs qui abandonnent ?",
       "answer": "voiture-balai",
@@ -1645,7 +1577,7 @@
       "wikipedia": "Voiture-balai"
     },
     {
-      "id": "sport-a105",
+      "id": "sport-a101",
       "difficulty": 1,
       "question": "Comment appelle-t-on le groupe principal des coureurs dans une course cycliste ?",
       "answer": "peloton",
@@ -1659,7 +1591,7 @@
       "wikipedia": "Peloton (cyclisme)"
     },
     {
-      "id": "sport-a106",
+      "id": "sport-a102",
       "difficulty": 2,
       "question": "Quelle course cycliste est surnommée « l'Enfer du Nord » ?",
       "answer": "Paris-Roubaix",
@@ -1675,7 +1607,7 @@
       "wikipedia": "Paris-Roubaix"
     },
     {
-      "id": "sport-a107",
+      "id": "sport-a103",
       "difficulty": 2,
       "question": "Comment appelle-t-on le Tour d'Italie cycliste ?",
       "answer": "Giro",
@@ -1691,7 +1623,7 @@
       "wikipedia": "Tour d'Italie"
     },
     {
-      "id": "sport-a108",
+      "id": "sport-a104",
       "difficulty": 2,
       "question": "De quelle couleur est le maillot du leader du Tour d'Italie ?",
       "answer": "rose",
@@ -1705,7 +1637,7 @@
       "wikipedia": "Maillot rose"
     },
     {
-      "id": "sport-a109",
+      "id": "sport-a105",
       "difficulty": 2,
       "question": "Quel pays accueille chaque année la Vuelta, grande course cycliste ?",
       "answer": "Espagne",
@@ -1719,7 +1651,7 @@
       "wikipedia": "Tour d'Espagne"
     },
     {
-      "id": "sport-a110",
+      "id": "sport-a106",
       "difficulty": 2,
       "question": "Quel sommet du Tour de France est surnommé « le Géant de Provence » ?",
       "answer": "mont Ventoux",
@@ -1735,7 +1667,7 @@
       "wikipedia": "Mont Ventoux"
     },
     {
-      "id": "sport-a111",
+      "id": "sport-a107",
       "difficulty": 3,
       "question": "Quelle montée mythique du Tour de France est célèbre pour ses 21 virages ?",
       "answer": "Alpe d'Huez",
@@ -1752,7 +1684,7 @@
       "wikipedia": "Alpe d'Huez"
     },
     {
-      "id": "sport-a112",
+      "id": "sport-a108",
       "difficulty": 2,
       "question": "Dans quel massif montagneux se trouve le col du Tourmalet ?",
       "answer": "Pyrénées",
@@ -1766,7 +1698,7 @@
       "wikipedia": "Col du Tourmalet"
     },
     {
-      "id": "sport-a113",
+      "id": "sport-a109",
       "difficulty": 3,
       "question": "Quel Français à lunettes a perdu le Tour de France 1989 pour huit secondes ?",
       "answer": "Fignon",
@@ -1782,7 +1714,7 @@
       "wikipedia": "Laurent Fignon"
     },
     {
-      "id": "sport-a114",
+      "id": "sport-a110",
       "difficulty": 2,
       "question": "Quel coureur français a remporté sept fois le maillot à pois du Tour de France ?",
       "answer": "Virenque",
@@ -1798,7 +1730,7 @@
       "wikipedia": "Richard Virenque"
     },
     {
-      "id": "sport-a115",
+      "id": "sport-a111",
       "difficulty": 1,
       "question": "Comment appelle-t-on une étape où chaque coureur part seul, face au chronomètre ?",
       "answer": "contre-la-montre",
@@ -1815,7 +1747,7 @@
       "wikipedia": "Contre-la-montre"
     },
     {
-      "id": "sport-a116",
+      "id": "sport-a112",
       "difficulty": 3,
       "question": "Quel maillot multicolore porte le champion du monde de cyclisme ?",
       "answer": "arc-en-ciel",
@@ -1832,7 +1764,7 @@
       "wikipedia": "Maillot arc-en-ciel"
     },
     {
-      "id": "sport-a117",
+      "id": "sport-a113",
       "difficulty": 2,
       "question": "Comment appelle-t-on le cortège publicitaire qui précède les coureurs du Tour de France ?",
       "answer": "caravane",
@@ -1849,7 +1781,7 @@
       "wikipedia": "Caravane du Tour de France"
     },
     {
-      "id": "sport-a118",
+      "id": "sport-a114",
       "difficulty": 3,
       "question": "Quel Normand a été le premier coureur à gagner cinq Tours de France ?",
       "answer": "Anquetil",
@@ -1863,23 +1795,6 @@
       ],
       "explanation": "Jacques Anquetil était surnommé « Maître Jacques ».",
       "wikipedia": "Jacques Anquetil"
-    },
-    {
-      "id": "sport-a119",
-      "difficulty": 1,
-      "question": "Combien de semaines dure le Tour de France ?",
-      "answer": "3",
-      "accept": [
-        "trois",
-        "trois semaines"
-      ],
-      "choices": [
-        "2",
-        "4",
-        "5"
-      ],
-      "explanation": "Les coureurs parcourent environ 3 500 kilomètres.",
-      "wikipedia": "Tour de France"
     }
   ]
 }

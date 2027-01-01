@@ -112,7 +112,7 @@
   },
   {
    "id": "sport-b008",
-   "difficulty": 2,
+   "difficulty": 3,
    "question": "Quelle ville de Savoie a accueilli les Jeux olympiques d'hiver de 1992 ?",
    "answer": "Albertville",
    "accept": [],
@@ -142,20 +142,6 @@
   },
   {
    "id": "sport-b010",
-   "difficulty": 2,
-   "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2012 ?",
-   "answer": "Londres",
-   "accept": [],
-   "choices": [
-    "Pékin",
-    "Athènes",
-    "Sydney"
-   ],
-   "explanation": "Londres est la première ville à avoir organisé trois fois les Jeux d'été : 1908, 1948 et 2012.",
-   "wikipedia": "Jeux olympiques d'été de 2012"
-  },
-  {
-   "id": "sport-b011",
    "difficulty": 1,
    "question": "Dans quel pays se sont déroulés les Jeux olympiques de Rio, en 2016 ?",
    "answer": "Brésil",
@@ -169,21 +155,7 @@
    "wikipedia": "Jeux olympiques d'été de 2016"
   },
   {
-   "id": "sport-b012",
-   "difficulty": 2,
-   "question": "Sur quel site grec la flamme olympique est-elle allumée avant chaque édition des Jeux ?",
-   "answer": "Olympie",
-   "accept": [],
-   "choices": [
-    "Athènes",
-    "Delphes",
-    "Marathon"
-   ],
-   "explanation": "La flamme y est allumée grâce aux rayons du soleil, concentrés par un miroir parabolique.",
-   "wikipedia": "Flamme olympique"
-  },
-  {
-   "id": "sport-b013",
+   "id": "sport-b011",
    "difficulty": 1,
    "question": "Comment appelle-t-on les Jeux réservés aux athlètes handicapés, organisés après les Jeux olympiques ?",
    "answer": "Jeux paralympiques",
@@ -200,25 +172,7 @@
    "wikipedia": "Jeux paralympiques"
   },
   {
-   "id": "sport-b014",
-   "difficulty": 2,
-   "question": "De quel bonnet révolutionnaire s'inspirent les mascottes des Jeux de Paris 2024 ?",
-   "answer": "bonnet phrygien",
-   "accept": [
-    "phrygien",
-    "phryge",
-    "bonnet phryge"
-   ],
-   "choices": [
-    "béret basque",
-    "bonnet de nuit",
-    "bonnet d'âne"
-   ],
-   "explanation": "Ces petites mascottes rouges s'appelaient tout simplement les Phryges.",
-   "wikipedia": "Phryges"
-  },
-  {
-   "id": "sport-b015",
+   "id": "sport-b012",
    "difficulty": 1,
    "question": "Sur quel fleuve s'est déroulée la cérémonie d'ouverture des Jeux de Paris 2024 ?",
    "answer": "Seine",
@@ -234,7 +188,7 @@
    "wikipedia": "Cérémonie d'ouverture des Jeux olympiques d'été de 2024"
   },
   {
-   "id": "sport-b016",
+   "id": "sport-b013",
    "difficulty": 1,
    "question": "Quel nageur français a remporté quatre médailles d'or aux Jeux de Paris 2024 ?",
    "answer": "Léon Marchand",
@@ -250,7 +204,7 @@
    "wikipedia": "Léon Marchand"
   },
   {
-   "id": "sport-b017",
+   "id": "sport-b014",
    "difficulty": 2,
    "question": "Quel nageur américain a remporté 23 titres olympiques, un record ?",
    "answer": "Michael Phelps",
@@ -266,7 +220,7 @@
    "wikipedia": "Michael Phelps"
   },
   {
-   "id": "sport-b018",
+   "id": "sport-b015",
    "difficulty": 1,
    "question": "Complétez la devise olympique : « Plus vite, plus haut, plus… » ?",
    "answer": "fort",
@@ -282,7 +236,7 @@
    "wikipedia": "Devise olympique"
   },
   {
-   "id": "sport-b019",
+   "id": "sport-b016",
    "difficulty": 1,
    "question": "Que symbolisent les cinq anneaux du drapeau olympique ?",
    "answer": "continents",
@@ -300,7 +254,7 @@
    "wikipedia": "Anneaux olympiques"
   },
   {
-   "id": "sport-b020",
+   "id": "sport-b017",
    "difficulty": 1,
    "question": "Complétez la célèbre maxime olympique : « L'important, c'est de… » ?",
    "answer": "participer",
@@ -314,7 +268,7 @@
    "wikipedia": "Pierre de Coubertin"
   },
   {
-   "id": "sport-b021",
+   "id": "sport-b018",
    "difficulty": 2,
    "question": "À quel engin volant ressemblait la vasque olympique des Jeux de Paris 2024 ?",
    "answer": "montgolfière",
@@ -331,7 +285,7 @@
    "wikipedia": "Vasque olympique de Paris 2024"
   },
   {
-   "id": "sport-b022",
+   "id": "sport-b019",
    "difficulty": 2,
    "question": "Sur quelle île de Polynésie ont eu lieu les épreuves de surf des Jeux de 2024 ?",
    "answer": "Tahiti",
@@ -345,25 +299,7 @@
    "wikipedia": "Surf aux Jeux olympiques d'été de 2024"
   },
   {
-   "id": "sport-b023",
-   "difficulty": 2,
-   "question": "Quelle danse urbaine a fait son entrée aux Jeux olympiques à Paris, en 2024 ?",
-   "answer": "breakdance",
-   "accept": [
-    "breaking",
-    "break",
-    "break dance"
-   ],
-   "choices": [
-    "hip-hop",
-    "zumba",
-    "salsa"
-   ],
-   "explanation": "Les épreuves se sont déroulées place de la Concorde, sous forme de duels appelés « battles ».",
-   "wikipedia": "Breakdance aux Jeux olympiques d'été de 2024"
-  },
-  {
-   "id": "sport-b024",
+   "id": "sport-b020",
    "difficulty": 1,
    "question": "Combien de marches compte un podium olympique ?",
    "answer": "trois",
@@ -379,7 +315,7 @@
    "wikipedia": "Podium"
   },
   {
-   "id": "sport-b025",
+   "id": "sport-b021",
    "difficulty": 2,
    "question": "Combien de kilomètres, arrondis à l'unité, mesure un marathon ?",
    "answer": "42",
@@ -399,7 +335,7 @@
    "wikipedia": "Marathon"
   },
   {
-   "id": "sport-b026",
+   "id": "sport-b022",
    "difficulty": 1,
    "question": "Quel sprinteur jamaïcain est surnommé « la Foudre » ?",
    "answer": "Usain Bolt",
@@ -415,7 +351,7 @@
    "wikipedia": "Usain Bolt"
   },
   {
-   "id": "sport-b027",
+   "id": "sport-b023",
    "difficulty": 1,
    "question": "Combien d'épreuves compte le décathlon ?",
    "answer": "dix",
@@ -431,23 +367,7 @@
    "wikipedia": "Décathlon"
   },
   {
-   "id": "sport-b028",
-   "difficulty": 2,
-   "question": "Combien d'épreuves compte l'heptathlon ?",
-   "answer": "sept",
-   "accept": [
-    "7"
-   ],
-   "choices": [
-    "six",
-    "huit",
-    "cinq"
-   ],
-   "explanation": "Le préfixe « hepta » vient du grec et signifie tout simplement sept.",
-   "wikipedia": "Heptathlon"
-  },
-  {
-   "id": "sport-b029",
+   "id": "sport-b024",
    "difficulty": 2,
    "question": "Comment appelle-t-on le bâton que se transmettent les coureurs d'un relais ?",
    "answer": "témoin",
@@ -463,12 +383,12 @@
    "wikipedia": "Relais (athlétisme)"
   },
   {
-   "id": "sport-b030",
+   "id": "sport-b025",
    "difficulty": 2,
    "question": "Dans quelle discipline de saut Renaud Lavillenie a-t-il été champion olympique ?",
-   "answer": "saut à la perche",
+   "answer": "perche",
    "accept": [
-    "perche",
+    "saut à la perche",
     "la perche"
    ],
    "choices": [
@@ -480,7 +400,7 @@
    "wikipedia": "Renaud Lavillenie"
   },
   {
-   "id": "sport-b031",
+   "id": "sport-b026",
    "difficulty": 2,
    "question": "Quelle sprinteuse française, née en Guadeloupe, a été triple championne olympique dans les années 1990 ?",
    "answer": "Marie-José Pérec",
@@ -497,23 +417,7 @@
    "wikipedia": "Marie-José Pérec"
   },
   {
-   "id": "sport-b032",
-   "difficulty": 3,
-   "question": "Quel athlète noir américain a remporté quatre médailles d'or aux Jeux de Berlin, en 1936 ?",
-   "answer": "Jesse Owens",
-   "accept": [
-    "Owens"
-   ],
-   "choices": [
-    "Carl Lewis",
-    "Mohamed Ali",
-    "Tommie Smith"
-   ],
-   "explanation": "Ses victoires, sous les yeux d'Hitler, ont ridiculisé les théories nazies sur la supériorité aryenne.",
-   "wikipedia": "Jesse Owens"
-  },
-  {
-   "id": "sport-b033",
+   "id": "sport-b027",
    "difficulty": 2,
    "question": "Quel sprinteur américain a remporté neuf titres olympiques entre 1984 et 1996 ?",
    "answer": "Carl Lewis",
@@ -529,7 +433,7 @@
    "wikipedia": "Carl Lewis"
   },
   {
-   "id": "sport-b034",
+   "id": "sport-b028",
    "difficulty": 1,
    "question": "Quels obstacles les athlètes franchissent-ils sur le 110 mètres ?",
    "answer": "haies",
@@ -547,7 +451,7 @@
    "wikipedia": "110 mètres haies"
   },
   {
-   "id": "sport-b035",
+   "id": "sport-b029",
    "difficulty": 1,
    "question": "Quel engin de lancer, en athlétisme, ressemble à une longue lance ?",
    "answer": "javelot",
@@ -563,7 +467,7 @@
    "wikipedia": "Lancer du javelot"
   },
   {
-   "id": "sport-b036",
+   "id": "sport-b030",
    "difficulty": 2,
    "question": "Combien de mètres mesure un tour de piste d'athlétisme ?",
    "answer": "400",
@@ -581,7 +485,7 @@
    "wikipedia": "Piste d'athlétisme"
   },
   {
-   "id": "sport-b037",
+   "id": "sport-b031",
    "difficulty": 3,
    "question": "Quel athlète américain a donné son nom à la technique du saut en hauteur sur le dos ?",
    "answer": "Fosbury",
@@ -597,7 +501,7 @@
    "wikipedia": "Dick Fosbury"
   },
   {
-   "id": "sport-b038",
+   "id": "sport-b032",
    "difficulty": 1,
    "question": "Quel engin plat et rond lance-t-on en athlétisme ?",
    "answer": "disque",
@@ -613,7 +517,7 @@
    "wikipedia": "Lancer du disque"
   },
   {
-   "id": "sport-b039",
+   "id": "sport-b033",
    "difficulty": 2,
    "question": "Comment appelle-t-on les cales sur lesquelles les sprinteurs posent leurs pieds au départ ?",
    "answer": "starting-blocks",
@@ -631,7 +535,7 @@
    "wikipedia": "Starting-block"
   },
   {
-   "id": "sport-b040",
+   "id": "sport-b034",
    "difficulty": 1,
    "question": "Quel sport enchaîne natation, vélo et course à pied ?",
    "answer": "triathlon",
@@ -647,7 +551,7 @@
    "wikipedia": "Triathlon"
   },
   {
-   "id": "sport-b041",
+   "id": "sport-b035",
    "difficulty": 1,
    "question": "Quel hymne est joué quand un athlète français reçoit une médaille d'or ?",
    "answer": "Marseillaise",
@@ -663,7 +567,7 @@
    "wikipedia": "La Marseillaise"
   },
   {
-   "id": "sport-b042",
+   "id": "sport-b036",
    "difficulty": 1,
    "question": "Dans quel sport Teddy Riner est-il devenu une légende ?",
    "answer": "judo",
@@ -679,7 +583,7 @@
    "wikipedia": "Teddy Riner"
   },
   {
-   "id": "sport-b043",
+   "id": "sport-b037",
    "difficulty": 1,
    "question": "De quelle couleur est la ceinture des débutants au judo ?",
    "answer": "blanche",
@@ -695,7 +599,7 @@
    "wikipedia": "Grades du judo"
   },
   {
-   "id": "sport-b044",
+   "id": "sport-b038",
    "difficulty": 1,
    "question": "Dans quel pays le judo est-il né ?",
    "answer": "Japon",
@@ -711,7 +615,7 @@
    "wikipedia": "Judo"
   },
   {
-   "id": "sport-b045",
+   "id": "sport-b039",
    "difficulty": 2,
    "question": "Comment appelle-t-on le tapis sur lequel combattent les judokas ?",
    "answer": "tatami",
@@ -728,8 +632,8 @@
    "wikipedia": "Tatami"
   },
   {
-   "id": "sport-b046",
-   "difficulty": 2,
+   "id": "sport-b040",
+   "difficulty": 3,
    "question": "Quel mot japonais désigne, au judo, le point décisif qui met fin au combat ?",
    "answer": "ippon",
    "accept": [],
@@ -742,7 +646,7 @@
    "wikipedia": "Ippon"
   },
   {
-   "id": "sport-b047",
+   "id": "sport-b041",
    "difficulty": 2,
    "question": "Quel judoka français, double champion olympique, est ensuite devenu ministre des Sports ?",
    "answer": "David Douillet",
@@ -758,7 +662,7 @@
    "wikipedia": "David Douillet"
   },
   {
-   "id": "sport-b048",
+   "id": "sport-b042",
    "difficulty": 1,
    "question": "Quel sport de lutte japonais oppose deux colosses dans un cercle ?",
    "answer": "sumo",
@@ -774,8 +678,8 @@
    "wikipedia": "Sumo"
   },
   {
-   "id": "sport-b049",
-   "difficulty": 2,
+   "id": "sport-b043",
+   "difficulty": 3,
    "question": "De quel pays le taekwondo est-il originaire ?",
    "answer": "Corée",
    "accept": [
@@ -791,7 +695,7 @@
    "wikipedia": "Taekwondo"
   },
   {
-   "id": "sport-b050",
+   "id": "sport-b044",
    "difficulty": 2,
    "question": "Quelle arme complète le trio de l'escrime, avec l'épée et le sabre ?",
    "answer": "fleuret",
@@ -807,7 +711,7 @@
    "wikipedia": "Fleuret"
   },
   {
-   "id": "sport-b051",
+   "id": "sport-b045",
    "difficulty": 2,
    "question": "Dans quel sport Laura Flessel, surnommée « la Guêpe », a-t-elle été championne olympique ?",
    "answer": "escrime",
@@ -824,7 +728,7 @@
    "wikipedia": "Laura Flessel"
   },
   {
-   "id": "sport-b052",
+   "id": "sport-b046",
    "difficulty": 1,
    "question": "Sous quel nom le boxeur Cassius Clay est-il devenu célèbre ?",
    "answer": "Mohamed Ali",
@@ -842,7 +746,7 @@
    "wikipedia": "Mohamed Ali (boxe)"
   },
   {
-   "id": "sport-b053",
+   "id": "sport-b047",
    "difficulty": 1,
    "question": "En boxe, quelles deux lettres désignent la mise hors de combat ?",
    "answer": "K.-O.",
@@ -862,7 +766,7 @@
    "wikipedia": "Knockout"
   },
   {
-   "id": "sport-b054",
+   "id": "sport-b048",
    "difficulty": 1,
    "question": "Quel boxeur de cinéma est incarné par Sylvester Stallone ?",
    "answer": "Rocky",
@@ -879,7 +783,7 @@
    "wikipedia": "Rocky"
   },
   {
-   "id": "sport-b055",
+   "id": "sport-b049",
    "difficulty": 2,
    "question": "Quel boxeur américain a mordu l'oreille de son adversaire en plein combat, en 1997 ?",
    "answer": "Mike Tyson",
@@ -895,7 +799,7 @@
    "wikipedia": "Mike Tyson"
   },
   {
-   "id": "sport-b056",
+   "id": "sport-b050",
    "difficulty": 1,
    "question": "Comment s'appelle l'estrade entourée de cordes où s'affrontent les boxeurs ?",
    "answer": "ring",
@@ -911,7 +815,7 @@
    "wikipedia": "Ring (sport de combat)"
   },
   {
-   "id": "sport-b057",
+   "id": "sport-b051",
    "difficulty": 3,
    "question": "Quel boxeur français, grand amour d'Édith Piaf, est mort dans un accident d'avion en 1949 ?",
    "answer": "Marcel Cerdan",
@@ -927,7 +831,7 @@
    "wikipedia": "Marcel Cerdan"
   },
   {
-   "id": "sport-b058",
+   "id": "sport-b052",
    "difficulty": 2,
    "question": "Combien de minutes dure un round de boxe professionnelle ?",
    "answer": "trois",
@@ -945,7 +849,7 @@
    "wikipedia": "Boxe anglaise"
   },
   {
-   "id": "sport-b059",
+   "id": "sport-b053",
    "difficulty": 2,
    "question": "En boxe, comment appelle-t-on le coup de poing donné de bas en haut ?",
    "answer": "uppercut",
@@ -961,7 +865,7 @@
    "wikipedia": "Uppercut"
   },
   {
-   "id": "sport-b060",
+   "id": "sport-b054",
    "difficulty": 1,
    "question": "Quelle nage porte le nom d'un insecte ?",
    "answer": "papillon",
@@ -978,7 +882,7 @@
    "wikipedia": "Papillon (nage)"
   },
   {
-   "id": "sport-b061",
+   "id": "sport-b055",
    "difficulty": 1,
    "question": "Combien de mètres mesure un bassin olympique ?",
    "answer": "50",
@@ -996,7 +900,7 @@
    "wikipedia": "Piscine olympique"
   },
   {
-   "id": "sport-b062",
+   "id": "sport-b056",
    "difficulty": 2,
    "question": "Quelle nageuse française a été championne olympique du 400 mètres nage libre à Athènes, en 2004 ?",
    "answer": "Laure Manaudou",
@@ -1012,7 +916,7 @@
    "wikipedia": "Laure Manaudou"
   },
   {
-   "id": "sport-b063",
+   "id": "sport-b057",
    "difficulty": 2,
    "question": "Quelle nage est la plus rapide ?",
    "answer": "crawl",
@@ -1029,7 +933,7 @@
    "wikipedia": "Crawl"
   },
   {
-   "id": "sport-b064",
+   "id": "sport-b058",
    "difficulty": 1,
    "question": "Quelle nage rappelle les mouvements de la grenouille ?",
    "answer": "brasse",
@@ -1045,7 +949,7 @@
    "wikipedia": "Brasse"
   },
   {
-   "id": "sport-b065",
+   "id": "sport-b059",
    "difficulty": 1,
    "question": "Quel sport de ballon oppose deux équipes de nageurs dans une piscine ?",
    "answer": "water-polo",
@@ -1062,8 +966,8 @@
    "wikipedia": "Water-polo"
   },
   {
-   "id": "sport-b066",
-   "difficulty": 2,
+   "id": "sport-b060",
+   "difficulty": 3,
    "question": "Quel héros de la jungle le champion de natation Johnny Weissmuller a-t-il incarné au cinéma ?",
    "answer": "Tarzan",
    "accept": [],
@@ -1076,24 +980,7 @@
    "wikipedia": "Johnny Weissmuller"
   },
   {
-   "id": "sport-b067",
-   "difficulty": 2,
-   "question": "Quel sport de plongée pratiquent les héros du film « Le Grand Bleu » ?",
-   "answer": "apnée",
-   "accept": [
-    "plongée en apnée",
-    "l'apnée"
-   ],
-   "choices": [
-    "surf",
-    "plongeon",
-    "natation"
-   ],
-   "explanation": "Le film de Luc Besson s'inspire de la vie du plongeur français Jacques Mayol.",
-   "wikipedia": "Le Grand Bleu"
-  },
-  {
-   "id": "sport-b068",
+   "id": "sport-b061",
    "difficulty": 3,
    "question": "Dans quel sport de pagaie Tony Estanguet a-t-il été triple champion olympique ?",
    "answer": "canoë",
@@ -1112,7 +999,7 @@
    "wikipedia": "Tony Estanguet"
   },
   {
-   "id": "sport-b069",
+   "id": "sport-b062",
    "difficulty": 2,
    "question": "Quel sport nautique se pratique avec des rames, en tournant le dos à l'arrivée ?",
    "answer": "aviron",
@@ -1128,7 +1015,7 @@
    "wikipedia": "Aviron (sport)"
   },
   {
-   "id": "sport-b070",
+   "id": "sport-b063",
    "difficulty": 1,
    "question": "Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?",
    "answer": "cinq",
@@ -1144,7 +1031,7 @@
    "wikipedia": "Basket-ball"
   },
   {
-   "id": "sport-b071",
+   "id": "sport-b064",
    "difficulty": 2,
    "question": "Au basket, combien de points vaut un lancer franc réussi ?",
    "answer": "un",
@@ -1162,7 +1049,7 @@
    "wikipedia": "Lancer franc"
   },
   {
-   "id": "sport-b072",
+   "id": "sport-b065",
    "difficulty": 1,
    "question": "Quel basketteur américain portait le numéro 23 des Chicago Bulls ?",
    "answer": "Michael Jordan",
@@ -1178,7 +1065,7 @@
    "wikipedia": "Michael Jordan"
   },
   {
-   "id": "sport-b073",
+   "id": "sport-b066",
    "difficulty": 1,
    "question": "Quel sigle de trois lettres désigne le championnat américain de basket ?",
    "answer": "NBA",
@@ -1194,7 +1081,7 @@
    "wikipedia": "National Basketball Association"
   },
   {
-   "id": "sport-b074",
+   "id": "sport-b067",
    "difficulty": 2,
    "question": "Quel basketteur français a été quatre fois champion NBA avec San Antonio ?",
    "answer": "Tony Parker",
@@ -1210,7 +1097,7 @@
    "wikipedia": "Tony Parker"
   },
   {
-   "id": "sport-b075",
+   "id": "sport-b068",
    "difficulty": 2,
    "question": "Quel géant français a été choisi numéro 1 de la draft NBA en 2023 ?",
    "answer": "Victor Wembanyama",
@@ -1227,7 +1114,7 @@
    "wikipedia": "Victor Wembanyama"
   },
   {
-   "id": "sport-b076",
+   "id": "sport-b069",
    "difficulty": 2,
    "question": "Dans quelle ville américaine jouent les Lakers ?",
    "answer": "Los Angeles",
@@ -1244,8 +1131,8 @@
    "wikipedia": "Lakers de Los Angeles"
   },
   {
-   "id": "sport-b077",
-   "difficulty": 2,
+   "id": "sport-b070",
+   "difficulty": 3,
    "question": "Au basket, comment appelle-t-on le panier marqué en enfonçant le ballon dans l'arceau ?",
    "answer": "dunk",
    "accept": [
@@ -1261,8 +1148,8 @@
    "wikipedia": "Dunk"
   },
   {
-   "id": "sport-b078",
-   "difficulty": 2,
+   "id": "sport-b071",
+   "difficulty": 3,
    "question": "Quel surnom portait l'équipe américaine de basket aux Jeux de Barcelone, en 1992 ?",
    "answer": "Dream Team",
    "accept": [
@@ -1277,7 +1164,7 @@
    "wikipedia": "Dream Team (basket-ball)"
   },
   {
-   "id": "sport-b079",
+   "id": "sport-b072",
    "difficulty": 2,
    "question": "Quelle star des Lakers est morte dans un accident d'hélicoptère en 2020 ?",
    "answer": "Kobe Bryant",
@@ -1294,23 +1181,7 @@
    "wikipedia": "Kobe Bryant"
   },
   {
-   "id": "sport-b080",
-   "difficulty": 2,
-   "question": "Quel surnom porte le basketteur américain Earvin Johnson ?",
-   "answer": "Magic",
-   "accept": [
-    "Magic Johnson"
-   ],
-   "choices": [
-    "Air",
-    "King",
-    "Shaq"
-   ],
-   "explanation": "Il a fait toute sa carrière aux Lakers de Los Angeles, avec cinq titres NBA.",
-   "wikipedia": "Magic Johnson"
-  },
-  {
-   "id": "sport-b081",
+   "id": "sport-b073",
    "difficulty": 2,
    "question": "Combien de joueurs une équipe de handball aligne-t-elle sur le terrain ?",
    "answer": "sept",
@@ -1326,23 +1197,7 @@
    "wikipedia": "Handball"
   },
   {
-   "id": "sport-b082",
-   "difficulty": 2,
-   "question": "Quel surnom, emprunté à une série télé, portait l'équipe de France de handball de Nikola Karabatic ?",
-   "answer": "Experts",
-   "accept": [
-    "les Experts"
-   ],
-   "choices": [
-    "Barjots",
-    "Incorruptibles",
-    "Mousquetaires"
-   ],
-   "explanation": "Avant eux, les Bleus du handball s'étaient appelés les Barjots, puis les Costauds.",
-   "wikipedia": "Équipe de France masculine de handball"
-  },
-  {
-   "id": "sport-b083",
+   "id": "sport-b074",
    "difficulty": 2,
    "question": "Dans quel sport Nikola Karabatic a-t-il été triple champion olympique ?",
    "answer": "handball",
@@ -1359,7 +1214,7 @@
    "wikipedia": "Nikola Karabatic"
   },
   {
-   "id": "sport-b084",
+   "id": "sport-b075",
    "difficulty": 2,
    "question": "Combien de joueurs une équipe de volley-ball aligne-t-elle sur le terrain ?",
    "answer": "six",
@@ -1375,7 +1230,7 @@
    "wikipedia": "Volley-ball"
   },
   {
-   "id": "sport-b085",
+   "id": "sport-b076",
    "difficulty": 1,
    "question": "Sur quelle surface se joue le beach-volley ?",
    "answer": "sable",
@@ -1393,23 +1248,7 @@
    "wikipedia": "Beach-volley"
   },
   {
-   "id": "sport-b086",
-   "difficulty": 1,
-   "question": "Quelle écurie italienne de Formule 1 a pour emblème un cheval cabré ?",
-   "answer": "Ferrari",
-   "accept": [
-    "Scuderia Ferrari"
-   ],
-   "choices": [
-    "Lamborghini",
-    "Maserati",
-    "Alfa Romeo"
-   ],
-   "explanation": "C'est la seule écurie à avoir participé à toutes les saisons depuis la création du championnat en 1950.",
-   "wikipedia": "Scuderia Ferrari"
-  },
-  {
-   "id": "sport-b087",
+   "id": "sport-b077",
    "difficulty": 1,
    "question": "Quel pilote allemand a été sept fois champion du monde de Formule 1 entre 1994 et 2004 ?",
    "answer": "Michael Schumacher",
@@ -1426,7 +1265,7 @@
    "wikipedia": "Michael Schumacher"
   },
   {
-   "id": "sport-b088",
+   "id": "sport-b078",
    "difficulty": 2,
    "question": "Quel pilote français, quadruple champion du monde de Formule 1, était surnommé « le Professeur » ?",
    "answer": "Alain Prost",
@@ -1442,7 +1281,7 @@
    "wikipedia": "Alain Prost"
   },
   {
-   "id": "sport-b089",
+   "id": "sport-b079",
    "difficulty": 2,
    "question": "Quel pilote brésilien de Formule 1 s'est tué en course à Imola, en 1994 ?",
    "answer": "Ayrton Senna",
@@ -1458,21 +1297,7 @@
    "wikipedia": "Ayrton Senna"
   },
   {
-   "id": "sport-b090",
-   "difficulty": 1,
-   "question": "Dans quelle principauté un Grand Prix de Formule 1 se court-il dans les rues de la ville ?",
-   "answer": "Monaco",
-   "accept": [],
-   "choices": [
-    "Andorre",
-    "Liechtenstein",
-    "Luxembourg"
-   ],
-   "explanation": "Le circuit passe même sous un tunnel et longe le port et ses yachts.",
-   "wikipedia": "Grand Prix automobile de Monaco"
-  },
-  {
-   "id": "sport-b091",
+   "id": "sport-b080",
    "difficulty": 1,
    "question": "Quel motif noir et blanc orne le drapeau agité à l'arrivée d'une course automobile ?",
    "answer": "damier",
@@ -1490,23 +1315,7 @@
    "wikipedia": "Drapeaux en sport automobile"
   },
   {
-   "id": "sport-b092",
-   "difficulty": 1,
-   "question": "Dans quelle ville de la Sarthe se court une célèbre course automobile de 24 heures ?",
-   "answer": "Le Mans",
-   "accept": [
-    "Mans"
-   ],
-   "choices": [
-    "Magny-Cours",
-    "Le Castellet",
-    "Montlhéry"
-   ],
-   "explanation": "La première édition a eu lieu en 1923, et la ville est aussi réputée pour ses rillettes.",
-   "wikipedia": "24 Heures du Mans"
-  },
-  {
-   "id": "sport-b093",
+   "id": "sport-b081",
    "difficulty": 2,
    "question": "Quel pilote britannique a été sept fois champion du monde de Formule 1, surtout chez Mercedes ?",
    "answer": "Lewis Hamilton",
@@ -1522,7 +1331,7 @@
    "wikipedia": "Lewis Hamilton"
   },
   {
-   "id": "sport-b094",
+   "id": "sport-b082",
    "difficulty": 2,
    "question": "En Formule 1, comment appelle-t-on la première place sur la grille de départ ?",
    "answer": "pole position",
@@ -1540,7 +1349,7 @@
    "wikipedia": "Pole position"
   },
   {
-   "id": "sport-b095",
+   "id": "sport-b083",
    "difficulty": 1,
    "question": "Quelle capitale africaine a donné son nom à un célèbre rallye parti de Paris ?",
    "answer": "Dakar",
@@ -1554,7 +1363,7 @@
    "wikipedia": "Rallye Dakar"
   },
   {
-   "id": "sport-b096",
+   "id": "sport-b084",
    "difficulty": 2,
    "question": "Dans quel sport automobile Sébastien Loeb a-t-il été neuf fois champion du monde ?",
    "answer": "rallye",
@@ -1572,23 +1381,7 @@
    "wikipedia": "Sébastien Loeb"
   },
   {
-   "id": "sport-b097",
-   "difficulty": 2,
-   "question": "Dans quel pays se trouve le circuit de Spa-Francorchamps ?",
-   "answer": "Belgique",
-   "accept": [
-    "la Belgique"
-   ],
-   "choices": [
-    "France",
-    "Pays-Bas",
-    "Suisse"
-   ],
-   "explanation": "Tracé dans la forêt des Ardennes, il est connu pour son virage en montée, le Raidillon.",
-   "wikipedia": "Circuit de Spa-Francorchamps"
-  },
-  {
-   "id": "sport-b098",
+   "id": "sport-b085",
    "difficulty": 1,
    "question": "Quelle boisson pétillante les pilotes vainqueurs font-ils gicler sur le podium ?",
    "answer": "champagne",
@@ -1605,23 +1398,7 @@
    "wikipedia": "Champagne (vin effervescent)"
   },
   {
-   "id": "sport-b099",
-   "difficulty": 3,
-   "question": "Quel pilote de moto italien, neuf fois champion du monde, portait le numéro 46 ?",
-   "answer": "Valentino Rossi",
-   "accept": [
-    "Rossi"
-   ],
-   "choices": [
-    "Giacomo Agostini",
-    "Marc Márquez",
-    "Max Biaggi"
-   ],
-   "explanation": "Ses fans le surnomment « le Docteur », et sa couleur fétiche est le jaune fluo.",
-   "wikipedia": "Valentino Rossi"
-  },
-  {
-   "id": "sport-b100",
+   "id": "sport-b086",
    "difficulty": 1,
    "question": "Quel sport d'hiver associe le ski de fond et le tir à la carabine ?",
    "answer": "biathlon",
@@ -1637,7 +1414,7 @@
    "wikipedia": "Biathlon"
   },
   {
-   "id": "sport-b101",
+   "id": "sport-b087",
    "difficulty": 2,
    "question": "Quel biathlète français a remporté cinq titres olympiques entre 2014 et 2018 ?",
    "answer": "Martin Fourcade",
@@ -1653,7 +1430,7 @@
    "wikipedia": "Martin Fourcade"
   },
   {
-   "id": "sport-b102",
+   "id": "sport-b088",
    "difficulty": 3,
    "question": "Quel skieur français a remporté trois médailles d'or aux Jeux de Grenoble, en 1968 ?",
    "answer": "Jean-Claude Killy",
@@ -1669,7 +1446,7 @@
    "wikipedia": "Jean-Claude Killy"
   },
   {
-   "id": "sport-b103",
+   "id": "sport-b089",
    "difficulty": 1,
    "question": "Sur quelle surface joue-t-on au curling ?",
    "answer": "glace",
@@ -1686,7 +1463,7 @@
    "wikipedia": "Curling"
   },
   {
-   "id": "sport-b104",
+   "id": "sport-b090",
    "difficulty": 1,
    "question": "Quel petit disque les joueurs de hockey sur glace se disputent-ils ?",
    "answer": "palet",
@@ -1704,7 +1481,7 @@
    "wikipedia": "Palet (hockey sur glace)"
   },
   {
-   "id": "sport-b105",
+   "id": "sport-b091",
    "difficulty": 2,
    "question": "Quel sport d'hiver pratiquent les Jamaïcains du film « Rasta Rockett » ?",
    "answer": "bobsleigh",
@@ -1721,7 +1498,7 @@
    "wikipedia": "Rasta Rockett"
   },
   {
-   "id": "sport-b106",
+   "id": "sport-b092",
    "difficulty": 1,
    "question": "De quelle couleur sont les pistes de ski les plus difficiles ?",
    "answer": "noire",
@@ -1738,24 +1515,7 @@
    "wikipedia": "Piste de ski"
   },
   {
-   "id": "sport-b107",
-   "difficulty": 2,
-   "question": "De quelle couleur sont les pistes de ski les plus faciles, en France ?",
-   "answer": "verte",
-   "accept": [
-    "vert",
-    "vertes"
-   ],
-   "choices": [
-    "bleue",
-    "blanche",
-    "jaune"
-   ],
-   "explanation": "Dans beaucoup d'autres pays, la piste verte n'existe pas et la plus facile est bleue.",
-   "wikipedia": "Piste de ski"
-  },
-  {
-   "id": "sport-b108",
+   "id": "sport-b093",
    "difficulty": 1,
    "question": "Dans quelle épreuve de ski alpin zigzague-t-on entre des piquets ?",
    "answer": "slalom",
@@ -1773,7 +1533,7 @@
    "wikipedia": "Slalom (ski alpin)"
   },
   {
-   "id": "sport-b109",
+   "id": "sport-b094",
    "difficulty": 3,
    "question": "Quel patineur français a incarné d'Artagnan sur la glace aux Jeux de Nagano, en 1998 ?",
    "answer": "Philippe Candeloro",
@@ -1789,7 +1549,7 @@
    "wikipedia": "Philippe Candeloro"
   },
   {
-   "id": "sport-b110",
+   "id": "sport-b095",
    "difficulty": 1,
    "question": "Quel est le surnom familier du téléski, qui tracte les skieurs en haut des pistes ?",
    "answer": "tire-fesses",
@@ -1806,7 +1566,7 @@
    "wikipedia": "Téléski"
   },
   {
-   "id": "sport-b111",
+   "id": "sport-b096",
    "difficulty": 2,
    "question": "Dans quel pays le hockey sur glace est-il le sport d'hiver national ?",
    "answer": "Canada",
@@ -1822,7 +1582,7 @@
    "wikipedia": "Hockey sur glace"
   },
   {
-   "id": "sport-b112",
+   "id": "sport-b097",
    "difficulty": 2,
    "question": "Quelle course à la voile autour du monde, en solitaire, part des Sables-d'Olonne ?",
    "answer": "Vendée Globe",
@@ -1838,8 +1598,8 @@
    "wikipedia": "Vendée Globe"
   },
   {
-   "id": "sport-b113",
-   "difficulty": 2,
+   "id": "sport-b098",
+   "difficulty": 3,
    "question": "Quel célèbre navigateur français, disparu en mer en 1998, barrait les voiliers Pen Duick ?",
    "answer": "Éric Tabarly",
    "accept": [
@@ -1854,7 +1614,7 @@
    "wikipedia": "Éric Tabarly"
   },
   {
-   "id": "sport-b114",
+   "id": "sport-b099",
    "difficulty": 2,
    "question": "Quelle course à la voile relie Saint-Malo à la Guadeloupe ?",
    "answer": "Route du Rhum",
@@ -1870,7 +1630,7 @@
    "wikipedia": "Route du Rhum"
   },
   {
-   "id": "sport-b115",
+   "id": "sport-b100",
    "difficulty": 1,
    "question": "Comment appelle-t-on un voilier à deux coques ?",
    "answer": "catamaran",
@@ -1886,7 +1646,7 @@
    "wikipedia": "Catamaran"
   },
   {
-   "id": "sport-b116",
+   "id": "sport-b101",
    "difficulty": 3,
    "question": "Quelle navigatrice française a remporté la Route du Rhum en 1990 ?",
    "answer": "Florence Arthaud",
@@ -1902,7 +1662,7 @@
    "wikipedia": "Florence Arthaud"
   },
   {
-   "id": "sport-b117",
+   "id": "sport-b102",
    "difficulty": 2,
    "question": "Sur un bateau, quel côté désigne le mot « bâbord » ?",
    "answer": "gauche",
@@ -1920,7 +1680,7 @@
    "wikipedia": "Bâbord et tribord"
   },
   {
-   "id": "sport-b118",
+   "id": "sport-b103",
    "difficulty": 1,
    "question": "Combien de trous compte un parcours de golf classique ?",
    "answer": "18",
@@ -1936,7 +1696,7 @@
    "wikipedia": "Golf"
   },
   {
-   "id": "sport-b119",
+   "id": "sport-b104",
    "difficulty": 1,
    "question": "Quel champion de golf américain se fait appeler « Tiger » ?",
    "answer": "Woods",
@@ -1952,7 +1712,7 @@
    "wikipedia": "Tiger Woods"
   },
   {
-   "id": "sport-b120",
+   "id": "sport-b105",
    "difficulty": 1,
    "question": "Comment appelle-t-on la canne avec laquelle le golfeur frappe la balle ?",
    "answer": "club",
@@ -1969,7 +1729,7 @@
    "wikipedia": "Club de golf"
   },
   {
-   "id": "sport-b121",
+   "id": "sport-b106",
    "difficulty": 2,
    "question": "Au golf, comment appelle-t-on la zone d'herbe rase où se trouve le trou ?",
    "answer": "green",
@@ -1985,7 +1745,7 @@
    "wikipedia": "Green (golf)"
   },
   {
-   "id": "sport-b122",
+   "id": "sport-b107",
    "difficulty": 1,
    "question": "Comment appelle-t-on la personne qui porte les clubs d'un golfeur ?",
    "answer": "caddie",
@@ -2003,7 +1763,7 @@
    "wikipedia": "Caddie (golf)"
   },
   {
-   "id": "sport-b123",
+   "id": "sport-b108",
    "difficulty": 3,
    "question": "Au golf, quel mot anglais désigne un trou réussi en un coup de moins que le par ?",
    "answer": "birdie",
@@ -2017,7 +1777,7 @@
    "wikipedia": "Vocabulaire du golf"
   },
   {
-   "id": "sport-b124",
+   "id": "sport-b109",
    "difficulty": 1,
    "question": "Quel sport regroupe le dressage, le saut d'obstacles et le concours complet ?",
    "answer": "équitation",
@@ -2034,7 +1794,7 @@
    "wikipedia": "Équitation"
   },
   {
-   "id": "sport-b125",
+   "id": "sport-b110",
    "difficulty": 2,
    "question": "Comment appelle-t-on l'étui dans lequel l'archer range ses flèches ?",
    "answer": "carquois",
@@ -2051,7 +1811,7 @@
    "wikipedia": "Carquois"
   },
   {
-   "id": "sport-b126",
+   "id": "sport-b111",
    "difficulty": 1,
    "question": "Quel est l'autre nom, plus familier, du tennis de table ?",
    "answer": "ping-pong",
@@ -2068,7 +1828,7 @@
    "wikipedia": "Tennis de table"
   },
   {
-   "id": "sport-b127",
+   "id": "sport-b112",
    "difficulty": 1,
    "question": "Comment appelle-t-on le projectile à plumes que l'on frappe au badminton ?",
    "answer": "volant",
@@ -2084,7 +1844,7 @@
    "wikipedia": "Volant (badminton)"
   },
   {
-   "id": "sport-b128",
+   "id": "sport-b113",
    "difficulty": 2,
    "question": "Dans quel archipel américain du Pacifique le surf est-il né ?",
    "answer": "Hawaï",
@@ -2101,7 +1861,7 @@
    "wikipedia": "Surf"
   },
   {
-   "id": "sport-b129",
+   "id": "sport-b114",
    "difficulty": 1,
    "question": "Avec quel objet en bois ou en métal frappe-t-on la balle au baseball ?",
    "answer": "batte",
@@ -2118,7 +1878,7 @@
    "wikipedia": "Baseball"
   },
   {
-   "id": "sport-b130",
+   "id": "sport-b115",
    "difficulty": 1,
    "question": "Comment s'appelle la grande finale du championnat de football américain ?",
    "answer": "Super Bowl",
@@ -2135,7 +1895,7 @@
    "wikipedia": "Super Bowl"
   },
   {
-   "id": "sport-b131",
+   "id": "sport-b116",
    "difficulty": 3,
    "question": "Quelle gymnaste roumaine a obtenu la première note parfaite de 10 aux Jeux de 1976 ?",
    "answer": "Nadia Comaneci",
@@ -2153,7 +1913,7 @@
    "wikipedia": "Nadia Comăneci"
   },
   {
-   "id": "sport-b132",
+   "id": "sport-b117",
    "difficulty": 2,
    "question": "Dans quel sport l'Américaine Simone Biles est-elle une star mondiale ?",
    "answer": "gymnastique",
@@ -2171,24 +1931,7 @@
    "wikipedia": "Simone Biles"
   },
   {
-   "id": "sport-b133",
-   "difficulty": 2,
-   "question": "Dans quel sport soulève-t-on au-dessus de la tête une barre chargée de disques ?",
-   "answer": "haltérophilie",
-   "accept": [
-    "l'haltérophilie",
-    "halterophilie"
-   ],
-   "choices": [
-    "musculation",
-    "lutte",
-    "culturisme"
-   ],
-   "explanation": "Il comporte deux mouvements : l'arraché et l'épaulé-jeté.",
-   "wikipedia": "Haltérophilie"
-  },
-  {
-   "id": "sport-b134",
+   "id": "sport-b118",
    "difficulty": 2,
    "question": "Quel sport se joue à cheval, avec un maillet et une balle ?",
    "answer": "polo",
@@ -2204,7 +1947,7 @@
    "wikipedia": "Polo"
   },
   {
-   "id": "sport-b135",
+   "id": "sport-b119",
    "difficulty": 1,
    "question": "Comment appelle-t-on le cavalier qui monte un cheval de course ?",
    "answer": "jockey",
@@ -2218,40 +1961,6 @@
    ],
    "explanation": "Les jockeys doivent rester très légers et sont pesés avant et après chaque course.",
    "wikipedia": "Jockey"
-  },
-  {
-   "id": "sport-b136",
-   "difficulty": 2,
-   "question": "Dans quel sport les frères Alexis et Félix Lebrun brillent-ils ?",
-   "answer": "tennis de table",
-   "accept": [
-    "ping-pong",
-    "ping pong"
-   ],
-   "choices": [
-    "badminton",
-    "tennis",
-    "escrime"
-   ],
-   "explanation": "Ces deux Montpelliérains à lunettes sont fils et neveux de pongistes de haut niveau.",
-   "wikipedia": "Félix Lebrun"
-  },
-  {
-   "id": "sport-b137",
-   "difficulty": 2,
-   "question": "Quel sport de glisse sur planche à roulettes a rendu célèbre l'Américain Tony Hawk ?",
-   "answer": "skateboard",
-   "accept": [
-    "skate",
-    "planche à roulettes"
-   ],
-   "choices": [
-    "roller",
-    "surf",
-    "BMX"
-   ],
-   "explanation": "Son nom est aussi celui d'une célèbre série de jeux vidéo de skate.",
-   "wikipedia": "Tony Hawk"
   }
  ]
 }

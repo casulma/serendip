@@ -170,7 +170,7 @@
     {
       "id": "sport-c012",
       "difficulty": 1,
-      "question": "Quel jeu de cartes coloré oblige à crier son nom quand il ne reste qu'une carte en main ?",
+      "question": "Quel jeu de cartes coloré faut-il annoncer quand il ne reste qu'une carte en main ?",
       "answer": "Uno",
       "accept": [],
       "choices": [
@@ -770,7 +770,7 @@
     {
       "id": "sport-c050",
       "difficulty": 1,
-      "question": "Quel jeu de réflexion se joue avec les chiffres de 1 à 9 dans une grille de 81 cases ?",
+      "question": "Quel jeu de logique consiste à remplir une grille avec les chiffres de 1 à 9 ?",
       "answer": "sudoku",
       "accept": [],
       "choices": [
@@ -819,7 +819,7 @@
     {
       "id": "sport-c053",
       "difficulty": 2,
-      "question": "Dans quel jeu de société touche-t-on son salaire à la fin du mois après avoir payé ses factures ?",
+      "question": "Dans quel jeu de société touche-t-on son salaire à la fin de chaque mois ?",
       "answer": "La Bonne Paye",
       "accept": [
         "Bonne Paye"
@@ -835,7 +835,7 @@
     {
       "id": "sport-c054",
       "difficulty": 2,
-      "question": "Dans le jeu des Loups-garous de Thiercelieux, quel personnage découvre chaque nuit l'identité d'un joueur ?",
+      "question": "Aux Loups-garous de Thiercelieux, quel personnage découvre chaque nuit l'identité d'un joueur ?",
       "answer": "voyante",
       "accept": [],
       "choices": [
@@ -915,20 +915,6 @@
     {
       "id": "sport-c059",
       "difficulty": 1,
-      "question": "Quel jeu vidéo créé en URSS consiste à empiler des briques qui tombent ?",
-      "answer": "Tetris",
-      "accept": [],
-      "choices": [
-        "Pac-Man",
-        "Pong",
-        "Candy Crush"
-      ],
-      "explanation": "Tetris a été créé en 1984 à Moscou par Alekseï Pajitnov.",
-      "wikipedia": "Tetris"
-    },
-    {
-      "id": "sport-c060",
-      "difficulty": 1,
       "question": "Quel est le métier de Mario, le héros de Nintendo ?",
       "answer": "plombier",
       "accept": [],
@@ -941,7 +927,7 @@
       "wikipedia": "Mario (personnage)"
     },
     {
-      "id": "sport-c061",
+      "id": "sport-c060",
       "difficulty": 1,
       "question": "Quel personnage jaune avale des pastilles dans un labyrinthe hanté par des fantômes ?",
       "answer": "Pac-Man",
@@ -957,21 +943,7 @@
       "wikipedia": "Pac-Man"
     },
     {
-      "id": "sport-c062",
-      "difficulty": 1,
-      "question": "Quelle marque japonaise a lancé la Game Boy ?",
-      "answer": "Nintendo",
-      "accept": [],
-      "choices": [
-        "Sega",
-        "Sony",
-        "Atari"
-      ],
-      "explanation": "Avant les jeux vidéo, Nintendo fabriquait des cartes à jouer.",
-      "wikipedia": "Nintendo"
-    },
-    {
-      "id": "sport-c063",
+      "id": "sport-c061",
       "difficulty": 1,
       "question": "Quel jeu vidéo de construction se déroule dans un monde entièrement fait de cubes ?",
       "answer": "Minecraft",
@@ -985,21 +957,7 @@
       "wikipedia": "Minecraft"
     },
     {
-      "id": "sport-c064",
-      "difficulty": 2,
-      "question": "Dans quel pays est née la brique Lego ?",
-      "answer": "Danemark",
-      "accept": [],
-      "choices": [
-        "Suède",
-        "Allemagne",
-        "Pays-Bas"
-      ],
-      "explanation": "Le nom Lego vient du danois « leg godt », qui veut dire « joue bien ».",
-      "wikipedia": "Lego"
-    },
-    {
-      "id": "sport-c065",
+      "id": "sport-c062",
       "difficulty": 1,
       "question": "Quelle poupée mannequin a pour compagnon Ken ?",
       "answer": "Barbie",
@@ -1013,7 +971,7 @@
       "wikipedia": "Barbie"
     },
     {
-      "id": "sport-c066",
+      "id": "sport-c063",
       "difficulty": 2,
       "question": "De quel pays viennent les Playmobil ?",
       "answer": "Allemagne",
@@ -1027,7 +985,7 @@
       "wikipedia": "Playmobil"
     },
     {
-      "id": "sport-c067",
+      "id": "sport-c064",
       "difficulty": 1,
       "question": "Quel jouet monte et descend au bout d'une ficelle ?",
       "answer": "yo-yo",
@@ -1043,7 +1001,7 @@
       "wikipedia": "Yo-yo"
     },
     {
-      "id": "sport-c068",
+      "id": "sport-c065",
       "difficulty": 1,
       "question": "Quel cerceau en plastique fait-on tourner autour de la taille ?",
       "answer": "hula hoop",
@@ -1061,7 +1019,7 @@
       "wikipedia": "Hula hoop"
     },
     {
-      "id": "sport-c069",
+      "id": "sport-c066",
       "difficulty": 2,
       "question": "Quel jouet consiste à rattraper une boule percée sur un bâton ?",
       "answer": "bilboquet",
@@ -1075,7 +1033,7 @@
       "wikipedia": "Bilboquet"
     },
     {
-      "id": "sport-c070",
+      "id": "sport-c067",
       "difficulty": 3,
       "question": "De quel président américain l'ours « Teddy » tient-il son nom ?",
       "answer": "Roosevelt",
@@ -1092,7 +1050,7 @@
       "wikipedia": "Ours en peluche"
     },
     {
-      "id": "sport-c071",
+      "id": "sport-c068",
       "difficulty": 2,
       "question": "Quel animal de compagnie virtuel japonais fallait-il nourrir sur un petit écran en forme d'œuf ?",
       "answer": "Tamagotchi",
@@ -1106,7 +1064,7 @@
       "wikipedia": "Tamagotchi"
     },
     {
-      "id": "sport-c072",
+      "id": "sport-c069",
       "difficulty": 2,
       "question": "Quel jeu de construction en métal se monte avec des vis et des écrous ?",
       "answer": "Meccano",
@@ -1122,7 +1080,7 @@
       "wikipedia": "Meccano"
     },
     {
-      "id": "sport-c073",
+      "id": "sport-c070",
       "difficulty": 1,
       "question": "Quel jouet fait-on voler au bout d'un fil les jours de vent ?",
       "answer": "cerf-volant",
@@ -1138,7 +1096,7 @@
       "wikipedia": "Cerf-volant"
     },
     {
-      "id": "sport-c074",
+      "id": "sport-c071",
       "difficulty": 1,
       "question": "Quel objet courbe revient vers celui qui l'a lancé ?",
       "answer": "boomerang",
@@ -1152,7 +1110,7 @@
       "wikipedia": "Boomerang"
     },
     {
-      "id": "sport-c075",
+      "id": "sport-c072",
       "difficulty": 1,
       "question": "Quel jouet en forme de pomme de terre est l'un des héros de Toy Story ?",
       "answer": "Monsieur Patate",
@@ -1170,7 +1128,7 @@
       "wikipedia": "Monsieur Patate"
     },
     {
-      "id": "sport-c076",
+      "id": "sport-c073",
       "difficulty": 1,
       "question": "À quel jeu joue-t-on en sautant à cloche-pied sur des cases tracées à la craie ?",
       "answer": "marelle",
@@ -1184,7 +1142,7 @@
       "wikipedia": "Marelle (jeu)"
     },
     {
-      "id": "sport-c077",
+      "id": "sport-c074",
       "difficulty": 2,
       "question": "À la marelle, on part de la case « Terre » pour arriver à quelle case ?",
       "answer": "ciel",
@@ -1198,9 +1156,9 @@
       "wikipedia": "Marelle (jeu)"
     },
     {
-      "id": "sport-c078",
+      "id": "sport-c075",
       "difficulty": 1,
-      "question": "À « pierre-feuille-ciseaux », qu'est-ce qui bat la pierre ?",
+      "question": "Au jeu de « chifoumi », qu'est-ce qui bat la pierre ?",
       "answer": "feuille",
       "accept": [
         "papier"
@@ -1214,7 +1172,7 @@
       "wikipedia": "Pierre-feuille-ciseaux"
     },
     {
-      "id": "sport-c079",
+      "id": "sport-c076",
       "difficulty": 1,
       "question": "Dans quel jeu faut-il se figer dès que le meneur se retourne ?",
       "answer": "1, 2, 3, soleil",
@@ -1233,7 +1191,7 @@
       "wikipedia": "Un, deux, trois, soleil"
     },
     {
-      "id": "sport-c080",
+      "id": "sport-c077",
       "difficulty": 1,
       "question": "Dans quel jeu n'obéit-on qu'aux ordres précédés d'un prénom ?",
       "answer": "Jacques a dit",
@@ -1247,7 +1205,7 @@
       "wikipedia": "Jacques a dit"
     },
     {
-      "id": "sport-c081",
+      "id": "sport-c078",
       "difficulty": 2,
       "question": "Dans quel jeu un joueur aux yeux bandés doit-il attraper les autres ?",
       "answer": "colin-maillard",
@@ -1263,7 +1221,7 @@
       "wikipedia": "Colin-maillard"
     },
     {
-      "id": "sport-c082",
+      "id": "sport-c079",
       "difficulty": 1,
       "question": "Avec quelles petites boules de verre joue-t-on dans la cour de récréation ?",
       "answer": "billes",
@@ -1279,23 +1237,7 @@
       "wikipedia": "Bille (jouet)"
     },
     {
-      "id": "sport-c083",
-      "difficulty": 1,
-      "question": "Quel animal « court, court » dans une célèbre ronde enfantine ?",
-      "answer": "furet",
-      "accept": [
-        "le furet"
-      ],
-      "choices": [
-        "lapin",
-        "renard",
-        "loup"
-      ],
-      "explanation": "Dans la chanson, c'est le furet « du bois joli ».",
-      "wikipedia": "Il court, il court, le furet"
-    },
-    {
-      "id": "sport-c084",
+      "id": "sport-c080",
       "difficulty": 1,
       "question": "Quel jeu consiste à sauter par-dessus un camarade penché en avant ?",
       "answer": "saute-mouton",
@@ -1311,7 +1253,7 @@
       "wikipedia": "Saute-mouton"
     },
     {
-      "id": "sport-c085",
+      "id": "sport-c081",
       "difficulty": 1,
       "question": "Dans quel jeu de poursuite est-on à l'abri dès qu'on grimpe en hauteur ?",
       "answer": "chat perché",
@@ -1325,7 +1267,7 @@
       "wikipedia": "Jeu du loup"
     },
     {
-      "id": "sport-c086",
+      "id": "sport-c082",
       "difficulty": 2,
       "question": "Dans quel jeu de ballon les joueurs touchés vont-ils en prison derrière le camp adverse ?",
       "answer": "balle au prisonnier",
@@ -1342,7 +1284,7 @@
       "wikipedia": "Balle aux prisonniers"
     },
     {
-      "id": "sport-c087",
+      "id": "sport-c083",
       "difficulty": 1,
       "question": "Dans quel jeu faut-il vite s'asseoir quand la musique s'arrête ?",
       "answer": "chaises musicales",
@@ -1358,7 +1300,7 @@
       "wikipedia": "Chaises musicales"
     },
     {
-      "id": "sport-c088",
+      "id": "sport-c084",
       "difficulty": 2,
       "question": "Quel objet rempli de bonbons casse-t-on à coups de bâton lors d'une fête ?",
       "answer": "piñata",
@@ -1374,7 +1316,7 @@
       "wikipedia": "Piñata"
     },
     {
-      "id": "sport-c089",
+      "id": "sport-c085",
       "difficulty": 2,
       "question": "À la roulette, de quelle couleur est la case du zéro ?",
       "answer": "vert",
@@ -1390,7 +1332,7 @@
       "wikipedia": "Roulette (jeu de hasard)"
     },
     {
-      "id": "sport-c090",
+      "id": "sport-c086",
       "difficulty": 1,
       "question": "Au casino, comment appelle-t-on l'employé qui dirige une table de jeu ?",
       "answer": "croupier",
@@ -1406,7 +1348,7 @@
       "wikipedia": "Croupier"
     },
     {
-      "id": "sport-c091",
+      "id": "sport-c087",
       "difficulty": 1,
       "question": "Au casino, quelle machine surnomme-t-on le « bandit manchot » ?",
       "answer": "machine à sous",
@@ -1422,21 +1364,7 @@
       "wikipedia": "Machine à sous"
     },
     {
-      "id": "sport-c092",
-      "difficulty": 1,
-      "question": "Dans quelle principauté se trouve le casino de Monte-Carlo ?",
-      "answer": "Monaco",
-      "accept": [],
-      "choices": [
-        "Andorre",
-        "Liechtenstein",
-        "Luxembourg"
-      ],
-      "explanation": "Les Monégasques eux-mêmes n'ont pas le droit d'y jouer.",
-      "wikipedia": "Casino de Monte-Carlo"
-    },
-    {
-      "id": "sport-c093",
+      "id": "sport-c088",
       "difficulty": 1,
       "question": "Quel mot anglais désigne le gros lot d'une machine à sous ?",
       "answer": "jackpot",
@@ -1450,7 +1378,7 @@
       "wikipedia": "Jackpot"
     },
     {
-      "id": "sport-c094",
+      "id": "sport-c089",
       "difficulty": 1,
       "question": "Sur combien de chevaux parie-t-on au tiercé ?",
       "answer": "3",
@@ -1466,7 +1394,7 @@
       "wikipedia": "Tiercé (jeu)"
     },
     {
-      "id": "sport-c095",
+      "id": "sport-c090",
       "difficulty": 2,
       "question": "Au loto, que crie-t-on quand on a rempli une ligne de son carton ?",
       "answer": "Quine",
@@ -1482,7 +1410,7 @@
       "wikipedia": "Loto"
     },
     {
-      "id": "sport-c096",
+      "id": "sport-c091",
       "difficulty": 1,
       "question": "À la pétanque, comment appelle-t-on la petite boule qui sert de cible ?",
       "answer": "cochonnet",
@@ -1500,7 +1428,7 @@
       "wikipedia": "Pétanque"
     },
     {
-      "id": "sport-c097",
+      "id": "sport-c092",
       "difficulty": 2,
       "question": "À la pétanque, quel prénom féminin désigne une défaite 13 à 0 ?",
       "answer": "Fanny",
@@ -1516,7 +1444,7 @@
       "wikipedia": "Fanny (jeu)"
     },
     {
-      "id": "sport-c098",
+      "id": "sport-c093",
       "difficulty": 2,
       "question": "En combien de points se joue une partie de pétanque ?",
       "answer": "13",
@@ -1532,7 +1460,7 @@
       "wikipedia": "Pétanque"
     },
     {
-      "id": "sport-c099",
+      "id": "sport-c094",
       "difficulty": 2,
       "question": "Au bowling, combien de quilles faut-il renverser ?",
       "answer": "10",
@@ -1548,7 +1476,7 @@
       "wikipedia": "Bowling"
     },
     {
-      "id": "sport-c100",
+      "id": "sport-c095",
       "difficulty": 1,
       "question": "Au bowling, comment appelle-t-on le fait de renverser toutes les quilles du premier coup ?",
       "answer": "strike",
@@ -1564,7 +1492,7 @@
       "wikipedia": "Bowling"
     },
     {
-      "id": "sport-c101",
+      "id": "sport-c096",
       "difficulty": 1,
       "question": "Au billard, avec quel bâton frappe-t-on les billes ?",
       "answer": "queue",
@@ -1580,7 +1508,7 @@
       "wikipedia": "Billard"
     },
     {
-      "id": "sport-c102",
+      "id": "sport-c097",
       "difficulty": 3,
       "question": "Aux fléchettes, combien de points rapporte le centre de la cible ?",
       "answer": "50",
@@ -1596,7 +1524,7 @@
       "wikipedia": "Fléchettes"
     },
     {
-      "id": "sport-c103",
+      "id": "sport-c098",
       "difficulty": 1,
       "question": "Quel jeu de café oppose deux équipes de petits footballeurs fixés sur des barres ?",
       "answer": "baby-foot",
@@ -1613,7 +1541,7 @@
       "wikipedia": "Baby-foot"
     },
     {
-      "id": "sport-c104",
+      "id": "sport-c099",
       "difficulty": 1,
       "question": "Dans quel jeu de café renvoie-t-on une bille d'acier avec deux battes ?",
       "answer": "flipper",
@@ -1627,7 +1555,7 @@
       "wikipedia": "Flipper"
     },
     {
-      "id": "sport-c105",
+      "id": "sport-c100",
       "difficulty": 3,
       "question": "De quel pays vient le Mölkky, ce jeu de quilles en bois numérotées ?",
       "answer": "Finlande",
@@ -1641,7 +1569,7 @@
       "wikipedia": "Mölkky"
     },
     {
-      "id": "sport-c106",
+      "id": "sport-c101",
       "difficulty": 2,
       "question": "Comment appelle-t-on un collectionneur de timbres ?",
       "answer": "philatéliste",
@@ -1655,7 +1583,7 @@
       "wikipedia": "Philatélie"
     },
     {
-      "id": "sport-c107",
+      "id": "sport-c102",
       "difficulty": 2,
       "question": "Que collectionne un numismate ?",
       "answer": "pièces de monnaie",
@@ -1675,21 +1603,7 @@
       "wikipedia": "Numismatique"
     },
     {
-      "id": "sport-c108",
-      "difficulty": 1,
-      "question": "Quel art japonais consiste à plier du papier ?",
-      "answer": "origami",
-      "accept": [],
-      "choices": [
-        "ikebana",
-        "bonsaï",
-        "manga"
-      ],
-      "explanation": "La grue est le pliage le plus célèbre de l'origami.",
-      "wikipedia": "Origami"
-    },
-    {
-      "id": "sport-c109",
+      "id": "sport-c103",
       "difficulty": 1,
       "question": "Quel loisir consiste à assembler de petites pièces découpées pour former une image ?",
       "answer": "puzzle",
@@ -1703,7 +1617,7 @@
       "wikipedia": "Puzzle"
     },
     {
-      "id": "sport-c110",
+      "id": "sport-c104",
       "difficulty": 1,
       "question": "Quel loisir créatif se pratique avec deux aiguilles et une pelote de laine ?",
       "answer": "tricot",
@@ -1719,7 +1633,7 @@
       "wikipedia": "Tricot"
     },
     {
-      "id": "sport-c111",
+      "id": "sport-c105",
       "difficulty": 2,
       "question": "De quel pays vient le karaoké ?",
       "answer": "Japon",
@@ -1733,7 +1647,7 @@
       "wikipedia": "Karaoké"
     },
     {
-      "id": "sport-c112",
+      "id": "sport-c106",
       "difficulty": 1,
       "question": "Quelle attraction de fête foraine est aussi appelée « grand huit » ?",
       "answer": "montagnes russes",
@@ -1749,7 +1663,7 @@
       "wikipedia": "Montagnes russes"
     },
     {
-      "id": "sport-c113",
+      "id": "sport-c107",
       "difficulty": 1,
       "question": "Quelle friandise de fête foraine est faite de sucre filé enroulé sur un bâton ?",
       "answer": "barbe à papa",
@@ -1763,7 +1677,7 @@
       "wikipedia": "Barbe à papa"
     },
     {
-      "id": "sport-c114",
+      "id": "sport-c108",
       "difficulty": 1,
       "question": "Sous quelle grande tente se déroule un spectacle de cirque ?",
       "answer": "chapiteau",
@@ -1777,7 +1691,7 @@
       "wikipedia": "Cirque"
     },
     {
-      "id": "sport-c115",
+      "id": "sport-c109",
       "difficulty": 2,
       "question": "Que signifient les lettres GR des sentiers balisés en rouge et blanc ?",
       "answer": "grande randonnée",
@@ -1794,7 +1708,7 @@
       "wikipedia": "Sentier de grande randonnée"
     },
     {
-      "id": "sport-c116",
+      "id": "sport-c110",
       "difficulty": 1,
       "question": "Quel loisir se pratique avec une canne, un hameçon et un bouchon ?",
       "answer": "pêche",

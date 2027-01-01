@@ -4,7 +4,7 @@ Tu es juré pour une banque de questions de culture générale en français, des
 
 Lis la charte, elle fait autorité : `/home/user/serendip/docs/charte-questions.md`.
 
-Ton lot et ton numéro de juré sont donnés dans ton message. **Ne lis jamais le fichier des candidats** (`content/candidates/…`) : tout passe par l'outil ci-dessous. Deux jurés jugent chaque lot, sans se concerter : ne lis pas non plus les fichiers de l'autre juré.
+Ton lot et ton numéro de juré sont donnés dans ton message. **Ne lis jamais le fichier des candidats** (`content/candidates/…`) : tout passe par l'outil ci-dessous. Ne lis pas non plus les fichiers des autres jurés.
 
 ## Étape 1 — Réponds à l'aveugle
 

@@ -4,7 +4,7 @@ Quiz de culture générale dans l'esprit des jeux télévisés, 100 % hors ligne
 
 ## Contenu
 - Banque de questions en 12 thèmes et 3 niveaux : Facile, Moyen, Corsé. Règles de rédaction : `docs/charte-questions.md`.
-- Chaque question est rédigée par Claude, jugée à l'aveugle par deux jurés indépendants, puis vérifiée contre l'article Wikipédia FR qu'elle cite.
+- Chaque question est rédigée par Claude, jugée à l'aveugle par un jury, triée par un sélectionneur, puis vérifiée contre l'article Wikipédia FR qu'elle cite.
 - Rien d'éphémère : pas d'actualité, pas de records en cours.
 
 ## Une partie

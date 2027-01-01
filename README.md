@@ -11,7 +11,7 @@ Règles de rédaction : `docs/charte-questions.md`. La fabrication se fait en qu
 
 1. **Rédaction** par lots thématiques (`content/tools/lots.json`) dans `content/candidates/`, selon `content/tools/brief-redacteur.md`.
 2. **Contrôles** de chaque lot : format (`node content/tools/validate.cjs <lot>`) et Wikipédia (`node content/tools/wikicheck.cjs <lot>`).
-3. **Jury à l'aveugle** : deux jurés par lot répondent sans voir la réponse, puis estiment la part du public qui trouverait (`content/tools/brief-jury.md`, verdicts dans `content/jury/`).
+3. **Jury à l'aveugle** : un juré répond sans voir la réponse, puis estime la part du public qui trouverait (`content/tools/brief-jury.md`). Un sélectionneur retire ensuite les 15 % les plus faibles du lot (`content/tools/brief-selection.md`). Verdicts dans `content/jury/`.
 4. **Sélection** : seules les questions que le jury valide entrent dans `content/questions/`, avec le niveau qu'il a mesuré.
 
 ```bash
