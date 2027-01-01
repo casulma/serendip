@@ -14,7 +14,7 @@
         "margherita",
         "bruschetta"
       ],
-      "explanation": "Comme la pizza, le calzone est une spécialité née dans la région de Naples.",
+      "explanation": "À Naples, il existe même une version frite du calzone.",
       "wikipedia": "Calzone"
     },
     {
@@ -90,15 +90,15 @@
     {
       "id": "gastronomie-b007",
       "difficulty": 2,
-      "question": "Quel vinaigre sombre et sirupeux est la spécialité de la ville italienne de Modène ?",
+      "question": "Quel vinaigre sombre est la spécialité de la ville italienne de Modène ?",
       "answer": "balsamique",
       "accept": [
         "vinaigre balsamique"
       ],
       "choices": [
-        "vinaigre de Xérès",
-        "vinaigre de cidre",
-        "vinaigre de framboise"
+        "de Xérès",
+        "de cidre",
+        "de framboise"
       ],
       "explanation": "Le vinaigre balsamique traditionnel vieillit au moins douze ans en fûts de bois.",
       "wikipedia": "Vinaigre balsamique"
@@ -116,7 +116,7 @@
         "ristretto",
         "americano"
       ],
-      "explanation": "Le cappuccino doit son nom aux moines capucins, dont la robe a la même couleur.",
+      "explanation": "En italien, « cappuccino » désigne aussi un moine capucin.",
       "wikipedia": "Cappuccino (café)"
     },
     {
@@ -284,7 +284,7 @@
         "riz"
       ],
       "explanation": "La tortilla espagnole est une épaisse omelette, sans rapport avec la galette de maïs mexicaine.",
-      "wikipedia": "Tortilla espagnole"
+      "wikipedia": "Tortilla de patatas"
     },
     {
       "id": "gastronomie-b020",
@@ -357,7 +357,7 @@
         "poivron",
         "chou"
       ],
-      "explanation": "La moussaka grecque est gratinée avec une couche de béchamel.",
+      "explanation": "Selon les recettes, la moussaka est recouverte de fromage à gratiner ou de sauce béchamel.",
       "wikipedia": "Moussaka"
     },
     {
@@ -373,7 +373,7 @@
         "fève",
         "haricot blanc"
       ],
-      "explanation": "En arabe, « houmous » veut tout simplement dire « pois chiche ».",
+      "explanation": "Le houmous mêle une purée de pois chiches et du tahini, une crème de sésame.",
       "wikipedia": "Houmous"
     },
     {
@@ -387,7 +387,7 @@
         "falafel",
         "couscous"
       ],
-      "explanation": "Au Liban, le taboulé est surtout vert : beaucoup de persil et très peu de boulgour.",
+      "explanation": "Le taboulé libanais contient beaucoup de persil et seulement un peu de boulgour.",
       "wikipedia": "Taboulé"
     },
     {
@@ -409,7 +409,7 @@
     {
       "id": "gastronomie-b028",
       "difficulty": 1,
-      "question": "Quel ragoût marocain porte le nom du plat en terre cuite à couvercle conique où il mijote ?",
+      "question": "Quel plat marocain porte le nom du récipient à couvercle conique où il mijote ?",
       "answer": "tajine",
       "accept": [
         "tagine"
@@ -419,7 +419,7 @@
         "méchoui",
         "pastilla"
       ],
-      "explanation": "La forme conique du couvercle fait retomber la vapeur sur les aliments.",
+      "explanation": "Le tajine est un ragoût mijoté à l'étouffée, avec de la viande, de la volaille ou des légumes.",
       "wikipedia": "Tajine"
     },
     {
@@ -450,7 +450,7 @@
         "tisane",
         "chocolat"
       ],
-      "explanation": "On le verse de très haut pour le faire mousser dans le verre.",
+      "explanation": "On le verse de très haut : une épaisse mousse dans le verre est le signe d'un thé réussi.",
       "wikipedia": "Thé à la menthe"
     },
     {
@@ -469,23 +469,6 @@
     },
     {
       "id": "gastronomie-b032",
-      "difficulty": 3,
-      "question": "Quel produit laitier porte un nom d'origine turque ?",
-      "answer": "yaourt",
-      "accept": [
-        "yogourt",
-        "yoghourt"
-      ],
-      "choices": [
-        "kéfir",
-        "beurre",
-        "fromage"
-      ],
-      "explanation": "Ce sont les peuples turcs qui ont diffusé le yaourt, du Moyen-Orient jusqu'aux Balkans.",
-      "wikipedia": "Yaourt"
-    },
-    {
-      "id": "gastronomie-b033",
       "difficulty": 1,
       "question": "De quel pays les moules-frites sont-elles le plat national ?",
       "answer": "Belgique",
@@ -499,7 +482,7 @@
       "wikipedia": "Moules-frites"
     },
     {
-      "id": "gastronomie-b034",
+      "id": "gastronomie-b033",
       "difficulty": 2,
       "question": "Quelle ville belge a donné son nom à une gaufre aux perles de sucre ?",
       "answer": "Liège",
@@ -513,7 +496,7 @@
       "wikipedia": "Gaufre de Liège"
     },
     {
-      "id": "gastronomie-b035",
+      "id": "gastronomie-b034",
       "difficulty": 2,
       "question": "Quel légume appelle-t-on « chicon » en Belgique et dans le nord de la France ?",
       "answer": "endive",
@@ -527,7 +510,7 @@
       "wikipedia": "Endive"
     },
     {
-      "id": "gastronomie-b036",
+      "id": "gastronomie-b035",
       "difficulty": 2,
       "question": "Quelle ville allemande a donné son nom à la saucisse des hot-dogs ?",
       "answer": "Francfort",
@@ -543,7 +526,7 @@
       "wikipedia": "Saucisse de Francfort"
     },
     {
-      "id": "gastronomie-b037",
+      "id": "gastronomie-b036",
       "difficulty": 1,
       "question": "Quel biscuit salé d'origine germanique a la forme d'un nœud ?",
       "answer": "bretzel",
@@ -557,7 +540,7 @@
       "wikipedia": "Bretzel"
     },
     {
-      "id": "gastronomie-b038",
+      "id": "gastronomie-b037",
       "difficulty": 2,
       "question": "Quel fruit rouge garnit le gâteau appelé forêt-noire ?",
       "answer": "cerise",
@@ -573,7 +556,7 @@
       "wikipedia": "Forêt-noire (gâteau)"
     },
     {
-      "id": "gastronomie-b039",
+      "id": "gastronomie-b038",
       "difficulty": 1,
       "question": "Quel légume est la base de la choucroute ?",
       "answer": "chou",
@@ -589,7 +572,7 @@
       "wikipedia": "Choucroute"
     },
     {
-      "id": "gastronomie-b040",
+      "id": "gastronomie-b039",
       "difficulty": 1,
       "question": "Quelle capitale européenne a donné son nom aux viennoiseries ?",
       "answer": "Vienne",
@@ -603,7 +586,7 @@
       "wikipedia": "Viennoiserie"
     },
     {
-      "id": "gastronomie-b041",
+      "id": "gastronomie-b040",
       "difficulty": 2,
       "question": "De quel pays le goulash est-il le plat national ?",
       "answer": "Hongrie",
@@ -617,7 +600,7 @@
       "wikipedia": "Goulasch"
     },
     {
-      "id": "gastronomie-b042",
+      "id": "gastronomie-b041",
       "difficulty": 2,
       "question": "Quelle épice rouge est emblématique de la cuisine hongroise ?",
       "answer": "paprika",
@@ -631,7 +614,7 @@
       "wikipedia": "Paprika"
     },
     {
-      "id": "gastronomie-b043",
+      "id": "gastronomie-b042",
       "difficulty": 1,
       "question": "De quel pays le gouda et l'édam sont-ils originaires ?",
       "answer": "Pays-Bas",
@@ -647,7 +630,7 @@
       "wikipedia": "Gouda (fromage)"
     },
     {
-      "id": "gastronomie-b044",
+      "id": "gastronomie-b043",
       "difficulty": 2,
       "question": "Quel pays nordique est le premier producteur de saumon d'élevage ?",
       "answer": "Norvège",
@@ -661,7 +644,7 @@
       "wikipedia": "Salmo salar"
     },
     {
-      "id": "gastronomie-b045",
+      "id": "gastronomie-b044",
       "difficulty": 2,
       "question": "De quel pays les blinis sont-ils originaires ?",
       "answer": "Russie",
@@ -675,7 +658,7 @@
       "wikipedia": "Blini"
     },
     {
-      "id": "gastronomie-b046",
+      "id": "gastronomie-b045",
       "difficulty": 1,
       "question": "Quel alcool blanc est traditionnellement associé à la Russie ?",
       "answer": "vodka",
@@ -689,7 +672,7 @@
       "wikipedia": "Vodka"
     },
     {
-      "id": "gastronomie-b047",
+      "id": "gastronomie-b046",
       "difficulty": 2,
       "question": "Comment appelle-t-on le whisky produit en Écosse ?",
       "answer": "scotch",
@@ -701,11 +684,11 @@
         "brandy",
         "gin"
       ],
-      "explanation": "Un scotch doit vieillir au moins trois ans en fût de chêne.",
+      "explanation": "Un scotch doit être distillé et vieilli en Écosse pendant au moins trois ans.",
       "wikipedia": "Scotch whisky"
     },
     {
-      "id": "gastronomie-b048",
+      "id": "gastronomie-b047",
       "difficulty": 3,
       "question": "De quelle nation le haggis, une panse de brebis farcie, est-il le plat emblématique ?",
       "answer": "Écosse",
@@ -719,7 +702,7 @@
       "wikipedia": "Haggis"
     },
     {
-      "id": "gastronomie-b049",
+      "id": "gastronomie-b048",
       "difficulty": 1,
       "question": "Quelle bière noire irlandaise est célèbre pour sa mousse crémeuse ?",
       "answer": "Guinness",
@@ -733,7 +716,7 @@
       "wikipedia": "Guinness"
     },
     {
-      "id": "gastronomie-b050",
+      "id": "gastronomie-b049",
       "difficulty": 1,
       "question": "De quel pays le fish and chips est-il un plat emblématique ?",
       "answer": "Angleterre",
@@ -750,7 +733,7 @@
       "wikipedia": "Fish and chips"
     },
     {
-      "id": "gastronomie-b051",
+      "id": "gastronomie-b050",
       "difficulty": 2,
       "question": "Quelle céréale est la base du porridge ?",
       "answer": "avoine",
@@ -762,11 +745,11 @@
         "orge",
         "riz"
       ],
-      "explanation": "Le porridge est une bouillie de flocons d'avoine, cuite dans de l'eau ou du lait.",
+      "explanation": "Le porridge est tout simplement une bouillie d'avoine, cuite dans de l'eau ou du lait.",
       "wikipedia": "Bouillie"
     },
     {
-      "id": "gastronomie-b052",
+      "id": "gastronomie-b051",
       "difficulty": 1,
       "question": "« Brunch » est la contraction de « breakfast » et de quel autre mot anglais ?",
       "answer": "lunch",
@@ -780,7 +763,7 @@
       "wikipedia": "Brunch"
     },
     {
-      "id": "gastronomie-b053",
+      "id": "gastronomie-b052",
       "difficulty": 1,
       "question": "Quelle pâte à tartiner les Américains marient-ils à la confiture dans leurs sandwichs ?",
       "answer": "beurre de cacahuète",
@@ -794,11 +777,11 @@
         "crème de marron",
         "beurre salé"
       ],
-      "explanation": "Ce sandwich au beurre de cacahuète et à la confiture est un classique du goûter des écoliers américains.",
+      "explanation": "Aux États-Unis, le sandwich au beurre de cacahuète et à la confiture est un grand classique.",
       "wikipedia": "Beurre de cacahuètes"
     },
     {
-      "id": "gastronomie-b054",
+      "id": "gastronomie-b053",
       "difficulty": 2,
       "question": "Quel fruit sec de l'apéritif mûrit sous terre ?",
       "answer": "cacahuète",
@@ -816,7 +799,7 @@
       "wikipedia": "Arachide"
     },
     {
-      "id": "gastronomie-b055",
+      "id": "gastronomie-b054",
       "difficulty": 1,
       "question": "Quel gâteau américain au chocolat, dense et fondant, se découpe en petits carrés ?",
       "answer": "brownie",
@@ -832,7 +815,7 @@
       "wikipedia": "Brownie"
     },
     {
-      "id": "gastronomie-b056",
+      "id": "gastronomie-b055",
       "difficulty": 2,
       "question": "Quel petit pain en forme d'anneau est une spécialité de New York ?",
       "answer": "bagel",
@@ -846,7 +829,7 @@
       "wikipedia": "Bagel"
     },
     {
-      "id": "gastronomie-b057",
+      "id": "gastronomie-b056",
       "difficulty": 1,
       "question": "Quel fruit est l'ingrédient principal du ketchup ?",
       "answer": "tomate",
@@ -862,7 +845,7 @@
       "wikipedia": "Ketchup"
     },
     {
-      "id": "gastronomie-b058",
+      "id": "gastronomie-b057",
       "difficulty": 3,
       "question": "Quelle sauce pimentée américaine porte le nom d'un État du Mexique ?",
       "answer": "Tabasco",
@@ -876,7 +859,7 @@
       "wikipedia": "Tabasco (sauce)"
     },
     {
-      "id": "gastronomie-b059",
+      "id": "gastronomie-b058",
       "difficulty": 1,
       "question": "Quelle célèbre boisson gazeuse a été inventée par un pharmacien d'Atlanta ?",
       "answer": "Coca-Cola",
@@ -893,7 +876,7 @@
       "wikipedia": "Coca-Cola"
     },
     {
-      "id": "gastronomie-b060",
+      "id": "gastronomie-b059",
       "difficulty": 2,
       "question": "Quel plat québécois associe frites, fromage en grains et sauce brune ?",
       "answer": "poutine",
@@ -907,7 +890,7 @@
       "wikipedia": "Poutine (plat)"
     },
     {
-      "id": "gastronomie-b061",
+      "id": "gastronomie-b060",
       "difficulty": 1,
       "question": "De quel pays les tacos et les burritos sont-ils originaires ?",
       "answer": "Mexique",
@@ -921,7 +904,7 @@
       "wikipedia": "Cuisine mexicaine"
     },
     {
-      "id": "gastronomie-b062",
+      "id": "gastronomie-b061",
       "difficulty": 1,
       "question": "Quel est l'ingrédient principal du guacamole ?",
       "answer": "avocat",
@@ -935,7 +918,7 @@
       "wikipedia": "Guacamole"
     },
     {
-      "id": "gastronomie-b063",
+      "id": "gastronomie-b062",
       "difficulty": 1,
       "question": "Quel alcool mexicain est tiré de l'agave ?",
       "answer": "tequila",
@@ -951,7 +934,7 @@
       "wikipedia": "Tequila"
     },
     {
-      "id": "gastronomie-b064",
+      "id": "gastronomie-b063",
       "difficulty": 2,
       "question": "Qu'est-ce qu'un jalapeño ?",
       "answer": "piment",
@@ -967,7 +950,7 @@
       "wikipedia": "Piment jalapeño"
     },
     {
-      "id": "gastronomie-b065",
+      "id": "gastronomie-b064",
       "difficulty": 2,
       "question": "Quels légumes secs accompagnent la viande dans le chili con carne ?",
       "answer": "haricots rouges",
@@ -985,7 +968,7 @@
       "wikipedia": "Chili con carne"
     },
     {
-      "id": "gastronomie-b066",
+      "id": "gastronomie-b065",
       "difficulty": 2,
       "question": "De quelle île le mojito est-il originaire ?",
       "answer": "Cuba",
@@ -995,11 +978,11 @@
         "Porto Rico",
         "Martinique"
       ],
-      "explanation": "L'écrivain Ernest Hemingway en buvait à La Havane, au bar La Bodeguita del Medio.",
+      "explanation": "On raconte que l'écrivain Ernest Hemingway, qui vivait à Cuba, en buvait régulièrement.",
       "wikipedia": "Mojito"
     },
     {
-      "id": "gastronomie-b067",
+      "id": "gastronomie-b066",
       "difficulty": 1,
       "question": "Quelle herbe aromatique parfume le mojito ?",
       "answer": "menthe",
@@ -1013,7 +996,7 @@
       "wikipedia": "Mojito"
     },
     {
-      "id": "gastronomie-b068",
+      "id": "gastronomie-b067",
       "difficulty": 3,
       "question": "De quel pays le ceviche, un poisson cru mariné au citron vert, est-il le plat national ?",
       "answer": "Pérou",
@@ -1027,7 +1010,7 @@
       "wikipedia": "Ceviche"
     },
     {
-      "id": "gastronomie-b069",
+      "id": "gastronomie-b068",
       "difficulty": 2,
       "question": "Quelle graine des Andes, déjà cultivée par les Incas, a conquis nos assiettes ?",
       "answer": "quinoa",
@@ -1041,7 +1024,7 @@
       "wikipedia": "Quinoa"
     },
     {
-      "id": "gastronomie-b070",
+      "id": "gastronomie-b069",
       "difficulty": 2,
       "question": "Quel cocktail associe vodka et jus de tomate ?",
       "answer": "Bloody Mary",
@@ -1055,7 +1038,7 @@
       "wikipedia": "Bloody Mary"
     },
     {
-      "id": "gastronomie-b071",
+      "id": "gastronomie-b070",
       "difficulty": 1,
       "question": "De quel pays les sushis sont-ils une spécialité ?",
       "answer": "Japon",
@@ -1065,11 +1048,11 @@
         "Corée du Sud",
         "Thaïlande"
       ],
-      "explanation": "Le mot « sushi » désigne d'abord le riz vinaigré, pas le poisson.",
+      "explanation": "Le riz des sushis est assaisonné au vinaigre.",
       "wikipedia": "Sushi"
     },
     {
-      "id": "gastronomie-b072",
+      "id": "gastronomie-b071",
       "difficulty": 1,
       "question": "Quelle pâte verte très piquante accompagne les sushis ?",
       "answer": "wasabi",
@@ -1083,7 +1066,7 @@
       "wikipedia": "Wasabi"
     },
     {
-      "id": "gastronomie-b073",
+      "id": "gastronomie-b072",
       "difficulty": 2,
       "question": "Quelle racine, servie en fines lamelles marinées, accompagne les sushis ?",
       "answer": "gingembre",
@@ -1093,11 +1076,11 @@
         "navet",
         "céleri"
       ],
-      "explanation": "Ce gingembre mariné sert à se rafraîchir le palais entre deux bouchées.",
-      "wikipedia": "Gari (cuisine japonaise)"
+      "explanation": "Ce gingembre mariné, appelé gari, se mange entre deux sushis pour effacer le goût du précédent.",
+      "wikipedia": "Sushi"
     },
     {
-      "id": "gastronomie-b074",
+      "id": "gastronomie-b073",
       "difficulty": 1,
       "question": "Quel alcool de riz est la boisson traditionnelle du Japon ?",
       "answer": "saké",
@@ -1113,7 +1096,7 @@
       "wikipedia": "Saké"
     },
     {
-      "id": "gastronomie-b075",
+      "id": "gastronomie-b074",
       "difficulty": 1,
       "question": "De quelle couleur est le thé matcha ?",
       "answer": "vert",
@@ -1129,7 +1112,7 @@
       "wikipedia": "Matcha"
     },
     {
-      "id": "gastronomie-b076",
+      "id": "gastronomie-b075",
       "difficulty": 2,
       "question": "À partir de quelle plante fabrique-t-on le tofu ?",
       "answer": "soja",
@@ -1143,7 +1126,7 @@
       "wikipedia": "Tofu"
     },
     {
-      "id": "gastronomie-b077",
+      "id": "gastronomie-b076",
       "difficulty": 1,
       "question": "Dans quelle grande poêle à fond arrondi fait-on sauter les aliments en Asie ?",
       "answer": "wok",
@@ -1153,11 +1136,11 @@
         "sauteuse",
         "tajine"
       ],
-      "explanation": "Le wok vient de Chine ; sa forme permet de cuire très vite à feu vif.",
+      "explanation": "Le wok permet une cuisson très rapide à haute température, idéale pour les plats sautés.",
       "wikipedia": "Wok"
     },
     {
-      "id": "gastronomie-b078",
+      "id": "gastronomie-b077",
       "difficulty": 2,
       "question": "Quelle volaille sert-on laquée dans la cuisine de Pékin ?",
       "answer": "canard",
@@ -1171,7 +1154,7 @@
       "wikipedia": "Canard laqué de Pékin"
     },
     {
-      "id": "gastronomie-b079",
+      "id": "gastronomie-b078",
       "difficulty": 2,
       "question": "De quel pays les nems sont-ils originaires ?",
       "answer": "Vietnam",
@@ -1187,7 +1170,7 @@
       "wikipedia": "Nem rán"
     },
     {
-      "id": "gastronomie-b080",
+      "id": "gastronomie-b079",
       "difficulty": 2,
       "question": "De quel pays le kimchi, un chou fermenté et pimenté, est-il l'emblème ?",
       "answer": "Corée",
@@ -1203,7 +1186,7 @@
       "wikipedia": "Kimchi"
     },
     {
-      "id": "gastronomie-b081",
+      "id": "gastronomie-b080",
       "difficulty": 1,
       "question": "De quel pays le poulet tandoori est-il une spécialité ?",
       "answer": "Inde",
@@ -1217,7 +1200,7 @@
       "wikipedia": "Poulet tandoori"
     },
     {
-      "id": "gastronomie-b082",
+      "id": "gastronomie-b081",
       "difficulty": 2,
       "question": "Comment appelle-t-on le pain plat indien, souvent garni de fromage dans les restaurants ?",
       "answer": "naan",
@@ -1233,7 +1216,7 @@
       "wikipedia": "Naan"
     },
     {
-      "id": "gastronomie-b083",
+      "id": "gastronomie-b082",
       "difficulty": 2,
       "question": "Quel riz parfumé à grains longs est typique de l'Inde ?",
       "answer": "basmati",
@@ -1249,7 +1232,7 @@
       "wikipedia": "Basmati"
     },
     {
-      "id": "gastronomie-b084",
+      "id": "gastronomie-b083",
       "difficulty": 2,
       "question": "Quelle forme ont les samoussas ?",
       "answer": "triangle",
@@ -1266,7 +1249,7 @@
       "wikipedia": "Samoussa"
     },
     {
-      "id": "gastronomie-b085",
+      "id": "gastronomie-b084",
       "difficulty": 2,
       "question": "Quel lait végétal entre dans la plupart des currys thaïlandais ?",
       "answer": "lait de coco",
@@ -1283,7 +1266,7 @@
       "wikipedia": "Lait de coco"
     },
     {
-      "id": "gastronomie-b086",
+      "id": "gastronomie-b085",
       "difficulty": 2,
       "question": "De quel pays le thé est-il originaire ?",
       "answer": "Chine",
@@ -1297,7 +1280,7 @@
       "wikipedia": "Thé"
     },
     {
-      "id": "gastronomie-b087",
+      "id": "gastronomie-b086",
       "difficulty": 2,
       "question": "Quel pays est le premier producteur mondial de café ?",
       "answer": "Brésil",
@@ -1311,7 +1294,7 @@
       "wikipedia": "Caféiculture au Brésil"
     },
     {
-      "id": "gastronomie-b088",
+      "id": "gastronomie-b087",
       "difficulty": 3,
       "question": "De quel pays d'Afrique le café est-il originaire ?",
       "answer": "Éthiopie",
@@ -1325,7 +1308,7 @@
       "wikipedia": "Café"
     },
     {
-      "id": "gastronomie-b089",
+      "id": "gastronomie-b088",
       "difficulty": 3,
       "question": "Avec l'arabica, quelle est l'autre grande variété de café ?",
       "answer": "robusta",
@@ -1339,7 +1322,7 @@
       "wikipedia": "Café"
     },
     {
-      "id": "gastronomie-b090",
+      "id": "gastronomie-b089",
       "difficulty": 3,
       "question": "Quelle baie donne son parfum au gin ?",
       "answer": "genièvre",
@@ -1356,7 +1339,7 @@
       "wikipedia": "Gin"
     },
     {
-      "id": "gastronomie-b091",
+      "id": "gastronomie-b090",
       "difficulty": 1,
       "question": "De quelle fève est fait le chocolat ?",
       "answer": "cacao",
@@ -1372,7 +1355,7 @@
       "wikipedia": "Chocolat"
     },
     {
-      "id": "gastronomie-b092",
+      "id": "gastronomie-b091",
       "difficulty": 2,
       "question": "De quel continent le cacao est-il originaire ?",
       "answer": "Amérique",
@@ -1386,11 +1369,11 @@
         "Asie",
         "Océanie"
       ],
-      "explanation": "Les Mayas et les Aztèques utilisaient les fèves de cacao comme monnaie.",
+      "explanation": "Avant l'arrivée des Européens, les fèves de cacao y servaient de monnaie d'échange.",
       "wikipedia": "Cacao"
     },
     {
-      "id": "gastronomie-b093",
+      "id": "gastronomie-b092",
       "difficulty": 3,
       "question": "Quel pays d'Afrique est le premier producteur mondial de cacao ?",
       "answer": "Côte d'Ivoire",
@@ -1404,7 +1387,7 @@
       "wikipedia": "Cacao"
     },
     {
-      "id": "gastronomie-b094",
+      "id": "gastronomie-b093",
       "difficulty": 1,
       "question": "Quel chocolat ne contient pas de pâte de cacao, mais seulement du beurre de cacao ?",
       "answer": "blanc",
@@ -1420,7 +1403,7 @@
       "wikipedia": "Chocolat blanc"
     },
     {
-      "id": "gastronomie-b095",
+      "id": "gastronomie-b094",
       "difficulty": 2,
       "question": "Dans quel pays le chocolat au lait a-t-il été inventé ?",
       "answer": "Suisse",
@@ -1430,11 +1413,11 @@
         "France",
         "Pays-Bas"
       ],
-      "explanation": "Il a été mis au point à Vevey par Daniel Peter, grâce au lait en poudre de son voisin Henri Nestlé.",
+      "explanation": "Il a été inventé en 1875 par le chocolatier Daniel Peter, à Vevey.",
       "wikipedia": "Chocolat au lait"
     },
     {
-      "id": "gastronomie-b096",
+      "id": "gastronomie-b095",
       "difficulty": 2,
       "question": "Quelle épice est la plus chère du monde ?",
       "answer": "safran",
@@ -1448,7 +1431,7 @@
       "wikipedia": "Safran (épice)"
     },
     {
-      "id": "gastronomie-b097",
+      "id": "gastronomie-b096",
       "difficulty": 2,
       "question": "Quelle grande île de l'océan Indien est le premier producteur de vanille ?",
       "answer": "Madagascar",
@@ -1462,7 +1445,7 @@
       "wikipedia": "Vanille"
     },
     {
-      "id": "gastronomie-b098",
+      "id": "gastronomie-b097",
       "difficulty": 2,
       "question": "De quelle partie de l'arbre la cannelle est-elle tirée ?",
       "answer": "écorce",
@@ -1478,7 +1461,7 @@
       "wikipedia": "Cannelle"
     },
     {
-      "id": "gastronomie-b099",
+      "id": "gastronomie-b098",
       "difficulty": 2,
       "question": "Quelle épice jaune donne sa couleur au curry ?",
       "answer": "curcuma",
@@ -1492,7 +1475,7 @@
       "wikipedia": "Curcuma"
     },
     {
-      "id": "gastronomie-b100",
+      "id": "gastronomie-b099",
       "difficulty": 1,
       "question": "Quelle épice se présente sous la forme d'un petit clou ?",
       "answer": "girofle",
@@ -1508,7 +1491,7 @@
       "wikipedia": "Clou de girofle"
     },
     {
-      "id": "gastronomie-b101",
+      "id": "gastronomie-b100",
       "difficulty": 2,
       "question": "Quelle noix râpe-t-on dans la purée et la béchamel ?",
       "answer": "noix de muscade",
@@ -1524,7 +1507,7 @@
       "wikipedia": "Noix de muscade"
     },
     {
-      "id": "gastronomie-b102",
+      "id": "gastronomie-b101",
       "difficulty": 3,
       "question": "Quelle herbe aromatique surnomme-t-on « persil arabe » ou « persil chinois » ?",
       "answer": "coriandre",
@@ -1538,7 +1521,7 @@
       "wikipedia": "Coriandre"
     },
     {
-      "id": "gastronomie-b103",
+      "id": "gastronomie-b102",
       "difficulty": 1,
       "question": "Quelles petites graines parsèment le pain des hamburgers ?",
       "answer": "sésame",
@@ -1554,7 +1537,7 @@
       "wikipedia": "Sésame"
     },
     {
-      "id": "gastronomie-b104",
+      "id": "gastronomie-b103",
       "difficulty": 2,
       "question": "Quel agrume est né du croisement d'une mandarine et d'une orange ?",
       "answer": "clémentine",
@@ -1568,7 +1551,7 @@
       "wikipedia": "Clémentine"
     },
     {
-      "id": "gastronomie-b105",
+      "id": "gastronomie-b104",
       "difficulty": 3,
       "question": "De quel pays le kiwi est-il originaire ?",
       "answer": "Chine",
@@ -1578,11 +1561,11 @@
         "Australie",
         "Japon"
       ],
-      "explanation": "Avant de prendre le nom d'un oiseau néo-zélandais, ce fruit s'appelait « groseille de Chine ».",
+      "explanation": "Ce fruit chinois, longtemps appelé « groseille de Chine », n'est arrivé en Nouvelle-Zélande qu'en 1904.",
       "wikipedia": "Kiwi"
     },
     {
-      "id": "gastronomie-b106",
+      "id": "gastronomie-b105",
       "difficulty": 1,
       "question": "Quel gros fruit d'été à chair rouge et à écorce verte est gorgé d'eau ?",
       "answer": "pastèque",
@@ -1598,7 +1581,7 @@
       "wikipedia": "Pastèque"
     },
     {
-      "id": "gastronomie-b107",
+      "id": "gastronomie-b106",
       "difficulty": 1,
       "question": "Quel légume vert Popeye avale-t-il pour décupler ses forces ?",
       "answer": "épinards",
@@ -1614,7 +1597,7 @@
       "wikipedia": "Épinard"
     },
     {
-      "id": "gastronomie-b108",
+      "id": "gastronomie-b107",
       "difficulty": 1,
       "question": "Quel fruit tropical renferme une eau que l'on peut boire ?",
       "answer": "noix de coco",
@@ -1630,7 +1613,7 @@
       "wikipedia": "Noix de coco"
     },
     {
-      "id": "gastronomie-b109",
+      "id": "gastronomie-b108",
       "difficulty": 1,
       "question": "Quel fruit à coque à la chair verte parfume les glaces et se grignote à l'apéritif ?",
       "answer": "pistache",
@@ -1646,7 +1629,7 @@
       "wikipedia": "Pistache"
     },
     {
-      "id": "gastronomie-b110",
+      "id": "gastronomie-b109",
       "difficulty": 1,
       "question": "Sur quel arbre poussent les dattes ?",
       "answer": "palmier",
@@ -1664,7 +1647,7 @@
       "wikipedia": "Phoenix dactylifera"
     },
     {
-      "id": "gastronomie-b111",
+      "id": "gastronomie-b110",
       "difficulty": 2,
       "question": "Comment appelle-t-on la grosse grappe de bananes qui pousse sur le bananier ?",
       "answer": "régime",
@@ -1680,7 +1663,7 @@
       "wikipedia": "Banane"
     },
     {
-      "id": "gastronomie-b112",
+      "id": "gastronomie-b111",
       "difficulty": 1,
       "question": "Comment appelle-t-on chacun des quartiers d'une tête d'ail ?",
       "answer": "gousse",
@@ -1694,20 +1677,6 @@
       ],
       "explanation": "La tradition prête à l'ail le pouvoir d'éloigner les vampires.",
       "wikipedia": "Ail cultivé"
-    },
-    {
-      "id": "gastronomie-b113",
-      "difficulty": 2,
-      "question": "Quel fruit a donné son nom à la grenadine ?",
-      "answer": "grenade",
-      "accept": [],
-      "choices": [
-        "groseille",
-        "framboise",
-        "cerise"
-      ],
-      "explanation": "Aujourd'hui, la plupart des sirops de grenadine ne contiennent plus de grenade.",
-      "wikipedia": "Grenadine (boisson)"
     }
   ]
 }

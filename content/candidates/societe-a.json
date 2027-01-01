@@ -495,19 +495,21 @@
     },
     {
       "id": "societe-a032",
-      "difficulty": 1,
-      "question": "Quelles élections désignent les conseillers municipaux ?",
-      "answer": "municipales",
+      "difficulty": 2,
+      "question": "Pour combien d'années un maire est-il élu ?",
+      "answer": "six ans",
       "accept": [
-        "élections municipales"
+        "6",
+        "6 ans",
+        "six"
       ],
       "choices": [
-        "cantonales",
-        "régionales",
-        "législatives"
+        "cinq ans",
+        "quatre ans",
+        "sept ans"
       ],
-      "explanation": "Dans chaque commune, le nombre de conseillers à élire dépend du nombre d'habitants.",
-      "wikipedia": "Élections municipales en France"
+      "explanation": "Le maire n'est pas élu directement par les habitants : c'est le conseil municipal qui le choisit.",
+      "wikipedia": "Maire (France)"
     },
     {
       "id": "societe-a033",
@@ -561,13 +563,13 @@
     {
       "id": "societe-a036",
       "difficulty": 2,
-      "question": "Quel livret les mariés reçoivent-ils à la mairie ?",
+      "question": "Quel document officiel les mariés reçoivent-ils à la mairie ?",
       "answer": "livret de famille",
       "accept": [],
       "choices": [
         "carnet de santé",
-        "livret A",
-        "livret scolaire"
+        "acte de propriété",
+        "passeport"
       ],
       "explanation": "Il a été créé en 1877, après la destruction de l'état civil de Paris dans les incendies de la Commune.",
       "wikipedia": "Livret de famille"
@@ -1171,7 +1173,7 @@
     {
       "id": "societe-a074",
       "difficulty": 1,
-      "question": "Dans les casernes de quelle profession danse-t-on pour le 14 Juillet ?",
+      "question": "Quelle profession organise traditionnellement des bals dans ses casernes pour le 14 Juillet ?",
       "answer": "pompiers",
       "accept": [
         "sapeurs-pompiers",
@@ -1204,22 +1206,6 @@
     },
     {
       "id": "societe-a076",
-      "difficulty": 3,
-      "question": "Que signifie le C du sigle CRS ?",
-      "answer": "compagnies",
-      "accept": [
-        "compagnie"
-      ],
-      "choices": [
-        "corps",
-        "commandos",
-        "casernes"
-      ],
-      "explanation": "Les compagnies républicaines de sécurité ont été créées en 1944.",
-      "wikipedia": "Compagnies républicaines de sécurité"
-    },
-    {
-      "id": "societe-a077",
       "difficulty": 2,
       "question": "Quelle unité d'élite de la gendarmerie intervient lors des prises d'otages ?",
       "answer": "GIGN",
@@ -1233,7 +1219,7 @@
       "wikipedia": "Groupe d'intervention de la Gendarmerie nationale"
     },
     {
-      "id": "societe-a078",
+      "id": "societe-a077",
       "difficulty": 2,
       "question": "Quel couvre-chef blanc est l'emblème des légionnaires ?",
       "answer": "képi",
@@ -1249,7 +1235,7 @@
       "wikipedia": "Légion étrangère"
     },
     {
-      "id": "societe-a079",
+      "id": "societe-a078",
       "difficulty": 1,
       "question": "Quel jour férié célèbre la fête du Travail ?",
       "answer": "1er mai",
@@ -1266,7 +1252,7 @@
       "wikipedia": "Fête du Travail"
     },
     {
-      "id": "societe-a080",
+      "id": "societe-a079",
       "difficulty": 1,
       "question": "Quelle guerre s'est terminée par l'armistice du 11 novembre ?",
       "answer": "Première Guerre mondiale",
@@ -1286,7 +1272,7 @@
       "wikipedia": "Armistice du 11 novembre 1918"
     },
     {
-      "id": "societe-a081",
+      "id": "societe-a080",
       "difficulty": 3,
       "question": "Combien de jours fériés compte le calendrier français ?",
       "answer": "11",
@@ -1302,7 +1288,7 @@
       "wikipedia": "Fêtes et jours fériés en France"
     },
     {
-      "id": "societe-a082",
+      "id": "societe-a081",
       "difficulty": 2,
       "question": "Quel jour de la semaine tombe toujours l'Ascension ?",
       "answer": "jeudi",
@@ -1316,7 +1302,7 @@
       "wikipedia": "Ascension (fête)"
     },
     {
-      "id": "societe-a083",
+      "id": "societe-a082",
       "difficulty": 1,
       "question": "Quel organisme rembourse les soins médicaux en France ?",
       "answer": "Sécurité sociale",
@@ -1334,7 +1320,7 @@
       "wikipedia": "Sécurité sociale (France)"
     },
     {
-      "id": "societe-a084",
+      "id": "societe-a083",
       "difficulty": 1,
       "question": "Comment appelle-t-on le salaire minimum en France ?",
       "answer": "SMIC",
@@ -1350,7 +1336,7 @@
       "wikipedia": "Salaire minimum interprofessionnel de croissance"
     },
     {
-      "id": "societe-a085",
+      "id": "societe-a084",
       "difficulty": 1,
       "question": "Quelle est la durée légale du travail par semaine en France ?",
       "answer": "35 heures",
@@ -1368,7 +1354,7 @@
       "wikipedia": "Réduction du temps de travail en France"
     },
     {
-      "id": "societe-a086",
+      "id": "societe-a085",
       "difficulty": 1,
       "question": "Quelle taxe s'ajoute au prix de presque tout ce qu'on achète ?",
       "answer": "TVA",
@@ -1384,7 +1370,7 @@
       "wikipedia": "Taxe sur la valeur ajoutée"
     },
     {
-      "id": "societe-a087",
+      "id": "societe-a086",
       "difficulty": 2,
       "question": "Quel est l'indicatif téléphonique international de la France ?",
       "answer": "33",
@@ -1401,7 +1387,7 @@
       "wikipedia": "Plan de numérotation en France"
     },
     {
-      "id": "societe-a088",
+      "id": "societe-a087",
       "difficulty": 1,
       "question": "Combien de chiffres compte un numéro de téléphone français ?",
       "answer": "dix",
@@ -1417,7 +1403,7 @@
       "wikipedia": "Plan de numérotation en France"
     },
     {
-      "id": "societe-a089",
+      "id": "societe-a088",
       "difficulty": 1,
       "question": "Combien de chiffres compte un code postal français ?",
       "answer": "cinq",
@@ -1433,7 +1419,7 @@
       "wikipedia": "Code postal en France"
     },
     {
-      "id": "societe-a090",
+      "id": "societe-a089",
       "difficulty": 2,
       "question": "Par quel chiffre commence le numéro de sécurité sociale d'une femme ?",
       "answer": "2",
@@ -1449,7 +1435,7 @@
       "wikipedia": "Numéro de sécurité sociale en France"
     },
     {
-      "id": "societe-a091",
+      "id": "societe-a090",
       "difficulty": 3,
       "question": "Quel institut réalise le recensement de la population française ?",
       "answer": "INSEE",
@@ -1465,7 +1451,7 @@
       "wikipedia": "Institut national de la statistique et des études économiques"
     },
     {
-      "id": "societe-a092",
+      "id": "societe-a091",
       "difficulty": 2,
       "question": "Dans quel journal les lois françaises sont-elles publiées ?",
       "answer": "Journal officiel",
@@ -1482,7 +1468,7 @@
       "wikipedia": "Journal officiel de la République française"
     },
     {
-      "id": "societe-a093",
+      "id": "societe-a092",
       "difficulty": 2,
       "question": "Quel pouvoir permet au président de renvoyer les députés devant les électeurs ?",
       "answer": "dissolution",
@@ -1499,7 +1485,7 @@
       "wikipedia": "Dissolution de l'Assemblée nationale (France)"
     },
     {
-      "id": "societe-a094",
+      "id": "societe-a093",
       "difficulty": 2,
       "question": "Quel vote des députés peut renverser le gouvernement ?",
       "answer": "motion de censure",
@@ -1515,7 +1501,7 @@
       "wikipedia": "Motion de censure"
     },
     {
-      "id": "societe-a095",
+      "id": "societe-a094",
       "difficulty": 2,
       "question": "Quelle institution vérifie que les lois respectent la Constitution ?",
       "answer": "Conseil constitutionnel",
@@ -1529,7 +1515,7 @@
       "wikipedia": "Conseil constitutionnel (France)"
     },
     {
-      "id": "societe-a096",
+      "id": "societe-a095",
       "difficulty": 3,
       "question": "Quel surnom donne-t-on aux neuf membres du Conseil constitutionnel ?",
       "answer": "Sages",
@@ -1546,7 +1532,7 @@
       "wikipedia": "Conseil constitutionnel (France)"
     },
     {
-      "id": "societe-a097",
+      "id": "societe-a096",
       "difficulty": 1,
       "question": "Que signifient les lettres « RF » sur les bâtiments publics ?",
       "answer": "République française",
@@ -1560,7 +1546,7 @@
       "wikipedia": "France"
     },
     {
-      "id": "societe-a098",
+      "id": "societe-a097",
       "difficulty": 1,
       "question": "Quelle carte présente-t-on au bureau de vote, avec une pièce d'identité ?",
       "answer": "carte électorale",
@@ -1576,7 +1562,7 @@
       "wikipedia": "Carte d'électeur"
     },
     {
-      "id": "societe-a099",
+      "id": "societe-a098",
       "difficulty": 1,
       "question": "Comment appelle-t-on le vote d'un électeur qui glisse une enveloppe vide dans l'urne ?",
       "answer": "vote blanc",
@@ -1592,7 +1578,7 @@
       "wikipedia": "Vote blanc"
     },
     {
-      "id": "societe-a100",
+      "id": "societe-a099",
       "difficulty": 2,
       "question": "Quel président a mis fin au service militaire obligatoire ?",
       "answer": "Chirac",
@@ -1608,7 +1594,7 @@
       "wikipedia": "Service militaire en France"
     },
     {
-      "id": "societe-a101",
+      "id": "societe-a100",
       "difficulty": 2,
       "question": "Dans quel château les députés et les sénateurs se réunissent-ils en Congrès ?",
       "answer": "Versailles",
@@ -1624,7 +1610,7 @@
       "wikipedia": "Congrès du Parlement français"
     },
     {
-      "id": "societe-a102",
+      "id": "societe-a101",
       "difficulty": 3,
       "question": "Qui remplace provisoirement le président de la République s'il meurt ou démissionne ?",
       "answer": "président du Sénat",
@@ -1640,7 +1626,7 @@
       "wikipedia": "Président du Sénat (France)"
     },
     {
-      "id": "societe-a103",
+      "id": "societe-a102",
       "difficulty": 2,
       "question": "Comment s'appelle le plan gouvernemental de vigilance contre les attentats ?",
       "answer": "Vigipirate",
@@ -1656,7 +1642,7 @@
       "wikipedia": "Plan Vigipirate"
     },
     {
-      "id": "societe-a104",
+      "id": "societe-a103",
       "difficulty": 2,
       "question": "Que signifie le sigle HLM ?",
       "answer": "habitation à loyer modéré",
@@ -1672,21 +1658,7 @@
       "wikipedia": "Habitation à loyer modéré (France)"
     },
     {
-      "id": "societe-a105",
-      "difficulty": 1,
-      "question": "Que signifie le sigle CDI ?",
-      "answer": "contrat à durée indéterminée",
-      "accept": [],
-      "choices": [
-        "contrat à durée illimitée",
-        "contrat de durée initiale",
-        "contrat d'insertion"
-      ],
-      "explanation": "À l'école, le même sigle désigne la bibliothèque : le centre de documentation et d'information.",
-      "wikipedia": "Contrat de travail à durée indéterminée"
-    },
-    {
-      "id": "societe-a106",
+      "id": "societe-a104",
       "difficulty": 1,
       "question": "Que signifie le sigle SDF ?",
       "answer": "sans domicile fixe",
@@ -1700,7 +1672,7 @@
       "wikipedia": "Sans-abri"
     },
     {
-      "id": "societe-a107",
+      "id": "societe-a105",
       "difficulty": 2,
       "question": "Comment appelle-t-on la période où il est interdit d'expulser un locataire ?",
       "answer": "trêve hivernale",
@@ -1716,7 +1688,7 @@
       "wikipedia": "Expulsion d'un immeuble en droit civil français"
     },
     {
-      "id": "societe-a108",
+      "id": "societe-a106",
       "difficulty": 1,
       "question": "Comment appelle-t-on l'heure que l'on adopte le dernier dimanche de mars ?",
       "answer": "heure d'été",
@@ -1730,7 +1702,7 @@
       "wikipedia": "Heure d'été"
     },
     {
-      "id": "societe-a109",
+      "id": "societe-a107",
       "difficulty": 2,
       "question": "Quelle scientifique fut la première femme admise au Panthéon pour ses propres mérites ?",
       "answer": "Marie Curie",
