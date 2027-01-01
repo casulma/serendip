@@ -1,0 +1,1675 @@
+{
+  "category": "sciences",
+  "questions": [
+    {
+      "id": "sciences-a001",
+      "difficulty": 1,
+      "question": "Quel organe pompe le sang dans tout le corps ?",
+      "answer": "cœur",
+      "accept": [
+        "coeur"
+      ],
+      "choices": [
+        "poumon",
+        "foie",
+        "rein"
+      ],
+      "explanation": "Gros comme un poing, le cœur d'un adulte bat environ 100 000 fois par jour.",
+      "wikipedia": "Cœur"
+    },
+    {
+      "id": "sciences-a002",
+      "difficulty": 2,
+      "question": "Quel est le plus grand organe du corps humain ?",
+      "answer": "peau",
+      "accept": [],
+      "choices": [
+        "foie",
+        "intestin",
+        "poumon"
+      ],
+      "explanation": "Étalée, la peau d'un adulte couvrirait près de deux mètres carrés.",
+      "wikipedia": "Peau"
+    },
+    {
+      "id": "sciences-a003",
+      "difficulty": 1,
+      "question": "Quel organe est touché par une hépatite ?",
+      "answer": "foie",
+      "accept": [],
+      "choices": [
+        "rein",
+        "estomac",
+        "poumon"
+      ],
+      "explanation": "Le foie a un talent rare : il peut se régénérer, même après qu'on en a retiré une grande partie.",
+      "wikipedia": "Foie"
+    },
+    {
+      "id": "sciences-a004",
+      "difficulty": 2,
+      "question": "Quel organe fabrique l'insuline ?",
+      "answer": "pancréas",
+      "accept": [],
+      "choices": [
+        "foie",
+        "rein",
+        "rate"
+      ],
+      "explanation": "Caché derrière l'estomac, le pancréas fabrique aussi des sucs indispensables à la digestion.",
+      "wikipedia": "Pancréas"
+    },
+    {
+      "id": "sciences-a005",
+      "difficulty": 3,
+      "question": "Quel est l'organe le plus greffé en France ?",
+      "answer": "rein",
+      "accept": [
+        "reins"
+      ],
+      "choices": [
+        "foie",
+        "cœur",
+        "poumon"
+      ],
+      "explanation": "On peut le donner de son vivant, puisqu'un seul rein suffit pour vivre normalement.",
+      "wikipedia": "Transplantation rénale"
+    },
+    {
+      "id": "sciences-a006",
+      "difficulty": 1,
+      "question": "Quel organe en forme de poche reçoit les aliments que l'on avale ?",
+      "answer": "estomac",
+      "accept": [],
+      "choices": [
+        "intestin",
+        "foie",
+        "vessie"
+      ],
+      "explanation": "Son suc est si acide que l'estomac doit s'en protéger lui-même par une couche de mucus.",
+      "wikipedia": "Estomac"
+    },
+    {
+      "id": "sciences-a007",
+      "difficulty": 2,
+      "question": "Quel organe voisin de l'estomac porte le même nom que la femelle du rat ?",
+      "answer": "rate",
+      "accept": [],
+      "choices": [
+        "foie",
+        "pancréas",
+        "vésicule"
+      ],
+      "explanation": "On peut vivre sans rate ; quant à « se dilater la rate », cela veut dire rire aux éclats.",
+      "wikipedia": "Rate"
+    },
+    {
+      "id": "sciences-a008",
+      "difficulty": 1,
+      "question": "Dans quel organe l'urine est-elle stockée ?",
+      "answer": "vessie",
+      "accept": [],
+      "choices": [
+        "rein",
+        "prostate",
+        "vésicule biliaire"
+      ],
+      "explanation": "Elle peut contenir environ un demi-litre, mais l'envie se fait sentir bien avant.",
+      "wikipedia": "Vessie"
+    },
+    {
+      "id": "sciences-a009",
+      "difficulty": 2,
+      "question": "Quelle glande en forme de papillon se trouve à la base du cou ?",
+      "answer": "thyroïde",
+      "accept": [],
+      "choices": [
+        "hypophyse",
+        "thymus",
+        "pancréas"
+      ],
+      "explanation": "Elle a besoin d'iode pour fonctionner, d'où les comprimés d'iode distribués près des centrales nucléaires.",
+      "wikipedia": "Glande thyroïde"
+    },
+    {
+      "id": "sciences-a010",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le petit bout de chair qui pend au fond de la gorge ?",
+      "answer": "luette",
+      "accept": [
+        "uvule"
+      ],
+      "choices": [
+        "glotte",
+        "amygdale",
+        "épiglotte"
+      ],
+      "explanation": "Quand on avale, elle se relève pour empêcher les aliments de remonter dans le nez.",
+      "wikipedia": "Luette"
+    },
+    {
+      "id": "sciences-a011",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les cellules nerveuses du cerveau ?",
+      "answer": "neurones",
+      "accept": [
+        "neurone"
+      ],
+      "choices": [
+        "synapses",
+        "globules",
+        "ganglions"
+      ],
+      "explanation": "Notre cerveau en contient environ 86 milliards.",
+      "wikipedia": "Neurone"
+    },
+    {
+      "id": "sciences-a012",
+      "difficulty": 3,
+      "question": "Quel organe consomme à lui seul environ un cinquième de notre énergie ?",
+      "answer": "cerveau",
+      "accept": [],
+      "choices": [
+        "cœur",
+        "foie",
+        "estomac"
+      ],
+      "explanation": "Il ne pèse pourtant qu'environ 2 % du poids du corps.",
+      "wikipedia": "Cerveau humain"
+    },
+    {
+      "id": "sciences-a013",
+      "difficulty": 3,
+      "question": "Quelle partie du cerveau, à l'arrière du crâne, coordonne l'équilibre et les mouvements ?",
+      "answer": "cervelet",
+      "accept": [],
+      "choices": [
+        "hypothalamus",
+        "cortex",
+        "hypophyse"
+      ],
+      "explanation": "Son nom signifie simplement « petit cerveau ».",
+      "wikipedia": "Cervelet"
+    },
+    {
+      "id": "sciences-a014",
+      "difficulty": 1,
+      "question": "Quel est l'os le plus long du corps humain ?",
+      "answer": "fémur",
+      "accept": [],
+      "choices": [
+        "tibia",
+        "humérus",
+        "péroné"
+      ],
+      "explanation": "L'os de la cuisse est aussi le plus solide du squelette.",
+      "wikipedia": "Fémur"
+    },
+    {
+      "id": "sciences-a015",
+      "difficulty": 3,
+      "question": "Combien d'os compte le squelette d'un adulte ?",
+      "answer": "206",
+      "accept": [],
+      "choices": [
+        "186",
+        "226",
+        "306"
+      ],
+      "explanation": "Un nouveau-né en compte bien plus, autour de 300 : beaucoup se soudent entre eux pendant la croissance.",
+      "wikipedia": "Squelette humain"
+    },
+    {
+      "id": "sciences-a016",
+      "difficulty": 1,
+      "question": "Quel petit os protège l'avant du genou ?",
+      "answer": "rotule",
+      "accept": [
+        "patella"
+      ],
+      "choices": [
+        "ménisque",
+        "péroné",
+        "tibia"
+      ],
+      "explanation": "Son nom vient du latin et signifie « petite roue ».",
+      "wikipedia": "Patella (os)"
+    },
+    {
+      "id": "sciences-a017",
+      "difficulty": 2,
+      "question": "Quel os relie l'épaule au sternum et se casse souvent lors des chutes à vélo ?",
+      "answer": "clavicule",
+      "accept": [],
+      "choices": [
+        "omoplate",
+        "humérus",
+        "côte"
+      ],
+      "explanation": "Son nom signifie « petite clé » en latin.",
+      "wikipedia": "Clavicule"
+    },
+    {
+      "id": "sciences-a018",
+      "difficulty": 3,
+      "question": "Combien de paires de côtes le corps humain compte-t-il ?",
+      "answer": "12",
+      "accept": [
+        "douze"
+      ],
+      "choices": [
+        "10",
+        "14",
+        "8"
+      ],
+      "explanation": "Les deux dernières paires sont dites « flottantes », car elles ne sont pas reliées au sternum.",
+      "wikipedia": "Côte (os)"
+    },
+    {
+      "id": "sciences-a019",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les os empilés qui forment la colonne du dos ?",
+      "answer": "vertèbres",
+      "accept": [
+        "vertèbre"
+      ],
+      "choices": [
+        "côtes",
+        "disques",
+        "phalanges"
+      ],
+      "explanation": "Nous en avons sept dans le cou, exactement comme la girafe : les siennes sont simplement bien plus longues.",
+      "wikipedia": "Vertèbre cervicale"
+    },
+    {
+      "id": "sciences-a020",
+      "difficulty": 2,
+      "question": "Quel petit os termine la colonne vertébrale, tout en bas du dos ?",
+      "answer": "coccyx",
+      "accept": [],
+      "choices": [
+        "sacrum",
+        "bassin",
+        "sternum"
+      ],
+      "explanation": "Le coccyx est un vestige de la queue de nos lointains ancêtres.",
+      "wikipedia": "Coccyx"
+    },
+    {
+      "id": "sciences-a021",
+      "difficulty": 2,
+      "question": "Dans quelle partie du corps se trouve l'étrier, le plus petit os humain ?",
+      "answer": "oreille",
+      "accept": [
+        "oreilles"
+      ],
+      "choices": [
+        "nez",
+        "pied",
+        "main"
+      ],
+      "explanation": "Il voisine avec deux autres osselets aux noms d'outils : le marteau et l'enclume.",
+      "wikipedia": "Étrier (os)"
+    },
+    {
+      "id": "sciences-a022",
+      "difficulty": 1,
+      "question": "Quel doigt porte traditionnellement l'alliance ?",
+      "answer": "annulaire",
+      "accept": [],
+      "choices": [
+        "auriculaire",
+        "index",
+        "majeur"
+      ],
+      "explanation": "Son nom vient du latin anulus, l'anneau.",
+      "wikipedia": "Annulaire"
+    },
+    {
+      "id": "sciences-a023",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le plus petit doigt de la main ?",
+      "answer": "auriculaire",
+      "accept": [],
+      "choices": [
+        "annulaire",
+        "index",
+        "majeur"
+      ],
+      "explanation": "Son nom vient du mot oreille : c'est le seul doigt assez fin pour s'y glisser.",
+      "wikipedia": "Auriculaire"
+    },
+    {
+      "id": "sciences-a024",
+      "difficulty": 1,
+      "question": "Quel muscle du bras gonfle-t-on pour montrer sa force ?",
+      "answer": "biceps",
+      "accept": [],
+      "choices": [
+        "triceps",
+        "quadriceps",
+        "deltoïde"
+      ],
+      "explanation": "Son nom signifie « deux têtes » en latin, car ce muscle s'attache en haut par deux tendons.",
+      "wikipedia": "Muscle biceps brachial"
+    },
+    {
+      "id": "sciences-a025",
+      "difficulty": 1,
+      "question": "Quels muscles du ventre dessinent la fameuse « tablette de chocolat » ?",
+      "answer": "abdominaux",
+      "accept": [
+        "abdos"
+      ],
+      "choices": [
+        "pectoraux",
+        "dorsaux",
+        "fessiers"
+      ],
+      "explanation": "Tout le monde possède cette tablette : elle est simplement cachée sous une couche de graisse plus ou moins épaisse.",
+      "wikipedia": "Muscle droit de l'abdomen"
+    },
+    {
+      "id": "sciences-a026",
+      "difficulty": 2,
+      "question": "Quel muscle, situé sous les poumons, est responsable du hoquet ?",
+      "answer": "diaphragme",
+      "accept": [],
+      "choices": [
+        "pectoral",
+        "trapèze",
+        "grand dorsal"
+      ],
+      "explanation": "Le record appartient à un Américain, Charles Osborne, qui a eu le hoquet pendant 68 ans.",
+      "wikipedia": "Hoquet"
+    },
+    {
+      "id": "sciences-a027",
+      "difficulty": 3,
+      "question": "Quel petit rongeur a donné son nom au mot « muscle » ?",
+      "answer": "souris",
+      "accept": [],
+      "choices": [
+        "rat",
+        "hamster",
+        "écureuil"
+      ],
+      "explanation": "En latin, musculus signifie « petite souris » : un muscle qui bouge sous la peau évoquait l'animal.",
+      "wikipedia": "Muscle"
+    },
+    {
+      "id": "sciences-a028",
+      "difficulty": 2,
+      "question": "Quel pigment donne sa couleur à la peau quand on bronze ?",
+      "answer": "mélanine",
+      "accept": [],
+      "choices": [
+        "kératine",
+        "chlorophylle",
+        "hémoglobine"
+      ],
+      "explanation": "Le bronzage est une défense : la peau fabrique davantage de mélanine pour se protéger des ultraviolets.",
+      "wikipedia": "Mélanine"
+    },
+    {
+      "id": "sciences-a029",
+      "difficulty": 2,
+      "question": "De quelle matière sont faits les cheveux et les ongles ?",
+      "answer": "kératine",
+      "accept": [],
+      "choices": [
+        "collagène",
+        "cartilage",
+        "calcium"
+      ],
+      "explanation": "La kératine compose aussi les cornes, les plumes et les écailles des animaux.",
+      "wikipedia": "Kératine"
+    },
+    {
+      "id": "sciences-a030",
+      "difficulty": 2,
+      "question": "Quels rayons du soleil provoquent les coups de soleil ?",
+      "answer": "ultraviolets",
+      "accept": [
+        "UV",
+        "ultraviolet",
+        "rayons ultraviolets",
+        "rayons UV"
+      ],
+      "choices": [
+        "infrarouges",
+        "rayons X",
+        "rayons gamma"
+      ],
+      "explanation": "Ils traversent les nuages : on peut donc attraper un coup de soleil par temps couvert.",
+      "wikipedia": "Coup de soleil"
+    },
+    {
+      "id": "sciences-a031",
+      "difficulty": 1,
+      "question": "Quel liquide la peau sécrète-t-elle pour refroidir le corps ?",
+      "answer": "sueur",
+      "accept": [
+        "transpiration"
+      ],
+      "choices": [
+        "sébum",
+        "lymphe",
+        "larmes"
+      ],
+      "explanation": "La sueur ne sent presque rien : ce sont les bactéries de la peau qui produisent l'odeur.",
+      "wikipedia": "Sueur"
+    },
+    {
+      "id": "sciences-a032",
+      "difficulty": 1,
+      "question": "Quel oiseau de basse-cour a donné son nom à la chair hérissée par le froid ?",
+      "answer": "poule",
+      "accept": [],
+      "choices": [
+        "oie",
+        "canard",
+        "dinde"
+      ],
+      "explanation": "Les Anglais, eux, parlent de « chair d'oie ».",
+      "wikipedia": "Chair de poule"
+    },
+    {
+      "id": "sciences-a033",
+      "difficulty": 1,
+      "question": "Quel fruit a donné son nom à la bosse visible sur le cou des hommes ?",
+      "answer": "pomme",
+      "accept": [
+        "pomme d'Adam"
+      ],
+      "choices": [
+        "poire",
+        "noix",
+        "figue"
+      ],
+      "explanation": "Selon la légende, un morceau du fruit défendu serait resté coincé dans la gorge d'Adam.",
+      "wikipedia": "Proéminence laryngée du cartilage thyroïde"
+    },
+    {
+      "id": "sciences-a034",
+      "difficulty": 1,
+      "question": "Quelle cicatrice le cordon ombilical laisse-t-il au milieu du ventre ?",
+      "answer": "nombril",
+      "accept": [
+        "ombilic"
+      ],
+      "choices": [
+        "grain de beauté",
+        "fossette",
+        "vergeture"
+      ],
+      "explanation": "Le nombril est la toute première cicatrice de notre vie.",
+      "wikipedia": "Nombril"
+    },
+    {
+      "id": "sciences-a035",
+      "difficulty": 1,
+      "question": "Quel sens permet de sentir les odeurs ?",
+      "answer": "odorat",
+      "accept": [],
+      "choices": [
+        "goût",
+        "ouïe",
+        "toucher"
+      ],
+      "explanation": "Quand on a le nez bouché, les plats semblent fades : une grande partie du « goût » passe en réalité par l'odorat.",
+      "wikipedia": "Olfaction"
+    },
+    {
+      "id": "sciences-a036",
+      "difficulty": 1,
+      "question": "Quel sens perd une personne qui devient sourde ?",
+      "answer": "ouïe",
+      "accept": [
+        "audition"
+      ],
+      "choices": [
+        "odorat",
+        "vue",
+        "toucher"
+      ],
+      "explanation": "Devenu sourd, Beethoven a pourtant continué à composer.",
+      "wikipedia": "Ouïe"
+    },
+    {
+      "id": "sciences-a037",
+      "difficulty": 2,
+      "question": "Quelle partie colorée de l'œil porte le nom d'une fleur ?",
+      "answer": "iris",
+      "accept": [],
+      "choices": [
+        "pupille",
+        "rétine",
+        "cornée"
+      ],
+      "explanation": "Iris était, chez les Grecs, la messagère des dieux et la déesse de l'arc-en-ciel.",
+      "wikipedia": "Iris (anatomie)"
+    },
+    {
+      "id": "sciences-a038",
+      "difficulty": 3,
+      "question": "Quelle lentille naturelle de l'œil devient opaque en cas de cataracte ?",
+      "answer": "cristallin",
+      "accept": [],
+      "choices": [
+        "cornée",
+        "rétine",
+        "iris"
+      ],
+      "explanation": "L'opération, qui remplace le cristallin par un implant, est l'une des plus pratiquées en France.",
+      "wikipedia": "Cataracte (maladie)"
+    },
+    {
+      "id": "sciences-a039",
+      "difficulty": 1,
+      "question": "Quel défaut de la vue empêche de voir net de loin ?",
+      "answer": "myopie",
+      "accept": [],
+      "choices": [
+        "presbytie",
+        "hypermétropie",
+        "astigmatisme"
+      ],
+      "explanation": "La myopie progresse partout dans le monde, notamment parce que les enfants passent moins de temps dehors.",
+      "wikipedia": "Myopie"
+    },
+    {
+      "id": "sciences-a040",
+      "difficulty": 2,
+      "question": "Quel trouble de la vue fait confondre le rouge et le vert ?",
+      "answer": "daltonisme",
+      "accept": [],
+      "choices": [
+        "strabisme",
+        "astigmatisme",
+        "myopie"
+      ],
+      "explanation": "Il porte le nom du chimiste anglais John Dalton, qui en était lui-même atteint, et touche surtout les hommes.",
+      "wikipedia": "Daltonisme"
+    },
+    {
+      "id": "sciences-a041",
+      "difficulty": 1,
+      "question": "Quelle est la couleur d'yeux la plus répandue dans le monde ?",
+      "answer": "marron",
+      "accept": [
+        "brun",
+        "marrons",
+        "bruns"
+      ],
+      "choices": [
+        "bleu",
+        "noir",
+        "vert"
+      ],
+      "explanation": "Le vert est la couleur la plus rare.",
+      "wikipedia": "Couleur des yeux"
+    },
+    {
+      "id": "sciences-a042",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un sifflement que l'on entend en permanence dans l'oreille ?",
+      "answer": "acouphène",
+      "accept": [
+        "acouphènes"
+      ],
+      "choices": [
+        "otite",
+        "vertige",
+        "larsen"
+      ],
+      "explanation": "Ce bruit n'existe que pour celui qui l'entend.",
+      "wikipedia": "Acouphène"
+    },
+    {
+      "id": "sciences-a043",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les petits reliefs de la langue qui perçoivent les saveurs ?",
+      "answer": "papilles",
+      "accept": [
+        "papilles gustatives",
+        "papille"
+      ],
+      "choices": [
+        "pupilles",
+        "amygdales",
+        "glandes"
+      ],
+      "explanation": "Elles distinguent cinq saveurs : sucré, salé, acide, amer et umami, un mot japonais.",
+      "wikipedia": "Langue (anatomie humaine)"
+    },
+    {
+      "id": "sciences-a044",
+      "difficulty": 2,
+      "question": "Quel groupe sanguin est dit « donneur universel » ?",
+      "answer": "O",
+      "accept": [
+        "O négatif",
+        "O-",
+        "0",
+        "zéro"
+      ],
+      "choices": [
+        "A",
+        "AB",
+        "B"
+      ],
+      "explanation": "À l'inverse, le groupe AB est dit receveur universel.",
+      "wikipedia": "Groupe sanguin"
+    },
+    {
+      "id": "sciences-a045",
+      "difficulty": 2,
+      "question": "Quelles cellules du sang défendent le corps contre les microbes ?",
+      "answer": "globules blancs",
+      "accept": [
+        "leucocytes",
+        "blancs"
+      ],
+      "choices": [
+        "globules rouges",
+        "plaquettes",
+        "neurones"
+      ],
+      "explanation": "Ils sont bien moins nombreux que les globules rouges, mais ce sont les soldats du système immunitaire.",
+      "wikipedia": "Leucocyte"
+    },
+    {
+      "id": "sciences-a046",
+      "difficulty": 2,
+      "question": "Environ combien de litres de sang le corps d'un adulte contient-il ?",
+      "answer": "5 litres",
+      "accept": [
+        "5",
+        "cinq",
+        "cinq litres"
+      ],
+      "choices": [
+        "3 litres",
+        "8 litres",
+        "12 litres"
+      ],
+      "explanation": "Lors d'un don du sang, on en prélève un peu moins d'un demi-litre.",
+      "wikipedia": "Sang"
+    },
+    {
+      "id": "sciences-a047",
+      "difficulty": 1,
+      "question": "Quelle graisse du sang bouche les artères quand elle est en excès ?",
+      "answer": "cholestérol",
+      "accept": [],
+      "choices": [
+        "glucose",
+        "urée",
+        "fer"
+      ],
+      "explanation": "Il n'est pas qu'un ennemi : le corps en fabrique lui-même, car toutes nos cellules en ont besoin.",
+      "wikipedia": "Cholestérol"
+    },
+    {
+      "id": "sciences-a048",
+      "difficulty": 1,
+      "question": "Sous quel nom médical désigne-t-on la crise cardiaque ?",
+      "answer": "infarctus",
+      "accept": [
+        "infarctus du myocarde"
+      ],
+      "choices": [
+        "AVC",
+        "embolie",
+        "anévrisme"
+      ],
+      "explanation": "Il survient quand une artère qui nourrit le cœur se bouche.",
+      "wikipedia": "Infarctus du myocarde"
+    },
+    {
+      "id": "sciences-a049",
+      "difficulty": 2,
+      "question": "Quelle hormone est surnommée « l'hormone du sommeil » ?",
+      "answer": "mélatonine",
+      "accept": [],
+      "choices": [
+        "sérotonine",
+        "adrénaline",
+        "mélanine"
+      ],
+      "explanation": "Notre cerveau la fabrique quand la nuit tombe ; la lumière freine sa production.",
+      "wikipedia": "Mélatonine"
+    },
+    {
+      "id": "sciences-a050",
+      "difficulty": 1,
+      "question": "Combien de dents compte la dentition complète d'un adulte ?",
+      "answer": "32",
+      "accept": [
+        "trente-deux"
+      ],
+      "choices": [
+        "28",
+        "30",
+        "36"
+      ],
+      "explanation": "Un enfant, lui, n'a que 20 dents de lait.",
+      "wikipedia": "dent (anatomie humaine)"
+    },
+    {
+      "id": "sciences-a051",
+      "difficulty": 1,
+      "question": "Quelles dents poussent en dernier, souvent à l'âge adulte ?",
+      "answer": "dents de sagesse",
+      "accept": [
+        "sagesse"
+      ],
+      "choices": [
+        "dents de lait",
+        "canines",
+        "incisives"
+      ],
+      "explanation": "Elles doivent leur nom à leur arrivée tardive, à un âge où l'on est censé être devenu sage.",
+      "wikipedia": "Dent de sagesse"
+    },
+    {
+      "id": "sciences-a052",
+      "difficulty": 2,
+      "question": "Quelle matière très dure recouvre nos dents ?",
+      "answer": "émail",
+      "accept": [],
+      "choices": [
+        "ivoire",
+        "calcaire",
+        "nacre"
+      ],
+      "explanation": "L'émail est la substance la plus dure du corps humain.",
+      "wikipedia": "Émail dentaire"
+    },
+    {
+      "id": "sciences-a053",
+      "difficulty": 1,
+      "question": "Quelle maladie des dents est favorisée par le sucre ?",
+      "answer": "carie",
+      "accept": [
+        "caries"
+      ],
+      "choices": [
+        "tartre",
+        "gingivite",
+        "abcès"
+      ],
+      "explanation": "Les bactéries de la bouche transforment le sucre en acides, qui attaquent ensuite la dent.",
+      "wikipedia": "Carie dentaire"
+    },
+    {
+      "id": "sciences-a054",
+      "difficulty": 1,
+      "question": "Quel minéral, abondant dans le lait, fortifie les os ?",
+      "answer": "calcium",
+      "accept": [],
+      "choices": [
+        "fer",
+        "magnésium",
+        "potassium"
+      ],
+      "explanation": "Presque tout le calcium de notre corps, environ 99 %, se trouve dans les os et les dents.",
+      "wikipedia": "Calcium"
+    },
+    {
+      "id": "sciences-a055",
+      "difficulty": 1,
+      "question": "Quelle vitamine fait la réputation des oranges et des kiwis ?",
+      "answer": "vitamine C",
+      "accept": [
+        "C"
+      ],
+      "choices": [
+        "vitamine A",
+        "vitamine D",
+        "vitamine B"
+      ],
+      "explanation": "Son nom savant, acide ascorbique, signifie « contre le scorbut ».",
+      "wikipedia": "Vitamine C"
+    },
+    {
+      "id": "sciences-a056",
+      "difficulty": 2,
+      "question": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+      "answer": "D",
+      "accept": [
+        "vitamine D"
+      ],
+      "choices": [
+        "C",
+        "A",
+        "E"
+      ],
+      "explanation": "Elle aide à fixer le calcium sur les os : en manquer provoque chez l'enfant le rachitisme.",
+      "wikipedia": "Vitamine D"
+    },
+    {
+      "id": "sciences-a057",
+      "difficulty": 3,
+      "question": "Quelle maladie des marins était due au manque de vitamine C ?",
+      "answer": "scorbut",
+      "accept": [],
+      "choices": [
+        "choléra",
+        "typhus",
+        "rachitisme"
+      ],
+      "explanation": "La marine anglaise l'a combattu en distribuant du jus de citron à ses équipages.",
+      "wikipedia": "Scorbut"
+    },
+    {
+      "id": "sciences-a058",
+      "difficulty": 1,
+      "question": "Combien de fruits et légumes par jour est-il recommandé de manger ?",
+      "answer": "cinq",
+      "accept": [
+        "5"
+      ],
+      "choices": [
+        "trois",
+        "sept",
+        "dix"
+      ],
+      "explanation": "Ce repère vient d'un programme de santé publique lancé en France en 2001.",
+      "wikipedia": "Programme national nutrition santé"
+    },
+    {
+      "id": "sciences-a059",
+      "difficulty": 1,
+      "question": "Quelle substance du tabac rend les fumeurs dépendants ?",
+      "answer": "nicotine",
+      "accept": [],
+      "choices": [
+        "goudron",
+        "caféine",
+        "monoxyde de carbone"
+      ],
+      "explanation": "Elle doit son nom à Jean Nicot, qui introduisit le tabac à la cour de France au XVIe siècle.",
+      "wikipedia": "Nicotine"
+    },
+    {
+      "id": "sciences-a060",
+      "difficulty": 2,
+      "question": "Que mesure-t-on en calories ?",
+      "answer": "énergie",
+      "accept": [
+        "l'énergie"
+      ],
+      "choices": [
+        "poids",
+        "graisse",
+        "sucre"
+      ],
+      "explanation": "À l'origine, une calorie est l'énergie nécessaire pour réchauffer d'un degré un gramme d'eau.",
+      "wikipedia": "Calorie"
+    },
+    {
+      "id": "sciences-a061",
+      "difficulty": 2,
+      "question": "Quelle est la boisson la plus bue dans le monde après l'eau ?",
+      "answer": "thé",
+      "accept": [],
+      "choices": [
+        "café",
+        "bière",
+        "lait"
+      ],
+      "explanation": "Selon la légende, un empereur chinois l'aurait découvert quand des feuilles sont tombées dans son eau chaude.",
+      "wikipedia": "Thé"
+    },
+    {
+      "id": "sciences-a062",
+      "difficulty": 1,
+      "question": "Quelle maladie, qui porte le nom d'un médecin allemand, efface peu à peu la mémoire ?",
+      "answer": "Alzheimer",
+      "accept": [
+        "maladie d'Alzheimer"
+      ],
+      "choices": [
+        "Parkinson",
+        "Charcot",
+        "Huntington"
+      ],
+      "explanation": "Le docteur Alois Alzheimer l'a décrite pour la première fois en 1906.",
+      "wikipedia": "Maladie d'Alzheimer"
+    },
+    {
+      "id": "sciences-a063",
+      "difficulty": 2,
+      "question": "Quelle maladie du cerveau est connue pour les tremblements qu'elle provoque ?",
+      "answer": "Parkinson",
+      "accept": [
+        "maladie de Parkinson"
+      ],
+      "choices": [
+        "Alzheimer",
+        "Charcot",
+        "épilepsie"
+      ],
+      "explanation": "Le boxeur Mohamed Ali et l'acteur Michael J. Fox en ont été atteints.",
+      "wikipedia": "Maladie de Parkinson"
+    },
+    {
+      "id": "sciences-a064",
+      "difficulty": 1,
+      "question": "Quelle maladie oblige à surveiller son taux de sucre dans le sang ?",
+      "answer": "diabète",
+      "accept": [],
+      "choices": [
+        "hypertension",
+        "anémie",
+        "hémophilie"
+      ],
+      "explanation": "Avant la découverte de l'insuline, en 1921, le diabète de l'enfant était mortel.",
+      "wikipedia": "Diabète sucré"
+    },
+    {
+      "id": "sciences-a065",
+      "difficulty": 2,
+      "question": "Quelle maladie infantile couvre la peau de boutons qui démangent ?",
+      "answer": "varicelle",
+      "accept": [],
+      "choices": [
+        "rougeole",
+        "rubéole",
+        "scarlatine"
+      ],
+      "explanation": "Le virus reste ensuite endormi dans le corps et peut se réveiller bien plus tard sous forme de zona.",
+      "wikipedia": "Varicelle"
+    },
+    {
+      "id": "sciences-a066",
+      "difficulty": 2,
+      "question": "Quelle maladie fait gonfler les joues des enfants ?",
+      "answer": "oreillons",
+      "accept": [],
+      "choices": [
+        "rougeole",
+        "coqueluche",
+        "scarlatine"
+      ],
+      "explanation": "C'est le O du vaccin ROR, avec la rougeole et la rubéole.",
+      "wikipedia": "Oreillons"
+    },
+    {
+      "id": "sciences-a067",
+      "difficulty": 2,
+      "question": "Quelle maladie tropicale très meurtrière est transmise par le moustique anophèle ?",
+      "answer": "paludisme",
+      "accept": [
+        "malaria"
+      ],
+      "choices": [
+        "dengue",
+        "fièvre jaune",
+        "chikungunya"
+      ],
+      "explanation": "Son nom vient du latin palus, le marais ; son autre nom, malaria, signifie « mauvais air » en italien.",
+      "wikipedia": "Paludisme"
+    },
+    {
+      "id": "sciences-a068",
+      "difficulty": 2,
+      "question": "Quelle maladie peut-on attraper après une morsure de tique en forêt ?",
+      "answer": "maladie de Lyme",
+      "accept": [
+        "Lyme",
+        "borréliose"
+      ],
+      "choices": [
+        "rage",
+        "tétanos",
+        "paludisme"
+      ],
+      "explanation": "Lyme est une petite ville des États-Unis où la maladie a été identifiée dans les années 1970.",
+      "wikipedia": "Maladie de Lyme"
+    },
+    {
+      "id": "sciences-a069",
+      "difficulty": 1,
+      "question": "Quelle maladie mortelle peut être transmise par la morsure d'un chien ou d'un renard ?",
+      "answer": "rage",
+      "accept": [],
+      "choices": [
+        "tétanos",
+        "peste",
+        "gale"
+      ],
+      "explanation": "Elle tue encore des dizaines de milliers de personnes chaque année dans le monde.",
+      "wikipedia": "Rage (maladie)"
+    },
+    {
+      "id": "sciences-a070",
+      "difficulty": 2,
+      "question": "Quelle maladie redoute-t-on après s'être blessé avec un clou rouillé ?",
+      "answer": "tétanos",
+      "accept": [],
+      "choices": [
+        "rage",
+        "gangrène",
+        "septicémie"
+      ],
+      "explanation": "La rouille n'y est pour rien : la bactérie responsable vit dans la terre et entre par la plaie.",
+      "wikipedia": "Tétanos"
+    },
+    {
+      "id": "sciences-a071",
+      "difficulty": 2,
+      "question": "Quel pays a donné son nom à la terrible grippe de 1918 ?",
+      "answer": "Espagne",
+      "accept": [],
+      "choices": [
+        "Russie",
+        "Chine",
+        "Portugal"
+      ],
+      "explanation": "Elle ne venait pas d'Espagne : ce pays neutre était simplement le seul à en parler librement en pleine guerre.",
+      "wikipedia": "Grippe espagnole"
+    },
+    {
+      "id": "sciences-a072",
+      "difficulty": 1,
+      "question": "Quelle maladie apparue en Chine fin 2019 a provoqué des confinements dans le monde entier ?",
+      "answer": "Covid-19",
+      "accept": [
+        "Covid",
+        "coronavirus",
+        "Covid 19"
+      ],
+      "choices": [
+        "grippe aviaire",
+        "SRAS",
+        "Ebola"
+      ],
+      "explanation": "Le 19 de son nom rappelle l'année de son apparition, 2019.",
+      "wikipedia": "Covid-19"
+    },
+    {
+      "id": "sciences-a073",
+      "difficulty": 2,
+      "question": "Quel sigle de trois lettres désigne le virus du sida ?",
+      "answer": "VIH",
+      "accept": [
+        "HIV"
+      ],
+      "choices": [
+        "HPV",
+        "VHB",
+        "BCG"
+      ],
+      "explanation": "Il a été isolé en 1983 à l'Institut Pasteur, ce qui a valu un prix Nobel à deux chercheurs français.",
+      "wikipedia": "Virus de l'immunodéficience humaine"
+    },
+    {
+      "id": "sciences-a074",
+      "difficulty": 3,
+      "question": "Quelle maladie est la seule à avoir été éradiquée grâce à la vaccination ?",
+      "answer": "variole",
+      "accept": [],
+      "choices": [
+        "polio",
+        "peste",
+        "tuberculose"
+      ],
+      "explanation": "L'OMS a officiellement déclaré sa disparition en 1980.",
+      "wikipedia": "Variole"
+    },
+    {
+      "id": "sciences-a075",
+      "difficulty": 2,
+      "question": "Quelle maladie respiratoire soulage-t-on avec de la Ventoline ?",
+      "answer": "asthme",
+      "accept": [],
+      "choices": [
+        "bronchite",
+        "pneumonie",
+        "apnée du sommeil"
+      ],
+      "explanation": "Le mot vient du grec et signifie « respiration difficile ».",
+      "wikipedia": "Asthme"
+    },
+    {
+      "id": "sciences-a076",
+      "difficulty": 2,
+      "question": "Quel crustacé a donné son nom au cancer ?",
+      "answer": "crabe",
+      "accept": [],
+      "choices": [
+        "homard",
+        "écrevisse",
+        "crevette"
+      ],
+      "explanation": "Cancer signifie « crabe » en latin : certaines tumeurs évoquaient l'animal et ses pattes.",
+      "wikipedia": "Cancer"
+    },
+    {
+      "id": "sciences-a077",
+      "difficulty": 1,
+      "question": "Quel traitement du cancer fait souvent tomber les cheveux ?",
+      "answer": "chimiothérapie",
+      "accept": [
+        "chimio"
+      ],
+      "choices": [
+        "radiothérapie",
+        "dialyse",
+        "immunothérapie"
+      ],
+      "explanation": "Les cheveux repoussent après la fin du traitement.",
+      "wikipedia": "Chimiothérapie"
+    },
+    {
+      "id": "sciences-a078",
+      "difficulty": 1,
+      "question": "De quelle couleur est le ruban de la lutte contre le cancer du sein ?",
+      "answer": "rose",
+      "accept": [],
+      "choices": [
+        "rouge",
+        "bleu",
+        "violet"
+      ],
+      "explanation": "Chaque année, le mois d'octobre lui est consacré : c'est « Octobre rose ».",
+      "wikipedia": "Octobre rose"
+    },
+    {
+      "id": "sciences-a079",
+      "difficulty": 2,
+      "question": "Quel insecte africain transmet la maladie du sommeil ?",
+      "answer": "mouche tsé-tsé",
+      "accept": [
+        "tsé-tsé",
+        "mouche tsé tsé",
+        "glossine"
+      ],
+      "choices": [
+        "moustique tigre",
+        "taon",
+        "frelon"
+      ],
+      "explanation": "Elle se nourrit de sang, comme le moustique.",
+      "wikipedia": "Mouche tsé-tsé"
+    },
+    {
+      "id": "sciences-a080",
+      "difficulty": 1,
+      "question": "Quel félin a donné son nom au moustique rayé arrivé en France dans les années 2000 ?",
+      "answer": "tigre",
+      "accept": [
+        "moustique tigre"
+      ],
+      "choices": [
+        "léopard",
+        "guépard",
+        "panthère"
+      ],
+      "explanation": "Venu d'Asie, il peut transmettre la dengue et le chikungunya.",
+      "wikipedia": "Aedes albopictus"
+    },
+    {
+      "id": "sciences-a081",
+      "difficulty": 2,
+      "question": "Combien de jours durait à l'origine une quarantaine ?",
+      "answer": "40",
+      "accept": [
+        "quarante"
+      ],
+      "choices": [
+        "14",
+        "15",
+        "30"
+      ],
+      "explanation": "On isolait ainsi les navires venus de régions touchées par la peste.",
+      "wikipedia": "Quarantaine"
+    },
+    {
+      "id": "sciences-a082",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on une personne qui se croit toujours malade ?",
+      "answer": "hypocondriaque",
+      "accept": [
+        "hypocondre",
+        "malade imaginaire"
+      ],
+      "choices": [
+        "mythomane",
+        "paranoïaque",
+        "insomniaque"
+      ],
+      "explanation": "C'est le sujet du « Malade imaginaire », la dernière pièce de Molière.",
+      "wikipedia": "Hypocondrie"
+    },
+    {
+      "id": "sciences-a083",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on une personne qui marche en dormant ?",
+      "answer": "somnambule",
+      "accept": [],
+      "choices": [
+        "insomniaque",
+        "noctambule",
+        "narcoleptique"
+      ],
+      "explanation": "Le somnambulisme touche surtout les enfants et disparaît le plus souvent à l'adolescence.",
+      "wikipedia": "Somnambulisme"
+    },
+    {
+      "id": "sciences-a084",
+      "difficulty": 1,
+      "question": "Quel réflexe réputé contagieux fait ouvrir grand la bouche ?",
+      "answer": "bâillement",
+      "accept": [
+        "bâiller",
+        "bâillements"
+      ],
+      "choices": [
+        "éternuement",
+        "hoquet",
+        "toux"
+      ],
+      "explanation": "On bâille déjà dans le ventre de sa mère.",
+      "wikipedia": "Bâillement"
+    },
+    {
+      "id": "sciences-a085",
+      "difficulty": 1,
+      "question": "Quelle est la température normale du corps humain, en degrés Celsius ?",
+      "answer": "37",
+      "accept": [
+        "37 degrés",
+        "trente-sept"
+      ],
+      "choices": [
+        "36",
+        "38",
+        "35"
+      ],
+      "explanation": "À partir de 38 °C, on parle de fièvre.",
+      "wikipedia": "Température corporelle humaine"
+    },
+    {
+      "id": "sciences-a086",
+      "difficulty": 2,
+      "question": "Contre quelle maladie le vaccin BCG protège-t-il ?",
+      "answer": "tuberculose",
+      "accept": [],
+      "choices": [
+        "tétanos",
+        "polio",
+        "diphtérie"
+      ],
+      "explanation": "Les lettres C et G sont les initiales de ses inventeurs français, Calmette et Guérin.",
+      "wikipedia": "Vaccin bilié de Calmette et Guérin"
+    },
+    {
+      "id": "sciences-a087",
+      "difficulty": 2,
+      "question": "Quel premier antibiotique Alexander Fleming a-t-il découvert grâce à une moisissure ?",
+      "answer": "pénicilline",
+      "accept": [],
+      "choices": [
+        "aspirine",
+        "morphine",
+        "cortisone"
+      ],
+      "explanation": "Il l'a découverte par hasard en 1928 : une moisissure avait contaminé une de ses cultures de bactéries.",
+      "wikipedia": "Pénicilline"
+    },
+    {
+      "id": "sciences-a088",
+      "difficulty": 2,
+      "question": "Contre quels microbes les antibiotiques sont-ils efficaces ?",
+      "answer": "bactéries",
+      "accept": [
+        "bactérie"
+      ],
+      "choices": [
+        "virus",
+        "champignons",
+        "parasites"
+      ],
+      "explanation": "Ils ne peuvent rien contre les virus, d'où le slogan « Les antibiotiques, c'est pas automatique ».",
+      "wikipedia": "Antibiotique"
+    },
+    {
+      "id": "sciences-a089",
+      "difficulty": 2,
+      "question": "Quel médicament très courant vient à l'origine de l'écorce de saule ?",
+      "answer": "aspirine",
+      "accept": [],
+      "choices": [
+        "paracétamol",
+        "morphine",
+        "quinine"
+      ],
+      "explanation": "Le laboratoire allemand Bayer l'a commercialisée en 1899.",
+      "wikipedia": "Acide acétylsalicylique"
+    },
+    {
+      "id": "sciences-a090",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un faux médicament qui soulage parce que le patient y croit ?",
+      "answer": "placebo",
+      "accept": [],
+      "choices": [
+        "générique",
+        "antidote",
+        "sérum"
+      ],
+      "explanation": "Le mot signifie « je plairai » en latin.",
+      "wikipedia": "Placebo"
+    },
+    {
+      "id": "sciences-a091",
+      "difficulty": 1,
+      "question": "Quelle médecine chinoise utilise de fines aiguilles ?",
+      "answer": "acupuncture",
+      "accept": [
+        "acuponcture"
+      ],
+      "choices": [
+        "homéopathie",
+        "ostéopathie",
+        "hypnose"
+      ],
+      "explanation": "Son nom vient du latin acus, l'aiguille.",
+      "wikipedia": "Acupuncture"
+    },
+    {
+      "id": "sciences-a092",
+      "difficulty": 2,
+      "question": "Quel médecin grec a donné son nom au serment des médecins ?",
+      "answer": "Hippocrate",
+      "accept": [],
+      "choices": [
+        "Socrate",
+        "Galien",
+        "Aristote"
+      ],
+      "explanation": "Ce médecin de l'Antiquité est considéré comme le père de la médecine.",
+      "wikipedia": "Serment d'Hippocrate"
+    },
+    {
+      "id": "sciences-a093",
+      "difficulty": 2,
+      "question": "Quel animal s'enroule autour du caducée des médecins ?",
+      "answer": "serpent",
+      "accept": [],
+      "choices": [
+        "dragon",
+        "lézard",
+        "anguille"
+      ],
+      "explanation": "C'est le serpent du bâton d'Asclépios, le dieu grec de la médecine.",
+      "wikipedia": "Caducée"
+    },
+    {
+      "id": "sciences-a094",
+      "difficulty": 1,
+      "question": "De quelle couleur est la croix des pharmacies en France ?",
+      "answer": "verte",
+      "accept": [
+        "vert"
+      ],
+      "choices": [
+        "rouge",
+        "bleue",
+        "blanche"
+      ],
+      "explanation": "La croix rouge, elle, est réservée à la Croix-Rouge.",
+      "wikipedia": "Croix verte"
+    },
+    {
+      "id": "sciences-a095",
+      "difficulty": 1,
+      "question": "Quel numéro compose-t-on pour appeler le SAMU ?",
+      "answer": "15",
+      "accept": [
+        "quinze",
+        "le 15"
+      ],
+      "choices": [
+        "18",
+        "17",
+        "112"
+      ],
+      "explanation": "Le 18 appelle les pompiers et le 17 la police.",
+      "wikipedia": "Service d'aide médicale urgente"
+    },
+    {
+      "id": "sciences-a096",
+      "difficulty": 1,
+      "question": "Quel examen permet de voir le bébé dans le ventre de sa mère ?",
+      "answer": "échographie",
+      "accept": [
+        "écho"
+      ],
+      "choices": [
+        "radiographie",
+        "IRM",
+        "scanner"
+      ],
+      "explanation": "Elle utilise des ultrasons, sur le même principe que le sonar des sous-marins.",
+      "wikipedia": "Échographie"
+    },
+    {
+      "id": "sciences-a097",
+      "difficulty": 1,
+      "question": "Combien de mois dure une grossesse ?",
+      "answer": "neuf",
+      "accept": [
+        "9",
+        "neuf mois",
+        "9 mois"
+      ],
+      "choices": [
+        "huit",
+        "dix",
+        "sept"
+      ],
+      "explanation": "Les médecins comptent plutôt en semaines : environ 41 depuis les dernières règles.",
+      "wikipedia": "Grossesse"
+    },
+    {
+      "id": "sciences-a098",
+      "difficulty": 1,
+      "question": "Quelle opération permet de faire naître un bébé en ouvrant le ventre de la mère ?",
+      "answer": "césarienne",
+      "accept": [],
+      "choices": [
+        "péridurale",
+        "épisiotomie",
+        "forceps"
+      ],
+      "explanation": "Contrairement à la légende, Jules César n'est sans doute pas né de cette façon.",
+      "wikipedia": "Césarienne"
+    },
+    {
+      "id": "sciences-a099",
+      "difficulty": 1,
+      "question": "Quel professionnel de santé accompagne les femmes pendant l'accouchement ?",
+      "answer": "sage-femme",
+      "accept": [
+        "sage femme",
+        "maïeuticien"
+      ],
+      "choices": [
+        "infirmière",
+        "puéricultrice",
+        "aide-soignante"
+      ],
+      "explanation": "Un homme qui exerce ce métier s'appelle aussi sage-femme, ou maïeuticien.",
+      "wikipedia": "Sage-femme"
+    },
+    {
+      "id": "sciences-a100",
+      "difficulty": 1,
+      "question": "Quel médecin soigne les enfants ?",
+      "answer": "pédiatre",
+      "accept": [],
+      "choices": [
+        "podologue",
+        "gériatre",
+        "généraliste"
+      ],
+      "explanation": "Le mot vient du grec pais, l'enfant : rien à voir avec les pieds, qui sont l'affaire du podologue.",
+      "wikipedia": "Pédiatrie"
+    },
+    {
+      "id": "sciences-a101",
+      "difficulty": 1,
+      "question": "Quel médecin endort les patients avant une opération ?",
+      "answer": "anesthésiste",
+      "accept": [],
+      "choices": [
+        "chirurgien",
+        "radiologue",
+        "urgentiste"
+      ],
+      "explanation": "Avant l'invention de l'anesthésie, au XIXe siècle, on opérait les patients éveillés.",
+      "wikipedia": "Anesthésie"
+    },
+    {
+      "id": "sciences-a102",
+      "difficulty": 3,
+      "question": "Dans quel pays a eu lieu la première greffe du cœur, en 1967 ?",
+      "answer": "Afrique du Sud",
+      "accept": [],
+      "choices": [
+        "États-Unis",
+        "France",
+        "Royaume-Uni"
+      ],
+      "explanation": "Le chirurgien Christiaan Barnard l'a réalisée au Cap ; son patient a survécu dix-huit jours.",
+      "wikipedia": "Christiaan Barnard"
+    },
+    {
+      "id": "sciences-a103",
+      "difficulty": 3,
+      "question": "Combien de chromosomes contient une cellule humaine ?",
+      "answer": "46",
+      "accept": [
+        "quarante-six"
+      ],
+      "choices": [
+        "23",
+        "44",
+        "48"
+      ],
+      "explanation": "Ils vont par paires : 23 viennent de la mère et 23 du père.",
+      "wikipedia": "Chromosome"
+    },
+    {
+      "id": "sciences-a104",
+      "difficulty": 1,
+      "question": "Quelle molécule en forme de double hélice porte notre patrimoine génétique ?",
+      "answer": "ADN",
+      "accept": [
+        "acide désoxyribonucléique"
+      ],
+      "choices": [
+        "ARN",
+        "OGM",
+        "ATP"
+      ],
+      "explanation": "Sa structure en double hélice a été découverte en 1953.",
+      "wikipedia": "Acide désoxyribonucléique"
+    },
+    {
+      "id": "sciences-a105",
+      "difficulty": 2,
+      "question": "Quel médecin provençal du XVIe siècle est resté célèbre pour ses prophéties ?",
+      "answer": "Nostradamus",
+      "accept": [],
+      "choices": [
+        "Paracelse",
+        "Rabelais",
+        "Ambroise Paré"
+      ],
+      "explanation": "Apothicaire de formation, il a soigné des malades de la peste avant de publier ses prophéties.",
+      "wikipedia": "Nostradamus"
+    },
+    {
+      "id": "sciences-a106",
+      "difficulty": 2,
+      "question": "Quel médecin autrichien a inventé la psychanalyse ?",
+      "answer": "Freud",
+      "accept": [
+        "Sigmund Freud"
+      ],
+      "choices": [
+        "Jung",
+        "Lacan",
+        "Pavlov"
+      ],
+      "explanation": "Il recevait ses patients à Vienne, allongés sur un divan devenu célèbre.",
+      "wikipedia": "Sigmund Freud"
+    },
+    {
+      "id": "sciences-a107",
+      "difficulty": 2,
+      "question": "Quel animal Pavlov faisait-il saliver au son d'une cloche ?",
+      "answer": "chien",
+      "accept": [
+        "chiens"
+      ],
+      "choices": [
+        "chat",
+        "singe",
+        "souris"
+      ],
+      "explanation": "Ces expériences sont si célèbres qu'on parle encore de « réflexe de Pavlov ».",
+      "wikipedia": "Ivan Pavlov"
+    },
+    {
+      "id": "sciences-a108",
+      "difficulty": 1,
+      "question": "Quelle émission télévisée collecte chaque année des dons contre les maladies génétiques ?",
+      "answer": "Téléthon",
+      "accept": [],
+      "choices": [
+        "Sidaction",
+        "Pièces jaunes",
+        "Enfoirés"
+      ],
+      "explanation": "Son nom est la contraction de télévision et de marathon.",
+      "wikipedia": "Téléthon"
+    },
+    {
+      "id": "sciences-a109",
+      "difficulty": 1,
+      "question": "Comment s'appelle la carte verte de l'Assurance maladie ?",
+      "answer": "carte Vitale",
+      "accept": [
+        "Vitale"
+      ],
+      "choices": [
+        "carte Santé",
+        "carte Sésame",
+        "carte Mutuelle"
+      ],
+      "explanation": "Elle a été lancée en 1998 et a remplacé peu à peu les feuilles de soins en papier.",
+      "wikipedia": "Carte Vitale"
+    },
+    {
+      "id": "sciences-a110",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on une personne aussi habile de la main gauche que de la droite ?",
+      "answer": "ambidextre",
+      "accept": [],
+      "choices": [
+        "gaucher",
+        "droitier",
+        "bilingue"
+      ],
+      "explanation": "Les vrais ambidextres sont très rares.",
+      "wikipedia": "Ambidextrie"
+    }
+  ]
+}

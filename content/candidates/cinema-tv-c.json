@@ -1,0 +1,2808 @@
+{
+  "category": "cinema-tv",
+  "questions": [
+    {
+      "id": "cinema-tv-c001",
+      "difficulty": 1,
+      "question": "Dans quelle ville américaine vivent les amis de la série « Friends » ?",
+      "answer": "New York",
+      "accept": [
+        "New-York"
+      ],
+      "choices": [
+        "Los Angeles",
+        "Chicago",
+        "Boston"
+      ],
+      "explanation": "Les amis se retrouvent presque chaque jour sur le canapé du même café, le Central Perk.",
+      "wikipedia": "Friends"
+    },
+    {
+      "id": "cinema-tv-c002",
+      "difficulty": 2,
+      "question": "Combien d'amis forment la bande de la série « Friends » ?",
+      "answer": "six",
+      "accept": [
+        "6"
+      ],
+      "choices": [
+        "cinq",
+        "quatre",
+        "sept"
+      ],
+      "explanation": "Trois filles et trois garçons : Rachel, Monica, Phoebe, Ross, Chandler et Joey.",
+      "wikipedia": "Friends"
+    },
+    {
+      "id": "cinema-tv-c003",
+      "difficulty": 2,
+      "question": "Quel est le prénom du personnage joué par Jennifer Aniston dans « Friends » ?",
+      "answer": "Rachel",
+      "accept": [],
+      "choices": [
+        "Monica",
+        "Phoebe",
+        "Carrie"
+      ],
+      "explanation": "Rachel débarque dans le premier épisode en robe de mariée, après avoir abandonné son fiancé devant l'autel.",
+      "wikipedia": "Rachel Green"
+    },
+    {
+      "id": "cinema-tv-c004",
+      "difficulty": 1,
+      "question": "Quel est le prénom du père de famille dans « Les Simpson » ?",
+      "answer": "Homer",
+      "accept": [],
+      "choices": [
+        "Bart",
+        "Ned",
+        "Peter"
+      ],
+      "explanation": "Matt Groening a donné à ses personnages les prénoms de sa propre famille : son père s'appelait Homer et sa mère Margaret.",
+      "wikipedia": "Les Simpson"
+    },
+    {
+      "id": "cinema-tv-c005",
+      "difficulty": 2,
+      "question": "Dans quelle ville vit la famille Simpson ?",
+      "answer": "Springfield",
+      "accept": [],
+      "choices": [
+        "South Park",
+        "Smallville",
+        "Sunnydale"
+      ],
+      "explanation": "Homer y travaille à la centrale nucléaire, où il est chargé… de la sécurité.",
+      "wikipedia": "Springfield (Les Simpson)"
+    },
+    {
+      "id": "cinema-tv-c006",
+      "difficulty": 1,
+      "question": "De quelle pâtisserie ronde et trouée Homer Simpson raffole-t-il ?",
+      "answer": "donut",
+      "accept": [
+        "donuts",
+        "beignet",
+        "beignets",
+        "doughnut"
+      ],
+      "choices": [
+        "cookie",
+        "muffin",
+        "bagel"
+      ],
+      "explanation": "Homer accompagne souvent ses donuts d'une bière Duff et de son célèbre « D'oh ! ».",
+      "wikipedia": "Homer Simpson"
+    },
+    {
+      "id": "cinema-tv-c007",
+      "difficulty": 1,
+      "question": "Quel lieutenant de police à l'imperméable froissé est joué par Peter Falk ?",
+      "answer": "Columbo",
+      "accept": [
+        "Colombo"
+      ],
+      "choices": [
+        "Kojak",
+        "Derrick",
+        "Maigret"
+      ],
+      "explanation": "Dans cette série, le téléspectateur connaît le coupable dès le début : le suspense, c'est de voir comment il sera démasqué.",
+      "wikipedia": "Columbo"
+    },
+    {
+      "id": "cinema-tv-c008",
+      "difficulty": 3,
+      "question": "Dans « Columbo », quel proche dont le lieutenant parle sans cesse n'apparaît jamais à l'écran ?",
+      "answer": "sa femme",
+      "accept": [
+        "femme",
+        "son épouse",
+        "épouse",
+        "madame Columbo"
+      ],
+      "choices": [
+        "son frère",
+        "son chef",
+        "son fils"
+      ],
+      "explanation": "Le lieutenant roule dans une vieille Peugeot 403 cabriolet, aussi fatiguée que son imperméable.",
+      "wikipedia": "Columbo"
+    },
+    {
+      "id": "cinema-tv-c009",
+      "difficulty": 1,
+      "question": "Dans la série « Dallas », quelle richesse a fait la fortune de la famille Ewing ?",
+      "answer": "pétrole",
+      "accept": [
+        "le pétrole",
+        "or noir"
+      ],
+      "choices": [
+        "bétail",
+        "or",
+        "coton"
+      ],
+      "explanation": "Les Ewing vivent au ranch de Southfork, et le cruel J.R. est resté l'un des plus célèbres méchants de la télévision.",
+      "wikipedia": "Dallas (série télévisée, 1978)"
+    },
+    {
+      "id": "cinema-tv-c010",
+      "difficulty": 1,
+      "question": "Quel héros de série se sort de tout avec son couteau suisse et un peu de bricolage ?",
+      "answer": "MacGyver",
+      "accept": [
+        "Mac Gyver",
+        "McGyver"
+      ],
+      "choices": [
+        "Magnum",
+        "Columbo",
+        "Rick Hunter"
+      ],
+      "explanation": "MacGyver déteste les armes à feu : il préfère un trombone, du chewing-gum ou du ruban adhésif.",
+      "wikipedia": "MacGyver"
+    },
+    {
+      "id": "cinema-tv-c011",
+      "difficulty": 2,
+      "question": "Dans quel État américain le détective Magnum mène-t-il ses enquêtes ?",
+      "answer": "Hawaï",
+      "accept": [
+        "Hawaii"
+      ],
+      "choices": [
+        "Floride",
+        "Californie",
+        "Texas"
+      ],
+      "explanation": "Tom Selleck, sa moustache et sa chemise à fleurs y roulent dans une Ferrari rouge qui n'est même pas à lui.",
+      "wikipedia": "Magnum (série télévisée, 1980)"
+    },
+    {
+      "id": "cinema-tv-c012",
+      "difficulty": 2,
+      "question": "Dans la série « K 2000 », comment s'appelle la voiture qui parle ?",
+      "answer": "KITT",
+      "accept": [
+        "K.I.T.T.",
+        "Kit",
+        "Kitt"
+      ],
+      "choices": [
+        "Herbie",
+        "Flash",
+        "Bumblebee"
+      ],
+      "explanation": "KITT est une Pontiac Trans Am noire, reconnaissable à la lumière rouge qui balaie son capot.",
+      "wikipedia": "K 2000"
+    },
+    {
+      "id": "cinema-tv-c013",
+      "difficulty": 2,
+      "question": "Quel acteur a été la vedette de « K 2000 » puis d'« Alerte à Malibu » ?",
+      "answer": "David Hasselhoff",
+      "accept": [],
+      "choices": [
+        "Tom Selleck",
+        "Don Johnson",
+        "Chuck Norris"
+      ],
+      "explanation": "David Hasselhoff est aussi chanteur, et il a connu un immense succès en Allemagne.",
+      "wikipedia": "David Hasselhoff"
+    },
+    {
+      "id": "cinema-tv-c014",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les maillots de bain des sauveteurs d'« Alerte à Malibu » ?",
+      "answer": "rouge",
+      "accept": [
+        "rouges"
+      ],
+      "choices": [
+        "orange",
+        "bleu",
+        "jaune"
+      ],
+      "explanation": "La série a fait de Pamela Anderson une star mondiale.",
+      "wikipedia": "Alerte à Malibu"
+    },
+    {
+      "id": "cinema-tv-c015",
+      "difficulty": 1,
+      "question": "Dans « Game of Thrones », pour quel trône les grandes familles se déchirent-elles ?",
+      "answer": "Trône de fer",
+      "accept": [
+        "le Trône de fer"
+      ],
+      "choices": [
+        "Trône d'or",
+        "Trône de feu",
+        "Trône de glace"
+      ],
+      "explanation": "La série est adaptée des romans de l'Américain George R. R. Martin.",
+      "wikipedia": "Game of Thrones"
+    },
+    {
+      "id": "cinema-tv-c016",
+      "difficulty": 1,
+      "question": "Quels animaux fabuleux Daenerys élève-t-elle dans « Game of Thrones » ?",
+      "answer": "dragons",
+      "accept": [
+        "dragon",
+        "des dragons"
+      ],
+      "choices": [
+        "griffons",
+        "licornes",
+        "phénix"
+      ],
+      "explanation": "Ses trois dragons naissent d'œufs pétrifiés offerts en cadeau de mariage.",
+      "wikipedia": "Daenerys Targaryen"
+    },
+    {
+      "id": "cinema-tv-c017",
+      "difficulty": 2,
+      "question": "Complétez la devise de la famille Stark dans « Game of Thrones » : « L'… vient » ?",
+      "answer": "hiver",
+      "accept": [
+        "l'hiver"
+      ],
+      "choices": [
+        "orage",
+        "ennemi",
+        "heure"
+      ],
+      "explanation": "En version originale, « Winter is coming » est devenue une expression passe-partout sur Internet.",
+      "wikipedia": "Game of Thrones"
+    },
+    {
+      "id": "cinema-tv-c018",
+      "difficulty": 2,
+      "question": "Quelle matière Walter White enseigne-t-il avant de devenir trafiquant dans « Breaking Bad » ?",
+      "answer": "chimie",
+      "accept": [
+        "la chimie",
+        "physique-chimie"
+      ],
+      "choices": [
+        "physique",
+        "biologie",
+        "mathématiques"
+      ],
+      "explanation": "Pour ses trafics, ce professeur sans histoires se fait appeler Heisenberg.",
+      "wikipedia": "Breaking Bad"
+    },
+    {
+      "id": "cinema-tv-c019",
+      "difficulty": 1,
+      "question": "Sur quel accessoire le docteur House s'appuie-t-il pour marcher ?",
+      "answer": "canne",
+      "accept": [
+        "une canne"
+      ],
+      "choices": [
+        "béquilles",
+        "déambulateur",
+        "parapluie"
+      ],
+      "explanation": "Son interprète, Hugh Laurie, est britannique : il prend l'accent américain pour le rôle.",
+      "wikipedia": "Dr House"
+    },
+    {
+      "id": "cinema-tv-c020",
+      "difficulty": 3,
+      "question": "Dans quelle rue vivent les héroïnes de « Desperate Housewives » ?",
+      "answer": "Wisteria Lane",
+      "accept": [
+        "Wisteria"
+      ],
+      "choices": [
+        "Melrose Place",
+        "Sunset Boulevard",
+        "Elm Street"
+      ],
+      "explanation": "En anglais, « wisteria » désigne la glycine.",
+      "wikipedia": "Desperate Housewives"
+    },
+    {
+      "id": "cinema-tv-c021",
+      "difficulty": 1,
+      "question": "Dans la série « Lost », où échouent les survivants de l'accident d'avion ?",
+      "answer": "île",
+      "accept": [
+        "une île",
+        "île déserte",
+        "sur une île"
+      ],
+      "choices": [
+        "désert",
+        "banquise",
+        "montagne"
+      ],
+      "explanation": "Les rescapés étaient les passagers du vol Oceanic 815, parti de Sydney pour Los Angeles.",
+      "wikipedia": "Lost : Les Disparus"
+    },
+    {
+      "id": "cinema-tv-c022",
+      "difficulty": 1,
+      "question": "Quelle série espagnole met en scène des braqueurs en combinaison rouge et masque de Dalí ?",
+      "answer": "La casa de papel",
+      "accept": [
+        "Casa de papel"
+      ],
+      "choices": [
+        "Narcos",
+        "Élite",
+        "Lupin"
+      ],
+      "explanation": "La série a remis à la mode « Bella ciao », un vieux chant de résistance italien.",
+      "wikipedia": "La casa de papel"
+    },
+    {
+      "id": "cinema-tv-c023",
+      "difficulty": 2,
+      "question": "Dans « La casa de papel », de quoi les braqueurs portent-ils les noms ?",
+      "answer": "villes",
+      "accept": [
+        "noms de villes",
+        "des villes",
+        "ville",
+        "capitales"
+      ],
+      "choices": [
+        "planètes",
+        "couleurs",
+        "fleuves"
+      ],
+      "explanation": "Tokyo, Berlin, Nairobi, Rio, Denver… et à leur tête, un cerveau surnommé le Professeur.",
+      "wikipedia": "La casa de papel"
+    },
+    {
+      "id": "cinema-tv-c024",
+      "difficulty": 1,
+      "question": "De quel pays vient la série « Squid Game » ?",
+      "answer": "Corée du Sud",
+      "accept": [
+        "Corée"
+      ],
+      "choices": [
+        "Japon",
+        "Chine",
+        "Thaïlande"
+      ],
+      "explanation": "Son titre signifie « le jeu du calmar », un jeu de cour de récréation coréen.",
+      "wikipedia": "Squid Game"
+    },
+    {
+      "id": "cinema-tv-c025",
+      "difficulty": 2,
+      "question": "Dans quelle décennie se déroule la série « Stranger Things » ?",
+      "answer": "années 1980",
+      "accept": [
+        "années 80",
+        "1980",
+        "80",
+        "les années 80"
+      ],
+      "choices": [
+        "années 1970",
+        "années 1990",
+        "années 1960"
+      ],
+      "explanation": "L'histoire se passe à Hawkins, une petite ville imaginaire de l'Indiana.",
+      "wikipedia": "Stranger Things"
+    },
+    {
+      "id": "cinema-tv-c026",
+      "difficulty": 1,
+      "question": "Quelle reine d'Angleterre est l'héroïne de la série « The Crown » ?",
+      "answer": "Élisabeth II",
+      "accept": [
+        "Elizabeth II",
+        "Élisabeth",
+        "Elizabeth",
+        "Elisabeth II",
+        "Elisabeth 2"
+      ],
+      "choices": [
+        "Victoria",
+        "Élisabeth Ire",
+        "Marie Stuart"
+      ],
+      "explanation": "Trois actrices se succèdent dans le rôle au fil des saisons, à mesure que la reine vieillit.",
+      "wikipedia": "The Crown (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c027",
+      "difficulty": 2,
+      "question": "Quel acteur a été révélé par le rôle du docteur Ross dans « Urgences » ?",
+      "answer": "George Clooney",
+      "accept": [],
+      "choices": [
+        "Patrick Dempsey",
+        "Brad Pitt",
+        "Richard Gere"
+      ],
+      "explanation": "Son personnage, Doug Ross, est pédiatre aux urgences d'un hôpital de Chicago.",
+      "wikipedia": "Urgences (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c028",
+      "difficulty": 2,
+      "question": "Comment s'appelle la coéquipière de l'agent Mulder dans « X-Files » ?",
+      "answer": "Scully",
+      "accept": [
+        "Dana Scully"
+      ],
+      "choices": [
+        "Starling",
+        "Ripley",
+        "Carter"
+      ],
+      "explanation": "Elle est médecin et sceptique, lui croit aux extraterrestres : « La vérité est ailleurs ».",
+      "wikipedia": "X-Files : Aux frontières du réel"
+    },
+    {
+      "id": "cinema-tv-c029",
+      "difficulty": 1,
+      "question": "Quel justicier masqué signe ses exploits d'un Z à la pointe de l'épée ?",
+      "answer": "Zorro",
+      "accept": [],
+      "choices": [
+        "Robin des Bois",
+        "d'Artagnan",
+        "Fantômas"
+      ],
+      "explanation": "En espagnol, « zorro » signifie « renard ».",
+      "wikipedia": "Zorro"
+    },
+    {
+      "id": "cinema-tv-c030",
+      "difficulty": 1,
+      "question": "Dans la série « Zorro », quel animal est Tornado ?",
+      "answer": "cheval",
+      "accept": [
+        "un cheval",
+        "étalon"
+      ],
+      "choices": [
+        "chien",
+        "faucon",
+        "taureau"
+      ],
+      "explanation": "Sous le masque de Zorro se cache Don Diego de la Vega, un jeune noble de Californie.",
+      "wikipedia": "Zorro (série télévisée, 1957)"
+    },
+    {
+      "id": "cinema-tv-c031",
+      "difficulty": 2,
+      "question": "Quel est le nom de famille de Charles et Laura dans « La Petite Maison dans la prairie » ?",
+      "answer": "Ingalls",
+      "accept": [],
+      "choices": [
+        "Walton",
+        "Oleson",
+        "Ewing"
+      ],
+      "explanation": "La série s'inspire des souvenirs d'enfance de la vraie Laura Ingalls, devenue romancière.",
+      "wikipedia": "La Petite Maison dans la prairie (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c032",
+      "difficulty": 2,
+      "question": "Dans « Ma sorcière bien-aimée », que remue Samantha pour jeter un sort ?",
+      "answer": "nez",
+      "accept": [
+        "le nez",
+        "son nez"
+      ],
+      "choices": [
+        "oreilles",
+        "doigts",
+        "sourcils"
+      ],
+      "explanation": "Samantha a promis à son mari de vivre sans magie… promesse rarement tenue.",
+      "wikipedia": "Ma sorcière bien-aimée"
+    },
+    {
+      "id": "cinema-tv-c033",
+      "difficulty": 2,
+      "question": "Quel duo de policiers roule dans une voiture rouge à bande blanche ?",
+      "answer": "Starsky et Hutch",
+      "accept": [
+        "Starsky & Hutch",
+        "Starsky et Hutch"
+      ],
+      "choices": [
+        "Mulder et Scully",
+        "Tango et Cash",
+        "Bonnie et Clyde"
+      ],
+      "explanation": "Leur voiture est une Ford Gran Torino, et leur indicateur s'appelle Huggy les bons tuyaux.",
+      "wikipedia": "Starsky et Hutch"
+    },
+    {
+      "id": "cinema-tv-c034",
+      "difficulty": 2,
+      "question": "Quel acteur britannique joue Lord Brett Sinclair dans « Amicalement vôtre » ?",
+      "answer": "Roger Moore",
+      "accept": [],
+      "choices": [
+        "Tony Curtis",
+        "Sean Connery",
+        "Michael Caine"
+      ],
+      "explanation": "Juste après la série, Roger Moore est devenu James Bond.",
+      "wikipedia": "Amicalement vôtre"
+    },
+    {
+      "id": "cinema-tv-c035",
+      "difficulty": 1,
+      "question": "Complétez le titre de la série britannique : « Chapeau melon et bottes de… » ?",
+      "answer": "cuir",
+      "accept": [],
+      "choices": [
+        "daim",
+        "pluie",
+        "velours"
+      ],
+      "explanation": "Le chapeau melon est celui de John Steed, les bottes de cuir celles de sa partenaire Emma Peel.",
+      "wikipedia": "Chapeau melon et bottes de cuir"
+    },
+    {
+      "id": "cinema-tv-c036",
+      "difficulty": 1,
+      "question": "Dans « Star Trek », quelle partie du corps de M. Spock est pointue ?",
+      "answer": "oreilles",
+      "accept": [
+        "les oreilles",
+        "ses oreilles"
+      ],
+      "choices": [
+        "nez",
+        "dents",
+        "menton"
+      ],
+      "explanation": "Spock est à moitié humain et à moitié vulcain.",
+      "wikipedia": "Spock"
+    },
+    {
+      "id": "cinema-tv-c037",
+      "difficulty": 2,
+      "question": "Comment s'appelle le vaisseau du capitaine Kirk dans « Star Trek » ?",
+      "answer": "Enterprise",
+      "accept": [
+        "USS Enterprise",
+        "l'Enterprise"
+      ],
+      "choices": [
+        "Faucon Millenium",
+        "Nostromo",
+        "Galactica"
+      ],
+      "explanation": "Une navette spatiale de la NASA a été baptisée Enterprise en hommage à la série.",
+      "wikipedia": "Enterprise (NCC-1701)"
+    },
+    {
+      "id": "cinema-tv-c038",
+      "difficulty": 2,
+      "question": "Dans « L'Agence tous risques », par quel moyen de transport Barracuda refuse-t-il de voyager ?",
+      "answer": "avion",
+      "accept": [
+        "l'avion",
+        "en avion"
+      ],
+      "choices": [
+        "bateau",
+        "train",
+        "hélicoptère"
+      ],
+      "explanation": "Ses coéquipiers doivent l'endormir à chaque fois pour le faire embarquer.",
+      "wikipedia": "L'Agence tous risques"
+    },
+    {
+      "id": "cinema-tv-c039",
+      "difficulty": 1,
+      "question": "De quel pays vient l'inspecteur Derrick ?",
+      "answer": "Allemagne",
+      "accept": [],
+      "choices": [
+        "Autriche",
+        "Suisse",
+        "Belgique"
+      ],
+      "explanation": "Les enquêtes de l'inspecteur se déroulent à Munich.",
+      "wikipedia": "Inspecteur Derrick"
+    },
+    {
+      "id": "cinema-tv-c040",
+      "difficulty": 2,
+      "question": "Quelle friandise le lieutenant Kojak a-t-il toujours à la bouche ?",
+      "answer": "sucette",
+      "accept": [
+        "une sucette",
+        "sucettes"
+      ],
+      "choices": [
+        "chewing-gum",
+        "réglisse",
+        "caramel"
+      ],
+      "explanation": "Le lieutenant au crâne rasé est joué par Telly Savalas.",
+      "wikipedia": "Kojak"
+    },
+    {
+      "id": "cinema-tv-c041",
+      "difficulty": 1,
+      "question": "Quelle est la race du chien policier Rex ?",
+      "answer": "berger allemand",
+      "accept": [],
+      "choices": [
+        "labrador",
+        "husky",
+        "dalmatien"
+      ],
+      "explanation": "La série est autrichienne et se déroule à Vienne.",
+      "wikipedia": "Rex, chien flic"
+    },
+    {
+      "id": "cinema-tv-c042",
+      "difficulty": 1,
+      "question": "Quel animal australien est Skippy ?",
+      "answer": "kangourou",
+      "accept": [],
+      "choices": [
+        "koala",
+        "dingo",
+        "émeu"
+      ],
+      "explanation": "La série a été tournée près de Sydney, à la fin des années 1960.",
+      "wikipedia": "Skippy le kangourou"
+    },
+    {
+      "id": "cinema-tv-c043",
+      "difficulty": 2,
+      "question": "Dans quelle ville du Nevada enquêtent les premiers « Experts » de la télévision ?",
+      "answer": "Las Vegas",
+      "accept": [
+        "Vegas"
+      ],
+      "choices": [
+        "Miami",
+        "Los Angeles",
+        "Reno"
+      ],
+      "explanation": "La série a eu deux petites sœurs, situées à Miami et à Manhattan.",
+      "wikipedia": "Les Experts"
+    },
+    {
+      "id": "cinema-tv-c044",
+      "difficulty": 2,
+      "question": "Dans « Prison Break », sous quelle forme le héros cache-t-il les plans de la prison ?",
+      "answer": "tatouage",
+      "accept": [
+        "tatouages",
+        "un tatouage"
+      ],
+      "choices": [
+        "microfilm",
+        "carnet",
+        "puce"
+      ],
+      "explanation": "Michael Scofield se fait enfermer exprès, pour faire évader son frère condamné à mort.",
+      "wikipedia": "Prison Break"
+    },
+    {
+      "id": "cinema-tv-c045",
+      "difficulty": 2,
+      "question": "Quel agent est le héros de la série « 24 heures chrono » ?",
+      "answer": "Jack Bauer",
+      "accept": [
+        "Bauer"
+      ],
+      "choices": [
+        "Jason Bourne",
+        "Ethan Hunt",
+        "Jack Ryan"
+      ],
+      "explanation": "Chaque saison raconte une seule journée, heure par heure.",
+      "wikipedia": "24 Heures chrono"
+    },
+    {
+      "id": "cinema-tv-c046",
+      "difficulty": 1,
+      "question": "Quelles créatures Buffy combat-elle dans la série qui porte son nom ?",
+      "answer": "vampires",
+      "accept": [
+        "les vampires",
+        "vampire"
+      ],
+      "choices": [
+        "zombies",
+        "loups-garous",
+        "fantômes"
+      ],
+      "explanation": "Buffy est lycéenne le jour et chasseuse de démons la nuit.",
+      "wikipedia": "Buffy contre les vampires"
+    },
+    {
+      "id": "cinema-tv-c047",
+      "difficulty": 1,
+      "question": "Quelles créatures menacent les survivants de « The Walking Dead » ?",
+      "answer": "zombies",
+      "accept": [
+        "zombie",
+        "morts-vivants",
+        "rôdeurs"
+      ],
+      "choices": [
+        "vampires",
+        "loups-garous",
+        "extraterrestres"
+      ],
+      "explanation": "La série est adaptée d'une bande dessinée américaine.",
+      "wikipedia": "The Walking Dead (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c048",
+      "difficulty": 2,
+      "question": "Quel acteur a été révélé par la série « Le Prince de Bel-Air » ?",
+      "answer": "Will Smith",
+      "accept": [],
+      "choices": [
+        "Eddie Murphy",
+        "Denzel Washington",
+        "Jamie Foxx"
+      ],
+      "explanation": "Avant de devenir acteur, Will Smith était rappeur.",
+      "wikipedia": "Le Prince de Bel-Air"
+    },
+    {
+      "id": "cinema-tv-c049",
+      "difficulty": 2,
+      "question": "Quel acteur britannique incarne Mr Bean ?",
+      "answer": "Rowan Atkinson",
+      "accept": [],
+      "choices": [
+        "Hugh Laurie",
+        "Benny Hill",
+        "Hugh Grant"
+      ],
+      "explanation": "Mr Bean ne dit presque jamais un mot, et son meilleur ami est un ours en peluche.",
+      "wikipedia": "Mr Bean"
+    },
+    {
+      "id": "cinema-tv-c050",
+      "difficulty": 2,
+      "question": "Quel animal Alf, l'extraterrestre poilu de la série, rêve-t-il de manger ?",
+      "answer": "chat",
+      "accept": [
+        "chats",
+        "le chat",
+        "un chat"
+      ],
+      "choices": [
+        "hamster",
+        "perroquet",
+        "lapin"
+      ],
+      "explanation": "Alf vient de la planète Melmac et vit caché chez les Tanner.",
+      "wikipedia": "Alf (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c051",
+      "difficulty": 1,
+      "question": "Quelle plateforme américaine a produit « Stranger Things » et « Squid Game » ?",
+      "answer": "Netflix",
+      "accept": [],
+      "choices": [
+        "Amazon",
+        "Disney+",
+        "HBO"
+      ],
+      "explanation": "À ses débuts, en 1997, Netflix louait des DVD envoyés par la poste.",
+      "wikipedia": "Netflix"
+    },
+    {
+      "id": "cinema-tv-c052",
+      "difficulty": 2,
+      "question": "À quelle famille macabre appartient Mercredi, héroïne d'une série à succès ?",
+      "answer": "Addams",
+      "accept": [
+        "famille Addams",
+        "la famille Addams"
+      ],
+      "choices": [
+        "Dracula",
+        "Frankenstein",
+        "Munster"
+      ],
+      "explanation": "La famille a été inventée par un dessinateur américain qui lui a donné son nom : Charles Addams.",
+      "wikipedia": "La Famille Addams"
+    },
+    {
+      "id": "cinema-tv-c053",
+      "difficulty": 2,
+      "question": "À quel jeu l'héroïne de la série « Le Jeu de la dame » est-elle imbattable ?",
+      "answer": "échecs",
+      "accept": [
+        "les échecs",
+        "jeu d'échecs"
+      ],
+      "choices": [
+        "dames",
+        "poker",
+        "bridge"
+      ],
+      "explanation": "Après la diffusion de la série, les ventes d'échiquiers ont bondi.",
+      "wikipedia": "Le Jeu de la dame"
+    },
+    {
+      "id": "cinema-tv-c054",
+      "difficulty": 2,
+      "question": "Quel trafiquant colombien est au cœur de la série « Narcos » ?",
+      "answer": "Pablo Escobar",
+      "accept": [
+        "Escobar"
+      ],
+      "choices": [
+        "El Chapo",
+        "Tony Montana",
+        "Al Capone"
+      ],
+      "explanation": "Il dirigeait le cartel de Medellín.",
+      "wikipedia": "Narcos"
+    },
+    {
+      "id": "cinema-tv-c055",
+      "difficulty": 2,
+      "question": "Quel acteur incarne le roi Arthur dans la série « Kaamelott » ?",
+      "answer": "Alexandre Astier",
+      "accept": [
+        "Astier"
+      ],
+      "choices": [
+        "Alain Chabat",
+        "Bruno Solo",
+        "Kad Merad"
+      ],
+      "explanation": "Il est aussi l'auteur, le réalisateur et le compositeur de la musique de la série.",
+      "wikipedia": "Kaamelott"
+    },
+    {
+      "id": "cinema-tv-c056",
+      "difficulty": 1,
+      "question": "Dans quelle série Jean Dujardin et Alexandra Lamy jouent-ils Loulou et Chouchou ?",
+      "answer": "Un gars, une fille",
+      "accept": [
+        "Un gars une fille"
+      ],
+      "choices": [
+        "Scènes de ménages",
+        "Caméra Café",
+        "Nos chers voisins"
+      ],
+      "explanation": "La série est l'adaptation d'une série québécoise.",
+      "wikipedia": "Un gars, une fille (série télévisée, 1999)"
+    },
+    {
+      "id": "cinema-tv-c057",
+      "difficulty": 1,
+      "question": "Quelle série comique filme des employés de bureau depuis leur machine à café ?",
+      "answer": "Caméra Café",
+      "accept": [
+        "Camera Cafe"
+      ],
+      "choices": [
+        "Scènes de ménages",
+        "Kaamelott",
+        "Un gars, une fille"
+      ],
+      "explanation": "Bruno Solo et Yvan Le Bolloc'h y jouent Hervé Dumont et Jean-Claude Convenant.",
+      "wikipedia": "Caméra Café"
+    },
+    {
+      "id": "cinema-tv-c058",
+      "difficulty": 1,
+      "question": "Dans quelle ville se déroule le feuilleton « Plus belle la vie » ?",
+      "answer": "Marseille",
+      "accept": [],
+      "choices": [
+        "Nice",
+        "Montpellier",
+        "Toulon"
+      ],
+      "explanation": "L'action se passe dans un quartier imaginaire, le Mistral.",
+      "wikipedia": "Plus belle la vie"
+    },
+    {
+      "id": "cinema-tv-c059",
+      "difficulty": 1,
+      "question": "Quelle actrice incarne Joséphine, ange gardien ?",
+      "answer": "Mimie Mathy",
+      "accept": [
+        "Mathy"
+      ],
+      "choices": [
+        "Muriel Robin",
+        "Michèle Bernier",
+        "Chantal Ladesou"
+      ],
+      "explanation": "Joséphine claque des doigts pour apparaître, disparaître ou faire un peu de magie.",
+      "wikipedia": "Joséphine, ange gardien"
+    },
+    {
+      "id": "cinema-tv-c060",
+      "difficulty": 2,
+      "question": "Quelle actrice a incarné la commissaire Julie Lescaut ?",
+      "answer": "Véronique Genest",
+      "accept": [
+        "Genest"
+      ],
+      "choices": [
+        "Corinne Touzet",
+        "Mimie Mathy",
+        "Anny Duperey"
+      ],
+      "explanation": "La série a duré vingt-deux ans sur TF1.",
+      "wikipedia": "Julie Lescaut"
+    },
+    {
+      "id": "cinema-tv-c061",
+      "difficulty": 2,
+      "question": "Quel acteur a incarné le commissaire Navarro ?",
+      "answer": "Roger Hanin",
+      "accept": [
+        "Hanin"
+      ],
+      "choices": [
+        "Pierre Mondy",
+        "Victor Lanoux",
+        "Jean Richard"
+      ],
+      "explanation": "Roger Hanin était le beau-frère du président François Mitterrand.",
+      "wikipedia": "Navarro (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c062",
+      "difficulty": 1,
+      "question": "Quel prénom complète le titre de la sitcom des années 1990 : « … et les Garçons » ?",
+      "answer": "Hélène",
+      "accept": [
+        "Helene"
+      ],
+      "choices": [
+        "Justine",
+        "Sophie",
+        "Julie"
+      ],
+      "explanation": "Son interprète, Hélène Rollès, a aussi chanté « Je m'appelle Hélène ».",
+      "wikipedia": "Hélène et les Garçons"
+    },
+    {
+      "id": "cinema-tv-c063",
+      "difficulty": 2,
+      "question": "Dans quel lieu se déroule la série « H », avec Jamel Debbouze et Éric et Ramzy ?",
+      "answer": "hôpital",
+      "accept": [
+        "un hôpital"
+      ],
+      "choices": [
+        "hôtel",
+        "lycée",
+        "commissariat"
+      ],
+      "explanation": "Jamel y joue le standardiste et Éric un infirmier.",
+      "wikipedia": "H (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c064",
+      "difficulty": 3,
+      "question": "Quel homme politique surnommé « le Tigre » a donné son nom aux « Brigades du Tigre » ?",
+      "answer": "Clemenceau",
+      "accept": [
+        "Georges Clemenceau",
+        "Clémenceau"
+      ],
+      "choices": [
+        "Jaurès",
+        "Poincaré",
+        "Gambetta"
+      ],
+      "explanation": "Il créa en 1907 ces brigades mobiles, parmi les premiers policiers à rouler en automobile.",
+      "wikipedia": "Les Brigades du Tigre"
+    },
+    {
+      "id": "cinema-tv-c065",
+      "difficulty": 1,
+      "question": "Dans « Belle et Sébastien », quel animal est Belle ?",
+      "answer": "chien",
+      "accept": [
+        "chienne",
+        "une chienne",
+        "un chien",
+        "patou"
+      ],
+      "choices": [
+        "jument",
+        "louve",
+        "biche"
+      ],
+      "explanation": "Belle est une grande chienne blanche des Pyrénées.",
+      "wikipedia": "Belle et Sébastien"
+    },
+    {
+      "id": "cinema-tv-c066",
+      "difficulty": 1,
+      "question": "Quel gentleman cambrioleur inspire le héros d'une série à succès jouée par Omar Sy ?",
+      "answer": "Arsène Lupin",
+      "accept": [
+        "Lupin"
+      ],
+      "choices": [
+        "Fantômas",
+        "Rouletabille",
+        "Sherlock Holmes"
+      ],
+      "explanation": "Le personnage a été créé en 1905 par le romancier Maurice Leblanc.",
+      "wikipedia": "Lupin (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c067",
+      "difficulty": 2,
+      "question": "Quelle actrice joue Morgane Alvaro, l'héroïne de la série « HPI » ?",
+      "answer": "Audrey Fleurot",
+      "accept": [
+        "Fleurot"
+      ],
+      "choices": [
+        "Alexandra Lamy",
+        "Virginie Efira",
+        "Mathilde Seigner"
+      ],
+      "explanation": "Son personnage est une femme de ménage surdouée qui aide la police de Lille.",
+      "wikipedia": "HPI (série télévisée)"
+    },
+    {
+      "id": "cinema-tv-c068",
+      "difficulty": 2,
+      "question": "Quelle actrice porte la chapka de la capitaine Marleau ?",
+      "answer": "Corinne Masiero",
+      "accept": [
+        "Masiero"
+      ],
+      "choices": [
+        "Josiane Balasko",
+        "Yolande Moreau",
+        "Catherine Frot"
+      ],
+      "explanation": "Corinne Masiero est originaire du Nord.",
+      "wikipedia": "Capitaine Marleau"
+    },
+    {
+      "id": "cinema-tv-c069",
+      "difficulty": 2,
+      "question": "Comment s'appelle la nièce de l'inspecteur Gadget ?",
+      "answer": "Sophie",
+      "accept": [],
+      "choices": [
+        "Julie",
+        "Candy",
+        "Lucile"
+      ],
+      "explanation": "C'est elle qui résout les enquêtes en cachette, avec l'aide du chien Finot.",
+      "wikipedia": "Inspecteur Gadget (série télévisée d'animation, 1983)"
+    },
+    {
+      "id": "cinema-tv-c070",
+      "difficulty": 2,
+      "question": "Quel robot géant de dessin animé est piloté par Actarus ?",
+      "answer": "Goldorak",
+      "accept": [],
+      "choices": [
+        "Albator",
+        "Capitaine Flam",
+        "Bioman"
+      ],
+      "explanation": "Ses attaques se crient à pleins poumons : « Fulguropoing ! », « Astérohache ! ».",
+      "wikipedia": "Goldorak"
+    },
+    {
+      "id": "cinema-tv-c071",
+      "difficulty": 2,
+      "question": "Quel corsaire de l'espace porte un bandeau sur l'œil et une grande cape noire ?",
+      "answer": "Albator",
+      "accept": [],
+      "choices": [
+        "Capitaine Flam",
+        "Cobra",
+        "Ulysse 31"
+      ],
+      "explanation": "Son vaisseau arbore une tête de mort, comme un navire de pirates.",
+      "wikipedia": "Albator"
+    },
+    {
+      "id": "cinema-tv-c072",
+      "difficulty": 1,
+      "question": "Quel sport pratiquent Olive et Tom dans le dessin animé ?",
+      "answer": "football",
+      "accept": [
+        "foot"
+      ],
+      "choices": [
+        "basket",
+        "tennis",
+        "rugby"
+      ],
+      "explanation": "Au Japon, le dessin animé s'appelle « Captain Tsubasa ».",
+      "wikipedia": "Captain Tsubasa"
+    },
+    {
+      "id": "cinema-tv-c073",
+      "difficulty": 2,
+      "question": "Quel sport pratiquent les héros du dessin animé « Jeanne et Serge » ?",
+      "answer": "volley-ball",
+      "accept": [
+        "volley",
+        "volleyball",
+        "volley ball"
+      ],
+      "choices": [
+        "handball",
+        "tennis",
+        "basket"
+      ],
+      "explanation": "Ce dessin animé japonais a été diffusé en France sur La Cinq.",
+      "wikipedia": "Jeanne et Serge"
+    },
+    {
+      "id": "cinema-tv-c074",
+      "difficulty": 1,
+      "question": "Quelle petite orpheline vit avec son grand-père dans les montagnes suisses ?",
+      "answer": "Heidi",
+      "accept": [],
+      "choices": [
+        "Candy",
+        "Fifi Brindacier",
+        "Princesse Sarah"
+      ],
+      "explanation": "Heidi est née dans un roman de la Suissesse Johanna Spyri.",
+      "wikipedia": "Heidi"
+    },
+    {
+      "id": "cinema-tv-c075",
+      "difficulty": 1,
+      "question": "Quel insecte est Maya, l'héroïne du dessin animé ?",
+      "answer": "abeille",
+      "accept": [
+        "une abeille"
+      ],
+      "choices": [
+        "guêpe",
+        "coccinelle",
+        "fourmi"
+      ],
+      "explanation": "Maya est née en 1912 dans un roman allemand pour enfants.",
+      "wikipedia": "Maya l'abeille"
+    },
+    {
+      "id": "cinema-tv-c076",
+      "difficulty": 1,
+      "question": "Quel sorcier rêve d'attraper les Schtroumpfs ?",
+      "answer": "Gargamel",
+      "accept": [],
+      "choices": [
+        "Azraël",
+        "Merlin",
+        "Saroumane"
+      ],
+      "explanation": "Azraël, c'est le nom de son chat.",
+      "wikipedia": "Gargamel"
+    },
+    {
+      "id": "cinema-tv-c077",
+      "difficulty": 1,
+      "question": "Comment s'appelle le chat qui poursuit la souris Jerry ?",
+      "answer": "Tom",
+      "accept": [],
+      "choices": [
+        "Sylvestre",
+        "Félix",
+        "Garfield"
+      ],
+      "explanation": "Le duo a été créé en 1940 par William Hanna et Joseph Barbera.",
+      "wikipedia": "Tom et Jerry"
+    },
+    {
+      "id": "cinema-tv-c078",
+      "difficulty": 1,
+      "question": "Quel canari jaune le chat Grosminet rêve-t-il de croquer ?",
+      "answer": "Titi",
+      "accept": [],
+      "choices": [
+        "Bip Bip",
+        "Woody",
+        "Daffy"
+      ],
+      "explanation": "Sa phrase fétiche : « J'ai cru voir un 'rominet ! »",
+      "wikipedia": "Titi (Looney Tunes)"
+    },
+    {
+      "id": "cinema-tv-c079",
+      "difficulty": 1,
+      "question": "Quel animal poursuit Bip Bip dans le désert sans jamais l'attraper ?",
+      "answer": "coyote",
+      "accept": [
+        "un coyote",
+        "Vil Coyote"
+      ],
+      "choices": [
+        "renard",
+        "loup",
+        "chacal"
+      ],
+      "explanation": "Le Coyote commande tous ses pièges à la même marque, ACME, et ils se retournent toujours contre lui.",
+      "wikipedia": "Bip Bip et Coyote"
+    },
+    {
+      "id": "cinema-tv-c080",
+      "difficulty": 1,
+      "question": "Quel légume Bugs Bunny grignote-t-il en permanence ?",
+      "answer": "carotte",
+      "accept": [
+        "carottes",
+        "une carotte"
+      ],
+      "choices": [
+        "navet",
+        "poireau",
+        "radis"
+      ],
+      "explanation": "Il la croque en lançant : « Quoi de neuf, docteur ? »",
+      "wikipedia": "Bugs Bunny"
+    },
+    {
+      "id": "cinema-tv-c081",
+      "difficulty": 1,
+      "question": "Quel légume donne sa force à Popeye ?",
+      "answer": "épinards",
+      "accept": [
+        "épinard",
+        "les épinards"
+      ],
+      "choices": [
+        "brocolis",
+        "petits pois",
+        "haricots"
+      ],
+      "explanation": "Le marin les avale directement à la boîte, souvent pour sauver sa fiancée Olive.",
+      "wikipedia": "Popeye"
+    },
+    {
+      "id": "cinema-tv-c082",
+      "difficulty": 1,
+      "question": "Quel chien froussard enquête sur des fantômes avec son ami Sammy ?",
+      "answer": "Scooby-Doo",
+      "accept": [
+        "Scoubidou",
+        "Scooby Doo",
+        "Scooby"
+      ],
+      "choices": [
+        "Pluto",
+        "Droopy",
+        "Rantanplan"
+      ],
+      "explanation": "Scooby-Doo est un dogue allemand.",
+      "wikipedia": "Scooby-Doo"
+    },
+    {
+      "id": "cinema-tv-c083",
+      "difficulty": 1,
+      "question": "À quelle époque vit la famille Pierrafeu ?",
+      "answer": "Préhistoire",
+      "accept": [
+        "âge de pierre",
+        "la Préhistoire"
+      ],
+      "choices": [
+        "Antiquité",
+        "Moyen Âge",
+        "Far West"
+      ],
+      "explanation": "Le cri de joie de Fred Pierrafeu est resté célèbre : « Yabba Dabba Doo ! »",
+      "wikipedia": "Les Pierrafeu"
+    },
+    {
+      "id": "cinema-tv-c084",
+      "difficulty": 1,
+      "question": "Dans quel fruit Bob l'éponge habite-t-il, au fond de l'océan ?",
+      "answer": "ananas",
+      "accept": [
+        "un ananas"
+      ],
+      "choices": [
+        "noix de coco",
+        "citron",
+        "melon"
+      ],
+      "explanation": "Bob vit dans la ville sous-marine de Bikini Bottom.",
+      "wikipedia": "Bob l'éponge"
+    },
+    {
+      "id": "cinema-tv-c085",
+      "difficulty": 1,
+      "question": "Quel animal est Peppa, héroïne des tout-petits ?",
+      "answer": "cochon",
+      "accept": [
+        "cochonne",
+        "truie",
+        "un cochon"
+      ],
+      "choices": [
+        "lapin",
+        "mouton",
+        "hippopotame"
+      ],
+      "explanation": "Ce dessin animé britannique met aussi en scène son petit frère George.",
+      "wikipedia": "Peppa Pig"
+    },
+    {
+      "id": "cinema-tv-c086",
+      "difficulty": 2,
+      "question": "Quel héros grec voyage dans l'espace dans un dessin animé des années 1980 ?",
+      "answer": "Ulysse",
+      "accept": [],
+      "choices": [
+        "Hercule",
+        "Achille",
+        "Jason"
+      ],
+      "explanation": "Dans « Ulysse 31 », il voyage avec son fils Télémaque et le petit robot Nono.",
+      "wikipedia": "Ulysse 31"
+    },
+    {
+      "id": "cinema-tv-c087",
+      "difficulty": 3,
+      "question": "Quel vieux sage à longue barbe blanche raconte « Il était une fois… la Vie » ?",
+      "answer": "Maestro",
+      "accept": [],
+      "choices": [
+        "Merlin",
+        "Panoramix",
+        "Gandalf"
+      ],
+      "explanation": "La série a été créée par le Français Albert Barillé.",
+      "wikipedia": "Il était une fois… la Vie"
+    },
+    {
+      "id": "cinema-tv-c088",
+      "difficulty": 1,
+      "question": "Quel Pokémon jaune accompagne partout le jeune Sacha ?",
+      "answer": "Pikachu",
+      "accept": [],
+      "choices": [
+        "Salamèche",
+        "Bulbizarre",
+        "Carapuce"
+      ],
+      "explanation": "Pikachu est un Pokémon de type électrique.",
+      "wikipedia": "Pikachu"
+    },
+    {
+      "id": "cinema-tv-c089",
+      "difficulty": 2,
+      "question": "Combien de boules de cristal faut-il réunir dans « Dragon Ball » pour appeler le dragon ?",
+      "answer": "sept",
+      "accept": [
+        "7"
+      ],
+      "choices": [
+        "cinq",
+        "neuf",
+        "douze"
+      ],
+      "explanation": "Une fois réunies, elles permettent de faire exaucer un vœu par le dragon Shenron.",
+      "wikipedia": "Dragon Ball"
+    },
+    {
+      "id": "cinema-tv-c090",
+      "difficulty": 3,
+      "question": "Quelle déesse grecque les Chevaliers du Zodiaque protègent-ils ?",
+      "answer": "Athéna",
+      "accept": [
+        "Athena"
+      ],
+      "choices": [
+        "Aphrodite",
+        "Héra",
+        "Artémis"
+      ],
+      "explanation": "Leur héros, Seiya, porte l'armure de Pégase.",
+      "wikipedia": "Saint Seiya"
+    },
+    {
+      "id": "cinema-tv-c091",
+      "difficulty": 2,
+      "question": "Sur quelle chaîne était diffusé le « Club Dorothée » ?",
+      "answer": "TF1",
+      "accept": [],
+      "choices": [
+        "Antenne 2",
+        "FR3",
+        "La Cinq"
+      ],
+      "explanation": "L'émission a occupé les mercredis des enfants de 1987 à 1997.",
+      "wikipedia": "Club Dorothée"
+    },
+    {
+      "id": "cinema-tv-c092",
+      "difficulty": 1,
+      "question": "Quel gentil monstre orange était la vedette de « L'Île aux enfants » ?",
+      "answer": "Casimir",
+      "accept": [],
+      "choices": [
+        "Denver",
+        "Nounours",
+        "Barbapapa"
+      ],
+      "explanation": "Son plat préféré est une recette de son invention, le gloubi-boulga.",
+      "wikipedia": "Casimir (personnage)"
+    },
+    {
+      "id": "cinema-tv-c093",
+      "difficulty": 2,
+      "question": "Complétez le générique de « L'Île aux enfants » : « Voici venu le temps des rires et des… » ?",
+      "answer": "chants",
+      "accept": [
+        "chant"
+      ],
+      "choices": [
+        "danses",
+        "jeux",
+        "enfants"
+      ],
+      "explanation": "La suite : « Dans l'île aux enfants, c'est tous les jours le printemps. »",
+      "wikipedia": "L'Île aux enfants"
+    },
+    {
+      "id": "cinema-tv-c094",
+      "difficulty": 2,
+      "question": "Dans « Bonne nuit les petits », sur quoi Nounours voyage-t-il dans le ciel ?",
+      "answer": "nuage",
+      "accept": [
+        "un nuage"
+      ],
+      "choices": [
+        "tapis volant",
+        "étoile",
+        "lune"
+      ],
+      "explanation": "Il y est accompagné du marchand de sable, et rend visite à Nicolas et Pimprenelle.",
+      "wikipedia": "Bonne nuit les petits"
+    },
+    {
+      "id": "cinema-tv-c095",
+      "difficulty": 2,
+      "question": "Quel chien à poils longs raffole du sucre dans « Le Manège enchanté » ?",
+      "answer": "Pollux",
+      "accept": [],
+      "choices": [
+        "Zébulon",
+        "Idéfix",
+        "Milou"
+      ],
+      "explanation": "Dans la version française, Pollux parle avec l'accent anglais.",
+      "wikipedia": "Le Manège enchanté"
+    },
+    {
+      "id": "cinema-tv-c096",
+      "difficulty": 2,
+      "question": "Quel verbe résume l'activité sans fin des Shadoks ?",
+      "answer": "pomper",
+      "accept": [
+        "pompaient",
+        "ils pompent"
+      ],
+      "choices": [
+        "creuser",
+        "ramer",
+        "pédaler"
+      ],
+      "explanation": "« Et les Shadoks pompaient, pompaient… », racontait la voix de Claude Piéplu.",
+      "wikipedia": "Les Shadoks"
+    },
+    {
+      "id": "cinema-tv-c097",
+      "difficulty": 1,
+      "question": "De quelle couleur est Barbapapa ?",
+      "answer": "rose",
+      "accept": [],
+      "choices": [
+        "bleu",
+        "jaune",
+        "vert"
+      ],
+      "explanation": "Son nom vient tout simplement de la barbe à papa.",
+      "wikipedia": "Barbapapa"
+    },
+    {
+      "id": "cinema-tv-c098",
+      "difficulty": 1,
+      "question": "Que mangent à longueur de journée les Tortues Ninja ?",
+      "answer": "pizza",
+      "accept": [
+        "pizzas",
+        "des pizzas",
+        "de la pizza"
+      ],
+      "choices": [
+        "hamburgers",
+        "sushis",
+        "hot-dogs"
+      ],
+      "explanation": "Les quatre tortues portent des prénoms d'artistes de la Renaissance : Leonardo, Michelangelo, Donatello et Raphael.",
+      "wikipedia": "Tortues Ninja"
+    },
+    {
+      "id": "cinema-tv-c099",
+      "difficulty": 2,
+      "question": "Quel personnage de « South Park » meurt dans presque chaque épisode ?",
+      "answer": "Kenny",
+      "accept": [],
+      "choices": [
+        "Cartman",
+        "Kyle",
+        "Stan"
+      ],
+      "explanation": "Ses amis s'écrient alors : « Oh mon Dieu, ils ont tué Kenny ! »",
+      "wikipedia": "Kenny McCormick"
+    },
+    {
+      "id": "cinema-tv-c100",
+      "difficulty": 1,
+      "question": "Quel animal est Babouche, le compagnon de Dora l'exploratrice ?",
+      "answer": "singe",
+      "accept": [
+        "un singe"
+      ],
+      "choices": [
+        "renard",
+        "perroquet",
+        "écureuil"
+      ],
+      "explanation": "Le renard, c'est Chipeur, qu'il faut arrêter en répétant : « Chipeur, arrête de chiper ! »",
+      "wikipedia": "Dora l'exploratrice"
+    },
+    {
+      "id": "cinema-tv-c101",
+      "difficulty": 1,
+      "question": "Quels animaux forment l'équipe de secouristes de « La Pat' Patrouille » ?",
+      "answer": "chiens",
+      "accept": [
+        "chiots",
+        "chien",
+        "des chiens"
+      ],
+      "choices": [
+        "chats",
+        "ours",
+        "lapins"
+      ],
+      "explanation": "Ils sont dirigés par Ryder, un garçon de dix ans.",
+      "wikipedia": "PAW Patrol : La Pat' Patrouille"
+    },
+    {
+      "id": "cinema-tv-c102",
+      "difficulty": 1,
+      "question": "Quel insecte inspire le costume de l'héroïne Ladybug ?",
+      "answer": "coccinelle",
+      "accept": [
+        "une coccinelle"
+      ],
+      "choices": [
+        "abeille",
+        "papillon",
+        "libellule"
+      ],
+      "explanation": "Cette série française se déroule à Paris, où Ladybug fait équipe avec Chat Noir.",
+      "wikipedia": "Miraculous : Les Aventures de Ladybug et Chat Noir"
+    },
+    {
+      "id": "cinema-tv-c103",
+      "difficulty": 2,
+      "question": "Sur le dos de quel oiseau Nils Holgersson traverse-t-il la Suède ?",
+      "answer": "oie",
+      "accept": [
+        "jars",
+        "une oie",
+        "oie sauvage"
+      ],
+      "choices": [
+        "cigogne",
+        "cygne",
+        "canard"
+      ],
+      "explanation": "L'histoire vient d'un roman de Selma Lagerlöf, première femme à recevoir le prix Nobel de littérature.",
+      "wikipedia": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède"
+    },
+    {
+      "id": "cinema-tv-c104",
+      "difficulty": 1,
+      "question": "Que porte le poussin Calimero sur la tête ?",
+      "answer": "coquille d'œuf",
+      "accept": [
+        "coquille",
+        "une coquille",
+        "œuf",
+        "coquille d'oeuf"
+      ],
+      "choices": [
+        "casserole",
+        "bonnet",
+        "entonnoir"
+      ],
+      "explanation": "Le petit poussin noir répète sans cesse : « C'est vraiment trop injuste ! »",
+      "wikipedia": "Calimero"
+    },
+    {
+      "id": "cinema-tv-c105",
+      "difficulty": 2,
+      "question": "Complétez le générique : « Tom Sawyer, c'est l'Amérique, le symbole de la… » ?",
+      "answer": "liberté",
+      "accept": [],
+      "choices": [
+        "jeunesse",
+        "justice",
+        "fraternité"
+      ],
+      "explanation": "Le héros de ce dessin animé japonais vient d'un roman de l'Américain Mark Twain.",
+      "wikipedia": "Tom Sawyer (série télévisée d'animation)"
+    },
+    {
+      "id": "cinema-tv-c106",
+      "difficulty": 2,
+      "question": "Complétez le générique : « Capitaine Flam, tu n'es pas de notre… » ?",
+      "answer": "galaxie",
+      "accept": [],
+      "choices": [
+        "planète",
+        "monde",
+        "époque"
+      ],
+      "explanation": "La suite : « … mais du fond de la nuit, d'aussi loin que l'infini, tu descends jusqu'ici. »",
+      "wikipedia": "Capitaine Flam"
+    },
+    {
+      "id": "cinema-tv-c107",
+      "difficulty": 2,
+      "question": "Quel métier les trois sœurs de « Cat's Eyes » exercent-elles en secret la nuit ?",
+      "answer": "voleuses",
+      "accept": [
+        "cambrioleuses",
+        "voleuse",
+        "cambrioleuse"
+      ],
+      "choices": [
+        "espionnes",
+        "détectives",
+        "policières"
+      ],
+      "explanation": "Le jour, elles tiennent tranquillement un café.",
+      "wikipedia": "Cat's Eye"
+    },
+    {
+      "id": "cinema-tv-c108",
+      "difficulty": 1,
+      "question": "Quel type de combattant japonais est Naruto ?",
+      "answer": "ninja",
+      "accept": [],
+      "choices": [
+        "samouraï",
+        "sumo",
+        "karatéka"
+      ],
+      "explanation": "Naruto rêve de devenir le chef de son village.",
+      "wikipedia": "Naruto"
+    },
+    {
+      "id": "cinema-tv-c109",
+      "difficulty": 2,
+      "question": "Quel métier exerce Luffy, le héros au chapeau de paille de « One Piece » ?",
+      "answer": "pirate",
+      "accept": [],
+      "choices": [
+        "samouraï",
+        "ninja",
+        "magicien"
+      ],
+      "explanation": "Son corps est élastique depuis qu'il a mangé un fruit magique.",
+      "wikipedia": "One Piece"
+    },
+    {
+      "id": "cinema-tv-c110",
+      "difficulty": 2,
+      "question": "Quels insectes empoisonnent la vie du chat Oggy ?",
+      "answer": "cafards",
+      "accept": [
+        "cafard",
+        "blattes"
+      ],
+      "choices": [
+        "mouches",
+        "fourmis",
+        "moustiques"
+      ],
+      "explanation": "Ce dessin animé sans paroles est une création française.",
+      "wikipedia": "Oggy et les Cafards"
+    },
+    {
+      "id": "cinema-tv-c111",
+      "difficulty": 1,
+      "question": "Quel animal est Denver dans le dessin animé des années 1980 ?",
+      "answer": "dinosaure",
+      "accept": [
+        "un dinosaure"
+      ],
+      "choices": [
+        "dragon",
+        "crocodile",
+        "kangourou"
+      ],
+      "explanation": "Le générique le présente comme « le dernier dinosaure », « mon ami et bien plus encore ».",
+      "wikipedia": "Denver, le dernier dinosaure"
+    },
+    {
+      "id": "cinema-tv-c112",
+      "difficulty": 2,
+      "question": "Combien sont les Télétubbies ?",
+      "answer": "quatre",
+      "accept": [
+        "4"
+      ],
+      "choices": [
+        "trois",
+        "cinq",
+        "six"
+      ],
+      "explanation": "Ils s'appellent Tinky Winky, Dipsy, Laa-Laa et Po.",
+      "wikipedia": "Les Télétubbies"
+    },
+    {
+      "id": "cinema-tv-c113",
+      "difficulty": 1,
+      "question": "Quel animal est Kermit dans le « Muppet Show » ?",
+      "answer": "grenouille",
+      "accept": [
+        "une grenouille"
+      ],
+      "choices": [
+        "lézard",
+        "tortue",
+        "crocodile"
+      ],
+      "explanation": "Kermit a été créé par le marionnettiste américain Jim Henson.",
+      "wikipedia": "Kermit la grenouille"
+    },
+    {
+      "id": "cinema-tv-c114",
+      "difficulty": 1,
+      "question": "Quel jeu télévisé se déroule dans une forteresse en pleine mer, au large de la Charente-Maritime ?",
+      "answer": "Fort Boyard",
+      "accept": [],
+      "choices": [
+        "Koh-Lanta",
+        "Intervilles",
+        "La Carte aux trésors"
+      ],
+      "explanation": "Le fort a été voulu par Napoléon, mais il a été achevé bien trop tard pour servir.",
+      "wikipedia": "Fort Boyard (jeu télévisé)"
+    },
+    {
+      "id": "cinema-tv-c115",
+      "difficulty": 1,
+      "question": "Quel vieux sage à longue barbe pose des énigmes en haut de Fort Boyard ?",
+      "answer": "Père Fouras",
+      "accept": [
+        "Fouras",
+        "le Père Fouras"
+      ],
+      "choices": [
+        "Passe-Partout",
+        "La Boule",
+        "Merlin"
+      ],
+      "explanation": "Fouras est le nom d'une commune voisine du fort.",
+      "wikipedia": "Père Fouras"
+    },
+    {
+      "id": "cinema-tv-c116",
+      "difficulty": 1,
+      "question": "Quels fauves ont longtemps gardé la salle du trésor de Fort Boyard ?",
+      "answer": "tigres",
+      "accept": [
+        "tigre",
+        "des tigres"
+      ],
+      "choices": [
+        "lions",
+        "panthères",
+        "léopards"
+      ],
+      "explanation": "Ils obéissaient à la dompteuse Félindra : « Félindra, tête de tigre ! »",
+      "wikipedia": "Fort Boyard (jeu télévisé)"
+    },
+    {
+      "id": "cinema-tv-c117",
+      "difficulty": 2,
+      "question": "Sur quoi les finalistes de « Koh-Lanta » doivent-ils tenir debout le plus longtemps possible ?",
+      "answer": "poteaux",
+      "accept": [
+        "poteau",
+        "des poteaux",
+        "les poteaux"
+      ],
+      "choices": [
+        "rochers",
+        "radeaux",
+        "cordes"
+      ],
+      "explanation": "L'émission porte le nom d'une île de Thaïlande.",
+      "wikipedia": "Koh-Lanta"
+    },
+    {
+      "id": "cinema-tv-c118",
+      "difficulty": 1,
+      "question": "Quel animateur demandait « C'est votre dernier mot ? » dans « Qui veut gagner des millions ? » ?",
+      "answer": "Jean-Pierre Foucault",
+      "accept": [
+        "Foucault"
+      ],
+      "choices": [
+        "Nagui",
+        "Julien Lepers",
+        "Arthur"
+      ],
+      "explanation": "Le candidat disposait de jokers, dont le fameux « appel à un ami ».",
+      "wikipedia": "Qui veut gagner des millions ?"
+    },
+    {
+      "id": "cinema-tv-c119",
+      "difficulty": 1,
+      "question": "Quel animateur a présenté « Questions pour un champion » pendant plus de vingt-cinq ans ?",
+      "answer": "Julien Lepers",
+      "accept": [
+        "Lepers"
+      ],
+      "choices": [
+        "Nagui",
+        "Patrice Laffont",
+        "Jean-Luc Reichmann"
+      ],
+      "explanation": "Julien Lepers est aussi compositeur : il a écrit « Pour le plaisir », le tube d'Herbert Léonard.",
+      "wikipedia": "Julien Lepers"
+    },
+    {
+      "id": "cinema-tv-c120",
+      "difficulty": 2,
+      "question": "Dans « Des chiffres et des lettres », quelle épreuve de calcul accompagne « Le mot le plus long » ?",
+      "answer": "Le compte est bon",
+      "accept": [
+        "compte est bon"
+      ],
+      "choices": [
+        "Le juste prix",
+        "Le chiffre exact",
+        "La bonne addition"
+      ],
+      "explanation": "L'expression est passée dans le langage courant.",
+      "wikipedia": "Des chiffres et des lettres"
+    },
+    {
+      "id": "cinema-tv-c121",
+      "difficulty": 2,
+      "question": "De quelle couleur sont les boules qu'il ne faut pas tirer dans le jeu « Motus » ?",
+      "answer": "noire",
+      "accept": [
+        "noir",
+        "noires",
+        "noirs"
+      ],
+      "choices": [
+        "jaune",
+        "rouge",
+        "bleue"
+      ],
+      "explanation": "Le jeu a été présenté par Thierry Beccaro pendant près de trente ans.",
+      "wikipedia": "Motus (jeu télévisé)"
+    },
+    {
+      "id": "cinema-tv-c122",
+      "difficulty": 1,
+      "question": "Dans quel jeu télévisé faut-il deviner le prix exact d'objets présentés en vitrine ?",
+      "answer": "Le Juste Prix",
+      "accept": [
+        "Juste Prix"
+      ],
+      "choices": [
+        "La Roue de la fortune",
+        "Le Bigdil",
+        "Une famille en or"
+      ],
+      "explanation": "Le jeu est l'adaptation d'une émission américaine.",
+      "wikipedia": "Le Juste Prix"
+    },
+    {
+      "id": "cinema-tv-c123",
+      "difficulty": 1,
+      "question": "Quels animaux poursuivent les candidats dans l'arène d'« Intervilles » ?",
+      "answer": "vachettes",
+      "accept": [
+        "vachette",
+        "vaches",
+        "vache"
+      ],
+      "choices": [
+        "béliers",
+        "chèvres",
+        "ânes"
+      ],
+      "explanation": "Ce sont des vachettes landaises.",
+      "wikipedia": "Intervilles"
+    },
+    {
+      "id": "cinema-tv-c124",
+      "difficulty": 3,
+      "question": "Quel animateur a créé « Intervilles » en 1962 ?",
+      "answer": "Guy Lux",
+      "accept": [
+        "Lux"
+      ],
+      "choices": [
+        "Léon Zitrone",
+        "Jacques Martin",
+        "Pierre Bellemare"
+      ],
+      "explanation": "Il commentait les épreuves avec Léon Zitrone et Simone Garnier.",
+      "wikipedia": "Guy Lux"
+    },
+    {
+      "id": "cinema-tv-c125",
+      "difficulty": 1,
+      "question": "Quel animateur a présenté « Champs-Élysées » puis « Vivement dimanche » ?",
+      "answer": "Michel Drucker",
+      "accept": [
+        "Drucker"
+      ],
+      "choices": [
+        "Jacques Martin",
+        "Patrick Sabatier",
+        "Jean-Pierre Foucault"
+      ],
+      "explanation": "Dans « Vivement dimanche », il reçoit ses invités sur un canapé rouge.",
+      "wikipedia": "Michel Drucker"
+    },
+    {
+      "id": "cinema-tv-c126",
+      "difficulty": 2,
+      "question": "Quel animateur interrogeait les enfants dans « L'École des fans » ?",
+      "answer": "Jacques Martin",
+      "accept": [
+        "Martin"
+      ],
+      "choices": [
+        "Michel Drucker",
+        "Guy Lux",
+        "Pierre Bellemare"
+      ],
+      "explanation": "Aucun perdant : tous les enfants repartaient avec des cadeaux.",
+      "wikipedia": "L'École des fans"
+    },
+    {
+      "id": "cinema-tv-c127",
+      "difficulty": 2,
+      "question": "Quel journaliste animait l'émission littéraire « Apostrophes » ?",
+      "answer": "Bernard Pivot",
+      "accept": [
+        "Pivot"
+      ],
+      "choices": [
+        "Jacques Chancel",
+        "Michel Polac",
+        "Patrick Poivre d'Arvor"
+      ],
+      "explanation": "Il a aussi fait plancher la France entière sur ses célèbres dictées.",
+      "wikipedia": "Bernard Pivot"
+    },
+    {
+      "id": "cinema-tv-c128",
+      "difficulty": 1,
+      "question": "À quel univers l'émission « Thalassa » était-elle consacrée ?",
+      "answer": "mer",
+      "accept": [
+        "la mer",
+        "océan",
+        "océans",
+        "monde marin"
+      ],
+      "choices": [
+        "montagne",
+        "espace",
+        "désert"
+      ],
+      "explanation": "En grec, « thalassa » signifie « mer ».",
+      "wikipedia": "Thalassa (émission de télévision)"
+    },
+    {
+      "id": "cinema-tv-c129",
+      "difficulty": 1,
+      "question": "Quel animateur d'« Ushuaïa » est ensuite devenu ministre de l'Écologie ?",
+      "answer": "Nicolas Hulot",
+      "accept": [
+        "Hulot"
+      ],
+      "choices": [
+        "Yann Arthus-Bertrand",
+        "Nicolas Vanier",
+        "Jean-Louis Étienne"
+      ],
+      "explanation": "Une gamme de gels douche et de shampooings porte le nom de son émission.",
+      "wikipedia": "Nicolas Hulot"
+    },
+    {
+      "id": "cinema-tv-c130",
+      "difficulty": 1,
+      "question": "Quel véhicule sert de laboratoire à Jamy dans « C'est pas sorcier » ?",
+      "answer": "camion",
+      "accept": [
+        "un camion"
+      ],
+      "choices": [
+        "bus",
+        "caravane",
+        "péniche"
+      ],
+      "explanation": "Pendant que Jamy bricole ses maquettes dans le camion, Fred part en reportage sur le terrain.",
+      "wikipedia": "C'est pas sorcier"
+    },
+    {
+      "id": "cinema-tv-c131",
+      "difficulty": 1,
+      "question": "Quel journaliste a présenté le journal de 13 heures de TF1 pendant plus de trente ans ?",
+      "answer": "Jean-Pierre Pernaut",
+      "accept": [
+        "Pernaut",
+        "Pernault"
+      ],
+      "choices": [
+        "Patrick Poivre d'Arvor",
+        "Yves Mourousi",
+        "Jean-Claude Bourret"
+      ],
+      "explanation": "Son journal faisait la part belle aux régions, aux villages et aux artisans.",
+      "wikipedia": "Jean-Pierre Pernaut"
+    },
+    {
+      "id": "cinema-tv-c132",
+      "difficulty": 2,
+      "question": "De quel présentateur du journal de TF1 la marionnette PPD était-elle la caricature ?",
+      "answer": "Patrick Poivre d'Arvor",
+      "accept": [
+        "PPDA",
+        "Poivre d'Arvor"
+      ],
+      "choices": [
+        "Jean-Pierre Pernaut",
+        "Bruno Masure",
+        "Claude Sérillon"
+      ],
+      "explanation": "La marionnette présentait le faux journal des « Guignols de l'info ».",
+      "wikipedia": "Les Guignols de l'info"
+    },
+    {
+      "id": "cinema-tv-c133",
+      "difficulty": 1,
+      "question": "Quelle chaîne payante, lancée en 1984, diffusait « Les Guignols de l'info » ?",
+      "answer": "Canal+",
+      "accept": [
+        "Canal Plus",
+        "Canal"
+      ],
+      "choices": [
+        "M6",
+        "La Cinq",
+        "Arte"
+      ],
+      "explanation": "Ce fut la première chaîne privée française.",
+      "wikipedia": "Canal+"
+    },
+    {
+      "id": "cinema-tv-c134",
+      "difficulty": 1,
+      "question": "Quelle chaîne culturelle est à la fois française et allemande ?",
+      "answer": "Arte",
+      "accept": [],
+      "choices": [
+        "France 5",
+        "TV5 Monde",
+        "LCP"
+      ],
+      "explanation": "Son siège se trouve à Strasbourg.",
+      "wikipedia": "Arte"
+    },
+    {
+      "id": "cinema-tv-c135",
+      "difficulty": 2,
+      "question": "Quelle chanteuse a remporté la toute première « Star Academy » ?",
+      "answer": "Jenifer",
+      "accept": [
+        "Jennifer"
+      ],
+      "choices": [
+        "Nolwenn Leroy",
+        "Élodie Frégé",
+        "Olivia Ruiz"
+      ],
+      "explanation": "Les élèves vivaient dans un château de Seine-et-Marne, à Dammarie-les-Lys.",
+      "wikipedia": "Star Academy (France)"
+    },
+    {
+      "id": "cinema-tv-c136",
+      "difficulty": 2,
+      "question": "Quelle candidate a remporté le premier « Loft Story » en 2001 ?",
+      "answer": "Loana",
+      "accept": [],
+      "choices": [
+        "Nabilla",
+        "Laure",
+        "Kenza"
+      ],
+      "explanation": "Ce fut la première grande émission de téléréalité en France.",
+      "wikipedia": "Loft Story (France)"
+    },
+    {
+      "id": "cinema-tv-c137",
+      "difficulty": 1,
+      "question": "Dans « The Voice », sur quoi les coachs appuient-ils pour retourner leur fauteuil ?",
+      "answer": "buzzer",
+      "accept": [
+        "bouton",
+        "un bouton",
+        "buzz"
+      ],
+      "choices": [
+        "levier",
+        "pédale",
+        "cloche"
+      ],
+      "explanation": "Le principe : les coachs tournent le dos au candidat et ne jugent que sa voix.",
+      "wikipedia": "The Voice : La Plus Belle Voix"
+    },
+    {
+      "id": "cinema-tv-c138",
+      "difficulty": 2,
+      "question": "Dans quel engin volant les candidats de « La Carte aux trésors » se déplacent-ils ?",
+      "answer": "hélicoptère",
+      "accept": [
+        "un hélicoptère"
+      ],
+      "choices": [
+        "montgolfière",
+        "ULM",
+        "avion"
+      ],
+      "explanation": "Deux candidats s'affrontent à travers une région, en résolvant des énigmes.",
+      "wikipedia": "La Carte aux trésors"
+    },
+    {
+      "id": "cinema-tv-c139",
+      "difficulty": 2,
+      "question": "Quelle dame au chapeau a longtemps incarné le concours Miss France ?",
+      "answer": "Geneviève de Fontenay",
+      "accept": [
+        "de Fontenay",
+        "Fontenay"
+      ],
+      "choices": [
+        "Sylvie Tellier",
+        "Line Renaud",
+        "Danièle Gilbert"
+      ],
+      "explanation": "Elle ne portait que du noir et du blanc.",
+      "wikipedia": "Geneviève de Fontenay"
+    },
+    {
+      "id": "cinema-tv-c140",
+      "difficulty": 2,
+      "question": "Quel animateur présentait « Le Bigdil » avec Bill, un extraterrestre en images de synthèse ?",
+      "answer": "Vincent Lagaf'",
+      "accept": [
+        "Lagaf",
+        "Lagaf'",
+        "Vincent Lagaf"
+      ],
+      "choices": [
+        "Arthur",
+        "Nagui",
+        "Cauet"
+      ],
+      "explanation": "Avant la télévision, Lagaf' avait fait danser la France avec « Bo le lavabo ».",
+      "wikipedia": "Vincent Lagaf'"
+    },
+    {
+      "id": "cinema-tv-c141",
+      "difficulty": 2,
+      "question": "Quel animateur a créé l'émission musicale « Taratata » ?",
+      "answer": "Nagui",
+      "accept": [],
+      "choices": [
+        "Arthur",
+        "Michel Drucker",
+        "Antoine de Caunes"
+      ],
+      "explanation": "Nagui est né à Alexandrie, en Égypte.",
+      "wikipedia": "Nagui"
+    },
+    {
+      "id": "cinema-tv-c142",
+      "difficulty": 3,
+      "question": "Quel jeu télévisé de Guy Lux Coluche a-t-il parodié dans un sketch resté célèbre ?",
+      "answer": "Le Schmilblick",
+      "accept": [
+        "Schmilblick",
+        "Schmilblic"
+      ],
+      "choices": [
+        "Intervilles",
+        "La Tête et les Jambes",
+        "Le Juste Prix"
+      ],
+      "explanation": "Le mot « schmilblick » avait été inventé par l'humoriste Pierre Dac.",
+      "wikipedia": "Le Schmilblick"
+    },
+    {
+      "id": "cinema-tv-c143",
+      "difficulty": 2,
+      "question": "Quelle animatrice lançait « Vous êtes le maillon faible, au revoir ! » ?",
+      "answer": "Laurence Boccolini",
+      "accept": [
+        "Boccolini"
+      ],
+      "choices": [
+        "Évelyne Thomas",
+        "Valérie Damidot",
+        "Sophie Davant"
+      ],
+      "explanation": "Le jeu vient de Grande-Bretagne, où l'animatrice était tout aussi sévère.",
+      "wikipedia": "Le Maillon faible"
+    },
+    {
+      "id": "cinema-tv-c144",
+      "difficulty": 1,
+      "question": "Quel animateur et imitateur présentait « Le Plus Grand Cabaret du monde » ?",
+      "answer": "Patrick Sébastien",
+      "accept": [
+        "Sébastien"
+      ],
+      "choices": [
+        "Laurent Gerra",
+        "Michel Drucker",
+        "Arthur"
+      ],
+      "explanation": "Il est aussi l'interprète des « Sardines » et de « Tourner les serviettes ».",
+      "wikipedia": "Patrick Sébastien"
+    },
+    {
+      "id": "cinema-tv-c145",
+      "difficulty": 1,
+      "question": "Quel animateur de « Secrets d'histoire » est un spécialiste des têtes couronnées ?",
+      "answer": "Stéphane Bern",
+      "accept": [
+        "Bern"
+      ],
+      "choices": [
+        "Franck Ferrand",
+        "Lorànt Deutsch",
+        "Frédéric Mitterrand"
+      ],
+      "explanation": "Il est né à Lyon et possède aussi la nationalité luxembourgeoise.",
+      "wikipedia": "Stéphane Bern"
+    },
+    {
+      "id": "cinema-tv-c146",
+      "difficulty": 2,
+      "question": "Quel spectacle l'émission « La Piste aux étoiles » présentait-elle ?",
+      "answer": "cirque",
+      "accept": [
+        "le cirque",
+        "du cirque"
+      ],
+      "choices": [
+        "music-hall",
+        "magie",
+        "patinage"
+      ],
+      "explanation": "L'émission était présentée par Roger Lanzac, en habit de Monsieur Loyal.",
+      "wikipedia": "La Piste aux étoiles"
+    },
+    {
+      "id": "cinema-tv-c147",
+      "difficulty": 2,
+      "question": "Quel chanteur présentait l'émission de cinéma « La Dernière Séance » ?",
+      "answer": "Eddy Mitchell",
+      "accept": [
+        "Mitchell"
+      ],
+      "choices": [
+        "Johnny Hallyday",
+        "Dick Rivers",
+        "Jacques Dutronc"
+      ],
+      "explanation": "L'émission porte le titre d'une de ses chansons.",
+      "wikipedia": "La Dernière Séance (émission de télévision)"
+    },
+    {
+      "id": "cinema-tv-c148",
+      "difficulty": 1,
+      "question": "Quel commandant au bonnet rouge a fait découvrir les fonds marins aux téléspectateurs ?",
+      "answer": "Cousteau",
+      "accept": [
+        "Jacques-Yves Cousteau",
+        "commandant Cousteau"
+      ],
+      "choices": [
+        "Tabarly",
+        "Charcot",
+        "Kersauson"
+      ],
+      "explanation": "Son bateau s'appelait la Calypso.",
+      "wikipedia": "Jacques-Yves Cousteau"
+    },
+    {
+      "id": "cinema-tv-c149",
+      "difficulty": 1,
+      "question": "Quel métier exercent les célibataires de l'émission « L'amour est dans le pré » ?",
+      "answer": "agriculteur",
+      "accept": [
+        "agriculteurs",
+        "paysan",
+        "fermier",
+        "éleveur",
+        "agricultrice",
+        "paysans"
+      ],
+      "choices": [
+        "pompier",
+        "boulanger",
+        "marin-pêcheur"
+      ],
+      "explanation": "L'émission est adaptée d'un programme britannique.",
+      "wikipedia": "L'amour est dans le pré"
+    },
+    {
+      "id": "cinema-tv-c150",
+      "difficulty": 3,
+      "question": "Quel homme d'affaires italien a lancé la chaîne française La Cinq en 1986 ?",
+      "answer": "Berlusconi",
+      "accept": [
+        "Silvio Berlusconi"
+      ],
+      "choices": [
+        "Agnelli",
+        "Ferrari",
+        "Benetton"
+      ],
+      "explanation": "La chaîne a cessé d'émettre en 1992, après seulement six ans d'existence.",
+      "wikipedia": "La Cinq"
+    },
+    {
+      "id": "cinema-tv-c151",
+      "difficulty": 3,
+      "question": "Quel groupe de travaux publics a racheté TF1 lors de sa privatisation en 1987 ?",
+      "answer": "Bouygues",
+      "accept": [],
+      "choices": [
+        "Vinci",
+        "Lagardère",
+        "Dassault"
+      ],
+      "explanation": "TF1 était jusque-là une chaîne publique.",
+      "wikipedia": "TF1"
+    },
+    {
+      "id": "cinema-tv-c152",
+      "difficulty": 1,
+      "question": "Quel est le métier de Mario, le héros à casquette rouge de Nintendo ?",
+      "answer": "plombier",
+      "accept": [],
+      "choices": [
+        "électricien",
+        "pompier",
+        "mécanicien"
+      ],
+      "explanation": "Dans sa toute première apparition, Mario était charpentier.",
+      "wikipedia": "Mario (personnage)"
+    },
+    {
+      "id": "cinema-tv-c153",
+      "difficulty": 1,
+      "question": "Comment s'appelle le frère de Mario, habillé en vert ?",
+      "answer": "Luigi",
+      "accept": [],
+      "choices": [
+        "Wario",
+        "Yoshi",
+        "Toad"
+      ],
+      "explanation": "Luigi est plus grand et plus mince que son frère.",
+      "wikipedia": "Luigi"
+    },
+    {
+      "id": "cinema-tv-c154",
+      "difficulty": 2,
+      "question": "Quelle princesse Mario doit-il sans cesse délivrer ?",
+      "answer": "Peach",
+      "accept": [
+        "princesse Peach"
+      ],
+      "choices": [
+        "Zelda",
+        "Daisy",
+        "Leia"
+      ],
+      "explanation": "Elle règne sur le royaume Champignon et se fait enlever par Bowser.",
+      "wikipedia": "Princesse Peach"
+    },
+    {
+      "id": "cinema-tv-c155",
+      "difficulty": 3,
+      "question": "Dans « The Legend of Zelda », comment s'appelle le héros en tunique verte ?",
+      "answer": "Link",
+      "accept": [],
+      "choices": [
+        "Zelda",
+        "Ganon",
+        "Luigi"
+      ],
+      "explanation": "Beaucoup croient qu'il s'appelle Zelda : c'est en réalité le nom de la princesse.",
+      "wikipedia": "Link (The Legend of Zelda)"
+    },
+    {
+      "id": "cinema-tv-c156",
+      "difficulty": 1,
+      "question": "Quel animal est Sonic, la mascotte bleue de Sega ?",
+      "answer": "hérisson",
+      "accept": [
+        "un hérisson"
+      ],
+      "choices": [
+        "renard",
+        "écureuil",
+        "taupe"
+      ],
+      "explanation": "Sa spécialité : courir à toute vitesse en ramassant des anneaux dorés.",
+      "wikipedia": "Sonic (personnage)"
+    },
+    {
+      "id": "cinema-tv-c157",
+      "difficulty": 1,
+      "question": "Quelle marque japonaise a créé la PlayStation ?",
+      "answer": "Sony",
+      "accept": [],
+      "choices": [
+        "Nintendo",
+        "Sega",
+        "Microsoft"
+      ],
+      "explanation": "La première PlayStation est sortie au Japon en 1994.",
+      "wikipedia": "PlayStation"
+    },
+    {
+      "id": "cinema-tv-c158",
+      "difficulty": 2,
+      "question": "Quelle entreprise américaine fabrique la console Xbox ?",
+      "answer": "Microsoft",
+      "accept": [],
+      "choices": [
+        "Sony",
+        "Apple",
+        "Nintendo"
+      ],
+      "explanation": "La première Xbox est sortie en 2001.",
+      "wikipedia": "Xbox"
+    },
+    {
+      "id": "cinema-tv-c159",
+      "difficulty": 1,
+      "question": "Quelle console portable de Nintendo, sortie en 1989, a fait le succès de Tetris ?",
+      "answer": "Game Boy",
+      "accept": [
+        "Gameboy"
+      ],
+      "choices": [
+        "Game Gear",
+        "Nintendo DS",
+        "PSP"
+      ],
+      "explanation": "Son écran n'affichait que quatre nuances de gris-vert.",
+      "wikipedia": "Game Boy"
+    },
+    {
+      "id": "cinema-tv-c160",
+      "difficulty": 2,
+      "question": "Dans quel pays le jeu Tetris a-t-il été inventé ?",
+      "answer": "Russie",
+      "accept": [
+        "URSS",
+        "Union soviétique"
+      ],
+      "choices": [
+        "Japon",
+        "États-Unis",
+        "Finlande"
+      ],
+      "explanation": "Son créateur, Alekseï Pajitnov, était informaticien à Moscou.",
+      "wikipedia": "Tetris"
+    },
+    {
+      "id": "cinema-tv-c161",
+      "difficulty": 1,
+      "question": "Par quoi Pac-Man est-il poursuivi dans son labyrinthe ?",
+      "answer": "fantômes",
+      "accept": [
+        "fantôme",
+        "des fantômes"
+      ],
+      "choices": [
+        "robots",
+        "serpents",
+        "araignées"
+      ],
+      "explanation": "Ils sont quatre, chacun d'une couleur différente.",
+      "wikipedia": "Pac-Man"
+    },
+    {
+      "id": "cinema-tv-c162",
+      "difficulty": 1,
+      "question": "Quelle aventurière est l'héroïne des jeux « Tomb Raider » ?",
+      "answer": "Lara Croft",
+      "accept": [
+        "Lara"
+      ],
+      "choices": [
+        "Jill Valentine",
+        "Bayonetta",
+        "Chun-Li"
+      ],
+      "explanation": "Au cinéma, elle a été incarnée par Angelina Jolie.",
+      "wikipedia": "Lara Croft"
+    },
+    {
+      "id": "cinema-tv-c163",
+      "difficulty": 1,
+      "question": "Quel jeu vidéo suédois fait construire tout un monde avec des cubes ?",
+      "answer": "Minecraft",
+      "accept": [],
+      "choices": [
+        "Roblox",
+        "Fortnite",
+        "Tetris"
+      ],
+      "explanation": "On y croise des monstres verts qui explosent, les Creepers.",
+      "wikipedia": "Minecraft"
+    },
+    {
+      "id": "cinema-tv-c164",
+      "difficulty": 1,
+      "question": "Quel jeu vidéo propose de gérer la vie quotidienne de personnages dans leur maison ?",
+      "answer": "Les Sims",
+      "accept": [
+        "Sims",
+        "The Sims"
+      ],
+      "choices": [
+        "SimCity",
+        "Animal Crossing",
+        "Fortnite"
+      ],
+      "explanation": "Les personnages y parlent une langue inventée, le simlish.",
+      "wikipedia": "Les Sims"
+    },
+    {
+      "id": "cinema-tv-c165",
+      "difficulty": 1,
+      "question": "Quel animal est Donkey Kong ?",
+      "answer": "gorille",
+      "accept": [
+        "singe",
+        "un gorille"
+      ],
+      "choices": [
+        "ours",
+        "taureau",
+        "dinosaure"
+      ],
+      "explanation": "Dans le premier jeu, en 1981, il lançait des tonneaux sur le futur Mario.",
+      "wikipedia": "Donkey Kong (personnage)"
+    },
+    {
+      "id": "cinema-tv-c166",
+      "difficulty": 3,
+      "question": "Quel héros de jeu vidéo français n'a ni bras ni jambes ?",
+      "answer": "Rayman",
+      "accept": [],
+      "choices": [
+        "Sonic",
+        "Kirby",
+        "Crash Bandicoot"
+      ],
+      "explanation": "Il a été créé en 1995 par Michel Ancel pour l'éditeur Ubisoft.",
+      "wikipedia": "Rayman"
+    },
+    {
+      "id": "cinema-tv-c167",
+      "difficulty": 2,
+      "question": "Quel sport imite « Pong », l'un des tout premiers jeux vidéo ?",
+      "answer": "tennis de table",
+      "accept": [
+        "ping-pong",
+        "tennis",
+        "ping pong"
+      ],
+      "choices": [
+        "football",
+        "hockey",
+        "squash"
+      ],
+      "explanation": "Deux barres blanches et un carré qui rebondit : le jeu d'Atari date de 1972.",
+      "wikipedia": "Pong"
+    },
+    {
+      "id": "cinema-tv-c168",
+      "difficulty": 1,
+      "question": "Quelle console de Nintendo, sortie en 2006, se joue en agitant la manette ?",
+      "answer": "Wii",
+      "accept": [],
+      "choices": [
+        "Switch",
+        "GameCube",
+        "Nintendo 64"
+      ],
+      "explanation": "Son jeu de sport, avec bowling et tennis, a séduit jusqu'aux maisons de retraite.",
+      "wikipedia": "Wii"
+    },
+    {
+      "id": "cinema-tv-c169",
+      "difficulty": 1,
+      "question": "De quel pays vient l'entreprise Nintendo ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "Corée du Sud",
+        "Chine",
+        "États-Unis"
+      ],
+      "explanation": "Fondée en 1889 à Kyoto, elle fabriquait à l'origine des cartes à jouer.",
+      "wikipedia": "Nintendo"
+    },
+    {
+      "id": "cinema-tv-c170",
+      "difficulty": 1,
+      "question": "Que faut-il aligner par trois dans le jeu « Candy Crush » ?",
+      "answer": "bonbons",
+      "accept": [
+        "bonbon",
+        "des bonbons"
+      ],
+      "choices": [
+        "fruits",
+        "bijoux",
+        "briques"
+      ],
+      "explanation": "En anglais, « candy » signifie justement « bonbon ».",
+      "wikipedia": "Candy Crush Saga"
+    },
+    {
+      "id": "cinema-tv-c171",
+      "difficulty": 1,
+      "question": "Quel petit animal virtuel japonais, logé dans un œuf en plastique, fallait-il nourrir dans les années 1990 ?",
+      "answer": "Tamagotchi",
+      "accept": [
+        "Tamagochi",
+        "Tamagoshi"
+      ],
+      "choices": [
+        "Furby",
+        "Pokémon",
+        "Digimon"
+      ],
+      "explanation": "Mal nourri ou délaissé, il finissait par mourir.",
+      "wikipedia": "Tamagotchi"
+    },
+    {
+      "id": "cinema-tv-c172",
+      "difficulty": 2,
+      "question": "Quelle marque fabriquait la console Mega Drive, rivale de la Super Nintendo ?",
+      "answer": "Sega",
+      "accept": [],
+      "choices": [
+        "Atari",
+        "Sony",
+        "Nintendo"
+      ],
+      "explanation": "Sa mascotte était Sonic.",
+      "wikipedia": "Mega Drive"
+    },
+    {
+      "id": "cinema-tv-c173",
+      "difficulty": 1,
+      "question": "Quel animal dirige-t-on dans le jeu culte des vieux téléphones Nokia ?",
+      "answer": "serpent",
+      "accept": [
+        "un serpent",
+        "snake"
+      ],
+      "choices": [
+        "ver de terre",
+        "chenille",
+        "souris"
+      ],
+      "explanation": "Plus le serpent mange, plus il s'allonge, et il ne doit jamais se mordre la queue.",
+      "wikipedia": "Snake (genre de jeu vidéo)"
+    },
+    {
+      "id": "cinema-tv-c174",
+      "difficulty": 1,
+      "question": "Quel fruit Donkey Kong adore-t-il ?",
+      "answer": "banane",
+      "accept": [
+        "bananes",
+        "la banane"
+      ],
+      "choices": [
+        "noix de coco",
+        "mangue",
+        "pastèque"
+      ],
+      "explanation": "Dans « Donkey Kong Country », on lui vole tout son stock de bananes.",
+      "wikipedia": "Donkey Kong Country"
+    },
+    {
+      "id": "cinema-tv-c175",
+      "difficulty": 1,
+      "question": "Quelle console de Nintendo, sortie en 2017, se joue aussi bien sur la télé que dans le train ?",
+      "answer": "Switch",
+      "accept": [
+        "Nintendo Switch"
+      ],
+      "choices": [
+        "Wii U",
+        "3DS",
+        "GameCube"
+      ],
+      "explanation": "Ses deux petites manettes détachables s'appellent des Joy-Con.",
+      "wikipedia": "Nintendo Switch"
+    }
+  ]
+}

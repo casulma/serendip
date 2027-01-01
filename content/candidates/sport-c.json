@@ -1,0 +1,1813 @@
+{
+  "category": "sport",
+  "questions": [
+    {
+      "id": "sport-c001",
+      "difficulty": 3,
+      "question": "Combien de cartes compte un jeu de tarot ?",
+      "answer": "78",
+      "accept": [
+        "soixante-dix-huit"
+      ],
+      "choices": [
+        "52",
+        "54",
+        "72"
+      ],
+      "explanation": "Le tarot ajoute aux quatre couleurs habituelles vingt et un atouts numérotés et une carte à part, l'excuse.",
+      "wikipedia": "Tarot français"
+    },
+    {
+      "id": "sport-c002",
+      "difficulty": 1,
+      "question": "Aux cartes, quelle enseigne rouge accompagne le cœur ?",
+      "answer": "carreau",
+      "accept": [
+        "carreaux"
+      ],
+      "choices": [
+        "pique",
+        "trèfle",
+        "losange"
+      ],
+      "explanation": "Les quatre enseignes françaises sont le cœur, le carreau, le trèfle et le pique.",
+      "wikipedia": "Carreau (carte à jouer)"
+    },
+    {
+      "id": "sport-c003",
+      "difficulty": 1,
+      "question": "Quelle carte à jouer représente un bouffon ?",
+      "answer": "joker",
+      "accept": [],
+      "choices": [
+        "valet",
+        "fou",
+        "roi"
+      ],
+      "explanation": "Le joker est né aux États-Unis au XIXe siècle, bien après les autres cartes du jeu.",
+      "wikipedia": "Joker (carte à jouer)"
+    },
+    {
+      "id": "sport-c004",
+      "difficulty": 1,
+      "question": "Au poker, comment appelle-t-on quatre cartes de même valeur ?",
+      "answer": "carré",
+      "accept": [],
+      "choices": [
+        "brelan",
+        "full",
+        "quinte"
+      ],
+      "explanation": "Le carré n'est battu que par la quinte flush, cinq cartes de la même couleur qui se suivent.",
+      "wikipedia": "Main au poker"
+    },
+    {
+      "id": "sport-c005",
+      "difficulty": 1,
+      "question": "Au poker, comment appelle-t-on le fait de faire croire qu'on a un bon jeu ?",
+      "answer": "bluff",
+      "accept": [
+        "bluffer"
+      ],
+      "choices": [
+        "tapis",
+        "relance",
+        "feinte"
+      ],
+      "explanation": "Le mot vient de l'anglais et s'emploie aujourd'hui bien au-delà des tables de poker.",
+      "wikipedia": "Bluff (poker)"
+    },
+    {
+      "id": "sport-c006",
+      "difficulty": 2,
+      "question": "De quel État américain le poker « hold'em » porte-t-il le nom ?",
+      "answer": "Texas",
+      "accept": [],
+      "choices": [
+        "Nevada",
+        "Floride",
+        "Californie"
+      ],
+      "explanation": "Au Texas hold'em, chaque joueur ne reçoit que deux cartes, et cinq cartes communes sont retournées sur la table.",
+      "wikipedia": "Texas hold'em"
+    },
+    {
+      "id": "sport-c007",
+      "difficulty": 2,
+      "question": "À la belote, quelle carte est la plus forte à l'atout ?",
+      "answer": "valet",
+      "accept": [
+        "valet d'atout"
+      ],
+      "choices": [
+        "as",
+        "roi",
+        "dix"
+      ],
+      "explanation": "À l'atout, le valet vaut 20 points et le neuf, juste derrière lui, en vaut 14.",
+      "wikipedia": "Belote"
+    },
+    {
+      "id": "sport-c008",
+      "difficulty": 2,
+      "question": "Au tarot, quel nom d'animal porte le paquet de cartes mis de côté pour le preneur ?",
+      "answer": "chien",
+      "accept": [],
+      "choices": [
+        "chat",
+        "renard",
+        "loup"
+      ],
+      "explanation": "À quatre joueurs, le chien compte six cartes.",
+      "wikipedia": "Tarot français"
+    },
+    {
+      "id": "sport-c009",
+      "difficulty": 1,
+      "question": "Dans quel jeu de cartes à deux la carte la plus forte remporte-t-elle simplement le pli ?",
+      "answer": "bataille",
+      "accept": [],
+      "choices": [
+        "belote",
+        "rami",
+        "poker"
+      ],
+      "explanation": "Quand les deux cartes retournées ont la même valeur, il y a « bataille ».",
+      "wikipedia": "Bataille (jeu)"
+    },
+    {
+      "id": "sport-c010",
+      "difficulty": 1,
+      "question": "Au jeu des 7 familles, que dit-on à l'adversaire qui demande une carte qu'on n'a pas ?",
+      "answer": "Pioche",
+      "accept": [
+        "pioche !"
+      ],
+      "choices": [
+        "Perdu",
+        "Passe",
+        "Raté"
+      ],
+      "explanation": "Chaque famille compte six membres : le grand-père, la grand-mère, le père, la mère, le fils et la fille.",
+      "wikipedia": "Jeu des sept familles"
+    },
+    {
+      "id": "sport-c011",
+      "difficulty": 1,
+      "question": "Au Mille Bornes, quelle carte permet de repartir après un feu rouge ?",
+      "answer": "feu vert",
+      "accept": [
+        "vert"
+      ],
+      "choices": [
+        "roue de secours",
+        "essence",
+        "priorité"
+      ],
+      "explanation": "Le Mille Bornes a été créé en France en 1954 par Edmond Dujardin.",
+      "wikipedia": "Mille Bornes"
+    },
+    {
+      "id": "sport-c012",
+      "difficulty": 1,
+      "question": "Quel jeu de cartes coloré oblige à crier son nom quand il ne reste qu'une carte en main ?",
+      "answer": "Uno",
+      "accept": [],
+      "choices": [
+        "Dobble",
+        "Rami",
+        "Mille Bornes"
+      ],
+      "explanation": "Le Uno a été inventé en 1971 par un coiffeur américain, Merle Robbins.",
+      "wikipedia": "Uno"
+    },
+    {
+      "id": "sport-c013",
+      "difficulty": 2,
+      "question": "Quel jeu de cartes en solitaire est aussi appelé « patience » ?",
+      "answer": "réussite",
+      "accept": [
+        "solitaire"
+      ],
+      "choices": [
+        "bataille",
+        "rami",
+        "belote"
+      ],
+      "explanation": "Le Solitaire fourni avec Windows en a fait l'un des jeux les plus pratiqués sur ordinateur.",
+      "wikipedia": "Patience (jeu)"
+    },
+    {
+      "id": "sport-c014",
+      "difficulty": 1,
+      "question": "Au blackjack, quel total de points ne faut-il pas dépasser ?",
+      "answer": "21",
+      "accept": [
+        "vingt et un",
+        "vingt-et-un"
+      ],
+      "choices": [
+        "31",
+        "20",
+        "11"
+      ],
+      "explanation": "Un as accompagné d'une carte valant dix fait « blackjack », la meilleure main possible.",
+      "wikipedia": "Blackjack (jeu)"
+    },
+    {
+      "id": "sport-c015",
+      "difficulty": 3,
+      "question": "Quel empereur le roi de cœur représente-t-il dans les jeux de cartes français ?",
+      "answer": "Charlemagne",
+      "accept": [
+        "Charles"
+      ],
+      "choices": [
+        "César",
+        "Napoléon",
+        "Alexandre"
+      ],
+      "explanation": "Le roi de cœur s'appelle Charles ; les trois autres rois se nomment David, César et Alexandre.",
+      "wikipedia": "Roi de cœur"
+    },
+    {
+      "id": "sport-c016",
+      "difficulty": 2,
+      "question": "Au bridge, combien de joueurs s'assoient autour de la table ?",
+      "answer": "4",
+      "accept": [
+        "quatre"
+      ],
+      "choices": [
+        "2",
+        "6",
+        "3"
+      ],
+      "explanation": "Les deux équipes portent le nom des points cardinaux : Nord-Sud contre Est-Ouest.",
+      "wikipedia": "Bridge"
+    },
+    {
+      "id": "sport-c017",
+      "difficulty": 2,
+      "question": "Combien de cases compte un échiquier ?",
+      "answer": "64",
+      "accept": [
+        "soixante-quatre"
+      ],
+      "choices": [
+        "100",
+        "81",
+        "48"
+      ],
+      "explanation": "L'échiquier compte huit rangées et huit colonnes.",
+      "wikipedia": "Échiquier"
+    },
+    {
+      "id": "sport-c018",
+      "difficulty": 2,
+      "question": "Aux échecs, quelle pièce se déplace uniquement en diagonale ?",
+      "answer": "fou",
+      "accept": [],
+      "choices": [
+        "tour",
+        "cavalier",
+        "dame"
+      ],
+      "explanation": "En anglais, le fou s'appelle « bishop », c'est-à-dire l'évêque.",
+      "wikipedia": "Fou (échecs)"
+    },
+    {
+      "id": "sport-c019",
+      "difficulty": 1,
+      "question": "Aux échecs, quelle pièce a la forme d'une tête de cheval ?",
+      "answer": "cavalier",
+      "accept": [
+        "cheval"
+      ],
+      "choices": [
+        "fou",
+        "tour",
+        "pion"
+      ],
+      "explanation": "Le cavalier est la seule pièce qui peut sauter par-dessus les autres.",
+      "wikipedia": "Cavalier (échecs)"
+    },
+    {
+      "id": "sport-c020",
+      "difficulty": 2,
+      "question": "Aux échecs, quelle est la pièce la plus puissante ?",
+      "answer": "dame",
+      "accept": [
+        "reine"
+      ],
+      "choices": [
+        "roi",
+        "tour",
+        "fou"
+      ],
+      "explanation": "La dame cumule les déplacements de la tour et du fou.",
+      "wikipedia": "Dame (échecs)"
+    },
+    {
+      "id": "sport-c021",
+      "difficulty": 1,
+      "question": "Aux échecs, que dit-on quand le roi adverse ne peut plus échapper à la prise ?",
+      "answer": "échec et mat",
+      "accept": [
+        "mat",
+        "échec et mat !"
+      ],
+      "choices": [
+        "pat",
+        "roque",
+        "banco"
+      ],
+      "explanation": "L'expression vient du persan et signifie « le roi est mort ».",
+      "wikipedia": "Échec et mat"
+    },
+    {
+      "id": "sport-c022",
+      "difficulty": 1,
+      "question": "Aux échecs, de quelle couleur sont les pièces qui jouent en premier ?",
+      "answer": "blanc",
+      "accept": [
+        "blanches",
+        "blancs",
+        "blanche",
+        "les blancs"
+      ],
+      "choices": [
+        "noir",
+        "rouge",
+        "jaune"
+      ],
+      "explanation": "Commencer donne un léger avantage : on dit que les blancs ont le trait.",
+      "wikipedia": "Échecs"
+    },
+    {
+      "id": "sport-c023",
+      "difficulty": 3,
+      "question": "Aux échecs, quel coup déplace en même temps le roi et une tour ?",
+      "answer": "roque",
+      "accept": [
+        "le roque",
+        "roquer"
+      ],
+      "choices": [
+        "pat",
+        "gambit",
+        "prise en passant"
+      ],
+      "explanation": "C'est le seul coup qui permet de déplacer deux pièces à la fois.",
+      "wikipedia": "Roque (échecs)"
+    },
+    {
+      "id": "sport-c024",
+      "difficulty": 2,
+      "question": "Quel champion d'échecs russe a été battu par l'ordinateur Deep Blue en 1997 ?",
+      "answer": "Kasparov",
+      "accept": [
+        "Garry Kasparov"
+      ],
+      "choices": [
+        "Karpov",
+        "Spassky",
+        "Carlsen"
+      ],
+      "explanation": "Garry Kasparov était devenu champion du monde en 1985, à seulement 22 ans.",
+      "wikipedia": "Garry Kasparov"
+    },
+    {
+      "id": "sport-c025",
+      "difficulty": 3,
+      "question": "Combien de cases compte le damier du jeu de dames français ?",
+      "answer": "100",
+      "accept": [
+        "cent"
+      ],
+      "choices": [
+        "64",
+        "81",
+        "144"
+      ],
+      "explanation": "Chaque joueur y commence la partie avec vingt pions.",
+      "wikipedia": "Dames"
+    },
+    {
+      "id": "sport-c026",
+      "difficulty": 1,
+      "question": "Dans quel jeu de société peut-on acheter la rue de la Paix ?",
+      "answer": "Monopoly",
+      "accept": [],
+      "choices": [
+        "Cluedo",
+        "La Bonne Paye",
+        "Risk"
+      ],
+      "explanation": "Dans la version britannique, la case la plus chère s'appelle Mayfair, un quartier chic de Londres.",
+      "wikipedia": "Monopoly"
+    },
+    {
+      "id": "sport-c027",
+      "difficulty": 1,
+      "question": "Au Monopoly, par quelle case ne passe-t-on pas quand on file directement en prison ?",
+      "answer": "case départ",
+      "accept": [
+        "départ"
+      ],
+      "choices": [
+        "parc gratuit",
+        "gare de Lyon",
+        "caisse de communauté"
+      ],
+      "explanation": "Le Monopoly a été édité aux États-Unis en 1935, en pleine crise économique.",
+      "wikipedia": "Monopoly"
+    },
+    {
+      "id": "sport-c028",
+      "difficulty": 1,
+      "question": "Au Cluedo, quel colonel fait partie des suspects ?",
+      "answer": "Moutarde",
+      "accept": [
+        "colonel Moutarde"
+      ],
+      "choices": [
+        "Olive",
+        "Violet",
+        "Ketchup"
+      ],
+      "explanation": "Les autres suspects portent aussi des noms de couleurs : Rose, Pervenche, Leblanc, Olive et Violet.",
+      "wikipedia": "Cluedo"
+    },
+    {
+      "id": "sport-c029",
+      "difficulty": 1,
+      "question": "Dans quel jeu de société cherche-t-on le coupable, l'arme et le lieu du crime ?",
+      "answer": "Cluedo",
+      "accept": [],
+      "choices": [
+        "Monopoly",
+        "Qui est-ce ?",
+        "Risk"
+      ],
+      "explanation": "Le Cluedo a été imaginé en Angleterre pendant la Seconde Guerre mondiale.",
+      "wikipedia": "Cluedo"
+    },
+    {
+      "id": "sport-c030",
+      "difficulty": 2,
+      "question": "Au Scrabble, sur quel support chaque joueur range-t-il ses lettres ?",
+      "answer": "chevalet",
+      "accept": [],
+      "choices": [
+        "pupitre",
+        "réglette",
+        "présentoir"
+      ],
+      "explanation": "Chaque joueur y garde sept lettres ; les poser toutes d'un coup rapporte 50 points de prime.",
+      "wikipedia": "Scrabble"
+    },
+    {
+      "id": "sport-c031",
+      "difficulty": 3,
+      "question": "Au Scrabble, combien de points vaut un joker ?",
+      "answer": "0",
+      "accept": [
+        "zéro",
+        "aucun"
+      ],
+      "choices": [
+        "1",
+        "5",
+        "10"
+      ],
+      "explanation": "Le jeu compte deux jokers, des jetons blancs qui remplacent n'importe quelle lettre.",
+      "wikipedia": "Scrabble"
+    },
+    {
+      "id": "sport-c032",
+      "difficulty": 2,
+      "question": "Dans quel jeu de société conquiert-on le monde avec des armées et des dés ?",
+      "answer": "Risk",
+      "accept": [],
+      "choices": [
+        "Stratego",
+        "Monopoly",
+        "Cluedo"
+      ],
+      "explanation": "Risk a été inventé par un cinéaste français, Albert Lamorisse, le réalisateur du Ballon rouge.",
+      "wikipedia": "Risk"
+    },
+    {
+      "id": "sport-c033",
+      "difficulty": 1,
+      "question": "Dans quel jeu devine-t-on un personnage en posant des questions sur son visage ?",
+      "answer": "Qui est-ce ?",
+      "accept": [
+        "Qui est-ce"
+      ],
+      "choices": [
+        "Cluedo",
+        "Docteur Maboul",
+        "Memory"
+      ],
+      "explanation": "À chaque réponse, on rabat les portraits qui ne correspondent pas.",
+      "wikipedia": "Qui est-ce ?"
+    },
+    {
+      "id": "sport-c034",
+      "difficulty": 1,
+      "question": "Dans quel jeu opère-t-on un patient à la pince sans toucher les bords ?",
+      "answer": "Docteur Maboul",
+      "accept": [
+        "Dr Maboul",
+        "Maboul"
+      ],
+      "choices": [
+        "Qui est-ce ?",
+        "Cluedo",
+        "Mikado"
+      ],
+      "explanation": "Quand la pince touche le bord, le nez rouge du patient s'allume.",
+      "wikipedia": "Docteur Maboul"
+    },
+    {
+      "id": "sport-c035",
+      "difficulty": 1,
+      "question": "Dans quel jeu glisse-t-on des pions jaunes et rouges dans une grille verticale ?",
+      "answer": "Puissance 4",
+      "accept": [
+        "Puissance quatre"
+      ],
+      "choices": [
+        "Morpion",
+        "Dames",
+        "Othello"
+      ],
+      "explanation": "La grille compte six rangées et sept colonnes.",
+      "wikipedia": "Puissance 4"
+    },
+    {
+      "id": "sport-c036",
+      "difficulty": 1,
+      "question": "Au Trivial Pursuit, quel nom de fromage donne-t-on aux parts colorées à gagner ?",
+      "answer": "camembert",
+      "accept": [
+        "camemberts"
+      ],
+      "choices": [
+        "brie",
+        "emmental",
+        "comté"
+      ],
+      "explanation": "Le Trivial Pursuit a été inventé en 1979 par deux Canadiens.",
+      "wikipedia": "Trivial Pursuit"
+    },
+    {
+      "id": "sport-c037",
+      "difficulty": 1,
+      "question": "Dans quel jeu de société dessine-t-on pour faire deviner un mot ?",
+      "answer": "Pictionary",
+      "accept": [],
+      "choices": [
+        "Taboo",
+        "Scrabble",
+        "Trivial Pursuit"
+      ],
+      "explanation": "Son nom mélange les mots anglais « picture », image, et « dictionary », dictionnaire.",
+      "wikipedia": "Pictionary"
+    },
+    {
+      "id": "sport-c038",
+      "difficulty": 2,
+      "question": "Dans quel jeu lance-t-on cinq dés pour réaliser brelans, fulls et grandes suites ?",
+      "answer": "Yams",
+      "accept": [
+        "Yam's",
+        "Yahtzee",
+        "Yam"
+      ],
+      "choices": [
+        "421",
+        "Backgammon",
+        "Petits chevaux"
+      ],
+      "explanation": "Le coup parfait, cinq dés identiques, porte le nom du jeu.",
+      "wikipedia": "Yahtzee"
+    },
+    {
+      "id": "sport-c039",
+      "difficulty": 3,
+      "question": "Combien de cases compte le parcours du jeu de l'oie ?",
+      "answer": "63",
+      "accept": [
+        "soixante-trois"
+      ],
+      "choices": [
+        "64",
+        "100",
+        "50"
+      ],
+      "explanation": "Sur le parcours, mieux vaut éviter le puits, la prison et la tête de mort.",
+      "wikipedia": "Jeu de l'oie"
+    },
+    {
+      "id": "sport-c040",
+      "difficulty": 1,
+      "question": "Aux petits chevaux, quel chiffre faut-il obtenir au dé pour sortir un cheval de l'écurie ?",
+      "answer": "6",
+      "accept": [
+        "six"
+      ],
+      "choices": [
+        "1",
+        "5",
+        "4"
+      ],
+      "explanation": "Faire un six permet aussi de rejouer.",
+      "wikipedia": "Jeu des petits chevaux"
+    },
+    {
+      "id": "sport-c041",
+      "difficulty": 3,
+      "question": "Quelle somme obtient-on en additionnant deux faces opposées d'un dé ?",
+      "answer": "7",
+      "accept": [
+        "sept"
+      ],
+      "choices": [
+        "6",
+        "8",
+        "9"
+      ],
+      "explanation": "Le un est toujours opposé au six, le deux au cinq et le trois au quatre.",
+      "wikipedia": "Dé"
+    },
+    {
+      "id": "sport-c042",
+      "difficulty": 2,
+      "question": "Dans quel jeu de stratégie asiatique pose-t-on des pierres noires et blanches ?",
+      "answer": "go",
+      "accept": [
+        "jeu de go"
+      ],
+      "choices": [
+        "mah-jong",
+        "Othello",
+        "dames"
+      ],
+      "explanation": "Le plateau de go s'appelle le goban.",
+      "wikipedia": "Go (jeu)"
+    },
+    {
+      "id": "sport-c043",
+      "difficulty": 2,
+      "question": "De quel pays vient le jeu de mah-jong ?",
+      "answer": "Chine",
+      "accept": [],
+      "choices": [
+        "Japon",
+        "Inde",
+        "Corée"
+      ],
+      "explanation": "Le mah-jong se joue à quatre avec des tuiles, autrefois en os et en bambou.",
+      "wikipedia": "Mah-jong"
+    },
+    {
+      "id": "sport-c044",
+      "difficulty": 1,
+      "question": "Dans quel jeu pose-t-on bout à bout des pièces allant du double-blanc au double-six ?",
+      "answer": "dominos",
+      "accept": [
+        "domino"
+      ],
+      "choices": [
+        "dés",
+        "mah-jong",
+        "dames"
+      ],
+      "explanation": "Un jeu classique compte vingt-huit dominos.",
+      "wikipedia": "Dominos (jeu)"
+    },
+    {
+      "id": "sport-c045",
+      "difficulty": 1,
+      "question": "Quel jeu d'adresse consiste à retirer des baguettes sans faire bouger les autres ?",
+      "answer": "mikado",
+      "accept": [],
+      "choices": [
+        "Jenga",
+        "dominos",
+        "osselets"
+      ],
+      "explanation": "« Mikado » est un ancien titre de l'empereur du Japon, et c'est aussi le nom de la baguette qui rapporte le plus.",
+      "wikipedia": "Mikado (jeu)"
+    },
+    {
+      "id": "sport-c046",
+      "difficulty": 2,
+      "question": "Dans quel jeu retire-t-on des blocs de bois d'une tour sans la faire tomber ?",
+      "answer": "Jenga",
+      "accept": [],
+      "choices": [
+        "Mikado",
+        "Kapla",
+        "Tetris"
+      ],
+      "explanation": "Son nom vient d'un mot swahili qui signifie « construire ».",
+      "wikipedia": "Jenga"
+    },
+    {
+      "id": "sport-c047",
+      "difficulty": 1,
+      "question": "Dans quel jeu annonce-t-on « touché », puis « coulé » ?",
+      "answer": "bataille navale",
+      "accept": [
+        "touché-coulé",
+        "touché coulé"
+      ],
+      "choices": [
+        "Risk",
+        "Stratego",
+        "Puissance 4"
+      ],
+      "explanation": "Chaque joueur cache sa flotte sur une grille dont les cases sont repérées par une lettre et un chiffre.",
+      "wikipedia": "Bataille navale (jeu)"
+    },
+    {
+      "id": "sport-c048",
+      "difficulty": 1,
+      "question": "Dans quel jeu à deux trace-t-on des croix et des ronds dans une grille de neuf cases ?",
+      "answer": "morpion",
+      "accept": [
+        "tic-tac-toe"
+      ],
+      "choices": [
+        "pendu",
+        "sudoku",
+        "dames"
+      ],
+      "explanation": "Les anglophones l'appellent « tic-tac-toe ».",
+      "wikipedia": "Tic-tac-toe"
+    },
+    {
+      "id": "sport-c049",
+      "difficulty": 1,
+      "question": "Dans quel jeu dessine-t-on une potence à chaque mauvaise lettre proposée ?",
+      "answer": "pendu",
+      "accept": [
+        "jeu du pendu",
+        "le pendu"
+      ],
+      "choices": [
+        "morpion",
+        "Scrabble",
+        "Motus"
+      ],
+      "explanation": "Le jeu se joue avec un simple papier et un crayon.",
+      "wikipedia": "Le Pendu (jeu)"
+    },
+    {
+      "id": "sport-c050",
+      "difficulty": 1,
+      "question": "Quel jeu de réflexion se joue avec les chiffres de 1 à 9 dans une grille de 81 cases ?",
+      "answer": "sudoku",
+      "accept": [],
+      "choices": [
+        "mots croisés",
+        "morpion",
+        "Scrabble"
+      ],
+      "explanation": "Son nom japonais signifie à peu près « chiffre unique ».",
+      "wikipedia": "Sudoku"
+    },
+    {
+      "id": "sport-c051",
+      "difficulty": 1,
+      "question": "Quel casse-tête en forme de cube compte six faces de couleurs différentes ?",
+      "answer": "Rubik's Cube",
+      "accept": [
+        "Rubik",
+        "cube de Rubik",
+        "Rubiks Cube",
+        "Rubik's"
+      ],
+      "choices": [
+        "Tangram",
+        "Taquin",
+        "Tetris"
+      ],
+      "explanation": "Il a été inventé en 1974 par Ernő Rubik, un professeur d'architecture hongrois.",
+      "wikipedia": "Rubik's Cube"
+    },
+    {
+      "id": "sport-c052",
+      "difficulty": 2,
+      "question": "Dans quel jeu de société fait-on deviner un mot sans prononcer les mots interdits ?",
+      "answer": "Taboo",
+      "accept": [
+        "Tabou"
+      ],
+      "choices": [
+        "Pictionary",
+        "Time's Up",
+        "Scrabble"
+      ],
+      "explanation": "Un adversaire surveille la carte, prêt à signaler le moindre mot défendu.",
+      "wikipedia": "Taboo (jeu)"
+    },
+    {
+      "id": "sport-c053",
+      "difficulty": 2,
+      "question": "Dans quel jeu de société touche-t-on son salaire à la fin du mois après avoir payé ses factures ?",
+      "answer": "La Bonne Paye",
+      "accept": [
+        "Bonne Paye"
+      ],
+      "choices": [
+        "Monopoly",
+        "Destins",
+        "Cluedo"
+      ],
+      "explanation": "Le plateau du jeu a la forme d'un calendrier d'un mois.",
+      "wikipedia": "La Bonne Paye"
+    },
+    {
+      "id": "sport-c054",
+      "difficulty": 2,
+      "question": "Dans le jeu des Loups-garous de Thiercelieux, quel personnage découvre chaque nuit l'identité d'un joueur ?",
+      "answer": "voyante",
+      "accept": [],
+      "choices": [
+        "sorcière",
+        "chasseur",
+        "Cupidon"
+      ],
+      "explanation": "La sorcière, elle, dispose de deux potions : une pour sauver, une pour tuer.",
+      "wikipedia": "Les Loups-garous de Thiercelieux"
+    },
+    {
+      "id": "sport-c055",
+      "difficulty": 2,
+      "question": "Dans quel jeu aux cartes rondes cherche-t-on le symbole commun à deux cartes ?",
+      "answer": "Dobble",
+      "accept": [],
+      "choices": [
+        "Uno",
+        "Jungle Speed",
+        "Memory"
+      ],
+      "explanation": "Deux cartes du Dobble ont toujours un symbole en commun, et un seul.",
+      "wikipedia": "Dobble"
+    },
+    {
+      "id": "sport-c056",
+      "difficulty": 1,
+      "question": "Dans quel jeu retourne-t-on des cartes pour retrouver des paires d'images identiques ?",
+      "answer": "Memory",
+      "accept": [
+        "Mémory",
+        "jeu de mémoire"
+      ],
+      "choices": [
+        "Dobble",
+        "Uno",
+        "Sept familles"
+      ],
+      "explanation": "Le jeu est édité depuis 1959 par la marque allemande Ravensburger.",
+      "wikipedia": "Memory (jeu)"
+    },
+    {
+      "id": "sport-c057",
+      "difficulty": 2,
+      "question": "Dans quel jeu de dés de comptoir faut-il sortir un 4, un 2 et un as ?",
+      "answer": "421",
+      "accept": [
+        "quatre-vingt-et-un",
+        "quatre cent vingt et un",
+        "4-2-1"
+      ],
+      "choices": [
+        "Yams",
+        "Zanzibar",
+        "Poker d'as"
+      ],
+      "explanation": "Ce jeu de bistrot se joue traditionnellement sur une piste ronde tapissée de feutrine.",
+      "wikipedia": "421 (jeu)"
+    },
+    {
+      "id": "sport-c058",
+      "difficulty": 1,
+      "question": "Dans une grille de mots croisés, les mots se lisent horizontalement et… ?",
+      "answer": "verticalement",
+      "accept": [
+        "à la verticale",
+        "vertical"
+      ],
+      "choices": [
+        "en diagonale",
+        "à l'envers",
+        "en spirale"
+      ],
+      "explanation": "Les premiers mots croisés modernes sont parus en 1913 dans un journal de New York.",
+      "wikipedia": "Mots croisés"
+    },
+    {
+      "id": "sport-c059",
+      "difficulty": 1,
+      "question": "Quel jeu vidéo créé en URSS consiste à empiler des briques qui tombent ?",
+      "answer": "Tetris",
+      "accept": [],
+      "choices": [
+        "Pac-Man",
+        "Pong",
+        "Candy Crush"
+      ],
+      "explanation": "Tetris a été créé en 1984 à Moscou par Alekseï Pajitnov.",
+      "wikipedia": "Tetris"
+    },
+    {
+      "id": "sport-c060",
+      "difficulty": 1,
+      "question": "Quel est le métier de Mario, le héros de Nintendo ?",
+      "answer": "plombier",
+      "accept": [],
+      "choices": [
+        "pompier",
+        "maçon",
+        "pizzaïolo"
+      ],
+      "explanation": "À ses débuts, dans Donkey Kong, Mario était charpentier.",
+      "wikipedia": "Mario (personnage)"
+    },
+    {
+      "id": "sport-c061",
+      "difficulty": 1,
+      "question": "Quel personnage jaune avale des pastilles dans un labyrinthe hanté par des fantômes ?",
+      "answer": "Pac-Man",
+      "accept": [
+        "Pacman"
+      ],
+      "choices": [
+        "Pikachu",
+        "Kirby",
+        "Sonic"
+      ],
+      "explanation": "Sa forme serait inspirée d'une pizza dont on a retiré une part.",
+      "wikipedia": "Pac-Man"
+    },
+    {
+      "id": "sport-c062",
+      "difficulty": 1,
+      "question": "Quelle marque japonaise a lancé la Game Boy ?",
+      "answer": "Nintendo",
+      "accept": [],
+      "choices": [
+        "Sega",
+        "Sony",
+        "Atari"
+      ],
+      "explanation": "Avant les jeux vidéo, Nintendo fabriquait des cartes à jouer.",
+      "wikipedia": "Nintendo"
+    },
+    {
+      "id": "sport-c063",
+      "difficulty": 1,
+      "question": "Quel jeu vidéo de construction se déroule dans un monde entièrement fait de cubes ?",
+      "answer": "Minecraft",
+      "accept": [],
+      "choices": [
+        "Fortnite",
+        "Tetris",
+        "Roblox"
+      ],
+      "explanation": "Minecraft est le jeu vidéo le plus vendu de l'histoire.",
+      "wikipedia": "Minecraft"
+    },
+    {
+      "id": "sport-c064",
+      "difficulty": 2,
+      "question": "Dans quel pays est née la brique Lego ?",
+      "answer": "Danemark",
+      "accept": [],
+      "choices": [
+        "Suède",
+        "Allemagne",
+        "Pays-Bas"
+      ],
+      "explanation": "Le nom Lego vient du danois « leg godt », qui veut dire « joue bien ».",
+      "wikipedia": "Lego"
+    },
+    {
+      "id": "sport-c065",
+      "difficulty": 1,
+      "question": "Quelle poupée mannequin a pour compagnon Ken ?",
+      "answer": "Barbie",
+      "accept": [],
+      "choices": [
+        "Bratz",
+        "Polly Pocket",
+        "Corolle"
+      ],
+      "explanation": "Barbie s'appelle en réalité Barbara Millicent Roberts.",
+      "wikipedia": "Barbie"
+    },
+    {
+      "id": "sport-c066",
+      "difficulty": 2,
+      "question": "De quel pays viennent les Playmobil ?",
+      "answer": "Allemagne",
+      "accept": [],
+      "choices": [
+        "Danemark",
+        "France",
+        "États-Unis"
+      ],
+      "explanation": "Les premiers Playmobil, sortis en 1974, étaient un chevalier, un ouvrier et un Indien.",
+      "wikipedia": "Playmobil"
+    },
+    {
+      "id": "sport-c067",
+      "difficulty": 1,
+      "question": "Quel jouet monte et descend au bout d'une ficelle ?",
+      "answer": "yo-yo",
+      "accept": [
+        "yoyo"
+      ],
+      "choices": [
+        "diabolo",
+        "toupie",
+        "bilboquet"
+      ],
+      "explanation": "Le yo-yo est l'un des plus vieux jouets du monde : on en connaissait déjà dans la Grèce antique.",
+      "wikipedia": "Yo-yo"
+    },
+    {
+      "id": "sport-c068",
+      "difficulty": 1,
+      "question": "Quel cerceau en plastique fait-on tourner autour de la taille ?",
+      "answer": "hula hoop",
+      "accept": [
+        "hula-hoop",
+        "houla hop",
+        "hula hop"
+      ],
+      "choices": [
+        "diabolo",
+        "frisbee",
+        "yo-yo"
+      ],
+      "explanation": "Le hula hoop a fait fureur à la fin des années 1950.",
+      "wikipedia": "Hula hoop"
+    },
+    {
+      "id": "sport-c069",
+      "difficulty": 2,
+      "question": "Quel jouet consiste à rattraper une boule percée sur un bâton ?",
+      "answer": "bilboquet",
+      "accept": [],
+      "choices": [
+        "diabolo",
+        "yo-yo",
+        "toupie"
+      ],
+      "explanation": "Le roi Henri III raffolait du bilboquet.",
+      "wikipedia": "Bilboquet"
+    },
+    {
+      "id": "sport-c070",
+      "difficulty": 3,
+      "question": "De quel président américain l'ours « Teddy » tient-il son nom ?",
+      "answer": "Roosevelt",
+      "accept": [
+        "Theodore Roosevelt",
+        "Teddy Roosevelt"
+      ],
+      "choices": [
+        "Kennedy",
+        "Lincoln",
+        "Washington"
+      ],
+      "explanation": "En 1902, Theodore Roosevelt avait refusé d'abattre un ours lors d'une partie de chasse.",
+      "wikipedia": "Ours en peluche"
+    },
+    {
+      "id": "sport-c071",
+      "difficulty": 2,
+      "question": "Quel animal de compagnie virtuel japonais fallait-il nourrir sur un petit écran en forme d'œuf ?",
+      "answer": "Tamagotchi",
+      "accept": [],
+      "choices": [
+        "Furby",
+        "Pokémon",
+        "Game Boy"
+      ],
+      "explanation": "Le Tamagotchi est sorti au Japon en 1996.",
+      "wikipedia": "Tamagotchi"
+    },
+    {
+      "id": "sport-c072",
+      "difficulty": 2,
+      "question": "Quel jeu de construction en métal se monte avec des vis et des écrous ?",
+      "answer": "Meccano",
+      "accept": [
+        "Mécano"
+      ],
+      "choices": [
+        "Lego",
+        "Kapla",
+        "Playmobil"
+      ],
+      "explanation": "Le Meccano a été inventé en Angleterre par Frank Hornby au tout début du XXe siècle.",
+      "wikipedia": "Meccano"
+    },
+    {
+      "id": "sport-c073",
+      "difficulty": 1,
+      "question": "Quel jouet fait-on voler au bout d'un fil les jours de vent ?",
+      "answer": "cerf-volant",
+      "accept": [
+        "cerf volant"
+      ],
+      "choices": [
+        "boomerang",
+        "frisbee",
+        "planeur"
+      ],
+      "explanation": "Les cerfs-volants sont nés en Chine il y a plus de deux mille ans.",
+      "wikipedia": "Cerf-volant"
+    },
+    {
+      "id": "sport-c074",
+      "difficulty": 1,
+      "question": "Quel objet courbe revient vers celui qui l'a lancé ?",
+      "answer": "boomerang",
+      "accept": [],
+      "choices": [
+        "frisbee",
+        "javelot",
+        "cerf-volant"
+      ],
+      "explanation": "Le boomerang est associé aux Aborigènes d'Australie.",
+      "wikipedia": "Boomerang"
+    },
+    {
+      "id": "sport-c075",
+      "difficulty": 1,
+      "question": "Quel jouet en forme de pomme de terre est l'un des héros de Toy Story ?",
+      "answer": "Monsieur Patate",
+      "accept": [
+        "M. Patate",
+        "Mr Patate",
+        "Patate"
+      ],
+      "choices": [
+        "Buzz l'Éclair",
+        "Woody",
+        "Rex"
+      ],
+      "explanation": "Au départ, on plantait ses accessoires dans une vraie pomme de terre.",
+      "wikipedia": "Monsieur Patate"
+    },
+    {
+      "id": "sport-c076",
+      "difficulty": 1,
+      "question": "À quel jeu joue-t-on en sautant à cloche-pied sur des cases tracées à la craie ?",
+      "answer": "marelle",
+      "accept": [],
+      "choices": [
+        "élastique",
+        "chat perché",
+        "corde à sauter"
+      ],
+      "explanation": "Pour avancer, on lance d'abord un palet, souvent un simple caillou.",
+      "wikipedia": "Marelle (jeu)"
+    },
+    {
+      "id": "sport-c077",
+      "difficulty": 2,
+      "question": "À la marelle, on part de la case « Terre » pour arriver à quelle case ?",
+      "answer": "ciel",
+      "accept": [],
+      "choices": [
+        "soleil",
+        "lune",
+        "maison"
+      ],
+      "explanation": "Le palet ne doit jamais s'arrêter sur un trait.",
+      "wikipedia": "Marelle (jeu)"
+    },
+    {
+      "id": "sport-c078",
+      "difficulty": 1,
+      "question": "À « pierre-feuille-ciseaux », qu'est-ce qui bat la pierre ?",
+      "answer": "feuille",
+      "accept": [
+        "papier"
+      ],
+      "choices": [
+        "ciseaux",
+        "puits",
+        "marteau"
+      ],
+      "explanation": "La feuille enveloppe la pierre, la pierre casse les ciseaux et les ciseaux coupent la feuille.",
+      "wikipedia": "Pierre-feuille-ciseaux"
+    },
+    {
+      "id": "sport-c079",
+      "difficulty": 1,
+      "question": "Dans quel jeu faut-il se figer dès que le meneur se retourne ?",
+      "answer": "1, 2, 3, soleil",
+      "accept": [
+        "un, deux, trois, soleil",
+        "123 soleil",
+        "un deux trois soleil",
+        "1 2 3 soleil"
+      ],
+      "choices": [
+        "chat perché",
+        "Jacques a dit",
+        "cache-cache"
+      ],
+      "explanation": "Le jeu a inspiré une épreuve terrifiante de la série coréenne Squid Game.",
+      "wikipedia": "Un, deux, trois, soleil"
+    },
+    {
+      "id": "sport-c080",
+      "difficulty": 1,
+      "question": "Dans quel jeu n'obéit-on qu'aux ordres précédés d'un prénom ?",
+      "answer": "Jacques a dit",
+      "accept": [],
+      "choices": [
+        "colin-maillard",
+        "chat perché",
+        "cache-cache"
+      ],
+      "explanation": "Dans les pays anglophones, ce n'est pas Jacques qui commande, mais Simon.",
+      "wikipedia": "Jacques a dit"
+    },
+    {
+      "id": "sport-c081",
+      "difficulty": 2,
+      "question": "Dans quel jeu un joueur aux yeux bandés doit-il attraper les autres ?",
+      "answer": "colin-maillard",
+      "accept": [
+        "colin maillard"
+      ],
+      "choices": [
+        "cache-cache",
+        "chat perché",
+        "épervier"
+      ],
+      "explanation": "Une fois sa proie attrapée, le chasseur doit encore la reconnaître à tâtons.",
+      "wikipedia": "Colin-maillard"
+    },
+    {
+      "id": "sport-c082",
+      "difficulty": 1,
+      "question": "Avec quelles petites boules de verre joue-t-on dans la cour de récréation ?",
+      "answer": "billes",
+      "accept": [
+        "bille"
+      ],
+      "choices": [
+        "osselets",
+        "perles",
+        "toupies"
+      ],
+      "explanation": "Les plus grosses billes s'appellent des calots.",
+      "wikipedia": "Bille (jouet)"
+    },
+    {
+      "id": "sport-c083",
+      "difficulty": 1,
+      "question": "Quel animal « court, court » dans une célèbre ronde enfantine ?",
+      "answer": "furet",
+      "accept": [
+        "le furet"
+      ],
+      "choices": [
+        "lapin",
+        "renard",
+        "loup"
+      ],
+      "explanation": "Dans la chanson, c'est le furet « du bois joli ».",
+      "wikipedia": "Il court, il court, le furet"
+    },
+    {
+      "id": "sport-c084",
+      "difficulty": 1,
+      "question": "Quel jeu consiste à sauter par-dessus un camarade penché en avant ?",
+      "answer": "saute-mouton",
+      "accept": [
+        "saute mouton"
+      ],
+      "choices": [
+        "chat perché",
+        "marelle",
+        "épervier"
+      ],
+      "explanation": "Les Anglais, eux, jouent à « saute-grenouille ».",
+      "wikipedia": "Saute-mouton"
+    },
+    {
+      "id": "sport-c085",
+      "difficulty": 1,
+      "question": "Dans quel jeu de poursuite est-on à l'abri dès qu'on grimpe en hauteur ?",
+      "answer": "chat perché",
+      "accept": [],
+      "choices": [
+        "cache-cache",
+        "épervier",
+        "colin-maillard"
+      ],
+      "explanation": "Le joueur qui poursuit les autres s'appelle le chat, et ses proies sont les souris.",
+      "wikipedia": "Jeu du loup"
+    },
+    {
+      "id": "sport-c086",
+      "difficulty": 2,
+      "question": "Dans quel jeu de ballon les joueurs touchés vont-ils en prison derrière le camp adverse ?",
+      "answer": "balle au prisonnier",
+      "accept": [
+        "ballon prisonnier",
+        "ballon au prisonnier"
+      ],
+      "choices": [
+        "épervier",
+        "balle assise",
+        "passe à dix"
+      ],
+      "explanation": "Un prisonnier peut se délivrer en touchant à son tour un adversaire.",
+      "wikipedia": "Balle aux prisonniers"
+    },
+    {
+      "id": "sport-c087",
+      "difficulty": 1,
+      "question": "Dans quel jeu faut-il vite s'asseoir quand la musique s'arrête ?",
+      "answer": "chaises musicales",
+      "accept": [
+        "chaise musicale"
+      ],
+      "choices": [
+        "Jacques a dit",
+        "chat perché",
+        "colin-maillard"
+      ],
+      "explanation": "À chaque tour, on retire une chaise, jusqu'à ce qu'il n'en reste qu'une.",
+      "wikipedia": "Chaises musicales"
+    },
+    {
+      "id": "sport-c088",
+      "difficulty": 2,
+      "question": "Quel objet rempli de bonbons casse-t-on à coups de bâton lors d'une fête ?",
+      "answer": "piñata",
+      "accept": [
+        "pinata"
+      ],
+      "choices": [
+        "tirelire",
+        "pochette-surprise",
+        "lampion"
+      ],
+      "explanation": "La piñata est une tradition très populaire au Mexique.",
+      "wikipedia": "Piñata"
+    },
+    {
+      "id": "sport-c089",
+      "difficulty": 2,
+      "question": "À la roulette, de quelle couleur est la case du zéro ?",
+      "answer": "vert",
+      "accept": [
+        "verte"
+      ],
+      "choices": [
+        "rouge",
+        "noir",
+        "blanc"
+      ],
+      "explanation": "Les trente-six autres numéros se partagent entre le rouge et le noir.",
+      "wikipedia": "Roulette (jeu de hasard)"
+    },
+    {
+      "id": "sport-c090",
+      "difficulty": 1,
+      "question": "Au casino, comment appelle-t-on l'employé qui dirige une table de jeu ?",
+      "answer": "croupier",
+      "accept": [
+        "croupière"
+      ],
+      "choices": [
+        "banquier",
+        "donneur",
+        "caissier"
+      ],
+      "explanation": "C'est lui qui lance la bille de la roulette et annonce « Rien ne va plus ».",
+      "wikipedia": "Croupier"
+    },
+    {
+      "id": "sport-c091",
+      "difficulty": 1,
+      "question": "Au casino, quelle machine surnomme-t-on le « bandit manchot » ?",
+      "answer": "machine à sous",
+      "accept": [
+        "machines à sous"
+      ],
+      "choices": [
+        "roulette",
+        "flipper",
+        "juke-box"
+      ],
+      "explanation": "Son surnom vient du levier unique, semblable à un bras, qu'il fallait abaisser pour jouer.",
+      "wikipedia": "Machine à sous"
+    },
+    {
+      "id": "sport-c092",
+      "difficulty": 1,
+      "question": "Dans quelle principauté se trouve le casino de Monte-Carlo ?",
+      "answer": "Monaco",
+      "accept": [],
+      "choices": [
+        "Andorre",
+        "Liechtenstein",
+        "Luxembourg"
+      ],
+      "explanation": "Les Monégasques eux-mêmes n'ont pas le droit d'y jouer.",
+      "wikipedia": "Casino de Monte-Carlo"
+    },
+    {
+      "id": "sport-c093",
+      "difficulty": 1,
+      "question": "Quel mot anglais désigne le gros lot d'une machine à sous ?",
+      "answer": "jackpot",
+      "accept": [],
+      "choices": [
+        "bingo",
+        "banco",
+        "strike"
+      ],
+      "explanation": "Le mot vient du poker, où il désignait un pot qui grossissait de tour en tour.",
+      "wikipedia": "Jackpot"
+    },
+    {
+      "id": "sport-c094",
+      "difficulty": 1,
+      "question": "Sur combien de chevaux parie-t-on au tiercé ?",
+      "answer": "3",
+      "accept": [
+        "trois"
+      ],
+      "choices": [
+        "4",
+        "5",
+        "2"
+      ],
+      "explanation": "Le tiercé a été lancé par le PMU en 1954.",
+      "wikipedia": "Tiercé (jeu)"
+    },
+    {
+      "id": "sport-c095",
+      "difficulty": 2,
+      "question": "Au loto, que crie-t-on quand on a rempli une ligne de son carton ?",
+      "answer": "Quine",
+      "accept": [
+        "quine !"
+      ],
+      "choices": [
+        "Bingo",
+        "Banco",
+        "Carton"
+      ],
+      "explanation": "Le mot vient du latin et désignait à l'origine une série de cinq numéros.",
+      "wikipedia": "Loto"
+    },
+    {
+      "id": "sport-c096",
+      "difficulty": 1,
+      "question": "À la pétanque, comment appelle-t-on la petite boule qui sert de cible ?",
+      "answer": "cochonnet",
+      "accept": [
+        "bouchon",
+        "but",
+        "petit"
+      ],
+      "choices": [
+        "goret",
+        "pointeur",
+        "palet"
+      ],
+      "explanation": "Le mot pétanque vient du provençal « pieds tanqués », c'est-à-dire pieds joints.",
+      "wikipedia": "Pétanque"
+    },
+    {
+      "id": "sport-c097",
+      "difficulty": 2,
+      "question": "À la pétanque, quel prénom féminin désigne une défaite 13 à 0 ?",
+      "answer": "Fanny",
+      "accept": [
+        "fanny"
+      ],
+      "choices": [
+        "Marie",
+        "Mireille",
+        "Jeannette"
+      ],
+      "explanation": "La tradition veut que les perdants embrassent les fesses de Fanny.",
+      "wikipedia": "Fanny (jeu)"
+    },
+    {
+      "id": "sport-c098",
+      "difficulty": 2,
+      "question": "En combien de points se joue une partie de pétanque ?",
+      "answer": "13",
+      "accept": [
+        "treize"
+      ],
+      "choices": [
+        "11",
+        "15",
+        "21"
+      ],
+      "explanation": "La pétanque est née en 1907 à La Ciotat, près de Marseille.",
+      "wikipedia": "Pétanque"
+    },
+    {
+      "id": "sport-c099",
+      "difficulty": 2,
+      "question": "Au bowling, combien de quilles faut-il renverser ?",
+      "answer": "10",
+      "accept": [
+        "dix"
+      ],
+      "choices": [
+        "9",
+        "12",
+        "8"
+      ],
+      "explanation": "Les dix quilles sont disposées en triangle.",
+      "wikipedia": "Bowling"
+    },
+    {
+      "id": "sport-c100",
+      "difficulty": 1,
+      "question": "Au bowling, comment appelle-t-on le fait de renverser toutes les quilles du premier coup ?",
+      "answer": "strike",
+      "accept": [
+        "un strike"
+      ],
+      "choices": [
+        "spare",
+        "ace",
+        "carreau"
+      ],
+      "explanation": "En deux lancers, cela s'appelle un « spare ».",
+      "wikipedia": "Bowling"
+    },
+    {
+      "id": "sport-c101",
+      "difficulty": 1,
+      "question": "Au billard, avec quel bâton frappe-t-on les billes ?",
+      "answer": "queue",
+      "accept": [
+        "queue de billard"
+      ],
+      "choices": [
+        "canne",
+        "crosse",
+        "club"
+      ],
+      "explanation": "On frotte son extrémité avec de la craie bleue pour éviter qu'elle ne glisse sur la bille.",
+      "wikipedia": "Billard"
+    },
+    {
+      "id": "sport-c102",
+      "difficulty": 3,
+      "question": "Aux fléchettes, combien de points rapporte le centre de la cible ?",
+      "answer": "50",
+      "accept": [
+        "cinquante"
+      ],
+      "choices": [
+        "100",
+        "25",
+        "60"
+      ],
+      "explanation": "Le meilleur coup n'est pourtant pas le centre, mais le triple 20, qui rapporte 60 points.",
+      "wikipedia": "Fléchettes"
+    },
+    {
+      "id": "sport-c103",
+      "difficulty": 1,
+      "question": "Quel jeu de café oppose deux équipes de petits footballeurs fixés sur des barres ?",
+      "answer": "baby-foot",
+      "accept": [
+        "babyfoot",
+        "baby foot"
+      ],
+      "choices": [
+        "flipper",
+        "billard",
+        "fléchettes"
+      ],
+      "explanation": "En anglais, le baby-foot se dit « table football ».",
+      "wikipedia": "Baby-foot"
+    },
+    {
+      "id": "sport-c104",
+      "difficulty": 1,
+      "question": "Dans quel jeu de café renvoie-t-on une bille d'acier avec deux battes ?",
+      "answer": "flipper",
+      "accept": [],
+      "choices": [
+        "baby-foot",
+        "billard",
+        "juke-box"
+      ],
+      "explanation": "Secouer trop fort la machine provoque un « tilt », et la partie s'arrête.",
+      "wikipedia": "Flipper"
+    },
+    {
+      "id": "sport-c105",
+      "difficulty": 3,
+      "question": "De quel pays vient le Mölkky, ce jeu de quilles en bois numérotées ?",
+      "answer": "Finlande",
+      "accept": [],
+      "choices": [
+        "Suède",
+        "Norvège",
+        "Danemark"
+      ],
+      "explanation": "Pour gagner au Mölkky, il faut atteindre exactement cinquante points.",
+      "wikipedia": "Mölkky"
+    },
+    {
+      "id": "sport-c106",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un collectionneur de timbres ?",
+      "answer": "philatéliste",
+      "accept": [],
+      "choices": [
+        "numismate",
+        "cartophile",
+        "bibliophile"
+      ],
+      "explanation": "Le premier timbre-poste, le Penny Black, est paru au Royaume-Uni en 1840.",
+      "wikipedia": "Philatélie"
+    },
+    {
+      "id": "sport-c107",
+      "difficulty": 2,
+      "question": "Que collectionne un numismate ?",
+      "answer": "pièces de monnaie",
+      "accept": [
+        "monnaies",
+        "pièces",
+        "monnaie",
+        "des pièces",
+        "pièces et médailles"
+      ],
+      "choices": [
+        "timbres",
+        "cartes postales",
+        "papillons"
+      ],
+      "explanation": "La numismatique s'intéresse aussi aux médailles.",
+      "wikipedia": "Numismatique"
+    },
+    {
+      "id": "sport-c108",
+      "difficulty": 1,
+      "question": "Quel art japonais consiste à plier du papier ?",
+      "answer": "origami",
+      "accept": [],
+      "choices": [
+        "ikebana",
+        "bonsaï",
+        "manga"
+      ],
+      "explanation": "La grue est le pliage le plus célèbre de l'origami.",
+      "wikipedia": "Origami"
+    },
+    {
+      "id": "sport-c109",
+      "difficulty": 1,
+      "question": "Quel loisir consiste à assembler de petites pièces découpées pour former une image ?",
+      "answer": "puzzle",
+      "accept": [],
+      "choices": [
+        "mosaïque",
+        "collage",
+        "tangram"
+      ],
+      "explanation": "Les premiers puzzles étaient des cartes de géographie découpées, destinées aux écoliers anglais.",
+      "wikipedia": "Puzzle"
+    },
+    {
+      "id": "sport-c110",
+      "difficulty": 1,
+      "question": "Quel loisir créatif se pratique avec deux aiguilles et une pelote de laine ?",
+      "answer": "tricot",
+      "accept": [
+        "tricoter"
+      ],
+      "choices": [
+        "crochet",
+        "broderie",
+        "couture"
+      ],
+      "explanation": "Le crochet, lui, ne demande qu'une seule aiguille recourbée.",
+      "wikipedia": "Tricot"
+    },
+    {
+      "id": "sport-c111",
+      "difficulty": 2,
+      "question": "De quel pays vient le karaoké ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "Chine",
+        "Corée du Sud",
+        "États-Unis"
+      ],
+      "explanation": "En japonais, karaoké veut dire « orchestre vide ».",
+      "wikipedia": "Karaoké"
+    },
+    {
+      "id": "sport-c112",
+      "difficulty": 1,
+      "question": "Quelle attraction de fête foraine est aussi appelée « grand huit » ?",
+      "answer": "montagnes russes",
+      "accept": [
+        "montagne russe"
+      ],
+      "choices": [
+        "grande roue",
+        "train fantôme",
+        "chenille"
+      ],
+      "explanation": "Leurs ancêtres étaient des toboggans de glace très prisés en Russie.",
+      "wikipedia": "Montagnes russes"
+    },
+    {
+      "id": "sport-c113",
+      "difficulty": 1,
+      "question": "Quelle friandise de fête foraine est faite de sucre filé enroulé sur un bâton ?",
+      "answer": "barbe à papa",
+      "accept": [],
+      "choices": [
+        "pomme d'amour",
+        "guimauve",
+        "nougat"
+      ],
+      "explanation": "Les Anglais l'appellent « candy floss » et les Américains « cotton candy », bonbon de coton.",
+      "wikipedia": "Barbe à papa"
+    },
+    {
+      "id": "sport-c114",
+      "difficulty": 1,
+      "question": "Sous quelle grande tente se déroule un spectacle de cirque ?",
+      "answer": "chapiteau",
+      "accept": [],
+      "choices": [
+        "tipi",
+        "barnum",
+        "yourte"
+      ],
+      "explanation": "La piste d'un cirque est ronde et mesure traditionnellement treize mètres de diamètre.",
+      "wikipedia": "Cirque"
+    },
+    {
+      "id": "sport-c115",
+      "difficulty": 2,
+      "question": "Que signifient les lettres GR des sentiers balisés en rouge et blanc ?",
+      "answer": "grande randonnée",
+      "accept": [
+        "sentier de grande randonnée",
+        "grandes randonnées"
+      ],
+      "choices": [
+        "grande route",
+        "grand raid",
+        "guide rural"
+      ],
+      "explanation": "Le GR 20, qui traverse la Corse, est réputé l'un des plus difficiles d'Europe.",
+      "wikipedia": "Sentier de grande randonnée"
+    },
+    {
+      "id": "sport-c116",
+      "difficulty": 1,
+      "question": "Quel loisir se pratique avec une canne, un hameçon et un bouchon ?",
+      "answer": "pêche",
+      "accept": [
+        "pêche à la ligne"
+      ],
+      "choices": [
+        "chasse",
+        "golf",
+        "randonnée"
+      ],
+      "explanation": "Pour pêcher en rivière, il faut une carte de pêche.",
+      "wikipedia": "Pêche (halieutique)"
+    }
+  ]
+}

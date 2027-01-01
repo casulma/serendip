@@ -1,0 +1,2199 @@
+{
+  "category": "cinema-tv",
+  "questions": [
+    {
+      "id": "cinema-tv-b001",
+      "difficulty": 1,
+      "question": "Qui est le père de Luke Skywalker dans « Star Wars » ?",
+      "answer": "Dark Vador",
+      "accept": [
+        "Darth Vader",
+        "Vador",
+        "Anakin Skywalker",
+        "Anakin"
+      ],
+      "choices": [
+        "Obi-Wan Kenobi",
+        "Han Solo",
+        "Palpatine"
+      ],
+      "explanation": "La révélation « Je suis ton père », dans « L'Empire contre-attaque », est l'un des coups de théâtre les plus célèbres du cinéma.",
+      "wikipedia": "Dark Vador"
+    },
+    {
+      "id": "cinema-tv-b002",
+      "difficulty": 1,
+      "question": "Quel petit maître Jedi à la peau verte parle en inversant l'ordre des mots ?",
+      "answer": "Yoda",
+      "accept": [],
+      "choices": [
+        "Chewbacca",
+        "Jabba",
+        "R2-D2"
+      ],
+      "explanation": "Dans les premiers films, Yoda n'est pas une image de synthèse mais une marionnette, animée par Frank Oz.",
+      "wikipedia": "Yoda"
+    },
+    {
+      "id": "cinema-tv-b003",
+      "difficulty": 2,
+      "question": "Quel réalisateur américain a créé la saga « Star Wars » ?",
+      "answer": "George Lucas",
+      "accept": [],
+      "choices": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "explanation": "En 2012, George Lucas a vendu sa société Lucasfilm à Disney pour environ quatre milliards de dollars.",
+      "wikipedia": "George Lucas"
+    },
+    {
+      "id": "cinema-tv-b004",
+      "difficulty": 1,
+      "question": "Dans quelle école de sorcellerie Harry Potter étudie-t-il ?",
+      "answer": "Poudlard",
+      "accept": [
+        "Hogwarts"
+      ],
+      "choices": [
+        "Serpentard",
+        "Beauxbâtons",
+        "Durmstrang"
+      ],
+      "explanation": "Les élèves s'y rendent par le Poudlard Express, qui part de la voie 9 ¾ de la gare de King's Cross, à Londres.",
+      "wikipedia": "Poudlard"
+    },
+    {
+      "id": "cinema-tv-b005",
+      "difficulty": 1,
+      "question": "Quelle forme a la cicatrice que Harry Potter porte sur le front ?",
+      "answer": "éclair",
+      "accept": [
+        "un éclair",
+        "foudre"
+      ],
+      "choices": [
+        "étoile",
+        "croissant de lune",
+        "croix"
+      ],
+      "explanation": "Cette cicatrice est la trace du sortilège de mort lancé par Voldemort, auquel Harry a survécu quand il était bébé.",
+      "wikipedia": "Harry Potter (personnage)"
+    },
+    {
+      "id": "cinema-tv-b006",
+      "difficulty": 2,
+      "question": "Quel acteur incarne Harry Potter au cinéma ?",
+      "answer": "Daniel Radcliffe",
+      "accept": [],
+      "choices": [
+        "Rupert Grint",
+        "Elijah Wood",
+        "Tom Felton"
+      ],
+      "explanation": "Il n'avait que onze ans lorsqu'il a été choisi pour le rôle.",
+      "wikipedia": "Daniel Radcliffe"
+    },
+    {
+      "id": "cinema-tv-b007",
+      "difficulty": 1,
+      "question": "Quel est le matricule de l'agent secret James Bond ?",
+      "answer": "007",
+      "accept": [
+        "double zéro sept",
+        "zéro zéro sept",
+        "0 0 7"
+      ],
+      "choices": [
+        "117",
+        "006",
+        "008"
+      ],
+      "explanation": "Le double zéro signifie que l'agent dispose du permis de tuer.",
+      "wikipedia": "James Bond"
+    },
+    {
+      "id": "cinema-tv-b008",
+      "difficulty": 2,
+      "question": "Quel acteur écossais a été le premier James Bond au cinéma ?",
+      "answer": "Sean Connery",
+      "accept": [],
+      "choices": [
+        "Roger Moore",
+        "Pierce Brosnan",
+        "Daniel Craig"
+      ],
+      "explanation": "Il endosse le costume de l'agent secret dès « James Bond 007 contre Dr No », en 1962.",
+      "wikipedia": "Sean Connery"
+    },
+    {
+      "id": "cinema-tv-b009",
+      "difficulty": 2,
+      "question": "Quelle marque anglaise de voitures de sport est associée à James Bond ?",
+      "answer": "Aston Martin",
+      "accept": [],
+      "choices": [
+        "Jaguar",
+        "Bentley",
+        "Rolls-Royce"
+      ],
+      "explanation": "La célèbre DB5 truffée de gadgets apparaît pour la première fois dans « Goldfinger », en 1964.",
+      "wikipedia": "Aston Martin DB5"
+    },
+    {
+      "id": "cinema-tv-b010",
+      "difficulty": 1,
+      "question": "Quel acteur incarne l'aventurier Indiana Jones ?",
+      "answer": "Harrison Ford",
+      "accept": [],
+      "choices": [
+        "Tom Cruise",
+        "Kevin Costner",
+        "Mel Gibson"
+      ],
+      "explanation": "Avant de percer au cinéma, Harrison Ford gagnait sa vie comme charpentier.",
+      "wikipedia": "Harrison Ford"
+    },
+    {
+      "id": "cinema-tv-b011",
+      "difficulty": 2,
+      "question": "De quels animaux l'aventurier Indiana Jones a-t-il une peur bleue ?",
+      "answer": "serpents",
+      "accept": [
+        "serpent"
+      ],
+      "choices": [
+        "araignées",
+        "rats",
+        "scorpions"
+      ],
+      "explanation": "Pas de chance : dans « Les Aventuriers de l'arche perdue », il doit descendre dans un puits qui en est rempli.",
+      "wikipedia": "Indiana Jones"
+    },
+    {
+      "id": "cinema-tv-b012",
+      "difficulty": 1,
+      "question": "Avec son chapeau, quel accessoire Indiana Jones porte-t-il toujours sur lui ?",
+      "answer": "fouet",
+      "accept": [
+        "un fouet"
+      ],
+      "choices": [
+        "lasso",
+        "sabre",
+        "boussole"
+      ],
+      "explanation": "Le prénom Indiana était en réalité celui du chien de George Lucas, le créateur du personnage.",
+      "wikipedia": "Indiana Jones"
+    },
+    {
+      "id": "cinema-tv-b013",
+      "difficulty": 1,
+      "question": "Quel acteur joue Jack dans « Titanic » ?",
+      "answer": "Leonardo DiCaprio",
+      "accept": [
+        "Di Caprio",
+        "Leonardo Di Caprio"
+      ],
+      "choices": [
+        "Brad Pitt",
+        "Johnny Depp",
+        "Matt Damon"
+      ],
+      "explanation": "Il a dû attendre 2016 et « The Revenant » pour recevoir enfin son premier Oscar.",
+      "wikipedia": "Leonardo DiCaprio"
+    },
+    {
+      "id": "cinema-tv-b014",
+      "difficulty": 1,
+      "question": "Quelle chanteuse interprète la chanson du film « Titanic » ?",
+      "answer": "Céline Dion",
+      "accept": [],
+      "choices": [
+        "Whitney Houston",
+        "Mariah Carey",
+        "Lara Fabian"
+      ],
+      "explanation": "« My Heart Will Go On » a remporté l'Oscar de la meilleure chanson originale.",
+      "wikipedia": "My Heart Will Go On"
+    },
+    {
+      "id": "cinema-tv-b015",
+      "difficulty": 2,
+      "question": "Quel réalisateur a signé « Titanic » et « Avatar » ?",
+      "answer": "James Cameron",
+      "accept": [],
+      "choices": [
+        "Steven Spielberg",
+        "Peter Jackson",
+        "Ridley Scott"
+      ],
+      "explanation": "Passionné par les fonds marins, il est descendu en solitaire au fond de la fosse des Mariannes en 2012.",
+      "wikipedia": "James Cameron"
+    },
+    {
+      "id": "cinema-tv-b016",
+      "difficulty": 1,
+      "question": "De quelle couleur est la peau des Na'vi dans « Avatar » ?",
+      "answer": "bleu",
+      "accept": [
+        "bleue"
+      ],
+      "choices": [
+        "vert",
+        "violet",
+        "rouge"
+      ],
+      "explanation": "Les Na'vi vivent sur la lune Pandora et mesurent environ trois mètres de haut.",
+      "wikipedia": "Avatar (film, 2009)"
+    },
+    {
+      "id": "cinema-tv-b017",
+      "difficulty": 1,
+      "question": "Quels animaux disparus sont ramenés à la vie dans « Jurassic Park » ?",
+      "answer": "dinosaures",
+      "accept": [
+        "dinosaure"
+      ],
+      "choices": [
+        "mammouths",
+        "dodos",
+        "tigres à dents de sabre"
+      ],
+      "explanation": "Dans le film, on les recrée à partir d'ADN retrouvé dans des moustiques prisonniers de l'ambre.",
+      "wikipedia": "Jurassic Park (film)"
+    },
+    {
+      "id": "cinema-tv-b018",
+      "difficulty": 1,
+      "question": "Quel réalisateur a signé « E.T. », « Jurassic Park » et « Les Dents de la mer » ?",
+      "answer": "Steven Spielberg",
+      "accept": [],
+      "choices": [
+        "George Lucas",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "explanation": "Il a cofondé le studio DreamWorks, à qui l'on doit notamment « Shrek ».",
+      "wikipedia": "Steven Spielberg"
+    },
+    {
+      "id": "cinema-tv-b019",
+      "difficulty": 1,
+      "question": "Quel mot complète la réplique du petit extraterrestre : « E.T. téléphone… » ?",
+      "answer": "maison",
+      "accept": [],
+      "choices": [
+        "parents",
+        "vaisseau",
+        "planète"
+      ],
+      "explanation": "Dans la scène la plus célèbre du film, le vélo d'Elliott s'envole et passe devant la pleine lune.",
+      "wikipedia": "E.T., l'extra-terrestre"
+    },
+    {
+      "id": "cinema-tv-b020",
+      "difficulty": 1,
+      "question": "Quel animal terrorise les baigneurs dans « Les Dents de la mer » ?",
+      "answer": "requin",
+      "accept": [
+        "grand requin blanc",
+        "requin blanc"
+      ],
+      "choices": [
+        "orque",
+        "crocodile",
+        "pieuvre"
+      ],
+      "explanation": "Le requin mécanique tombait si souvent en panne que Spielberg a choisi de le montrer le moins possible.",
+      "wikipedia": "Les Dents de la mer"
+    },
+    {
+      "id": "cinema-tv-b021",
+      "difficulty": 1,
+      "question": "Quel super-héros doit ses pouvoirs à la morsure d'une araignée ?",
+      "answer": "Spider-Man",
+      "accept": [
+        "Spiderman",
+        "Spider Man",
+        "l'homme-araignée",
+        "Peter Parker"
+      ],
+      "choices": [
+        "Batman",
+        "Ant-Man",
+        "Daredevil"
+      ],
+      "explanation": "Sous le masque se cache Peter Parker, un lycéen new-yorkais élevé par son oncle Ben et sa tante May.",
+      "wikipedia": "Spider-Man"
+    },
+    {
+      "id": "cinema-tv-b022",
+      "difficulty": 1,
+      "question": "De quelle couleur devient Bruce Banner quand il se transforme en Hulk ?",
+      "answer": "vert",
+      "accept": [
+        "verte"
+      ],
+      "choices": [
+        "rouge",
+        "bleu",
+        "violet"
+      ],
+      "explanation": "Dans sa toute première aventure en bande dessinée, en 1962, Hulk était gris.",
+      "wikipedia": "Hulk"
+    },
+    {
+      "id": "cinema-tv-b023",
+      "difficulty": 1,
+      "question": "Quel super-héros Marvel se bat avec un bouclier rond orné d'une étoile ?",
+      "answer": "Captain America",
+      "accept": [],
+      "choices": [
+        "Iron Man",
+        "Thor",
+        "Wolverine"
+      ],
+      "explanation": "Né en 1941, en pleine guerre, il frappait Hitler sur la couverture de son premier numéro.",
+      "wikipedia": "Captain America"
+    },
+    {
+      "id": "cinema-tv-b024",
+      "difficulty": 2,
+      "question": "Quel acteur incarne Iron Man au cinéma ?",
+      "answer": "Robert Downey Jr.",
+      "accept": [
+        "Robert Downey",
+        "Downey",
+        "Robert Downey Junior",
+        "Downey Jr"
+      ],
+      "choices": [
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Mark Ruffalo"
+      ],
+      "explanation": "« Iron Man », sorti en 2008, est le tout premier film de l'univers cinématographique Marvel.",
+      "wikipedia": "Iron Man (film)"
+    },
+    {
+      "id": "cinema-tv-b025",
+      "difficulty": 1,
+      "question": "Quelle arme manie Thor, le dieu du tonnerre des films Marvel ?",
+      "answer": "marteau",
+      "accept": [
+        "un marteau",
+        "Mjöllnir"
+      ],
+      "choices": [
+        "hache",
+        "épée",
+        "lance"
+      ],
+      "explanation": "Ce marteau s'appelle Mjöllnir, et seul celui qui en est digne peut le soulever.",
+      "wikipedia": "Thor (comics)"
+    },
+    {
+      "id": "cinema-tv-b026",
+      "difficulty": 2,
+      "question": "Dans quelle ville imaginaire Batman combat-il le crime ?",
+      "answer": "Gotham City",
+      "accept": [
+        "Gotham"
+      ],
+      "choices": [
+        "Metropolis",
+        "Springfield",
+        "Sin City"
+      ],
+      "explanation": "Pour appeler Batman, la police projette dans le ciel l'image d'une chauve-souris : le Bat-signal.",
+      "wikipedia": "Gotham City"
+    },
+    {
+      "id": "cinema-tv-b027",
+      "difficulty": 1,
+      "question": "Quel ennemi de Batman a les cheveux verts et un sourire de clown ?",
+      "answer": "Joker",
+      "accept": [
+        "le Joker"
+      ],
+      "choices": [
+        "Pingouin",
+        "Bouffon vert",
+        "Double-Face"
+      ],
+      "explanation": "Deux acteurs ont reçu un Oscar pour ce rôle : Heath Ledger et Joaquin Phoenix.",
+      "wikipedia": "Joker (comics)"
+    },
+    {
+      "id": "cinema-tv-b028",
+      "difficulty": 2,
+      "question": "De quelle planète Superman est-il originaire ?",
+      "answer": "Krypton",
+      "accept": [],
+      "choices": [
+        "Mars",
+        "Vulcain",
+        "Tatooine"
+      ],
+      "explanation": "La kryptonite, un minerai venu de sa planète natale, est le grand point faible de Superman.",
+      "wikipedia": "Superman"
+    },
+    {
+      "id": "cinema-tv-b029",
+      "difficulty": 1,
+      "question": "Quel métier Clark Kent exerce-t-il quand il n'est pas Superman ?",
+      "answer": "journaliste",
+      "accept": [
+        "reporter"
+      ],
+      "choices": [
+        "photographe",
+        "avocat",
+        "policier"
+      ],
+      "explanation": "Il travaille au Daily Planet, aux côtés de Lois Lane.",
+      "wikipedia": "Superman"
+    },
+    {
+      "id": "cinema-tv-b030",
+      "difficulty": 1,
+      "question": "Comment s'appelle le lionceau héros du « Roi lion » ?",
+      "answer": "Simba",
+      "accept": [],
+      "choices": [
+        "Mufasa",
+        "Scar",
+        "Kovu"
+      ],
+      "explanation": "Son nom veut tout simplement dire « lion » en swahili.",
+      "wikipedia": "Le Roi lion"
+    },
+    {
+      "id": "cinema-tv-b031",
+      "difficulty": 2,
+      "question": "Quel animal est Pumbaa, l'ami de Timon dans « Le Roi lion » ?",
+      "answer": "phacochère",
+      "accept": [],
+      "choices": [
+        "sanglier",
+        "hippopotame",
+        "hyène"
+      ],
+      "explanation": "Son compère Timon est un suricate ; ensemble, ils chantent « Hakuna Matata ».",
+      "wikipedia": "Le Roi lion"
+    },
+    {
+      "id": "cinema-tv-b032",
+      "difficulty": 1,
+      "question": "Combien de nains recueillent Blanche-Neige ?",
+      "answer": "sept",
+      "accept": [
+        "7"
+      ],
+      "choices": [
+        "six",
+        "huit",
+        "neuf"
+      ],
+      "explanation": "Sorti en 1937, c'est le premier long métrage d'animation des studios Disney.",
+      "wikipedia": "Blanche-Neige et les Sept Nains"
+    },
+    {
+      "id": "cinema-tv-b033",
+      "difficulty": 2,
+      "question": "Lequel des sept nains de Blanche-Neige ne parle jamais ?",
+      "answer": "Simplet",
+      "accept": [],
+      "choices": [
+        "Timide",
+        "Dormeur",
+        "Atchoum"
+      ],
+      "explanation": "Simplet est aussi le seul des sept nains à ne pas porter de barbe.",
+      "wikipedia": "Blanche-Neige et les Sept Nains"
+    },
+    {
+      "id": "cinema-tv-b034",
+      "difficulty": 1,
+      "question": "Quelle partie du visage de Pinocchio s'allonge quand il ment ?",
+      "answer": "nez",
+      "accept": [
+        "le nez",
+        "son nez"
+      ],
+      "choices": [
+        "oreilles",
+        "menton",
+        "langue"
+      ],
+      "explanation": "Sa conscience est un criquet, Jiminy Cricket, qui chante « Quand on prie la bonne étoile ».",
+      "wikipedia": "Pinocchio (film, 1940)"
+    },
+    {
+      "id": "cinema-tv-b035",
+      "difficulty": 1,
+      "question": "Comment s'appelle le bonhomme de neige de « La Reine des neiges » ?",
+      "answer": "Olaf",
+      "accept": [],
+      "choices": [
+        "Sven",
+        "Kristoff",
+        "Hans"
+      ],
+      "explanation": "En version française, c'est Dany Boon qui lui prête sa voix.",
+      "wikipedia": "La Reine des neiges (film, 2013)"
+    },
+    {
+      "id": "cinema-tv-b036",
+      "difficulty": 1,
+      "question": "Dans quel film de Disney entend-on la chanson « Libérée, délivrée » ?",
+      "answer": "La Reine des neiges",
+      "accept": [
+        "Frozen",
+        "Reine des neiges"
+      ],
+      "choices": [
+        "Raiponce",
+        "Vaiana",
+        "Rebelle"
+      ],
+      "explanation": "En version originale, la chanson s'intitule « Let It Go » ; elle a remporté un Oscar.",
+      "wikipedia": "Libérée, délivrée"
+    },
+    {
+      "id": "cinema-tv-b037",
+      "difficulty": 1,
+      "question": "Quel objet Aladdin frotte-t-il pour faire apparaître le Génie ?",
+      "answer": "lampe",
+      "accept": [
+        "lampe à huile",
+        "lampe magique",
+        "lampe merveilleuse"
+      ],
+      "choices": [
+        "théière",
+        "miroir",
+        "vase"
+      ],
+      "explanation": "Dans la version originale du dessin animé de 1992, c'est Robin Williams qui prête sa voix au Génie.",
+      "wikipedia": "Aladdin (film, 1992)"
+    },
+    {
+      "id": "cinema-tv-b038",
+      "difficulty": 1,
+      "question": "Grâce à quelle partie de son corps l'éléphant Dumbo peut-il voler ?",
+      "answer": "oreilles",
+      "accept": [
+        "oreille",
+        "ses oreilles"
+      ],
+      "choices": [
+        "trompe",
+        "queue",
+        "pattes"
+      ],
+      "explanation": "Son vrai nom est Jumbo Junior : « Dumbo » est un surnom moqueur donné par les autres éléphantes.",
+      "wikipedia": "Dumbo (film, 1941)"
+    },
+    {
+      "id": "cinema-tv-b039",
+      "difficulty": 1,
+      "question": "Quel ours chante « Il en faut peu pour être heureux » dans « Le Livre de la jungle » ?",
+      "answer": "Baloo",
+      "accept": [
+        "Balou"
+      ],
+      "choices": [
+        "Bagheera",
+        "Kaa",
+        "Shere Khan"
+      ],
+      "explanation": "C'est le dernier long métrage d'animation supervisé par Walt Disney, mort avant sa sortie.",
+      "wikipedia": "Le Livre de la jungle (film, 1967)"
+    },
+    {
+      "id": "cinema-tv-b040",
+      "difficulty": 2,
+      "question": "Quel plat la Belle et le Clochard partagent-ils lors de leur dîner en amoureux ?",
+      "answer": "spaghettis",
+      "accept": [
+        "spaghetti",
+        "pâtes",
+        "spaghettis aux boulettes"
+      ],
+      "choices": [
+        "pizza",
+        "lasagnes",
+        "raviolis"
+      ],
+      "explanation": "En aspirant le même spaghetti, les deux chiens finissent par s'embrasser sans le vouloir.",
+      "wikipedia": "La Belle et le Clochard"
+    },
+    {
+      "id": "cinema-tv-b041",
+      "difficulty": 1,
+      "question": "Comment s'appelle la petite fée qui accompagne Peter Pan ?",
+      "answer": "Clochette",
+      "accept": [
+        "fée Clochette",
+        "Tinker Bell"
+      ],
+      "choices": [
+        "Wendy",
+        "Marraine",
+        "Morgane"
+      ],
+      "explanation": "Sa poussière de fée permet aux enfants de s'envoler vers le Pays imaginaire.",
+      "wikipedia": "Fée Clochette"
+    },
+    {
+      "id": "cinema-tv-b042",
+      "difficulty": 1,
+      "question": "Quel animal a dévoré la main du capitaine Crochet ?",
+      "answer": "crocodile",
+      "accept": [],
+      "choices": [
+        "requin",
+        "baleine",
+        "pieuvre"
+      ],
+      "explanation": "Le crocodile a aussi avalé un réveil, dont le tic-tac avertit le capitaine de son approche.",
+      "wikipedia": "Capitaine Crochet"
+    },
+    {
+      "id": "cinema-tv-b043",
+      "difficulty": 1,
+      "question": "Comment s'appelle le chien de Mickey ?",
+      "answer": "Pluto",
+      "accept": [],
+      "choices": [
+        "Dingo",
+        "Rantanplan",
+        "Milou"
+      ],
+      "explanation": "Dingo est lui aussi un chien, mais il parle et marche debout, contrairement à Pluto.",
+      "wikipedia": "Pluto (Disney)"
+    },
+    {
+      "id": "cinema-tv-b044",
+      "difficulty": 2,
+      "question": "Quel célèbre personnage de Disney joue l'apprenti sorcier dans « Fantasia » ?",
+      "answer": "Mickey",
+      "accept": [
+        "Mickey Mouse"
+      ],
+      "choices": [
+        "Donald",
+        "Dingo",
+        "Merlin"
+      ],
+      "explanation": "Mickey y ensorcelle un balai pour qu'il porte les seaux d'eau à sa place, et tout tourne à l'inondation.",
+      "wikipedia": "Fantasia (film, 1940)"
+    },
+    {
+      "id": "cinema-tv-b045",
+      "difficulty": 1,
+      "question": "Quel prénom complète le trio des neveux de Donald : Riri, Fifi et… ?",
+      "answer": "Loulou",
+      "accept": [],
+      "choices": [
+        "Lili",
+        "Titi",
+        "Zizi"
+      ],
+      "explanation": "En anglais, les trois neveux s'appellent Huey, Dewey et Louie.",
+      "wikipedia": "Riri, Fifi et Loulou"
+    },
+    {
+      "id": "cinema-tv-b046",
+      "difficulty": 1,
+      "question": "Quelle méchante veut un manteau en fourrure de chiots dans « Les 101 Dalmatiens » ?",
+      "answer": "Cruella",
+      "accept": [
+        "Cruella d'Enfer",
+        "Cruella De Vil"
+      ],
+      "choices": [
+        "Maléfique",
+        "Ursula",
+        "Médusa"
+      ],
+      "explanation": "En version originale, elle s'appelle Cruella De Vil, un jeu de mots sur « devil », le diable.",
+      "wikipedia": "Cruella d'Enfer"
+    },
+    {
+      "id": "cinema-tv-b047",
+      "difficulty": 1,
+      "question": "Comment s'appelle la Petite Sirène de Disney ?",
+      "answer": "Ariel",
+      "accept": [],
+      "choices": [
+        "Aurore",
+        "Belle",
+        "Jasmine"
+      ],
+      "explanation": "Le film s'inspire d'un conte d'Andersen.",
+      "wikipedia": "La Petite Sirène (film, 1989)"
+    },
+    {
+      "id": "cinema-tv-b048",
+      "difficulty": 1,
+      "question": "À l'aide de quel objet Mary Poppins descend-elle du ciel ?",
+      "answer": "parapluie",
+      "accept": [
+        "un parapluie",
+        "ombrelle"
+      ],
+      "choices": [
+        "balai",
+        "ballon",
+        "cerf-volant"
+      ],
+      "explanation": "Le pommeau de son parapluie est une tête de perroquet, et elle parle.",
+      "wikipedia": "Mary Poppins (film)"
+    },
+    {
+      "id": "cinema-tv-b049",
+      "difficulty": 1,
+      "question": "Quelle sorte de poisson est Nemo ?",
+      "answer": "poisson-clown",
+      "accept": [
+        "poisson clown",
+        "clown"
+      ],
+      "choices": [
+        "poisson rouge",
+        "poisson-chat",
+        "poisson-lune"
+      ],
+      "explanation": "Son amie Dory, le poisson bleu qui perd la mémoire, est un poisson-chirurgien.",
+      "wikipedia": "Le Monde de Nemo"
+    },
+    {
+      "id": "cinema-tv-b050",
+      "difficulty": 1,
+      "question": "Comment s'appelle le cow-boy de « Toy Story » ?",
+      "answer": "Woody",
+      "accept": [],
+      "choices": [
+        "Buzz",
+        "Andy",
+        "Rex"
+      ],
+      "explanation": "Sorti en 1995, « Toy Story » est le premier long métrage entièrement réalisé en images de synthèse.",
+      "wikipedia": "Toy Story"
+    },
+    {
+      "id": "cinema-tv-b051",
+      "difficulty": 1,
+      "question": "Quels mots complètent la devise de Buzz l'Éclair : « Vers l'infini et… » ?",
+      "answer": "au-delà",
+      "accept": [
+        "au delà",
+        "l'au-delà"
+      ],
+      "choices": [
+        "plus loin",
+        "les étoiles",
+        "pour toujours"
+      ],
+      "explanation": "Au début du film, Buzz ignore qu'il est un jouet et se prend pour un vrai ranger de l'espace.",
+      "wikipedia": "Buzz l'Éclair"
+    },
+    {
+      "id": "cinema-tv-b052",
+      "difficulty": 1,
+      "question": "Quel animal est Rémy, le petit cuisinier de « Ratatouille » ?",
+      "answer": "rat",
+      "accept": [
+        "un rat"
+      ],
+      "choices": [
+        "souris",
+        "hamster",
+        "écureuil"
+      ],
+      "explanation": "Le redoutable critique Anton Ego retombe en enfance dès la première bouchée de sa ratatouille.",
+      "wikipedia": "Ratatouille (film)"
+    },
+    {
+      "id": "cinema-tv-b053",
+      "difficulty": 1,
+      "question": "Grâce à quoi la maison du vieux Carl s'envole-t-elle dans « Là-haut » ?",
+      "answer": "ballons",
+      "accept": [
+        "ballon",
+        "ballons de baudruche",
+        "des ballons"
+      ],
+      "choices": [
+        "hélices",
+        "ailes",
+        "fusées"
+      ],
+      "explanation": "Carl veut rejoindre les chutes du Paradis, en Amérique du Sud, pour tenir une promesse faite à sa femme.",
+      "wikipedia": "Là-haut (film, 2009)"
+    },
+    {
+      "id": "cinema-tv-b054",
+      "difficulty": 1,
+      "question": "Quel animal très bavard accompagne l'ogre Shrek ?",
+      "answer": "âne",
+      "accept": [
+        "un âne",
+        "l'âne"
+      ],
+      "choices": [
+        "cheval",
+        "chat",
+        "dragon"
+      ],
+      "explanation": "En version originale, l'Âne a la voix d'Eddie Murphy.",
+      "wikipedia": "Shrek"
+    },
+    {
+      "id": "cinema-tv-b055",
+      "difficulty": 1,
+      "question": "Après quel fruit Scrat, l'écureuil de « L'Âge de glace », court-il sans cesse ?",
+      "answer": "gland",
+      "accept": [
+        "un gland"
+      ],
+      "choices": [
+        "noisette",
+        "noix",
+        "châtaigne"
+      ],
+      "explanation": "Scrat est un « écureuil à dents de sabre », une espèce imaginaire.",
+      "wikipedia": "Scrat"
+    },
+    {
+      "id": "cinema-tv-b056",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les Minions ?",
+      "answer": "jaune",
+      "accept": [
+        "jaunes"
+      ],
+      "choices": [
+        "bleu",
+        "orange",
+        "vert"
+      ],
+      "explanation": "Ils parlent un charabia qui mélange plusieurs langues, et ils raffolent des bananes.",
+      "wikipedia": "Minions (personnages)"
+    },
+    {
+      "id": "cinema-tv-b057",
+      "difficulty": 2,
+      "question": "De quel pays le monstre de cinéma Godzilla est-il originaire ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "États-Unis",
+        "Chine",
+        "Thaïlande"
+      ],
+      "explanation": "Né en 1954, ce monstre réveillé par des essais nucléaires a inspiré des dizaines de films.",
+      "wikipedia": "Godzilla"
+    },
+    {
+      "id": "cinema-tv-b058",
+      "difficulty": 1,
+      "question": "Dans quel pays se déroule le dessin animé « Mulan » ?",
+      "answer": "Chine",
+      "accept": [],
+      "choices": [
+        "Japon",
+        "Corée",
+        "Mongolie"
+      ],
+      "explanation": "Mulan se déguise en homme pour partir à la guerre à la place de son vieux père.",
+      "wikipedia": "Mulan (film, 1998)"
+    },
+    {
+      "id": "cinema-tv-b059",
+      "difficulty": 1,
+      "question": "Dans quelle ville vivent « Les Aristochats » ?",
+      "answer": "Paris",
+      "accept": [],
+      "choices": [
+        "Londres",
+        "Rome",
+        "New York"
+      ],
+      "explanation": "Duchesse y élève ses trois chatons, Marie, Toulouse et Berlioz, chez une riche dame.",
+      "wikipedia": "Les Aristochats"
+    },
+    {
+      "id": "cinema-tv-b060",
+      "difficulty": 1,
+      "question": "Quel acteur a créé le personnage de Charlot ?",
+      "answer": "Charlie Chaplin",
+      "accept": [
+        "Charles Chaplin"
+      ],
+      "choices": [
+        "Buster Keaton",
+        "Stan Laurel",
+        "Harold Lloyd"
+      ],
+      "explanation": "Chapeau melon, canne, moustache et chaussures trop grandes : la silhouette du vagabond est reconnaissable entre toutes.",
+      "wikipedia": "Charlie Chaplin"
+    },
+    {
+      "id": "cinema-tv-b061",
+      "difficulty": 2,
+      "question": "Dans quel film de 1940 Charlie Chaplin se moque-t-il d'Hitler ?",
+      "answer": "Le Dictateur",
+      "accept": [
+        "Dictateur"
+      ],
+      "choices": [
+        "Les Temps modernes",
+        "Le Kid",
+        "La Ruée vers l'or"
+      ],
+      "explanation": "Dans une scène célèbre, le dictateur danse avec un globe terrestre gonflable.",
+      "wikipedia": "Le Dictateur"
+    },
+    {
+      "id": "cinema-tv-b062",
+      "difficulty": 1,
+      "question": "Quel acteur comique formait un célèbre duo avec Oliver Hardy ?",
+      "answer": "Stan Laurel",
+      "accept": [],
+      "choices": [
+        "Buster Keaton",
+        "Harold Lloyd",
+        "Groucho Marx"
+      ],
+      "explanation": "Laurel, le maigre, était anglais ; Hardy, le gros, était américain.",
+      "wikipedia": "Laurel et Hardy"
+    },
+    {
+      "id": "cinema-tv-b063",
+      "difficulty": 1,
+      "question": "Quelle actrice blonde voit sa robe blanche se soulever au-dessus d'une bouche de métro ?",
+      "answer": "Marilyn Monroe",
+      "accept": [
+        "Marilyn"
+      ],
+      "choices": [
+        "Grace Kelly",
+        "Brigitte Bardot",
+        "Rita Hayworth"
+      ],
+      "explanation": "La scène vient du film « Sept ans de réflexion », de Billy Wilder.",
+      "wikipedia": "Sept ans de réflexion"
+    },
+    {
+      "id": "cinema-tv-b064",
+      "difficulty": 2,
+      "question": "Quelle actrice est l'héroïne de « Diamants sur canapé » et de « Vacances romaines » ?",
+      "answer": "Audrey Hepburn",
+      "accept": [],
+      "choices": [
+        "Grace Kelly",
+        "Katharine Hepburn",
+        "Ingrid Bergman"
+      ],
+      "explanation": "Née à Bruxelles, elle a consacré la fin de sa vie à l'Unicef, dont elle était ambassadrice.",
+      "wikipedia": "Audrey Hepburn"
+    },
+    {
+      "id": "cinema-tv-b065",
+      "difficulty": 2,
+      "question": "Quel réalisateur britannique est surnommé « le maître du suspense » ?",
+      "answer": "Alfred Hitchcock",
+      "accept": [],
+      "choices": [
+        "Orson Welles",
+        "Stanley Kubrick",
+        "Billy Wilder"
+      ],
+      "explanation": "Il s'amusait à faire une brève apparition dans presque tous ses films.",
+      "wikipedia": "Alfred Hitchcock"
+    },
+    {
+      "id": "cinema-tv-b066",
+      "difficulty": 2,
+      "question": "Dans « Psychose », que prend l'héroïne au moment où elle est poignardée ?",
+      "answer": "douche",
+      "accept": [
+        "une douche",
+        "sa douche"
+      ],
+      "choices": [
+        "bain",
+        "train",
+        "ascenseur"
+      ],
+      "explanation": "Pour le sang de cette scène en noir et blanc, Hitchcock a utilisé du sirop de chocolat.",
+      "wikipedia": "Psychose (film, 1960)"
+    },
+    {
+      "id": "cinema-tv-b067",
+      "difficulty": 2,
+      "question": "Quel est le prénom de l'héroïne d'« Autant en emporte le vent » ?",
+      "answer": "Scarlett",
+      "accept": [
+        "Scarlett O'Hara"
+      ],
+      "choices": [
+        "Mélanie",
+        "Rebecca",
+        "Charlotte"
+      ],
+      "explanation": "Le film s'achève sur sa réplique restée célèbre : « Après tout, demain est un autre jour ».",
+      "wikipedia": "Autant en emporte le vent (film)"
+    },
+    {
+      "id": "cinema-tv-b068",
+      "difficulty": 2,
+      "question": "De quelle couleur sont les souliers magiques de Dorothy dans « Le Magicien d'Oz » ?",
+      "answer": "rouge",
+      "accept": [
+        "rouges",
+        "rubis"
+      ],
+      "choices": [
+        "argenté",
+        "doré",
+        "vert"
+      ],
+      "explanation": "Dans le roman, les souliers étaient en argent : le rouge a été choisi pour mieux ressortir en Technicolor.",
+      "wikipedia": "Le Magicien d'Oz (film, 1939)"
+    },
+    {
+      "id": "cinema-tv-b069",
+      "difficulty": 2,
+      "question": "Au sommet de quel gratte-ciel new-yorkais King Kong grimpe-t-il dans le film de 1933 ?",
+      "answer": "Empire State Building",
+      "accept": [
+        "Empire State"
+      ],
+      "choices": [
+        "Chrysler Building",
+        "Rockefeller Center",
+        "Flatiron Building"
+      ],
+      "explanation": "Le gratte-ciel venait tout juste d'être inauguré, en 1931.",
+      "wikipedia": "King Kong (film, 1933)"
+    },
+    {
+      "id": "cinema-tv-b070",
+      "difficulty": 2,
+      "question": "Dans quel pays se déroule le film « Casablanca », avec Humphrey Bogart ?",
+      "answer": "Maroc",
+      "accept": [],
+      "choices": [
+        "Algérie",
+        "Tunisie",
+        "Égypte"
+      ],
+      "explanation": "Le film a pourtant été tourné presque entièrement en studio, à Hollywood.",
+      "wikipedia": "Casablanca (film)"
+    },
+    {
+      "id": "cinema-tv-b071",
+      "difficulty": 2,
+      "question": "Quel acteur joue le Parrain dans le premier film de la saga, en 1972 ?",
+      "answer": "Marlon Brando",
+      "accept": [],
+      "choices": [
+        "Al Pacino",
+        "Robert De Niro",
+        "Jack Nicholson"
+      ],
+      "explanation": "Il a refusé l'Oscar remporté pour ce rôle, afin de protester contre le sort fait aux Amérindiens.",
+      "wikipedia": "Marlon Brando"
+    },
+    {
+      "id": "cinema-tv-b072",
+      "difficulty": 2,
+      "question": "De quelle île italienne la famille Corleone du « Parrain » est-elle originaire ?",
+      "answer": "Sicile",
+      "accept": [],
+      "choices": [
+        "Sardaigne",
+        "Capri",
+        "île d'Elbe"
+      ],
+      "explanation": "Corleone est le nom d'une vraie commune sicilienne, dans la province de Palerme.",
+      "wikipedia": "Corleone"
+    },
+    {
+      "id": "cinema-tv-b073",
+      "difficulty": 1,
+      "question": "Quel acteur incarne à la fois Rocky et Rambo ?",
+      "answer": "Sylvester Stallone",
+      "accept": [],
+      "choices": [
+        "Arnold Schwarzenegger",
+        "Jean-Claude Van Damme",
+        "Bruce Willis"
+      ],
+      "explanation": "Il a écrit lui-même le scénario de « Rocky » et a exigé d'en tenir le rôle principal.",
+      "wikipedia": "Sylvester Stallone"
+    },
+    {
+      "id": "cinema-tv-b074",
+      "difficulty": 1,
+      "question": "Quel sport Rocky Balboa pratique-t-il ?",
+      "answer": "boxe",
+      "accept": [
+        "boxe anglaise"
+      ],
+      "choices": [
+        "catch",
+        "karaté",
+        "lutte"
+      ],
+      "explanation": "À Philadelphie, les touristes gravissent en courant les marches du musée, comme Rocky à l'entraînement.",
+      "wikipedia": "Rocky"
+    },
+    {
+      "id": "cinema-tv-b075",
+      "difficulty": 1,
+      "question": "Quel acteur d'origine autrichienne incarne Terminator ?",
+      "answer": "Arnold Schwarzenegger",
+      "accept": [
+        "Schwarzy",
+        "Arnold"
+      ],
+      "choices": [
+        "Sylvester Stallone",
+        "Dolph Lundgren",
+        "Jean-Claude Van Damme"
+      ],
+      "explanation": "Ancien champion de culturisme, il a aussi été gouverneur de Californie de 2003 à 2011.",
+      "wikipedia": "Arnold Schwarzenegger"
+    },
+    {
+      "id": "cinema-tv-b076",
+      "difficulty": 3,
+      "question": "Quelle voiture sert de machine à voyager dans le temps dans « Retour vers le futur » ?",
+      "answer": "DeLorean",
+      "accept": [
+        "De Lorean",
+        "DeLorean DMC-12",
+        "DMC-12"
+      ],
+      "choices": [
+        "Cadillac",
+        "Ford Mustang",
+        "Chevrolet Corvette"
+      ],
+      "explanation": "Elle doit atteindre 88 miles à l'heure pour voyager dans le temps.",
+      "wikipedia": "DeLorean DMC-12"
+    },
+    {
+      "id": "cinema-tv-b077",
+      "difficulty": 1,
+      "question": "Quel surnom Marty donne-t-il au savant Emmett Brown dans « Retour vers le futur » ?",
+      "answer": "Doc",
+      "accept": [],
+      "choices": [
+        "Prof",
+        "Einstein",
+        "Génie"
+      ],
+      "explanation": "Einstein est le nom de son chien, tout premier voyageur temporel de l'histoire.",
+      "wikipedia": "Emmett Brown"
+    },
+    {
+      "id": "cinema-tv-b078",
+      "difficulty": 2,
+      "question": "Quel acteur joue Neo dans « Matrix » ?",
+      "answer": "Keanu Reeves",
+      "accept": [],
+      "choices": [
+        "Tom Cruise",
+        "Will Smith",
+        "Nicolas Cage"
+      ],
+      "explanation": "Il est né à Beyrouth, au Liban.",
+      "wikipedia": "Keanu Reeves"
+    },
+    {
+      "id": "cinema-tv-b079",
+      "difficulty": 1,
+      "question": "Quel mot complète la réplique de Forrest Gump : « La vie, c'est comme une boîte de… » ?",
+      "answer": "chocolats",
+      "accept": [
+        "chocolat"
+      ],
+      "choices": [
+        "bonbons",
+        "biscuits",
+        "sardines"
+      ],
+      "explanation": "La suite de la réplique : « on ne sait jamais sur quoi on va tomber ».",
+      "wikipedia": "Forrest Gump"
+    },
+    {
+      "id": "cinema-tv-b080",
+      "difficulty": 1,
+      "question": "Quel acteur incarne Forrest Gump ?",
+      "answer": "Tom Hanks",
+      "accept": [],
+      "choices": [
+        "Robin Williams",
+        "Kevin Costner",
+        "Tom Cruise"
+      ],
+      "explanation": "Il a reçu l'Oscar du meilleur acteur deux années de suite, pour « Philadelphia » puis « Forrest Gump ».",
+      "wikipedia": "Tom Hanks"
+    },
+    {
+      "id": "cinema-tv-b081",
+      "difficulty": 1,
+      "question": "À quel petit peuple aux pieds poilus Frodon appartient-il dans « Le Seigneur des anneaux » ?",
+      "answer": "Hobbits",
+      "accept": [
+        "hobbit",
+        "semi-hommes"
+      ],
+      "choices": [
+        "Nains",
+        "Elfes",
+        "Lutins"
+      ],
+      "explanation": "Les Hobbits vivent dans la Comté, dans des maisons creusées à flanc de colline.",
+      "wikipedia": "Hobbit"
+    },
+    {
+      "id": "cinema-tv-b082",
+      "difficulty": 1,
+      "question": "Quel mot complète la célèbre réplique de Gollum à propos de l'Anneau : « Mon… » ?",
+      "answer": "précieux",
+      "accept": [
+        "mon précieux"
+      ],
+      "choices": [
+        "trésor",
+        "bijou",
+        "maître"
+      ],
+      "explanation": "Gollum a été créé par capture de mouvement, à partir du jeu de l'acteur Andy Serkis.",
+      "wikipedia": "Gollum"
+    },
+    {
+      "id": "cinema-tv-b083",
+      "difficulty": 1,
+      "question": "Quel magicien à longue barbe grise guide Frodon dans « Le Seigneur des anneaux » ?",
+      "answer": "Gandalf",
+      "accept": [],
+      "choices": [
+        "Dumbledore",
+        "Merlin",
+        "Saroumane"
+      ],
+      "explanation": "Face au monstre de la Moria, il lance la réplique devenue culte : « Vous ne passerez pas ! »",
+      "wikipedia": "Gandalf"
+    },
+    {
+      "id": "cinema-tv-b084",
+      "difficulty": 1,
+      "question": "Quel acteur joue le pirate Jack Sparrow ?",
+      "answer": "Johnny Depp",
+      "accept": [],
+      "choices": [
+        "Orlando Bloom",
+        "Brad Pitt",
+        "Jude Law"
+      ],
+      "explanation": "Pour composer son pirate, il dit s'être inspiré de Keith Richards, le guitariste des Rolling Stones.",
+      "wikipedia": "Jack Sparrow"
+    },
+    {
+      "id": "cinema-tv-b085",
+      "difficulty": 1,
+      "question": "Quelle actrice est l'héroïne de « Pretty Woman » aux côtés de Richard Gere ?",
+      "answer": "Julia Roberts",
+      "accept": [],
+      "choices": [
+        "Meg Ryan",
+        "Sandra Bullock",
+        "Demi Moore"
+      ],
+      "explanation": "Le film tire son titre de la chanson « Oh, Pretty Woman » de Roy Orbison.",
+      "wikipedia": "Pretty Woman"
+    },
+    {
+      "id": "cinema-tv-b086",
+      "difficulty": 2,
+      "question": "Quel mot complète la réplique de « Dirty Dancing » : « On ne laisse pas Bébé dans un… » ?",
+      "answer": "coin",
+      "accept": [],
+      "choices": [
+        "placard",
+        "couloir",
+        "fauteuil"
+      ],
+      "explanation": "Le film s'achève sur un porté devenu mythique, au son de « (I've Had) The Time of My Life ».",
+      "wikipedia": "Dirty Dancing"
+    },
+    {
+      "id": "cinema-tv-b087",
+      "difficulty": 1,
+      "question": "Quel acteur danse dans « Grease » et « La Fièvre du samedi soir » ?",
+      "answer": "John Travolta",
+      "accept": [],
+      "choices": [
+        "Patrick Swayze",
+        "Richard Gere",
+        "Tom Cruise"
+      ],
+      "explanation": "Passionné d'aviation, il est pilote et possède ses propres avions.",
+      "wikipedia": "John Travolta"
+    },
+    {
+      "id": "cinema-tv-b088",
+      "difficulty": 2,
+      "question": "Quelle activité manuelle Demi Moore et Patrick Swayze partagent-ils dans la scène culte de « Ghost » ?",
+      "answer": "poterie",
+      "accept": [
+        "tour de potier",
+        "pot",
+        "argile",
+        "céramique"
+      ],
+      "choices": [
+        "peinture",
+        "pâtisserie",
+        "tricot"
+      ],
+      "explanation": "La scène se déroule au son de la chanson « Unchained Melody ».",
+      "wikipedia": "Ghost (film)"
+    },
+    {
+      "id": "cinema-tv-b089",
+      "difficulty": 1,
+      "question": "Quel acteur incarne le pilote Maverick dans « Top Gun » ?",
+      "answer": "Tom Cruise",
+      "accept": [],
+      "choices": [
+        "Val Kilmer",
+        "Brad Pitt",
+        "Kevin Costner"
+      ],
+      "explanation": "Il est connu pour réaliser lui-même ses cascades, notamment dans la saga « Mission impossible ».",
+      "wikipedia": "Tom Cruise"
+    },
+    {
+      "id": "cinema-tv-b090",
+      "difficulty": 2,
+      "question": "Quel acteur joue le cannibale Hannibal Lecter dans « Le Silence des agneaux » ?",
+      "answer": "Anthony Hopkins",
+      "accept": [],
+      "choices": [
+        "Jack Nicholson",
+        "Robert De Niro",
+        "Al Pacino"
+      ],
+      "explanation": "Le rôle lui a valu l'Oscar du meilleur acteur.",
+      "wikipedia": "Le Silence des agneaux (film)"
+    },
+    {
+      "id": "cinema-tv-b091",
+      "difficulty": 2,
+      "question": "Quel acteur défonce une porte à coups de hache dans « Shining » ?",
+      "answer": "Jack Nicholson",
+      "accept": [],
+      "choices": [
+        "Robert De Niro",
+        "Anthony Hopkins",
+        "Dustin Hoffman"
+      ],
+      "explanation": "Il a aussi incarné le Joker face au Batman de Tim Burton, en 1989.",
+      "wikipedia": "Jack Nicholson"
+    },
+    {
+      "id": "cinema-tv-b092",
+      "difficulty": 3,
+      "question": "Quel réalisateur a signé « 2001, l'Odyssée de l'espace » et « Orange mécanique » ?",
+      "answer": "Stanley Kubrick",
+      "accept": [],
+      "choices": [
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Orson Welles"
+      ],
+      "explanation": "Américain, il s'était installé en Angleterre, où il a tourné la plupart de ses films.",
+      "wikipedia": "Stanley Kubrick"
+    },
+    {
+      "id": "cinema-tv-b093",
+      "difficulty": 2,
+      "question": "Quel réalisateur a signé « Pulp Fiction » et « Kill Bill » ?",
+      "answer": "Quentin Tarantino",
+      "accept": [],
+      "choices": [
+        "Martin Scorsese",
+        "Tim Burton",
+        "David Lynch"
+      ],
+      "explanation": "Avant de tourner ses propres films, il a travaillé comme employé dans un vidéoclub.",
+      "wikipedia": "Quentin Tarantino"
+    },
+    {
+      "id": "cinema-tv-b094",
+      "difficulty": 2,
+      "question": "Dans un film de Tim Burton avec Johnny Depp, qu'a Edward à la place des mains ?",
+      "answer": "ciseaux",
+      "accept": [
+        "des ciseaux",
+        "lames"
+      ],
+      "choices": [
+        "crochets",
+        "griffes",
+        "pinces"
+      ],
+      "explanation": "Son inventeur est mort avant d'avoir pu lui donner de vraies mains.",
+      "wikipedia": "Edward aux mains d'argent"
+    },
+    {
+      "id": "cinema-tv-b095",
+      "difficulty": 2,
+      "question": "Quel acteur joue « le Bon » dans « Le Bon, la Brute et le Truand » ?",
+      "answer": "Clint Eastwood",
+      "accept": [],
+      "choices": [
+        "John Wayne",
+        "Charles Bronson",
+        "Henry Fonda"
+      ],
+      "explanation": "Dans les années 1980, il a été maire de Carmel, petite ville de Californie.",
+      "wikipedia": "Clint Eastwood"
+    },
+    {
+      "id": "cinema-tv-b096",
+      "difficulty": 3,
+      "question": "Quel compositeur italien a signé la musique des westerns de Sergio Leone ?",
+      "answer": "Ennio Morricone",
+      "accept": [],
+      "choices": [
+        "Nino Rota",
+        "John Williams",
+        "Hans Zimmer"
+      ],
+      "explanation": "Sergio Leone et lui s'étaient connus enfants, sur les bancs de la même école.",
+      "wikipedia": "Ennio Morricone"
+    },
+    {
+      "id": "cinema-tv-b097",
+      "difficulty": 2,
+      "question": "Quel surnom donne-t-on aux westerns tournés par des Italiens dans les années 1960 : les westerns… ?",
+      "answer": "spaghetti",
+      "accept": [
+        "western spaghetti",
+        "spaghettis"
+      ],
+      "choices": [
+        "macaroni",
+        "pizza",
+        "ravioli"
+      ],
+      "explanation": "Beaucoup ont été tournés en Espagne, dans la région désertique d'Almería.",
+      "wikipedia": "Western spaghetti"
+    },
+    {
+      "id": "cinema-tv-b098",
+      "difficulty": 2,
+      "question": "Quel acteur américain, grande vedette du western, était surnommé « The Duke » ?",
+      "answer": "John Wayne",
+      "accept": [],
+      "choices": [
+        "Gary Cooper",
+        "Clint Eastwood",
+        "Kirk Douglas"
+      ],
+      "explanation": "De son vrai nom Marion Morrison, il a tourné dans plus de 150 films.",
+      "wikipedia": "John Wayne"
+    },
+    {
+      "id": "cinema-tv-b099",
+      "difficulty": 2,
+      "question": "De quel instrument Charles Bronson joue-t-il dans « Il était une fois dans l'Ouest » ?",
+      "answer": "harmonica",
+      "accept": [],
+      "choices": [
+        "guitare",
+        "banjo",
+        "trompette"
+      ],
+      "explanation": "Son personnage n'a pas d'autre nom : on l'appelle simplement « Harmonica ».",
+      "wikipedia": "Il était une fois dans l'Ouest"
+    },
+    {
+      "id": "cinema-tv-b100",
+      "difficulty": 1,
+      "question": "Quelle lettre le justicier masqué Zorro trace-t-il de la pointe de son épée ?",
+      "answer": "Z",
+      "accept": [],
+      "choices": [
+        "X",
+        "S",
+        "V"
+      ],
+      "explanation": "En espagnol, « zorro » signifie « renard ».",
+      "wikipedia": "Zorro"
+    },
+    {
+      "id": "cinema-tv-b101",
+      "difficulty": 1,
+      "question": "Dans quelle ville américaine se déroule la cérémonie des Oscars ?",
+      "answer": "Los Angeles",
+      "accept": [
+        "Hollywood",
+        "L.A."
+      ],
+      "choices": [
+        "New York",
+        "Las Vegas",
+        "San Francisco"
+      ],
+      "explanation": "La cérémonie se tient au Dolby Theatre, sur Hollywood Boulevard.",
+      "wikipedia": "Oscars du cinéma"
+    },
+    {
+      "id": "cinema-tv-b102",
+      "difficulty": 1,
+      "question": "Quel prénom masculin porte la statuette qui récompense le cinéma américain ?",
+      "answer": "Oscar",
+      "accept": [
+        "Oscars"
+      ],
+      "choices": [
+        "César",
+        "Victor",
+        "Tony"
+      ],
+      "explanation": "La statuette représente un chevalier tenant une épée, debout sur une bobine de film.",
+      "wikipedia": "Oscars du cinéma"
+    },
+    {
+      "id": "cinema-tv-b103",
+      "difficulty": 1,
+      "question": "Quel mot, écrit en lettres blanches géantes, domine une colline de Los Angeles ?",
+      "answer": "Hollywood",
+      "accept": [],
+      "choices": [
+        "California",
+        "Beverly Hills",
+        "Malibu"
+      ],
+      "explanation": "À l'origine, en 1923, le panneau disait « Hollywoodland » : c'était la publicité d'un programme immobilier.",
+      "wikipedia": "Panneau Hollywood"
+    },
+    {
+      "id": "cinema-tv-b104",
+      "difficulty": 1,
+      "question": "Quelle forme ont les plaques en l'honneur des vedettes sur le trottoir de Hollywood Boulevard ?",
+      "answer": "étoile",
+      "accept": [
+        "étoiles",
+        "une étoile"
+      ],
+      "choices": [
+        "cœur",
+        "main",
+        "cercle"
+      ],
+      "explanation": "Mickey a été le premier personnage de fiction à y recevoir la sienne, en 1978.",
+      "wikipedia": "Hollywood Walk of Fame"
+    },
+    {
+      "id": "cinema-tv-b105",
+      "difficulty": 1,
+      "question": "Quel animal rugit dans le logo de la Metro-Goldwyn-Mayer au début des films ?",
+      "answer": "lion",
+      "accept": [
+        "un lion"
+      ],
+      "choices": [
+        "tigre",
+        "ours",
+        "panthère"
+      ],
+      "explanation": "Plusieurs lions se sont succédé dans ce logo depuis les années 1920.",
+      "wikipedia": "Metro-Goldwyn-Mayer"
+    },
+    {
+      "id": "cinema-tv-b106",
+      "difficulty": 1,
+      "question": "Dans le titre d'un film avec Meryl Streep, en quelle marque le diable s'habille-t-il ?",
+      "answer": "Prada",
+      "accept": [],
+      "choices": [
+        "Gucci",
+        "Chanel",
+        "Dior"
+      ],
+      "explanation": "Meryl Streep y joue Miranda Priestly, redoutable rédactrice en chef d'un magazine de mode.",
+      "wikipedia": "Le diable s'habille en Prada (film)"
+    },
+    {
+      "id": "cinema-tv-b107",
+      "difficulty": 2,
+      "question": "Quel véhicule tiré par des chevaux est au cœur de la scène la plus célèbre de « Ben-Hur » ?",
+      "answer": "char",
+      "accept": [
+        "chars",
+        "char romain",
+        "quadrige"
+      ],
+      "choices": [
+        "diligence",
+        "carrosse",
+        "traîneau"
+      ],
+      "explanation": "Le film de 1959, avec Charlton Heston, a remporté onze Oscars.",
+      "wikipedia": "Ben-Hur (film, 1959)"
+    },
+    {
+      "id": "cinema-tv-b108",
+      "difficulty": 3,
+      "question": "Quel monument américain le héros découvre-t-il en ruine à la fin de « La Planète des singes » ?",
+      "answer": "statue de la Liberté",
+      "accept": [],
+      "choices": [
+        "Maison-Blanche",
+        "pont du Golden Gate",
+        "mont Rushmore"
+      ],
+      "explanation": "Il comprend alors que cette planète n'est autre que la Terre.",
+      "wikipedia": "La Planète des singes (film, 1968)"
+    },
+    {
+      "id": "cinema-tv-b109",
+      "difficulty": 1,
+      "question": "Pendant quelle fête Kevin est-il oublié chez lui dans « Maman, j'ai raté l'avion » ?",
+      "answer": "Noël",
+      "accept": [],
+      "choices": [
+        "Thanksgiving",
+        "Halloween",
+        "Pâques"
+      ],
+      "explanation": "Sa famille s'envole pour Paris sans lui, et il défend seul la maison contre deux cambrioleurs.",
+      "wikipedia": "Maman, j'ai raté l'avion !"
+    },
+    {
+      "id": "cinema-tv-b110",
+      "difficulty": 2,
+      "question": "Quel acteur se déguise en gouvernante dans « Madame Doubtfire » ?",
+      "answer": "Robin Williams",
+      "accept": [],
+      "choices": [
+        "Dustin Hoffman",
+        "Jim Carrey",
+        "Eddie Murphy"
+      ],
+      "explanation": "Il jouait aussi le professeur du « Cercle des poètes disparus ».",
+      "wikipedia": "Robin Williams"
+    },
+    {
+      "id": "cinema-tv-b111",
+      "difficulty": 1,
+      "question": "Quel acteur au visage élastique est la vedette de « The Mask » et d'« Ace Ventura » ?",
+      "answer": "Jim Carrey",
+      "accept": [],
+      "choices": [
+        "Eddie Murphy",
+        "Mike Myers",
+        "Adam Sandler"
+      ],
+      "explanation": "Il est né au Canada, dans l'Ontario.",
+      "wikipedia": "Jim Carrey"
+    },
+    {
+      "id": "cinema-tv-b112",
+      "difficulty": 1,
+      "question": "En quoi la chanteuse jouée par Whoopi Goldberg se déguise-t-elle dans « Sister Act » ?",
+      "answer": "religieuse",
+      "accept": [
+        "nonne",
+        "bonne sœur",
+        "sœur",
+        "bonne soeur"
+      ],
+      "choices": [
+        "infirmière",
+        "institutrice",
+        "policière"
+      ],
+      "explanation": "Cachée dans un couvent pour échapper à des gangsters, elle y réveille la chorale.",
+      "wikipedia": "Sister Act"
+    },
+    {
+      "id": "cinema-tv-b113",
+      "difficulty": 2,
+      "question": "Dans « Gremlins », après quelle heure ne faut-il surtout pas nourrir les petites créatures ?",
+      "answer": "minuit",
+      "accept": [],
+      "choices": [
+        "midi",
+        "vingt heures",
+        "six heures"
+      ],
+      "explanation": "Les deux autres règles : ne pas les exposer à la lumière vive et ne jamais les mouiller.",
+      "wikipedia": "Gremlins"
+    },
+    {
+      "id": "cinema-tv-b114",
+      "difficulty": 1,
+      "question": "Quelle star du kung-fu, morte à 32 ans, joue dans « La Fureur du dragon » ?",
+      "answer": "Bruce Lee",
+      "accept": [],
+      "choices": [
+        "Jackie Chan",
+        "Jet Li",
+        "Chuck Norris"
+      ],
+      "explanation": "Dans ce film, il affronte Chuck Norris au Colisée de Rome.",
+      "wikipedia": "La Fureur du dragon"
+    },
+    {
+      "id": "cinema-tv-b115",
+      "difficulty": 2,
+      "question": "Quel acteur joue le policier John McClane dans « Piège de cristal » ?",
+      "answer": "Bruce Willis",
+      "accept": [],
+      "choices": [
+        "Mel Gibson",
+        "Kurt Russell",
+        "Nicolas Cage"
+      ],
+      "explanation": "Le film se déroule un soir de Noël, dans un gratte-ciel de Los Angeles pris d'assaut par des terroristes.",
+      "wikipedia": "Piège de cristal"
+    },
+    {
+      "id": "cinema-tv-b116",
+      "difficulty": 2,
+      "question": "Quelle actrice aux yeux violets a incarné Cléopâtre au cinéma en 1963 ?",
+      "answer": "Elizabeth Taylor",
+      "accept": [
+        "Liz Taylor"
+      ],
+      "choices": [
+        "Sophia Loren",
+        "Ava Gardner",
+        "Vivien Leigh"
+      ],
+      "explanation": "Elle s'est mariée huit fois, dont deux avec Richard Burton, son partenaire dans ce film.",
+      "wikipedia": "Elizabeth Taylor"
+    },
+    {
+      "id": "cinema-tv-b117",
+      "difficulty": 1,
+      "question": "De quelle principauté l'actrice américaine Grace Kelly est-elle devenue princesse ?",
+      "answer": "Monaco",
+      "accept": [],
+      "choices": [
+        "Liechtenstein",
+        "Andorre",
+        "Luxembourg"
+      ],
+      "explanation": "Elle a épousé le prince Rainier III en 1956 et a alors mis fin à sa carrière d'actrice.",
+      "wikipedia": "Grace Kelly"
+    },
+    {
+      "id": "cinema-tv-b118",
+      "difficulty": 1,
+      "question": "Quel mot complète le titre de la comédie musicale avec Gene Kelly : « Chantons sous la… » ?",
+      "answer": "pluie",
+      "accept": [],
+      "choices": [
+        "lune",
+        "neige",
+        "douche"
+      ],
+      "explanation": "Le film raconte avec humour le passage du cinéma muet au parlant, à Hollywood.",
+      "wikipedia": "Chantons sous la pluie"
+    },
+    {
+      "id": "cinema-tv-b119",
+      "difficulty": 2,
+      "question": "Dans quelle ville les Jets et les Sharks s'affrontent-ils dans « West Side Story » ?",
+      "answer": "New York",
+      "accept": [],
+      "choices": [
+        "Chicago",
+        "San Francisco",
+        "Miami"
+      ],
+      "explanation": "L'histoire transpose « Roméo et Juliette » dans un quartier populaire de Manhattan.",
+      "wikipedia": "West Side Story (film, 1961)"
+    },
+    {
+      "id": "cinema-tv-b120",
+      "difficulty": 2,
+      "question": "Dans quel pays se déroule « La Mélodie du bonheur », avec la famille von Trapp ?",
+      "answer": "Autriche",
+      "accept": [],
+      "choices": [
+        "Suisse",
+        "Allemagne",
+        "Suède"
+      ],
+      "explanation": "Le film a été tourné en grande partie à Salzbourg.",
+      "wikipedia": "La Mélodie du bonheur (film, 1965)"
+    },
+    {
+      "id": "cinema-tv-b121",
+      "difficulty": 1,
+      "question": "Quel pays produit les films dits de « Bollywood » ?",
+      "answer": "Inde",
+      "accept": [],
+      "choices": [
+        "Pakistan",
+        "Thaïlande",
+        "Indonésie"
+      ],
+      "explanation": "Le mot est un mélange de Bombay, ancien nom de Mumbai, et de Hollywood.",
+      "wikipedia": "Bollywood"
+    },
+    {
+      "id": "cinema-tv-b122",
+      "difficulty": 2,
+      "question": "De quel pays vient « Parasite », Palme d'or puis Oscar du meilleur film ?",
+      "answer": "Corée du Sud",
+      "accept": [
+        "Corée"
+      ],
+      "choices": [
+        "Japon",
+        "Chine",
+        "Taïwan"
+      ],
+      "explanation": "C'est le premier film non anglophone à avoir remporté l'Oscar du meilleur film.",
+      "wikipedia": "Parasite (film, 2019)"
+    },
+    {
+      "id": "cinema-tv-b123",
+      "difficulty": 1,
+      "question": "Quelles créatures sont Edward Cullen et sa famille dans « Twilight » ?",
+      "answer": "vampires",
+      "accept": [
+        "vampire",
+        "des vampires"
+      ],
+      "choices": [
+        "loups-garous",
+        "sorciers",
+        "zombies"
+      ],
+      "explanation": "Au lieu de brûler au soleil, la peau de ces vampires scintille.",
+      "wikipedia": "Twilight"
+    },
+    {
+      "id": "cinema-tv-b124",
+      "difficulty": 2,
+      "question": "Qu'est le « Jumanji » qui donne son titre au film de 1995 avec Robin Williams ?",
+      "answer": "jeu de société",
+      "accept": [
+        "jeu",
+        "jeu de plateau",
+        "un jeu"
+      ],
+      "choices": [
+        "jeu vidéo",
+        "livre",
+        "forêt"
+      ],
+      "explanation": "Dans les suites sorties à partir de 2017, le plateau de jeu est devenu un jeu vidéo.",
+      "wikipedia": "Jumanji"
+    },
+    {
+      "id": "cinema-tv-b125",
+      "difficulty": 2,
+      "question": "Quel animal marin est Willy dans « Sauvez Willy » ?",
+      "answer": "orque",
+      "accept": [
+        "épaulard",
+        "une orque"
+      ],
+      "choices": [
+        "dauphin",
+        "baleine",
+        "otarie"
+      ],
+      "explanation": "L'orque qui jouait Willy s'appelait Keiko.",
+      "wikipedia": "Sauvez Willy"
+    },
+    {
+      "id": "cinema-tv-b126",
+      "difficulty": 2,
+      "question": "De quelle race est le gros chien du film « Beethoven » ?",
+      "answer": "saint-bernard",
+      "accept": [
+        "saint bernard",
+        "st-bernard"
+      ],
+      "choices": [
+        "terre-neuve",
+        "bouvier bernois",
+        "labrador"
+      ],
+      "explanation": "Le chien doit son nom à la Cinquième Symphonie, que l'on joue au piano devant lui.",
+      "wikipedia": "Beethoven (film)"
+    },
+    {
+      "id": "cinema-tv-b127",
+      "difficulty": 1,
+      "question": "Les chansons de quel groupe suédois entend-on dans la comédie musicale « Mamma Mia ! » ?",
+      "answer": "ABBA",
+      "accept": [],
+      "choices": [
+        "Roxette",
+        "Ace of Base",
+        "Europe"
+      ],
+      "explanation": "L'histoire se déroule sur une île grecque, avec Meryl Streep dans le rôle principal.",
+      "wikipedia": "Mamma Mia ! (film)"
+    },
+    {
+      "id": "cinema-tv-b128",
+      "difficulty": 3,
+      "question": "Dans quelle ville italienne se trouvent les studios de cinéma de Cinecittà ?",
+      "answer": "Rome",
+      "accept": [],
+      "choices": [
+        "Milan",
+        "Naples",
+        "Turin"
+      ],
+      "explanation": "On y a tourné de grandes productions américaines comme « Ben-Hur ».",
+      "wikipedia": "Cinecittà"
+    },
+    {
+      "id": "cinema-tv-b129",
+      "difficulty": 3,
+      "question": "Quel animal donne son nom au trophée d'or du festival de cinéma de Berlin ?",
+      "answer": "ours",
+      "accept": [
+        "un ours",
+        "ours d'or"
+      ],
+      "choices": [
+        "lion",
+        "aigle",
+        "loup"
+      ],
+      "explanation": "L'ours est l'emblème de la ville de Berlin ; à Venise, le trophée est un lion.",
+      "wikipedia": "Berlinale"
+    },
+    {
+      "id": "cinema-tv-b130",
+      "difficulty": 1,
+      "question": "Comment s'appelle la petite ardoise que l'on fait claquer au début de chaque prise ?",
+      "answer": "clap",
+      "accept": [
+        "un clap",
+        "claquette"
+      ],
+      "choices": [
+        "claquoir",
+        "top",
+        "moteur"
+      ],
+      "explanation": "Son claquement sert à synchroniser l'image et le son au montage.",
+      "wikipedia": "Clap"
+    },
+    {
+      "id": "cinema-tv-b131",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la liste des noms qui défile à la fin d'un film ?",
+      "answer": "générique",
+      "accept": [
+        "générique de fin"
+      ],
+      "choices": [
+        "casting",
+        "bande-annonce",
+        "synopsis"
+      ],
+      "explanation": "Les films Marvel ont popularisé la « scène post-générique », cachée tout à la fin.",
+      "wikipedia": "Générique (œuvre)"
+    },
+    {
+      "id": "cinema-tv-b132",
+      "difficulty": 2,
+      "question": "Quel acteur est le héros de « Danse avec les loups » et de « Bodyguard » ?",
+      "answer": "Kevin Costner",
+      "accept": [],
+      "choices": [
+        "Richard Gere",
+        "Mel Gibson",
+        "Harrison Ford"
+      ],
+      "explanation": "Il a lui-même réalisé « Danse avec les loups », qui a remporté sept Oscars.",
+      "wikipedia": "Kevin Costner"
+    },
+    {
+      "id": "cinema-tv-b133",
+      "difficulty": 1,
+      "question": "Quel acteur, ancien « Prince de Bel-Air », joue l'agent J dans « Men in Black » ?",
+      "answer": "Will Smith",
+      "accept": [],
+      "choices": [
+        "Eddie Murphy",
+        "Denzel Washington",
+        "Jamie Foxx"
+      ],
+      "explanation": "Il a d'abord été rappeur, sous le nom de The Fresh Prince.",
+      "wikipedia": "Will Smith"
+    },
+    {
+      "id": "cinema-tv-b134",
+      "difficulty": 2,
+      "question": "Sur les plages de quelle région française débute « Il faut sauver le soldat Ryan » ?",
+      "answer": "Normandie",
+      "accept": [],
+      "choices": [
+        "Bretagne",
+        "Picardie",
+        "Aquitaine"
+      ],
+      "explanation": "La longue scène du Débarquement à Omaha Beach a en réalité été tournée en Irlande.",
+      "wikipedia": "Il faut sauver le soldat Ryan"
+    },
+    {
+      "id": "cinema-tv-b135",
+      "difficulty": 2,
+      "question": "Pendant quelle guerre se déroule « Apocalypse Now » ?",
+      "answer": "guerre du Vietnam",
+      "accept": [
+        "Vietnam",
+        "Viêt Nam",
+        "guerre du Viêt Nam"
+      ],
+      "choices": [
+        "guerre de Corée",
+        "Seconde Guerre mondiale",
+        "guerre du Golfe"
+      ],
+      "explanation": "Le film est célèbre pour son attaque d'hélicoptères au son de « La Chevauchée des Walkyries » de Wagner.",
+      "wikipedia": "Apocalypse Now"
+    },
+    {
+      "id": "cinema-tv-b136",
+      "difficulty": 2,
+      "question": "Quel acteur demande « C'est à moi que tu parles ? » devant son miroir dans « Taxi Driver » ?",
+      "answer": "Robert De Niro",
+      "accept": [
+        "De Niro"
+      ],
+      "choices": [
+        "Al Pacino",
+        "Jack Nicholson",
+        "Dustin Hoffman"
+      ],
+      "explanation": "La réplique ne figurait pas dans le scénario : l'acteur l'a improvisée.",
+      "wikipedia": "Taxi Driver"
+    },
+    {
+      "id": "cinema-tv-b137",
+      "difficulty": 2,
+      "question": "Quel acteur joue le gangster Tony Montana dans « Scarface » ?",
+      "answer": "Al Pacino",
+      "accept": [
+        "Pacino"
+      ],
+      "choices": [
+        "Robert De Niro",
+        "Joe Pesci",
+        "Andy Garcia"
+      ],
+      "explanation": "Il incarne aussi Michael Corleone, le fils héritier, dans la saga du « Parrain ».",
+      "wikipedia": "Al Pacino"
+    },
+    {
+      "id": "cinema-tv-b138",
+      "difficulty": 2,
+      "question": "Quel inspecteur français très maladroit mène l'enquête dans « La Panthère rose » ?",
+      "answer": "Clouseau",
+      "accept": [
+        "inspecteur Clouseau",
+        "Jacques Clouseau"
+      ],
+      "choices": [
+        "Maigret",
+        "Columbo",
+        "Gadget"
+      ],
+      "explanation": "Il est incarné par l'acteur britannique Peter Sellers.",
+      "wikipedia": "Inspecteur Clouseau"
+    },
+    {
+      "id": "cinema-tv-b139",
+      "difficulty": 3,
+      "question": "Dans le film de 1963, qu'est exactement « la Panthère rose » ?",
+      "answer": "diamant",
+      "accept": [
+        "un diamant",
+        "pierre précieuse",
+        "bijou"
+      ],
+      "choices": [
+        "tableau",
+        "voiture",
+        "cabaret"
+      ],
+      "explanation": "Le félin rose n'apparaît que dans le générique : son succès lui a valu ses propres dessins animés.",
+      "wikipedia": "La Panthère rose (film, 1963)"
+    },
+    {
+      "id": "cinema-tv-b140",
+      "difficulty": 1,
+      "question": "Quel mot complète le titre de la comédie anglaise : « Quatre mariages et un… » ?",
+      "answer": "enterrement",
+      "accept": [],
+      "choices": [
+        "divorce",
+        "baptême",
+        "anniversaire"
+      ],
+      "explanation": "Ce film de 1994 a fait de Hugh Grant une vedette internationale.",
+      "wikipedia": "Quatre mariages et un enterrement"
+    },
+    {
+      "id": "cinema-tv-b141",
+      "difficulty": 1,
+      "question": "Quel mot complète la réplique du film « Apollo 13 » : « Houston, nous avons un… » ?",
+      "answer": "problème",
+      "accept": [],
+      "choices": [
+        "souci",
+        "incendie",
+        "passager"
+      ],
+      "explanation": "Le film raconte une vraie mission lunaire de 1970, sauvée de justesse ; Tom Hanks y joue le commandant.",
+      "wikipedia": "Apollo 13 (film)"
+    },
+    {
+      "id": "cinema-tv-b142",
+      "difficulty": 2,
+      "question": "Quel légume l'astronaute joué par Matt Damon cultive-t-il dans « Seul sur Mars » ?",
+      "answer": "pommes de terre",
+      "accept": [
+        "pomme de terre",
+        "patates",
+        "patate"
+      ],
+      "choices": [
+        "tomates",
+        "carottes",
+        "maïs"
+      ],
+      "explanation": "Botaniste, il les fait pousser dans sa base pour survivre en attendant les secours.",
+      "wikipedia": "Seul sur Mars (film)"
+    }
+  ]
+}

@@ -1,0 +1,1885 @@
+{
+  "category": "sport",
+  "questions": [
+    {
+      "id": "sport-a001",
+      "difficulty": 1,
+      "question": "Au football, quel joueur a le droit de prendre le ballon avec les mains dans sa surface ?",
+      "answer": "gardien",
+      "accept": [
+        "gardien de but",
+        "goal",
+        "le gardien"
+      ],
+      "choices": [
+        "arbitre",
+        "capitaine",
+        "libéro"
+      ],
+      "explanation": "Jusqu'en 1992, le gardien pouvait même prendre à la main une passe en retrait faite au pied par un coéquipier.",
+      "wikipedia": "Gardien de but (football)"
+    },
+    {
+      "id": "sport-a002",
+      "difficulty": 1,
+      "question": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?",
+      "answer": "11",
+      "accept": [
+        "onze"
+      ],
+      "choices": [
+        "10",
+        "12",
+        "9"
+      ],
+      "explanation": "Le football à onze a ses variantes : on joue aussi à cinq en salle, c'est le futsal.",
+      "wikipedia": "Football"
+    },
+    {
+      "id": "sport-a003",
+      "difficulty": 1,
+      "question": "De quelle couleur est le carton qui exclut un joueur de football ?",
+      "answer": "rouge",
+      "accept": [
+        "carton rouge"
+      ],
+      "choices": [
+        "jaune",
+        "noir",
+        "orange"
+      ],
+      "explanation": "Les cartons jaune et rouge, inspirés des feux de circulation, sont apparus à la Coupe du monde 1970.",
+      "wikipedia": "Carton rouge"
+    },
+    {
+      "id": "sport-a004",
+      "difficulty": 1,
+      "question": "En quelle année la France a-t-elle remporté sa première Coupe du monde de football ?",
+      "answer": "1998",
+      "accept": [],
+      "choices": [
+        "2018",
+        "1984",
+        "2006"
+      ],
+      "explanation": "Ce soir-là, plus d'un million de personnes ont fêté la victoire sur les Champs-Élysées.",
+      "wikipedia": "Coupe du monde de football 1998"
+    },
+    {
+      "id": "sport-a005",
+      "difficulty": 1,
+      "question": "Quel joueur a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
+      "answer": "Zidane",
+      "accept": [
+        "Zinédine Zidane",
+        "Zizou"
+      ],
+      "choices": [
+        "Thuram",
+        "Henry",
+        "Petit"
+      ],
+      "explanation": "Zidane, surnommé Zizou, a grandi à Marseille dans le quartier de la Castellane.",
+      "wikipedia": "Zinédine Zidane"
+    },
+    {
+      "id": "sport-a006",
+      "difficulty": 2,
+      "question": "Quel pays la France a-t-elle battu en finale de la Coupe du monde 2018 ?",
+      "answer": "Croatie",
+      "accept": [],
+      "choices": [
+        "Belgique",
+        "Argentine",
+        "Brésil"
+      ],
+      "explanation": "La France s'est imposée 4 buts à 2, sous une pluie battante au moment de la remise du trophée.",
+      "wikipedia": "Finale de la Coupe du monde de football 2018"
+    },
+    {
+      "id": "sport-a007",
+      "difficulty": 2,
+      "question": "Dans quel pays s'est jouée la Coupe du monde de football 2018, gagnée par la France ?",
+      "answer": "Russie",
+      "accept": [],
+      "choices": [
+        "Brésil",
+        "Allemagne",
+        "Qatar"
+      ],
+      "explanation": "La finale s'est jouée à Moscou, dans le stade Loujniki.",
+      "wikipedia": "Coupe du monde de football 2018"
+    },
+    {
+      "id": "sport-a008",
+      "difficulty": 2,
+      "question": "Quel footballeur argentin a marqué un but surnommé « la main de Dieu » ?",
+      "answer": "Maradona",
+      "accept": [
+        "Diego Maradona"
+      ],
+      "choices": [
+        "Messi",
+        "Batistuta",
+        "Kempes"
+      ],
+      "explanation": "Dans le même match de 1986 contre l'Angleterre, Maradona a aussi marqué le « but du siècle » en dribblant la moitié de l'équipe adverse.",
+      "wikipedia": "Diego Maradona"
+    },
+    {
+      "id": "sport-a009",
+      "difficulty": 1,
+      "question": "Quel footballeur brésilien surnommé « le Roi » a remporté trois Coupes du monde ?",
+      "answer": "Pelé",
+      "accept": [],
+      "choices": [
+        "Ronaldo",
+        "Garrincha",
+        "Zico"
+      ],
+      "explanation": "Pelé a gagné sa première Coupe du monde en 1958, alors qu'il n'avait que 17 ans.",
+      "wikipedia": "Pelé"
+    },
+    {
+      "id": "sport-a010",
+      "difficulty": 1,
+      "question": "Quel club de football joue ses matchs au Parc des Princes ?",
+      "answer": "Paris Saint-Germain",
+      "accept": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ],
+      "choices": [
+        "Paris FC",
+        "Red Star",
+        "Stade français"
+      ],
+      "explanation": "Le Paris Saint-Germain est un club jeune : il n'a été fondé qu'en 1970.",
+      "wikipedia": "Parc des Princes"
+    },
+    {
+      "id": "sport-a011",
+      "difficulty": 1,
+      "question": "Dans quel stade joue l'Olympique de Marseille ?",
+      "answer": "Vélodrome",
+      "accept": [
+        "stade Vélodrome",
+        "Orange Vélodrome"
+      ],
+      "choices": [
+        "Parc des Princes",
+        "Geoffroy-Guichard",
+        "Stade de France"
+      ],
+      "explanation": "Comme son nom l'indique, le stade possédait à l'origine une piste cycliste autour de la pelouse.",
+      "wikipedia": "Stade Vélodrome"
+    },
+    {
+      "id": "sport-a012",
+      "difficulty": 2,
+      "question": "Quel a été le premier club français à remporter la Ligue des champions, en 1993 ?",
+      "answer": "Marseille",
+      "accept": [
+        "OM",
+        "Olympique de Marseille"
+      ],
+      "choices": [
+        "Paris Saint-Germain",
+        "Saint-Étienne",
+        "Monaco"
+      ],
+      "explanation": "Le but de la victoire contre l'AC Milan a été marqué de la tête par Basile Boli.",
+      "wikipedia": "Olympique de Marseille"
+    },
+    {
+      "id": "sport-a013",
+      "difficulty": 1,
+      "question": "Quel club de football français est surnommé « les Verts » ?",
+      "answer": "Saint-Étienne",
+      "accept": [
+        "AS Saint-Étienne",
+        "ASSE",
+        "Saint Etienne"
+      ],
+      "choices": [
+        "Nantes",
+        "Lyon",
+        "Lens"
+      ],
+      "explanation": "Son stade, Geoffroy-Guichard, est surnommé « le Chaudron ».",
+      "wikipedia": "Association sportive de Saint-Étienne"
+    },
+    {
+      "id": "sport-a014",
+      "difficulty": 1,
+      "question": "Quel oiseau est l'emblème des équipes de France de football et de rugby ?",
+      "answer": "coq",
+      "accept": [
+        "coq gaulois"
+      ],
+      "choices": [
+        "aigle",
+        "cigogne",
+        "canard"
+      ],
+      "explanation": "En latin, le même mot, gallus, désigne à la fois le coq et le Gaulois.",
+      "wikipedia": "Coq gaulois"
+    },
+    {
+      "id": "sport-a015",
+      "difficulty": 1,
+      "question": "Quel pays a pour équipe de football la « Squadra Azzurra » ?",
+      "answer": "Italie",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Argentine",
+        "Portugal"
+      ],
+      "explanation": "Azzurra veut dire « bleue » : l'Italie joue en bleu, la couleur de son ancienne famille royale, la maison de Savoie.",
+      "wikipedia": "Équipe d'Italie de football"
+    },
+    {
+      "id": "sport-a016",
+      "difficulty": 2,
+      "question": "Dans quel pays se trouve le stade Maracanã ?",
+      "answer": "Brésil",
+      "accept": [],
+      "choices": [
+        "Argentine",
+        "Mexique",
+        "Espagne"
+      ],
+      "explanation": "Le Maracanã, à Rio de Janeiro, a accueilli près de 200 000 spectateurs pour la finale du Mondial 1950.",
+      "wikipedia": "Stade Maracanã"
+    },
+    {
+      "id": "sport-a017",
+      "difficulty": 1,
+      "question": "Quel trophée récompense chaque année le meilleur footballeur du monde ?",
+      "answer": "Ballon d'or",
+      "accept": [],
+      "choices": [
+        "Soulier d'or",
+        "Gant d'or",
+        "Coupe d'or"
+      ],
+      "explanation": "Le Ballon d'or a été créé en 1956 par un magazine français, France Football.",
+      "wikipedia": "Ballon d'or"
+    },
+    {
+      "id": "sport-a018",
+      "difficulty": 2,
+      "question": "Quel Français a remporté trois Ballons d'or de suite dans les années 1980 ?",
+      "answer": "Platini",
+      "accept": [
+        "Michel Platini"
+      ],
+      "choices": [
+        "Zidane",
+        "Papin",
+        "Giresse"
+      ],
+      "explanation": "Michel Platini a aussi marqué neuf buts en cinq matchs à l'Euro 1984, gagné par la France.",
+      "wikipedia": "Michel Platini"
+    },
+    {
+      "id": "sport-a019",
+      "difficulty": 2,
+      "question": "Quel capitaine des Bleus de 1998 les a entraînés jusqu'au titre mondial en 2018 ?",
+      "answer": "Deschamps",
+      "accept": [
+        "Didier Deschamps"
+      ],
+      "choices": [
+        "Blanc",
+        "Zidane",
+        "Desailly"
+      ],
+      "explanation": "Seuls trois hommes ont gagné la Coupe du monde comme joueur puis comme sélectionneur : Zagallo, Beckenbauer et Deschamps.",
+      "wikipedia": "Didier Deschamps"
+    },
+    {
+      "id": "sport-a020",
+      "difficulty": 1,
+      "question": "Quel geste a valu un carton rouge à Zidane en finale du Mondial 2006 ?",
+      "answer": "coup de tête",
+      "accept": [
+        "coup de boule",
+        "coup de tete"
+      ],
+      "choices": [
+        "tacle par-derrière",
+        "main volontaire",
+        "crachat"
+      ],
+      "explanation": "Ce coup de tête à l'Italien Materazzi a été le tout dernier geste de la carrière de joueur de Zidane.",
+      "wikipedia": "Coup de tête de Zidane"
+    },
+    {
+      "id": "sport-a021",
+      "difficulty": 1,
+      "question": "Combien de minutes dure un match de football, hors prolongation ?",
+      "answer": "90",
+      "accept": [
+        "quatre-vingt-dix",
+        "90 minutes"
+      ],
+      "choices": [
+        "80",
+        "100",
+        "120"
+      ],
+      "explanation": "Le match est coupé en deux mi-temps de 45 minutes, séparées par un quart d'heure de pause.",
+      "wikipedia": "Football"
+    },
+    {
+      "id": "sport-a022",
+      "difficulty": 2,
+      "question": "À combien de mètres du but se tire un penalty ?",
+      "answer": "11",
+      "accept": [
+        "onze",
+        "11 mètres"
+      ],
+      "choices": [
+        "9",
+        "12",
+        "16"
+      ],
+      "explanation": "Cette distance vient d'une mesure anglaise : douze yards.",
+      "wikipedia": "Coup de pied de réparation (football)"
+    },
+    {
+      "id": "sport-a023",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on trois buts marqués par le même joueur dans un match ?",
+      "answer": "triplé",
+      "accept": [
+        "coup du chapeau",
+        "hat-trick",
+        "hat trick"
+      ],
+      "choices": [
+        "doublé",
+        "quadruplé",
+        "grand chelem"
+      ],
+      "explanation": "On parle aussi de « coup du chapeau », une expression venue du cricket.",
+      "wikipedia": "Coup du chapeau"
+    },
+    {
+      "id": "sport-a024",
+      "difficulty": 1,
+      "question": "Quelle règle sanctionne un attaquant placé derrière les défenseurs au départ du ballon ?",
+      "answer": "hors-jeu",
+      "accept": [
+        "hors jeu"
+      ],
+      "choices": [
+        "corner",
+        "touche",
+        "penalty"
+      ],
+      "explanation": "Il n'y a jamais de hors-jeu sur une rentrée de touche.",
+      "wikipedia": "Hors-jeu (football)"
+    },
+    {
+      "id": "sport-a025",
+      "difficulty": 2,
+      "question": "Quel club anglais a pour hymne « You'll Never Walk Alone » ?",
+      "answer": "Liverpool",
+      "accept": [
+        "Liverpool FC"
+      ],
+      "choices": [
+        "Manchester United",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "explanation": "La chanson vient d'une comédie musicale de Broadway, avant d'être reprise par un groupe de Liverpool en 1963.",
+      "wikipedia": "You'll Never Walk Alone"
+    },
+    {
+      "id": "sport-a026",
+      "difficulty": 2,
+      "question": "Dans quelle ville se trouve le stade Santiago-Bernabéu ?",
+      "answer": "Madrid",
+      "accept": [],
+      "choices": [
+        "Barcelone",
+        "Séville",
+        "Valence"
+      ],
+      "explanation": "Le stade porte le nom d'un ancien joueur du Real Madrid devenu président du club pendant 35 ans.",
+      "wikipedia": "Stade Santiago-Bernabéu"
+    },
+    {
+      "id": "sport-a027",
+      "difficulty": 2,
+      "question": "Dans quel stade joue le FC Barcelone ?",
+      "answer": "Camp Nou",
+      "accept": [
+        "Nou Camp"
+      ],
+      "choices": [
+        "Bernabéu",
+        "San Siro",
+        "Wembley"
+      ],
+      "explanation": "En catalan, Camp Nou veut simplement dire « nouveau terrain ».",
+      "wikipedia": "Camp Nou"
+    },
+    {
+      "id": "sport-a028",
+      "difficulty": 1,
+      "question": "Dans quelle ville anglaise se trouve le stade de Wembley ?",
+      "answer": "Londres",
+      "accept": [],
+      "choices": [
+        "Manchester",
+        "Liverpool",
+        "Birmingham"
+      ],
+      "explanation": "Le nouveau Wembley est surmonté d'une arche géante visible à des kilomètres.",
+      "wikipedia": "Stade de Wembley"
+    },
+    {
+      "id": "sport-a029",
+      "difficulty": 1,
+      "question": "Dans quel pays le football moderne a-t-il été inventé ?",
+      "answer": "Angleterre",
+      "accept": [
+        "Royaume-Uni",
+        "Grande-Bretagne"
+      ],
+      "choices": [
+        "Brésil",
+        "Italie",
+        "France"
+      ],
+      "explanation": "Les règles ont été fixées à Londres en 1863, lors de la création de la fédération anglaise.",
+      "wikipedia": "Football"
+    },
+    {
+      "id": "sport-a030",
+      "difficulty": 1,
+      "question": "Quel footballeur portugais est surnommé « CR7 » ?",
+      "answer": "Cristiano Ronaldo",
+      "accept": [
+        "Ronaldo"
+      ],
+      "choices": [
+        "Figo",
+        "Eusébio",
+        "Pepe"
+      ],
+      "explanation": "CR7 réunit ses initiales et son numéro de maillot, devenu aussi le nom de sa marque.",
+      "wikipedia": "Cristiano Ronaldo"
+    },
+    {
+      "id": "sport-a031",
+      "difficulty": 1,
+      "question": "Avec quel pays Lionel Messi a-t-il gagné la Coupe du monde en 2022 ?",
+      "answer": "Argentine",
+      "accept": [],
+      "choices": [
+        "Brésil",
+        "Espagne",
+        "Uruguay"
+      ],
+      "explanation": "L'Argentine a battu la France aux tirs au but, malgré trois buts de Kylian Mbappé en finale.",
+      "wikipedia": "Finale de la Coupe du monde de football 2022"
+    },
+    {
+      "id": "sport-a032",
+      "difficulty": 2,
+      "question": "Dans quel pays s'est jouée la Coupe du monde de football 2022 ?",
+      "answer": "Qatar",
+      "accept": [],
+      "choices": [
+        "Arabie saoudite",
+        "Émirats arabes unis",
+        "Russie"
+      ],
+      "explanation": "À cause de la chaleur, ce Mondial s'est joué en novembre et décembre au lieu de l'été.",
+      "wikipedia": "Coupe du monde de football 2022"
+    },
+    {
+      "id": "sport-a033",
+      "difficulty": 3,
+      "question": "Quel pays a organisé et remporté la première Coupe du monde de football, en 1930 ?",
+      "answer": "Uruguay",
+      "accept": [],
+      "choices": [
+        "Brésil",
+        "Argentine",
+        "Italie"
+      ],
+      "explanation": "Seules quatre équipes européennes avaient fait le long voyage en bateau, dont la France.",
+      "wikipedia": "Coupe du monde de football 1930"
+    },
+    {
+      "id": "sport-a034",
+      "difficulty": 1,
+      "question": "Tous les combien d'années a lieu la Coupe du monde de football ?",
+      "answer": "4",
+      "accept": [
+        "quatre",
+        "quatre ans",
+        "4 ans"
+      ],
+      "choices": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explanation": "La Seconde Guerre mondiale a empêché les éditions de 1942 et 1946.",
+      "wikipedia": "Coupe du monde de football"
+    },
+    {
+      "id": "sport-a035",
+      "difficulty": 2,
+      "question": "Quel attaquant français surnommé « Titi » est une légende du club d'Arsenal ?",
+      "answer": "Thierry Henry",
+      "accept": [
+        "Henry"
+      ],
+      "choices": [
+        "Trezeguet",
+        "Anelka",
+        "Wiltord"
+      ],
+      "explanation": "Une statue de Thierry Henry se dresse devant le stade d'Arsenal, à Londres.",
+      "wikipedia": "Thierry Henry"
+    },
+    {
+      "id": "sport-a036",
+      "difficulty": 2,
+      "question": "Quel gardien des Bleus se faisait embrasser le crâne par Laurent Blanc avant les matchs ?",
+      "answer": "Barthez",
+      "accept": [
+        "Fabien Barthez"
+      ],
+      "choices": [
+        "Lama",
+        "Lloris",
+        "Coupet"
+      ],
+      "explanation": "Après le football, Fabien Barthez s'est lancé dans la course automobile.",
+      "wikipedia": "Fabien Barthez"
+    },
+    {
+      "id": "sport-a037",
+      "difficulty": 3,
+      "question": "Quel joueur a marqué le « but en or » de la France en finale de l'Euro 2000 ?",
+      "answer": "Trezeguet",
+      "accept": [
+        "David Trezeguet",
+        "Trézéguet"
+      ],
+      "choices": [
+        "Wiltord",
+        "Henry",
+        "Zidane"
+      ],
+      "explanation": "Wiltord avait égalisé contre l'Italie à la dernière minute, avant le but en or de Trezeguet en prolongation.",
+      "wikipedia": "Championnat d'Europe de football 2000"
+    },
+    {
+      "id": "sport-a038",
+      "difficulty": 3,
+      "question": "Quel Français a marqué 13 buts dans une seule Coupe du monde, en 1958 ?",
+      "answer": "Fontaine",
+      "accept": [
+        "Just Fontaine"
+      ],
+      "choices": [
+        "Kopa",
+        "Platini",
+        "Papin"
+      ],
+      "explanation": "Just Fontaine a réussi son exploit en Suède, en seulement six matchs.",
+      "wikipedia": "Just Fontaine"
+    },
+    {
+      "id": "sport-a039",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le coup de pied tiré depuis un angle du terrain ?",
+      "answer": "corner",
+      "accept": [
+        "coup de pied de coin"
+      ],
+      "choices": [
+        "coup franc",
+        "penalty",
+        "touche"
+      ],
+      "explanation": "Corner signifie tout simplement « coin » en anglais.",
+      "wikipedia": "Coup de pied de coin"
+    },
+    {
+      "id": "sport-a040",
+      "difficulty": 2,
+      "question": "Quel pays a pour équipe de football les « Diables rouges » ?",
+      "answer": "Belgique",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Danemark",
+        "Suisse"
+      ],
+      "explanation": "Les Diables rouges ont terminé troisièmes du Mondial 2018, battus en demi-finale par la France.",
+      "wikipedia": "Équipe de Belgique de football"
+    },
+    {
+      "id": "sport-a041",
+      "difficulty": 2,
+      "question": "Quelle compétition de football est surnommée « la coupe aux grandes oreilles » ?",
+      "answer": "Ligue des champions",
+      "accept": [
+        "Champions League",
+        "C1",
+        "Ligue des champions de l'UEFA"
+      ],
+      "choices": [
+        "Coupe de France",
+        "Coupe du monde",
+        "Ligue Europa"
+      ],
+      "explanation": "Ce surnom vient des deux grandes anses du trophée.",
+      "wikipedia": "Ligue des champions de l'UEFA"
+    },
+    {
+      "id": "sport-a042",
+      "difficulty": 1,
+      "question": "Quel footballeur anglais a épousé Victoria, des Spice Girls ?",
+      "answer": "Beckham",
+      "accept": [
+        "David Beckham"
+      ],
+      "choices": [
+        "Owen",
+        "Rooney",
+        "Lampard"
+      ],
+      "explanation": "David Beckham a terminé sa carrière en France, au Paris Saint-Germain, en 2013.",
+      "wikipedia": "David Beckham"
+    },
+    {
+      "id": "sport-a043",
+      "difficulty": 3,
+      "question": "Dans quel club italien Michel Platini a-t-il remporté ses trois Ballons d'or ?",
+      "answer": "Juventus",
+      "accept": [
+        "Juventus Turin",
+        "Juve",
+        "Juventus de Turin"
+      ],
+      "choices": [
+        "AC Milan",
+        "Inter Milan",
+        "Naples"
+      ],
+      "explanation": "La Juventus de Turin est surnommée « la Vieille Dame ».",
+      "wikipedia": "Juventus Football Club"
+    },
+    {
+      "id": "sport-a044",
+      "difficulty": 2,
+      "question": "Quel club de football a pour surnom « les Canaris » ?",
+      "answer": "Nantes",
+      "accept": [
+        "FC Nantes"
+      ],
+      "choices": [
+        "Sochaux",
+        "Lens",
+        "Toulouse"
+      ],
+      "explanation": "Le surnom vient tout simplement du maillot jaune des joueurs nantais.",
+      "wikipedia": "Football Club de Nantes"
+    },
+    {
+      "id": "sport-a045",
+      "difficulty": 2,
+      "question": "Quel club de football du Nord a pour surnom « les Sang et Or » ?",
+      "answer": "Lens",
+      "accept": [
+        "RC Lens",
+        "Racing Club de Lens"
+      ],
+      "choices": [
+        "Lille",
+        "Valenciennes",
+        "Dunkerque"
+      ],
+      "explanation": "Son stade, Bollaert, peut accueillir plus de spectateurs que la ville de Lens ne compte d'habitants.",
+      "wikipedia": "Racing Club de Lens"
+    },
+    {
+      "id": "sport-a046",
+      "difficulty": 2,
+      "question": "Quel club a été sept fois de suite champion de France de football dans les années 2000 ?",
+      "answer": "Lyon",
+      "accept": [
+        "OL",
+        "Olympique lyonnais"
+      ],
+      "choices": [
+        "Marseille",
+        "Bordeaux",
+        "Monaco"
+      ],
+      "explanation": "L'Olympique lyonnais a enchaîné ses sept titres de 2002 à 2008.",
+      "wikipedia": "Olympique lyonnais"
+    },
+    {
+      "id": "sport-a047",
+      "difficulty": 1,
+      "question": "De quelle forme est un ballon de rugby ?",
+      "answer": "ovale",
+      "accept": [],
+      "choices": [
+        "ronde",
+        "carrée",
+        "triangulaire"
+      ],
+      "explanation": "C'est pourquoi on appelle le rugby « le ballon ovale » ou « l'ovalie ».",
+      "wikipedia": "Ballon de rugby"
+    },
+    {
+      "id": "sport-a048",
+      "difficulty": 2,
+      "question": "Combien de points vaut un essai au rugby à XV ?",
+      "answer": "5",
+      "accept": [
+        "cinq",
+        "5 points"
+      ],
+      "choices": [
+        "3",
+        "4",
+        "7"
+      ],
+      "explanation": "Après l'essai, un coup de pied entre les poteaux, la transformation, peut rapporter deux points de plus.",
+      "wikipedia": "Essai (rugby)"
+    },
+    {
+      "id": "sport-a049",
+      "difficulty": 1,
+      "question": "Quel pays a pour équipe de rugby les All Blacks ?",
+      "answer": "Nouvelle-Zélande",
+      "accept": [
+        "Nouvelle Zélande"
+      ],
+      "choices": [
+        "Australie",
+        "Afrique du Sud",
+        "Fidji"
+      ],
+      "explanation": "Ils doivent leur nom à leur tenue entièrement noire, ornée d'une fougère argentée.",
+      "wikipedia": "Équipe de Nouvelle-Zélande de rugby à XV"
+    },
+    {
+      "id": "sport-a050",
+      "difficulty": 1,
+      "question": "Comment s'appelle la danse guerrière des All Blacks avant chaque match ?",
+      "answer": "haka",
+      "accept": [],
+      "choices": [
+        "hula",
+        "samba",
+        "kung-fu"
+      ],
+      "explanation": "Le haka est une danse traditionnelle des Maoris, le peuple autochtone de Nouvelle-Zélande.",
+      "wikipedia": "Haka"
+    },
+    {
+      "id": "sport-a051",
+      "difficulty": 2,
+      "question": "Quel animal est l'emblème de l'équipe de rugby d'Afrique du Sud ?",
+      "answer": "springbok",
+      "accept": [
+        "antilope",
+        "gazelle",
+        "springboks"
+      ],
+      "choices": [
+        "lion",
+        "léopard",
+        "éléphant"
+      ],
+      "explanation": "Le springbok est une petite antilope capable de faire des bonds de plusieurs mètres.",
+      "wikipedia": "Équipe d'Afrique du Sud de rugby à XV"
+    },
+    {
+      "id": "sport-a052",
+      "difficulty": 2,
+      "question": "Quelle plante est l'emblème de l'équipe de rugby d'Irlande ?",
+      "answer": "trèfle",
+      "accept": [],
+      "choices": [
+        "chardon",
+        "rose",
+        "poireau"
+      ],
+      "explanation": "Selon la légende, saint Patrick se servait du trèfle pour expliquer la Trinité aux Irlandais.",
+      "wikipedia": "Équipe d'Irlande de rugby à XV"
+    },
+    {
+      "id": "sport-a053",
+      "difficulty": 3,
+      "question": "Quel légume est l'emblème du pays de Galles, arboré par ses supporters de rugby ?",
+      "answer": "poireau",
+      "accept": [],
+      "choices": [
+        "chou",
+        "navet",
+        "artichaut"
+      ],
+      "explanation": "Le maillot gallois porte, lui, trois plumes d'autruche.",
+      "wikipedia": "Poireau"
+    },
+    {
+      "id": "sport-a054",
+      "difficulty": 2,
+      "question": "Quelle « récompense » reçoit le dernier du Tournoi des Six Nations ?",
+      "answer": "cuillère de bois",
+      "accept": [
+        "cuillere en bois",
+        "cuillère en bois"
+      ],
+      "choices": [
+        "lanterne rouge",
+        "bonnet d'âne",
+        "médaille en chocolat"
+      ],
+      "explanation": "Rassurez-vous : la cuillère de bois est purement symbolique, personne ne la remet vraiment.",
+      "wikipedia": "Cuillère de bois"
+    },
+    {
+      "id": "sport-a055",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le fait de battre tous ses adversaires dans le Tournoi des Six Nations ?",
+      "answer": "Grand Chelem",
+      "accept": [],
+      "choices": [
+        "Triple couronne",
+        "carton plein",
+        "sans-faute"
+      ],
+      "explanation": "L'expression vient des jeux de cartes, où faire le chelem, c'est remporter tous les plis.",
+      "wikipedia": "Grand Chelem (rugby à XV)"
+    },
+    {
+      "id": "sport-a056",
+      "difficulty": 2,
+      "question": "Quel rugbyman français barbu et chevelu était surnommé « l'homme des cavernes » ?",
+      "answer": "Chabal",
+      "accept": [
+        "Sébastien Chabal"
+      ],
+      "choices": [
+        "Dusautoir",
+        "Michalak",
+        "Harinordoquy"
+      ],
+      "explanation": "Avant de devenir rugbyman professionnel, Sébastien Chabal a travaillé comme ouvrier en usine.",
+      "wikipedia": "Sébastien Chabal"
+    },
+    {
+      "id": "sport-a057",
+      "difficulty": 2,
+      "question": "Quel rugbyman toulousain a été élu meilleur joueur du monde en 2021 ?",
+      "answer": "Dupont",
+      "accept": [
+        "Antoine Dupont"
+      ],
+      "choices": [
+        "Ntamack",
+        "Alldritt",
+        "Penaud"
+      ],
+      "explanation": "Antoine Dupont a aussi été champion olympique de rugby à sept à Paris en 2024.",
+      "wikipedia": "Antoine Dupont"
+    },
+    {
+      "id": "sport-a058",
+      "difficulty": 1,
+      "question": "Au rugby, comment appelle-t-on la phase où les avants se poussent, épaule contre épaule ?",
+      "answer": "mêlée",
+      "accept": [
+        "melée",
+        "mêlée ordonnée"
+      ],
+      "choices": [
+        "touche",
+        "plaquage",
+        "essai"
+      ],
+      "explanation": "Chaque équipe engage huit joueurs dans la mêlée.",
+      "wikipedia": "Mêlée (rugby à XV)"
+    },
+    {
+      "id": "sport-a059",
+      "difficulty": 1,
+      "question": "Au rugby, dans quelle direction est-il interdit de passer le ballon à la main ?",
+      "answer": "vers l'avant",
+      "accept": [
+        "en avant",
+        "avant",
+        "devant"
+      ],
+      "choices": [
+        "en arrière",
+        "sur le côté",
+        "vers le haut"
+      ],
+      "explanation": "Pour avancer, il faut donc courir ballon en main ou taper au pied.",
+      "wikipedia": "Rugby à XV"
+    },
+    {
+      "id": "sport-a060",
+      "difficulty": 2,
+      "question": "Au rugby, quel mot anglais désigne un coup de pied tombé ?",
+      "answer": "drop",
+      "accept": [
+        "drop goal",
+        "drop-goal"
+      ],
+      "choices": [
+        "lob",
+        "smash",
+        "dribble"
+      ],
+      "explanation": "Un drop réussi entre les poteaux rapporte trois points.",
+      "wikipedia": "Drop (rugby)"
+    },
+    {
+      "id": "sport-a061",
+      "difficulty": 3,
+      "question": "Quel buteur anglais a offert la Coupe du monde 2003 à son pays d'un drop ?",
+      "answer": "Wilkinson",
+      "accept": [
+        "Jonny Wilkinson"
+      ],
+      "choices": [
+        "Farrell",
+        "Johnson",
+        "Robinson"
+      ],
+      "explanation": "Jonny Wilkinson a fini sa carrière en France, à Toulon, où il a gagné deux Coupes d'Europe.",
+      "wikipedia": "Jonny Wilkinson"
+    },
+    {
+      "id": "sport-a062",
+      "difficulty": 2,
+      "question": "Quel pays a remporté la Coupe du monde de rugby 1995 sous les yeux de Nelson Mandela ?",
+      "answer": "Afrique du Sud",
+      "accept": [],
+      "choices": [
+        "Nouvelle-Zélande",
+        "Australie",
+        "Angleterre"
+      ],
+      "explanation": "Clint Eastwood a raconté cette victoire dans le film Invictus, avec Morgan Freeman et Matt Damon.",
+      "wikipedia": "Coupe du monde de rugby à XV 1995"
+    },
+    {
+      "id": "sport-a063",
+      "difficulty": 2,
+      "question": "Quel bouclier reçoit le champion de France de rugby ?",
+      "answer": "Brennus",
+      "accept": [
+        "bouclier de Brennus"
+      ],
+      "choices": [
+        "Vercingétorix",
+        "Arverne",
+        "Astérix"
+      ],
+      "explanation": "Rien à voir avec le chef gaulois : le bouclier porte le nom de son graveur, Charles Brennus.",
+      "wikipedia": "Bouclier de Brennus"
+    },
+    {
+      "id": "sport-a064",
+      "difficulty": 1,
+      "question": "Quelle lettre de l'alphabet forment les poteaux de rugby ?",
+      "answer": "H",
+      "accept": [],
+      "choices": [
+        "Y",
+        "U",
+        "T"
+      ],
+      "explanation": "Contrairement au football, il faut faire passer le ballon au-dessus de la barre.",
+      "wikipedia": "Rugby à XV"
+    },
+    {
+      "id": "sport-a065",
+      "difficulty": 1,
+      "question": "Quel sport se joue à XIII ou à XV ?",
+      "answer": "rugby",
+      "accept": [],
+      "choices": [
+        "handball",
+        "hockey",
+        "base-ball"
+      ],
+      "explanation": "Il existe aussi un rugby à sept, devenu sport olympique en 2016.",
+      "wikipedia": "Rugby"
+    },
+    {
+      "id": "sport-a066",
+      "difficulty": 2,
+      "question": "Combien de points rapporte une pénalité réussie au rugby à XV ?",
+      "answer": "3",
+      "accept": [
+        "trois",
+        "3 points"
+      ],
+      "choices": [
+        "2",
+        "5",
+        "1"
+      ],
+      "explanation": "C'est autant qu'un drop, mais moins qu'un essai.",
+      "wikipedia": "Rugby à XV"
+    },
+    {
+      "id": "sport-a067",
+      "difficulty": 2,
+      "question": "Dans quelle ville se trouve le Stade de France ?",
+      "answer": "Saint-Denis",
+      "accept": [
+        "Saint Denis"
+      ],
+      "choices": [
+        "Paris",
+        "Nanterre",
+        "Créteil"
+      ],
+      "explanation": "Le Stade de France a été construit pour la Coupe du monde de football 1998.",
+      "wikipedia": "Stade de France"
+    },
+    {
+      "id": "sport-a068",
+      "difficulty": 2,
+      "question": "Quelles sont les deux couleurs du Stade toulousain ?",
+      "answer": "rouge et noir",
+      "accept": [
+        "noir et rouge"
+      ],
+      "choices": [
+        "jaune et bleu",
+        "rouge et blanc",
+        "bleu et blanc"
+      ],
+      "explanation": "Le Stade toulousain est le club le plus titré du rugby français.",
+      "wikipedia": "Stade toulousain"
+    },
+    {
+      "id": "sport-a069",
+      "difficulty": 1,
+      "question": "Sur quelle surface se joue le tournoi de Roland-Garros ?",
+      "answer": "terre battue",
+      "accept": [
+        "terre"
+      ],
+      "choices": [
+        "gazon",
+        "ciment",
+        "moquette"
+      ],
+      "explanation": "La couleur ocre vient de la brique pilée qui recouvre les courts.",
+      "wikipedia": "Terre battue"
+    },
+    {
+      "id": "sport-a070",
+      "difficulty": 1,
+      "question": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+      "answer": "gazon",
+      "accept": [
+        "herbe",
+        "pelouse"
+      ],
+      "choices": [
+        "terre battue",
+        "ciment",
+        "parquet"
+      ],
+      "explanation": "Wimbledon est le plus ancien tournoi de tennis du monde : il date de 1877.",
+      "wikipedia": "Tournoi de Wimbledon"
+    },
+    {
+      "id": "sport-a071",
+      "difficulty": 2,
+      "question": "Combien de tournois composent le Grand Chelem de tennis ?",
+      "answer": "4",
+      "accept": [
+        "quatre"
+      ],
+      "choices": [
+        "3",
+        "5",
+        "6"
+      ],
+      "explanation": "Ils se jouent dans l'ordre à Melbourne, Paris, Londres et New York.",
+      "wikipedia": "Grand Chelem de tennis"
+    },
+    {
+      "id": "sport-a072",
+      "difficulty": 2,
+      "question": "Dans quelle ville se joue l'Open d'Australie de tennis ?",
+      "answer": "Melbourne",
+      "accept": [],
+      "choices": [
+        "Sydney",
+        "Canberra",
+        "Brisbane"
+      ],
+      "explanation": "Le tournoi se joue en janvier, en plein été australien, parfois par plus de 40 degrés.",
+      "wikipedia": "Open d'Australie"
+    },
+    {
+      "id": "sport-a073",
+      "difficulty": 2,
+      "question": "Dans quelle ville se joue l'US Open de tennis ?",
+      "answer": "New York",
+      "accept": [
+        "New-York"
+      ],
+      "choices": [
+        "Miami",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "explanation": "Son court central, le plus grand du monde, porte le nom du champion Arthur Ashe.",
+      "wikipedia": "US Open de tennis"
+    },
+    {
+      "id": "sport-a074",
+      "difficulty": 2,
+      "question": "Quel était le métier de Roland Garros ?",
+      "answer": "aviateur",
+      "accept": [
+        "pilote",
+        "pilote d'avion"
+      ],
+      "choices": [
+        "joueur de tennis",
+        "architecte",
+        "médecin"
+      ],
+      "explanation": "Il a réussi la première traversée de la Méditerranée en avion, en 1913.",
+      "wikipedia": "Roland Garros"
+    },
+    {
+      "id": "sport-a075",
+      "difficulty": 1,
+      "question": "Quel joueur espagnol a remporté quatorze fois Roland-Garros ?",
+      "answer": "Nadal",
+      "accept": [
+        "Rafael Nadal"
+      ],
+      "choices": [
+        "Alcaraz",
+        "Ferrer",
+        "Moyà"
+      ],
+      "explanation": "Une statue de Rafael Nadal en acier se dresse dans le stade Roland-Garros.",
+      "wikipedia": "Rafael Nadal"
+    },
+    {
+      "id": "sport-a076",
+      "difficulty": 1,
+      "question": "Quel Français a gagné Roland-Garros en 1983 avant de devenir chanteur ?",
+      "answer": "Noah",
+      "accept": [
+        "Yannick Noah"
+      ],
+      "choices": [
+        "Leconte",
+        "Forget",
+        "Pioline"
+      ],
+      "explanation": "Son fils Joakim Noah a fait carrière dans le basket américain, en NBA.",
+      "wikipedia": "Yannick Noah"
+    },
+    {
+      "id": "sport-a077",
+      "difficulty": 1,
+      "question": "Dans quel pays est né le champion de tennis Roger Federer ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Autriche",
+        "Allemagne",
+        "Suède"
+      ],
+      "explanation": "Roger Federer est né à Bâle, où il a été ramasseur de balles dans sa jeunesse.",
+      "wikipedia": "Roger Federer"
+    },
+    {
+      "id": "sport-a078",
+      "difficulty": 2,
+      "question": "De quel pays vient le joueur de tennis Novak Djokovic ?",
+      "answer": "Serbie",
+      "accept": [],
+      "choices": [
+        "Croatie",
+        "Russie",
+        "Slovénie"
+      ],
+      "explanation": "Enfant, Djokovic a appris le tennis à Belgrade.",
+      "wikipedia": "Novak Djokovic"
+    },
+    {
+      "id": "sport-a079",
+      "difficulty": 1,
+      "question": "Au tennis, quel score annonce-t-on après 30 ?",
+      "answer": "40",
+      "accept": [
+        "quarante"
+      ],
+      "choices": [
+        "45",
+        "35",
+        "50"
+      ],
+      "explanation": "On annonçait autrefois 45 ; le nombre aurait été raccourci en 40 pour aller plus vite.",
+      "wikipedia": "Tennis"
+    },
+    {
+      "id": "sport-a080",
+      "difficulty": 1,
+      "question": "Au tennis, comment appelle-t-on un service que l'adversaire ne touche même pas ?",
+      "answer": "ace",
+      "accept": [],
+      "choices": [
+        "smash",
+        "let",
+        "lob"
+      ],
+      "explanation": "Ace veut dire « as » en anglais.",
+      "wikipedia": "Ace (tennis)"
+    },
+    {
+      "id": "sport-a081",
+      "difficulty": 2,
+      "question": "Quel nom anglais donne-t-on au jeu décisif, joué à six jeux partout ?",
+      "answer": "tie-break",
+      "accept": [
+        "tie break",
+        "tiebreak"
+      ],
+      "choices": [
+        "match point",
+        "break",
+        "play-off"
+      ],
+      "explanation": "Le tie-break a été inventé pour éviter les sets interminables.",
+      "wikipedia": "Jeu décisif"
+    },
+    {
+      "id": "sport-a082",
+      "difficulty": 1,
+      "question": "Quel nom de famille portent Serena et Venus, stars du tennis américain ?",
+      "answer": "Williams",
+      "accept": [],
+      "choices": [
+        "Johnson",
+        "Evert",
+        "King"
+      ],
+      "explanation": "Les deux sœurs ont aussi remporté ensemble quatorze titres du Grand Chelem en double.",
+      "wikipedia": "Serena Williams"
+    },
+    {
+      "id": "sport-a083",
+      "difficulty": 2,
+      "question": "Quelle Française a été numéro un mondiale de tennis en 2004 ?",
+      "answer": "Mauresmo",
+      "accept": [
+        "Amélie Mauresmo"
+      ],
+      "choices": [
+        "Pierce",
+        "Bartoli",
+        "Garcia"
+      ],
+      "explanation": "Amélie Mauresmo a ensuite gagné l'Open d'Australie et Wimbledon en 2006.",
+      "wikipedia": "Amélie Mauresmo"
+    },
+    {
+      "id": "sport-a084",
+      "difficulty": 2,
+      "question": "Quel tournoi de tennis oblige les joueurs à s'habiller en blanc ?",
+      "answer": "Wimbledon",
+      "accept": [],
+      "choices": [
+        "Roland-Garros",
+        "US Open",
+        "Open d'Australie"
+      ],
+      "explanation": "La règle s'applique jusqu'aux sous-vêtements.",
+      "wikipedia": "Tournoi de Wimbledon"
+    },
+    {
+      "id": "sport-a085",
+      "difficulty": 2,
+      "question": "Quel fruit déguste-t-on traditionnellement avec de la crème à Wimbledon ?",
+      "answer": "fraise",
+      "accept": [
+        "fraises"
+      ],
+      "choices": [
+        "framboise",
+        "cerise",
+        "pêche"
+      ],
+      "explanation": "Les spectateurs de Wimbledon en mangent des tonnes pendant la quinzaine.",
+      "wikipedia": "Tournoi de Wimbledon"
+    },
+    {
+      "id": "sport-a086",
+      "difficulty": 2,
+      "question": "Quelle compétition de tennis par équipes a pour trophée un saladier d'argent ?",
+      "answer": "Coupe Davis",
+      "accept": [],
+      "choices": [
+        "Fed Cup",
+        "Laver Cup",
+        "Ryder Cup"
+      ],
+      "explanation": "La coupe porte le nom de l'étudiant américain qui l'a créée en 1900, Dwight Davis.",
+      "wikipedia": "Coupe Davis"
+    },
+    {
+      "id": "sport-a087",
+      "difficulty": 2,
+      "question": "Quel Suédois au bandeau dans les cheveux a gagné six fois Roland-Garros ?",
+      "answer": "Borg",
+      "accept": [
+        "Björn Borg",
+        "Bjorn Borg"
+      ],
+      "choices": [
+        "Edberg",
+        "Wilander",
+        "Söderling"
+      ],
+      "explanation": "Björn Borg a pris sa retraite à seulement 26 ans.",
+      "wikipedia": "Björn Borg"
+    },
+    {
+      "id": "sport-a088",
+      "difficulty": 2,
+      "question": "Quel joueur de tennis américain était célèbre pour ses colères contre les arbitres ?",
+      "answer": "McEnroe",
+      "accept": [
+        "John McEnroe",
+        "Mc Enroe"
+      ],
+      "choices": [
+        "Connors",
+        "Agassi",
+        "Sampras"
+      ],
+      "explanation": "Sa phrase fétiche, « You cannot be serious ! », est devenue le titre de son autobiographie.",
+      "wikipedia": "John McEnroe"
+    },
+    {
+      "id": "sport-a089",
+      "difficulty": 2,
+      "question": "Quelle championne de tennis allemande a épousé Andre Agassi ?",
+      "answer": "Steffi Graf",
+      "accept": [
+        "Graf"
+      ],
+      "choices": [
+        "Seles",
+        "Hingis",
+        "Sabatini"
+      ],
+      "explanation": "En 1988, Steffi Graf a gagné les quatre tournois du Grand Chelem et l'or olympique.",
+      "wikipedia": "Steffi Graf"
+    },
+    {
+      "id": "sport-a090",
+      "difficulty": 1,
+      "question": "Au tennis, comment appelle-t-on les jeunes qui récupèrent les balles pendant les matchs ?",
+      "answer": "ramasseurs de balles",
+      "accept": [
+        "ramasseur de balles",
+        "ramasseurs",
+        "ramasseur"
+      ],
+      "choices": [
+        "caddies",
+        "juges de ligne",
+        "arbitres"
+      ],
+      "explanation": "À Roland-Garros, ils sont environ 250, choisis parmi des milliers de candidats.",
+      "wikipedia": "Ramasseur de balles"
+    },
+    {
+      "id": "sport-a091",
+      "difficulty": 2,
+      "question": "Quel coup de tennis fait passer la balle par-dessus un adversaire monté au filet ?",
+      "answer": "lob",
+      "accept": [],
+      "choices": [
+        "smash",
+        "amorti",
+        "volée"
+      ],
+      "explanation": "La riposte classique au lob raté, c'est le smash.",
+      "wikipedia": "Lob (tennis)"
+    },
+    {
+      "id": "sport-a092",
+      "difficulty": 2,
+      "question": "Combien de sets faut-il gagner pour remporter un match masculin à Roland-Garros ?",
+      "answer": "3",
+      "accept": [
+        "trois"
+      ],
+      "choices": [
+        "2",
+        "5",
+        "4"
+      ],
+      "explanation": "Un match peut donc durer cinq sets ; chez les femmes, il suffit de deux sets gagnants.",
+      "wikipedia": "Internationaux de France de tennis"
+    },
+    {
+      "id": "sport-a093",
+      "difficulty": 1,
+      "question": "Quel champion de tennis surnommé « le Crocodile » a créé une célèbre marque de polos ?",
+      "answer": "Lacoste",
+      "accept": [
+        "René Lacoste"
+      ],
+      "choices": [
+        "Borotra",
+        "Cochet",
+        "Perry"
+      ],
+      "explanation": "René Lacoste faisait partie des « Quatre Mousquetaires » du tennis français.",
+      "wikipedia": "René Lacoste"
+    },
+    {
+      "id": "sport-a094",
+      "difficulty": 1,
+      "question": "De quelle couleur est le maillot du leader du Tour de France ?",
+      "answer": "jaune",
+      "accept": [],
+      "choices": [
+        "vert",
+        "rouge",
+        "blanc"
+      ],
+      "explanation": "Le jaune était la couleur des pages du journal L'Auto, organisateur de la course.",
+      "wikipedia": "Maillot jaune"
+    },
+    {
+      "id": "sport-a095",
+      "difficulty": 1,
+      "question": "Quel motif orne le maillot du meilleur grimpeur du Tour de France ?",
+      "answer": "pois",
+      "accept": [
+        "pois rouges",
+        "à pois",
+        "des pois"
+      ],
+      "choices": [
+        "rayures",
+        "damier",
+        "étoiles"
+      ],
+      "explanation": "Le maillot blanc à pois rouges est apparu sur le Tour en 1975.",
+      "wikipedia": "Maillot à pois"
+    },
+    {
+      "id": "sport-a096",
+      "difficulty": 2,
+      "question": "De quelle couleur est le maillot du meilleur sprinteur du Tour de France ?",
+      "answer": "vert",
+      "accept": [],
+      "choices": [
+        "blanc",
+        "rouge",
+        "bleu"
+      ],
+      "explanation": "Le maillot vert récompense le classement par points.",
+      "wikipedia": "Maillot vert"
+    },
+    {
+      "id": "sport-a097",
+      "difficulty": 1,
+      "question": "Sur quelle avenue parisienne le Tour de France s'achève-t-il traditionnellement ?",
+      "answer": "Champs-Élysées",
+      "accept": [
+        "Champs Elysées",
+        "avenue des Champs-Élysées",
+        "les Champs"
+      ],
+      "choices": [
+        "avenue Foch",
+        "avenue Montaigne",
+        "boulevard Saint-Germain"
+      ],
+      "explanation": "L'arrivée se juge sur les Champs-Élysées depuis 1975.",
+      "wikipedia": "Tour de France"
+    },
+    {
+      "id": "sport-a098",
+      "difficulty": 1,
+      "question": "Durant quel mois se court l'essentiel du Tour de France ?",
+      "answer": "juillet",
+      "accept": [],
+      "choices": [
+        "juin",
+        "août",
+        "mai"
+      ],
+      "explanation": "Le Tour se déroule sur trois semaines.",
+      "wikipedia": "Tour de France"
+    },
+    {
+      "id": "sport-a099",
+      "difficulty": 2,
+      "question": "Quel Breton surnommé « le Blaireau » a gagné cinq Tours de France ?",
+      "answer": "Hinault",
+      "accept": [
+        "Bernard Hinault"
+      ],
+      "choices": [
+        "Fignon",
+        "Bobet",
+        "Thévenet"
+      ],
+      "explanation": "Bernard Hinault a gagné son dernier Tour de France en 1985.",
+      "wikipedia": "Bernard Hinault"
+    },
+    {
+      "id": "sport-a100",
+      "difficulty": 1,
+      "question": "Quel coureur surnommé « Poupou » était l'éternel second du Tour de France ?",
+      "answer": "Poulidor",
+      "accept": [
+        "Raymond Poulidor"
+      ],
+      "choices": [
+        "Anquetil",
+        "Bobet",
+        "Thévenet"
+      ],
+      "explanation": "Raymond Poulidor n'a jamais porté le maillot jaune, pas même une seule journée.",
+      "wikipedia": "Raymond Poulidor"
+    },
+    {
+      "id": "sport-a101",
+      "difficulty": 2,
+      "question": "Quel Belge surnommé « le Cannibale » a gagné cinq Tours de France ?",
+      "answer": "Merckx",
+      "accept": [
+        "Eddy Merckx"
+      ],
+      "choices": [
+        "Van Impe",
+        "Boonen",
+        "Museeuw"
+      ],
+      "explanation": "On le surnommait le Cannibale parce qu'il voulait gagner toutes les courses.",
+      "wikipedia": "Eddy Merckx"
+    },
+    {
+      "id": "sport-a102",
+      "difficulty": 1,
+      "question": "Quel Américain s'est vu retirer ses sept Tours de France pour dopage ?",
+      "answer": "Armstrong",
+      "accept": [
+        "Lance Armstrong"
+      ],
+      "choices": [
+        "LeMond",
+        "Landis",
+        "Hamilton"
+      ],
+      "explanation": "Lance Armstrong a fini par avouer son dopage à la télévision, face à Oprah Winfrey.",
+      "wikipedia": "Lance Armstrong"
+    },
+    {
+      "id": "sport-a103",
+      "difficulty": 2,
+      "question": "Quel nom donne-t-on au dernier du classement général du Tour de France ?",
+      "answer": "lanterne rouge",
+      "accept": [],
+      "choices": [
+        "voiture-balai",
+        "cuillère de bois",
+        "bonnet d'âne"
+      ],
+      "explanation": "L'expression vient du feu rouge accroché à l'arrière du dernier wagon des trains.",
+      "wikipedia": "Lanterne rouge"
+    },
+    {
+      "id": "sport-a104",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le véhicule qui ramasse les coureurs qui abandonnent ?",
+      "answer": "voiture-balai",
+      "accept": [
+        "voiture balai",
+        "camion-balai"
+      ],
+      "choices": [
+        "dépanneuse",
+        "caravane",
+        "ambulance"
+      ],
+      "explanation": "La voiture-balai roule derrière le dernier coureur.",
+      "wikipedia": "Voiture-balai"
+    },
+    {
+      "id": "sport-a105",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le groupe principal des coureurs dans une course cycliste ?",
+      "answer": "peloton",
+      "accept": [],
+      "choices": [
+        "échappée",
+        "caravane",
+        "bordure"
+      ],
+      "explanation": "Rouler dans le peloton permet de s'abriter du vent et d'économiser ses forces.",
+      "wikipedia": "Peloton (cyclisme)"
+    },
+    {
+      "id": "sport-a106",
+      "difficulty": 2,
+      "question": "Quelle course cycliste est surnommée « l'Enfer du Nord » ?",
+      "answer": "Paris-Roubaix",
+      "accept": [
+        "Paris Roubaix"
+      ],
+      "choices": [
+        "Liège-Bastogne-Liège",
+        "Tour des Flandres",
+        "Paris-Tours"
+      ],
+      "explanation": "Le vainqueur reçoit un pavé en guise de trophée.",
+      "wikipedia": "Paris-Roubaix"
+    },
+    {
+      "id": "sport-a107",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le Tour d'Italie cycliste ?",
+      "answer": "Giro",
+      "accept": [
+        "Giro d'Italia"
+      ],
+      "choices": [
+        "Vuelta",
+        "Corsa",
+        "Ronde"
+      ],
+      "explanation": "Le Giro se court au mois de mai.",
+      "wikipedia": "Tour d'Italie"
+    },
+    {
+      "id": "sport-a108",
+      "difficulty": 2,
+      "question": "De quelle couleur est le maillot du leader du Tour d'Italie ?",
+      "answer": "rose",
+      "accept": [],
+      "choices": [
+        "jaune",
+        "rouge",
+        "bleu"
+      ],
+      "explanation": "Le rose est la couleur du papier de La Gazzetta dello Sport, le journal qui a créé la course.",
+      "wikipedia": "Maillot rose"
+    },
+    {
+      "id": "sport-a109",
+      "difficulty": 2,
+      "question": "Quel pays accueille chaque année la Vuelta, grande course cycliste ?",
+      "answer": "Espagne",
+      "accept": [],
+      "choices": [
+        "Italie",
+        "Portugal",
+        "Colombie"
+      ],
+      "explanation": "Vuelta veut dire « tour » en espagnol.",
+      "wikipedia": "Tour d'Espagne"
+    },
+    {
+      "id": "sport-a110",
+      "difficulty": 2,
+      "question": "Quel sommet du Tour de France est surnommé « le Géant de Provence » ?",
+      "answer": "mont Ventoux",
+      "accept": [
+        "Ventoux"
+      ],
+      "choices": [
+        "Alpe d'Huez",
+        "Tourmalet",
+        "Galibier"
+      ],
+      "explanation": "Son sommet pelé et caillouteux lui vaut un autre surnom : le mont Chauve.",
+      "wikipedia": "Mont Ventoux"
+    },
+    {
+      "id": "sport-a111",
+      "difficulty": 3,
+      "question": "Quelle montée mythique du Tour de France est célèbre pour ses 21 virages ?",
+      "answer": "Alpe d'Huez",
+      "accept": [
+        "L'Alpe d'Huez",
+        "Alpe d Huez"
+      ],
+      "choices": [
+        "Mont Ventoux",
+        "Tourmalet",
+        "Galibier"
+      ],
+      "explanation": "Chaque virage porte le nom de vainqueurs d'étape à l'Alpe d'Huez.",
+      "wikipedia": "Alpe d'Huez"
+    },
+    {
+      "id": "sport-a112",
+      "difficulty": 2,
+      "question": "Dans quel massif montagneux se trouve le col du Tourmalet ?",
+      "answer": "Pyrénées",
+      "accept": [],
+      "choices": [
+        "Alpes",
+        "Massif central",
+        "Vosges"
+      ],
+      "explanation": "Le Tourmalet est le col le plus souvent franchi par le Tour de France.",
+      "wikipedia": "Col du Tourmalet"
+    },
+    {
+      "id": "sport-a113",
+      "difficulty": 3,
+      "question": "Quel Français à lunettes a perdu le Tour de France 1989 pour huit secondes ?",
+      "answer": "Fignon",
+      "accept": [
+        "Laurent Fignon"
+      ],
+      "choices": [
+        "Hinault",
+        "Jalabert",
+        "Virenque"
+      ],
+      "explanation": "Laurent Fignon avait pourtant déjà gagné deux fois le Tour, en 1983 et 1984.",
+      "wikipedia": "Laurent Fignon"
+    },
+    {
+      "id": "sport-a114",
+      "difficulty": 2,
+      "question": "Quel coureur français a remporté sept fois le maillot à pois du Tour de France ?",
+      "answer": "Virenque",
+      "accept": [
+        "Richard Virenque"
+      ],
+      "choices": [
+        "Jalabert",
+        "Voeckler",
+        "Bardet"
+      ],
+      "explanation": "Sa marionnette aux Guignols a rendu célèbre la formule « à l'insu de mon plein gré ».",
+      "wikipedia": "Richard Virenque"
+    },
+    {
+      "id": "sport-a115",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on une étape où chaque coureur part seul, face au chronomètre ?",
+      "answer": "contre-la-montre",
+      "accept": [
+        "contre la montre",
+        "chrono"
+      ],
+      "choices": [
+        "critérium",
+        "poursuite",
+        "sprint"
+      ],
+      "explanation": "Les coureurs y utilisent des casques profilés et des vélos spéciaux.",
+      "wikipedia": "Contre-la-montre"
+    },
+    {
+      "id": "sport-a116",
+      "difficulty": 3,
+      "question": "Quel maillot multicolore porte le champion du monde de cyclisme ?",
+      "answer": "arc-en-ciel",
+      "accept": [
+        "maillot arc-en-ciel",
+        "arc en ciel"
+      ],
+      "choices": [
+        "tricolore",
+        "à damier",
+        "étoilé"
+      ],
+      "explanation": "Ses cinq bandes reprennent les couleurs des anneaux olympiques.",
+      "wikipedia": "Maillot arc-en-ciel"
+    },
+    {
+      "id": "sport-a117",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le cortège publicitaire qui précède les coureurs du Tour de France ?",
+      "answer": "caravane",
+      "accept": [
+        "caravane publicitaire",
+        "caravane du Tour"
+      ],
+      "choices": [
+        "peloton",
+        "parade",
+        "cavalcade"
+      ],
+      "explanation": "La caravane publicitaire existe depuis 1930.",
+      "wikipedia": "Caravane du Tour de France"
+    },
+    {
+      "id": "sport-a118",
+      "difficulty": 3,
+      "question": "Quel Normand a été le premier coureur à gagner cinq Tours de France ?",
+      "answer": "Anquetil",
+      "accept": [
+        "Jacques Anquetil"
+      ],
+      "choices": [
+        "Poulidor",
+        "Bobet",
+        "Hinault"
+      ],
+      "explanation": "Jacques Anquetil était surnommé « Maître Jacques ».",
+      "wikipedia": "Jacques Anquetil"
+    },
+    {
+      "id": "sport-a119",
+      "difficulty": 1,
+      "question": "Combien de semaines dure le Tour de France ?",
+      "answer": "3",
+      "accept": [
+        "trois",
+        "trois semaines"
+      ],
+      "choices": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explanation": "Les coureurs parcourent environ 3 500 kilomètres.",
+      "wikipedia": "Tour de France"
+    }
+  ]
+}
