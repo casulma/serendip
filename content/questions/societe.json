@@ -1,0 +1,3900 @@
+{
+ "category": "societe",
+ "questions": [
+  {
+   "id": "societe-a001",
+   "difficulty": 1,
+   "question": "À quelle date célèbre-t-on la fête nationale française ?",
+   "answer": "14 juillet",
+   "accept": [
+    "quatorze juillet",
+    "14/07"
+   ],
+   "choices": [
+    "8 mai",
+    "11 novembre",
+    "1er mai"
+   ],
+   "explanation": "Fête nationale depuis 1880, elle rappelle la prise de la Bastille, mais aussi la fête de la Fédération de 1790.",
+   "wikipedia": "Fête nationale française"
+  },
+  {
+   "id": "societe-a002",
+   "difficulty": 1,
+   "question": "Sur quelle avenue parisienne a lieu le défilé militaire du 14 Juillet ?",
+   "answer": "Champs-Élysées",
+   "accept": [
+    "avenue des Champs-Élysées",
+    "Champs Elysées"
+   ],
+   "choices": [
+    "avenue Foch",
+    "avenue de l'Opéra",
+    "boulevard Saint-Germain"
+   ],
+   "explanation": "Le défilé descend l'avenue depuis l'Arc de triomphe jusqu'à la place de la Concorde, où l'attend le président.",
+   "wikipedia": "Défilé militaire du 14 Juillet"
+  },
+  {
+   "id": "societe-a004",
+   "difficulty": 1,
+   "question": "Dans quel palais parisien vit le président de la République ?",
+   "answer": "Élysée",
+   "accept": [
+    "palais de l'Élysée",
+    "Elysée"
+   ],
+   "choices": [
+    "Matignon",
+    "Versailles",
+    "Luxembourg"
+   ],
+   "explanation": "Avant les présidents, le palais a appartenu à la marquise de Pompadour, favorite de Louis XV.",
+   "wikipedia": "Palais de l'Élysée"
+  },
+  {
+   "id": "societe-a005",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le mandat de cinq ans du président de la République ?",
+   "answer": "quinquennat",
+   "accept": [],
+   "choices": [
+    "septennat",
+    "triennat",
+    "décennat"
+   ],
+   "explanation": "Il a remplacé le septennat après le référendum de 2000.",
+   "wikipedia": "Quinquennat présidentiel en France"
+  },
+  {
+   "id": "societe-a006",
+   "difficulty": 2,
+   "question": "Qui fut le premier président de la Ve République ?",
+   "answer": "de Gaulle",
+   "accept": [
+    "Charles de Gaulle",
+    "général de Gaulle"
+   ],
+   "choices": [
+    "Georges Pompidou",
+    "René Coty",
+    "François Mitterrand"
+   ],
+   "explanation": "Élu en 1958 par de grands électeurs, il fera adopter en 1962 l'élection du président au suffrage universel direct.",
+   "wikipedia": "Charles de Gaulle"
+  },
+  {
+   "id": "societe-a007",
+   "difficulty": 2,
+   "question": "Quel président français est resté quatorze ans à l'Élysée ?",
+   "answer": "Mitterrand",
+   "accept": [
+    "François Mitterrand"
+   ],
+   "choices": [
+    "Jacques Chirac",
+    "Charles de Gaulle",
+    "Valéry Giscard d'Estaing"
+   ],
+   "explanation": "Élu en 1981 puis réélu en 1988, il a accompli deux septennats complets.",
+   "wikipedia": "François Mitterrand"
+  },
+  {
+   "id": "societe-a008",
+   "difficulty": 2,
+   "question": "Qui est le chef des armées en France ?",
+   "answer": "président de la République",
+   "accept": [
+    "président",
+    "le président",
+    "chef de l'État"
+   ],
+   "choices": [
+    "Premier ministre",
+    "ministre des Armées",
+    "chef d'état-major"
+   ],
+   "explanation": "C'est la Constitution qui lui donne ce titre, et lui seul peut décider d'employer l'arme nucléaire.",
+   "wikipedia": "Président de la République française"
+  },
+  {
+   "id": "societe-a009",
+   "difficulty": 1,
+   "question": "Dans quel hôtel parisien travaille le Premier ministre ?",
+   "answer": "Matignon",
+   "accept": [
+    "hôtel Matignon",
+    "hôtel de Matignon"
+   ],
+   "choices": [
+    "Élysée",
+    "Bercy",
+    "Beauvau"
+   ],
+   "explanation": "Son parc est réputé être le plus grand jardin privé de Paris.",
+   "wikipedia": "Hôtel de Matignon"
+  },
+  {
+   "id": "societe-a010",
+   "difficulty": 2,
+   "question": "Quel ministère surnomme-t-on « Bercy » ?",
+   "answer": "Économie",
+   "accept": [
+    "Finances",
+    "Économie et Finances",
+    "ministère de l'Économie",
+    "ministère des Finances"
+   ],
+   "choices": [
+    "Intérieur",
+    "Éducation nationale",
+    "Justice"
+   ],
+   "explanation": "Avant de s'installer dans le quartier de Bercy, le ministère occupait une aile du palais du Louvre.",
+   "wikipedia": "Ministère de l'Économie et des Finances (France)"
+  },
+  {
+   "id": "societe-a011",
+   "difficulty": 3,
+   "question": "Quel ministère est installé place Beauvau, à Paris ?",
+   "answer": "Intérieur",
+   "accept": [
+    "ministère de l'Intérieur"
+   ],
+   "choices": [
+    "Défense",
+    "Justice",
+    "Affaires étrangères"
+   ],
+   "explanation": "Le ministère se trouve à deux pas du palais de l'Élysée.",
+   "wikipedia": "Ministère de l'Intérieur (France)"
+  },
+  {
+   "id": "societe-a012",
+   "difficulty": 3,
+   "question": "Quel quai parisien donne son surnom au ministère des Affaires étrangères ?",
+   "answer": "Quai d'Orsay",
+   "accept": [
+    "Orsay"
+   ],
+   "choices": [
+    "Quai des Orfèvres",
+    "Quai de Conti",
+    "Quai Branly"
+   ],
+   "explanation": "Ce surnom a servi de titre à une bande dessinée puis à un film sur les coulisses du ministère.",
+   "wikipedia": "Ministère de l'Europe et des Affaires étrangères"
+  },
+  {
+   "id": "societe-a013",
+   "difficulty": 2,
+   "question": "De quel ministère le garde des Sceaux est-il le ministre ?",
+   "answer": "Justice",
+   "accept": [
+    "ministère de la Justice"
+   ],
+   "choices": [
+    "Intérieur",
+    "Finances",
+    "Culture"
+   ],
+   "explanation": "Le titre vient de l'Ancien Régime : ce ministre garde réellement les sceaux de l'État.",
+   "wikipedia": "Ministre de la Justice (France)"
+  },
+  {
+   "id": "societe-a014",
+   "difficulty": 2,
+   "question": "Quel jour de la semaine se tient habituellement le Conseil des ministres ?",
+   "answer": "mercredi",
+   "accept": [],
+   "choices": [
+    "mardi",
+    "lundi",
+    "jeudi"
+   ],
+   "explanation": "Il se réunit au palais de l'Élysée, autour du président de la République.",
+   "wikipedia": "Conseil des ministres (France)"
+  },
+  {
+   "id": "societe-a015",
+   "difficulty": 1,
+   "question": "Quel président français a donné son nom à l'aéroport de Roissy ?",
+   "answer": "de Gaulle",
+   "accept": [
+    "Charles de Gaulle",
+    "général de Gaulle"
+   ],
+   "choices": [
+    "Georges Pompidou",
+    "François Mitterrand",
+    "Jacques Chirac"
+   ],
+   "explanation": "L'aéroport a été inauguré en 1974, quatre ans après la mort du Général.",
+   "wikipedia": "Aéroport de Paris-Charles-de-Gaulle"
+  },
+  {
+   "id": "societe-a016",
+   "difficulty": 2,
+   "question": "Quel président a donné son nom au centre d'art parisien surnommé « Beaubourg » ?",
+   "answer": "Pompidou",
+   "accept": [
+    "Georges Pompidou"
+   ],
+   "choices": [
+    "François Mitterrand",
+    "Valéry Giscard d'Estaing",
+    "Jacques Chirac"
+   ],
+   "explanation": "Passionné d'art moderne, il a voulu ce centre mais ne l'a jamais vu : il a ouvert en 1977, après sa mort.",
+   "wikipedia": "Centre national d'art et de culture Georges-Pompidou"
+  },
+  {
+   "id": "societe-a019",
+   "difficulty": 3,
+   "question": "Dans quel palais parisien siège le Sénat ?",
+   "answer": "palais du Luxembourg",
+   "accept": [
+    "Luxembourg"
+   ],
+   "choices": [
+    "Palais Bourbon",
+    "Palais-Royal",
+    "hôtel Matignon"
+   ],
+   "explanation": "Il a été bâti pour la reine Marie de Médicis, et son jardin est ouvert aux promeneurs.",
+   "wikipedia": "Palais du Luxembourg"
+  },
+  {
+   "id": "societe-a021",
+   "difficulty": 1,
+   "question": "Quelle assemblée forme le Parlement avec l'Assemblée nationale ?",
+   "answer": "Sénat",
+   "accept": [],
+   "choices": [
+    "Conseil d'État",
+    "Conseil constitutionnel",
+    "Cour des comptes"
+   ],
+   "explanation": "Les sénateurs ne sont pas élus par les citoyens, mais par de grands électeurs, surtout des élus locaux.",
+   "wikipedia": "Sénat (France)"
+  },
+  {
+   "id": "societe-a022",
+   "difficulty": 2,
+   "question": "Quel article de la Constitution permet d'adopter une loi sans vote des députés ?",
+   "answer": "49.3",
+   "accept": [
+    "49-3",
+    "49 3",
+    "49 alinéa 3",
+    "493",
+    "article 49.3"
+   ],
+   "choices": [
+    "16",
+    "44.3",
+    "38"
+   ],
+   "explanation": "Le texte est adopté sans vote, sauf si les députés renversent le gouvernement par une motion de censure.",
+   "wikipedia": "Article 49 de la Constitution de la Cinquième République française"
+  },
+  {
+   "id": "societe-a023",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on la salle en demi-cercle où siègent les députés ?",
+   "answer": "hémicycle",
+   "accept": [],
+   "choices": [
+    "amphithéâtre",
+    "rotonde",
+    "tribune"
+   ],
+   "explanation": "Vus depuis la tribune, les élus de gauche y siègent à gauche et ceux de droite à droite.",
+   "wikipedia": "Hémicycle"
+  },
+  {
+   "id": "societe-a026",
+   "difficulty": 2,
+   "question": "Complétez : « Les hommes naissent et demeurent libres et égaux en … » ?",
+   "answer": "droits",
+   "accept": [
+    "droit"
+   ],
+   "choices": [
+    "devoirs",
+    "liberté",
+    "naissance"
+   ],
+   "explanation": "C'est le début de l'article premier de la Déclaration des droits de l'homme et du citoyen de 1789.",
+   "wikipedia": "Déclaration des droits de l'homme et du citoyen de 1789"
+  },
+  {
+   "id": "societe-a027",
+   "difficulty": 2,
+   "question": "Quel principe, fixé par une loi de 1905, sépare les Églises et l'État ?",
+   "answer": "laïcité",
+   "accept": [],
+   "choices": [
+    "fraternité",
+    "parité",
+    "égalité"
+   ],
+   "explanation": "Cette loi ne s'applique pas en Alsace-Moselle, qui était allemande en 1905.",
+   "wikipedia": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État"
+  },
+  {
+   "id": "societe-a028",
+   "difficulty": 1,
+   "question": "Dans quelle cabine fermée par un rideau l'électeur prépare-t-il son bulletin ?",
+   "answer": "isoloir",
+   "accept": [],
+   "choices": [
+    "urne",
+    "confessionnal",
+    "guichet"
+   ],
+   "explanation": "Il est obligatoire en France depuis 1913, pour garantir le secret du vote.",
+   "wikipedia": "Isoloir"
+  },
+  {
+   "id": "societe-a030",
+   "difficulty": 1,
+   "question": "Quel jour de la semaine vote-t-on en France métropolitaine ?",
+   "answer": "dimanche",
+   "accept": [],
+   "choices": [
+    "samedi",
+    "lundi",
+    "mercredi"
+   ],
+   "explanation": "Dans certains territoires d'outre-mer, on vote dès le samedi à cause du décalage horaire.",
+   "wikipedia": "Élection présidentielle en France"
+  },
+  {
+   "id": "societe-a031",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le fait de ne pas aller voter ?",
+   "answer": "abstention",
+   "accept": [],
+   "choices": [
+    "vote blanc",
+    "vote nul",
+    "procuration"
+   ],
+   "explanation": "En Belgique, elle est interdite : le vote y est obligatoire.",
+   "wikipedia": "Abstention"
+  },
+  {
+   "id": "societe-a032",
+   "difficulty": 2,
+   "question": "Pour combien d'années un maire est-il élu ?",
+   "answer": "six ans",
+   "accept": [
+    "6",
+    "6 ans",
+    "six"
+   ],
+   "choices": [
+    "cinq ans",
+    "quatre ans",
+    "sept ans"
+   ],
+   "explanation": "Le maire n'est pas élu directement par les habitants : c'est le conseil municipal qui le choisit.",
+   "wikipedia": "Maire (France)"
+  },
+  {
+   "id": "societe-a033",
+   "difficulty": 2,
+   "question": "Quelles élections permettent de choisir les députés ?",
+   "answer": "législatives",
+   "accept": [
+    "élections législatives"
+   ],
+   "choices": [
+    "sénatoriales",
+    "cantonales",
+    "régionales"
+   ],
+   "explanation": "Elles ont lieu tous les cinq ans, sauf si le président dissout l'Assemblée nationale.",
+   "wikipedia": "Élections législatives en France"
+  },
+  {
+   "id": "societe-a035",
+   "difficulty": 1,
+   "question": "Qui célèbre les mariages civils en France ?",
+   "answer": "maire",
+   "accept": [
+    "le maire",
+    "adjoint au maire"
+   ],
+   "choices": [
+    "préfet",
+    "notaire",
+    "juge"
+   ],
+   "explanation": "En France, le mariage à la mairie doit obligatoirement précéder toute cérémonie religieuse.",
+   "wikipedia": "Mariage en France"
+  },
+  {
+   "id": "societe-a036",
+   "difficulty": 2,
+   "question": "Quel document officiel les mariés reçoivent-ils à la mairie ?",
+   "answer": "livret de famille",
+   "accept": [],
+   "choices": [
+    "carnet de santé",
+    "acte de propriété",
+    "passeport"
+   ],
+   "explanation": "Il a été créé en 1877, après la destruction de l'état civil de Paris dans les incendies de la Commune.",
+   "wikipedia": "Livret de famille"
+  },
+  {
+   "id": "societe-a038",
+   "difficulty": 2,
+   "question": "Quel représentant de l'État dirige un département ?",
+   "answer": "préfet",
+   "accept": [],
+   "choices": [
+    "maire",
+    "sénateur",
+    "gouverneur"
+   ],
+   "explanation": "La fonction a été créée par Napoléon Bonaparte en 1800.",
+   "wikipedia": "Préfet (France)"
+  },
+  {
+   "id": "societe-a039",
+   "difficulty": 1,
+   "question": "Quel numéro porte le département de Paris ?",
+   "answer": "75",
+   "accept": [],
+   "choices": [
+    "69",
+    "13",
+    "92"
+   ],
+   "explanation": "Les numéros suivent l'ordre alphabétique : Paris a gardé le 75 de l'ancien département de la Seine.",
+   "wikipedia": "Paris"
+  },
+  {
+   "id": "societe-a041",
+   "difficulty": 1,
+   "question": "Quel examen passe-t-on à la fin du lycée ?",
+   "answer": "baccalauréat",
+   "accept": [
+    "bac"
+   ],
+   "choices": [
+    "brevet",
+    "licence",
+    "certificat d'études"
+   ],
+   "explanation": "Son nom vient du latin et évoque les baies de laurier qui couronnaient les vainqueurs.",
+   "wikipedia": "Baccalauréat en France"
+  },
+  {
+   "id": "societe-a042",
+   "difficulty": 1,
+   "question": "Quel diplôme passe-t-on à la fin de la classe de troisième ?",
+   "answer": "brevet",
+   "accept": [
+    "brevet des collèges",
+    "diplôme national du brevet",
+    "DNB"
+   ],
+   "choices": [
+    "baccalauréat",
+    "CAP",
+    "certificat d'études"
+   ],
+   "explanation": "On peut entrer au lycée sans l'avoir obtenu.",
+   "wikipedia": "Diplôme national du brevet"
+  },
+  {
+   "id": "societe-a044",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la première année du collège ?",
+   "answer": "sixième",
+   "accept": [
+    "6e",
+    "6ème"
+   ],
+   "choices": [
+    "première",
+    "cinquième",
+    "septième"
+   ],
+   "explanation": "En France, on compte à rebours : de la sixième à la troisième, puis seconde, première et terminale.",
+   "wikipedia": "Collège en France"
+  },
+  {
+   "id": "societe-a045",
+   "difficulty": 1,
+   "question": "Quelle mention obtient-on au bac avec au moins 16 de moyenne ?",
+   "answer": "très bien",
+   "accept": [
+    "mention très bien"
+   ],
+   "choices": [
+    "bien",
+    "assez bien",
+    "excellent"
+   ],
+   "explanation": "Il faut 12 pour la mention « assez bien » et 14 pour la mention « bien ».",
+   "wikipedia": "Baccalauréat en France"
+  },
+  {
+   "id": "societe-a047",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le chef d'établissement d'un collège ?",
+   "answer": "principal",
+   "accept": [
+    "principale"
+   ],
+   "choices": [
+    "proviseur",
+    "recteur",
+    "doyen"
+   ],
+   "explanation": "Au lycée, le chef d'établissement porte un autre titre : proviseur.",
+   "wikipedia": "Collège en France"
+  },
+  {
+   "id": "societe-a048",
+   "difficulty": 1,
+   "question": "Combien de zones de vacances scolaires compte la France métropolitaine ?",
+   "answer": "trois",
+   "accept": [
+    "3"
+   ],
+   "choices": [
+    "deux",
+    "quatre",
+    "cinq"
+   ],
+   "explanation": "Les zones A, B et C permettent d'étaler les départs en vacances d'hiver et de printemps.",
+   "wikipedia": "Vacances scolaires"
+  },
+  {
+   "id": "societe-a050",
+   "difficulty": 1,
+   "question": "Quel objet symbolise la justice, avec le glaive ?",
+   "answer": "balance",
+   "accept": [],
+   "choices": [
+    "marteau",
+    "sablier",
+    "couronne"
+   ],
+   "explanation": "La Justice est souvent représentée les yeux bandés, pour montrer qu'elle juge sans regarder à qui elle a affaire.",
+   "wikipedia": "Justice (allégorie)"
+  },
+  {
+   "id": "societe-a051",
+   "difficulty": 1,
+   "question": "De quelle couleur est la robe des avocats ?",
+   "answer": "noire",
+   "accept": [
+    "noir"
+   ],
+   "choices": [
+    "rouge",
+    "bleue",
+    "blanche"
+   ],
+   "explanation": "Les avocats la portent avec un rabat blanc.",
+   "wikipedia": "Robe d'avocat"
+  },
+  {
+   "id": "societe-a052",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on les citoyens tirés au sort pour juger un accusé aux assises ?",
+   "answer": "jurés",
+   "accept": [
+    "juré",
+    "jury"
+   ],
+   "choices": [
+    "assesseurs",
+    "témoins",
+    "greffiers"
+   ],
+   "explanation": "Ils sont tirés au sort sur les listes électorales.",
+   "wikipedia": "Jury"
+  },
+  {
+   "id": "societe-a053",
+   "difficulty": 2,
+   "question": "Quelle cour juge les crimes les plus graves, comme les meurtres ?",
+   "answer": "cour d'assises",
+   "accept": [
+    "assises"
+   ],
+   "choices": [
+    "tribunal correctionnel",
+    "Cour de cassation",
+    "tribunal de police"
+   ],
+   "explanation": "Le tribunal correctionnel, lui, juge les délits, et le tribunal de police les contraventions.",
+   "wikipedia": "Cour d'assises (France)"
+  },
+  {
+   "id": "societe-a054",
+   "difficulty": 2,
+   "question": "Quel conseil règle les conflits entre salariés et employeurs ?",
+   "answer": "prud'hommes",
+   "accept": [
+    "conseil de prud'hommes",
+    "prudhommes",
+    "conseil des prud'hommes"
+   ],
+   "choices": [
+    "tribunal de commerce",
+    "tribunal administratif",
+    "tribunal de police"
+   ],
+   "explanation": "Le mot vient de l'ancien français « prud'homme », qui désignait un homme sage et de bon conseil.",
+   "wikipedia": "Conseil de prud'hommes (France)"
+  },
+  {
+   "id": "societe-a055",
+   "difficulty": 2,
+   "question": "Quel magistrat réclame une peine contre l'accusé lors d'un procès ?",
+   "answer": "procureur",
+   "accept": [
+    "procureur de la République",
+    "avocat général"
+   ],
+   "choices": [
+    "juge d'instruction",
+    "greffier",
+    "bâtonnier"
+   ],
+   "explanation": "Il ne juge pas : il défend les intérêts de la société.",
+   "wikipedia": "Procureur de la République"
+  },
+  {
+   "id": "societe-a056",
+   "difficulty": 2,
+   "question": "Quel recueil de lois Napoléon a-t-il fait rédiger en 1804 ?",
+   "answer": "Code civil",
+   "accept": [
+    "Code Napoléon"
+   ],
+   "choices": [
+    "Code pénal",
+    "Code du travail",
+    "Constitution"
+   ],
+   "explanation": "On l'appelle aussi le « Code Napoléon », et il a inspiré les lois de nombreux pays.",
+   "wikipedia": "Code civil (France)"
+  },
+  {
+   "id": "societe-a057",
+   "difficulty": 3,
+   "question": "Combien d'heures dure une garde à vue, avant une éventuelle prolongation ?",
+   "answer": "24 heures",
+   "accept": [
+    "24",
+    "vingt-quatre heures",
+    "24h"
+   ],
+   "choices": [
+    "48 heures",
+    "12 heures",
+    "72 heures"
+   ],
+   "explanation": "Elle peut être prolongée de 24 heures avec l'accord du procureur.",
+   "wikipedia": "Garde à vue en droit français"
+  },
+  {
+   "id": "societe-a058",
+   "difficulty": 2,
+   "question": "Quel numéro du quai des Orfèvres a longtemps abrité la police judiciaire parisienne ?",
+   "answer": "36",
+   "accept": [
+    "trente-six"
+   ],
+   "choices": [
+    "22",
+    "18",
+    "51"
+   ],
+   "explanation": "La PJ a déménagé en 2017 dans le quartier des Batignolles, où son adresse porte encore le numéro 36.",
+   "wikipedia": "36, quai des Orfèvres"
+  },
+  {
+   "id": "societe-a059",
+   "difficulty": 1,
+   "question": "Quelle est la vitesse maximale autorisée sur autoroute par temps sec ?",
+   "answer": "130 km/h",
+   "accept": [
+    "130"
+   ],
+   "choices": [
+    "110 km/h",
+    "120 km/h",
+    "150 km/h"
+   ],
+   "explanation": "En Allemagne, certaines portions d'autoroute n'ont aucune limitation de vitesse.",
+   "wikipedia": "Réglementation de la vitesse sur route en France"
+  },
+  {
+   "id": "societe-a060",
+   "difficulty": 1,
+   "question": "Quelle est la vitesse maximale autorisée en ville, sauf indication contraire ?",
+   "answer": "50 km/h",
+   "accept": [
+    "50"
+   ],
+   "choices": [
+    "30 km/h",
+    "70 km/h",
+    "60 km/h"
+   ],
+   "explanation": "Jusqu'en 1990, on pouvait rouler à 60 km/h en agglomération.",
+   "wikipedia": "Réglementation de la vitesse sur route en France"
+  },
+  {
+   "id": "societe-a062",
+   "difficulty": 1,
+   "question": "Combien de points compte un permis de conduire complet ?",
+   "answer": "12",
+   "accept": [
+    "douze",
+    "12 points"
+   ],
+   "choices": [
+    "10",
+    "6",
+    "20"
+   ],
+   "explanation": "Le permis à points existe en France depuis 1992.",
+   "wikipedia": "Permis de conduire en France"
+  },
+  {
+   "id": "societe-a063",
+   "difficulty": 3,
+   "question": "Avec combien de points un jeune conducteur commence-t-il son permis probatoire ?",
+   "answer": "6",
+   "accept": [
+    "six",
+    "6 points"
+   ],
+   "choices": [
+    "8",
+    "10",
+    "3"
+   ],
+   "explanation": "Il atteint les douze points au bout de trois ans sans infraction.",
+   "wikipedia": "Permis de conduire en France"
+  },
+  {
+   "id": "societe-a064",
+   "difficulty": 1,
+   "question": "Quelle lettre figure sur le disque que les jeunes conducteurs collent sur leur voiture ?",
+   "answer": "A",
+   "accept": [],
+   "choices": [
+    "J",
+    "N",
+    "L"
+   ],
+   "explanation": "A comme « apprenti » : on le garde pendant toute la période probatoire.",
+   "wikipedia": "Permis de conduire en France"
+  },
+  {
+   "id": "societe-a065",
+   "difficulty": 2,
+   "question": "De quelle couleur sont les panneaux de direction des autoroutes françaises ?",
+   "answer": "bleu",
+   "accept": [
+    "bleue",
+    "bleus"
+   ],
+   "choices": [
+    "vert",
+    "rouge",
+    "blanc"
+   ],
+   "explanation": "Le vert signale les grands itinéraires entre villes importantes, et le blanc les directions locales.",
+   "wikipedia": "Panneau de signalisation routière de direction en France"
+  },
+  {
+   "id": "societe-a067",
+   "difficulty": 1,
+   "question": "Quel animal « futé » informe les automobilistes sur les bouchons ?",
+   "answer": "bison",
+   "accept": [
+    "Bison Futé"
+   ],
+   "choices": [
+    "renard",
+    "castor",
+    "hibou"
+   ],
+   "explanation": "Bison Futé est né en 1976, après les embouteillages monstres de l'été précédent.",
+   "wikipedia": "Centre national d'information routière"
+  },
+  {
+   "id": "societe-a068",
+   "difficulty": 1,
+   "question": "Quelle forme ont les panneaux routiers qui annoncent un danger ?",
+   "answer": "triangle",
+   "accept": [
+    "triangulaire"
+   ],
+   "choices": [
+    "cercle",
+    "carré",
+    "losange"
+   ],
+   "explanation": "Les panneaux ronds, eux, donnent des ordres : interdictions ou obligations.",
+   "wikipedia": "Panneau de signalisation routière de danger en France"
+  },
+  {
+   "id": "societe-a070",
+   "difficulty": 1,
+   "question": "Quel examen du véhicule est obligatoire tous les deux ans pour les voitures ?",
+   "answer": "contrôle technique",
+   "accept": [],
+   "choices": [
+    "révision",
+    "vidange",
+    "expertise"
+   ],
+   "explanation": "Il est obligatoire en France depuis 1992.",
+   "wikipedia": "Contrôle technique des véhicules automobiles en France"
+  },
+  {
+   "id": "societe-a071",
+   "difficulty": 1,
+   "question": "Quel document deux automobilistes remplissent-ils après un accrochage ?",
+   "answer": "constat amiable",
+   "accept": [
+    "constat",
+    "constat à l'amiable"
+   ],
+   "choices": [
+    "procès-verbal",
+    "carte grise",
+    "devis"
+   ],
+   "explanation": "Le modèle est le même dans toute l'Europe, ce qui permet de le remplir avec un conducteur étranger.",
+   "wikipedia": "Constat amiable"
+  },
+  {
+   "id": "societe-a072",
+   "difficulty": 1,
+   "question": "Dans quel appareil souffle-t-on pour mesurer son taux d'alcool ?",
+   "answer": "éthylotest",
+   "accept": [
+    "alcootest",
+    "ethylotest",
+    "éthylomètre"
+   ],
+   "choices": [
+    "tensiomètre",
+    "radar",
+    "thermomètre"
+   ],
+   "explanation": "On dit souvent « alcootest », ou tout simplement « souffler dans le ballon ».",
+   "wikipedia": "Éthylotest"
+  },
+  {
+   "id": "societe-a073",
+   "difficulty": 2,
+   "question": "Quel numéro d'urgence fonctionne dans toute l'Union européenne ?",
+   "answer": "112",
+   "accept": [
+    "cent douze"
+   ],
+   "choices": [
+    "911",
+    "115",
+    "999"
+   ],
+   "explanation": "Il est gratuit et fonctionne même depuis un téléphone portable verrouillé.",
+   "wikipedia": "112 (numéro d'appel d'urgence)"
+  },
+  {
+   "id": "societe-a074",
+   "difficulty": 1,
+   "question": "Quelle profession organise traditionnellement des bals dans ses casernes pour le 14 Juillet ?",
+   "answer": "pompiers",
+   "accept": [
+    "sapeurs-pompiers",
+    "pompier"
+   ],
+   "choices": [
+    "gendarmes",
+    "militaires",
+    "policiers"
+   ],
+   "explanation": "La tradition des bals de pompiers serait née à Paris, à Montmartre, en 1937.",
+   "wikipedia": "Bal des pompiers"
+  },
+  {
+   "id": "societe-a075",
+   "difficulty": 1,
+   "question": "Quelle force militaire assure la sécurité dans les campagnes françaises ?",
+   "answer": "gendarmerie",
+   "accept": [
+    "gendarmes",
+    "gendarmerie nationale"
+   ],
+   "choices": [
+    "police nationale",
+    "Légion étrangère",
+    "CRS"
+   ],
+   "explanation": "Contrairement aux policiers, les gendarmes sont des militaires.",
+   "wikipedia": "Gendarmerie nationale (France)"
+  },
+  {
+   "id": "societe-a076",
+   "difficulty": 2,
+   "question": "Quelle unité d'élite de la gendarmerie intervient lors des prises d'otages ?",
+   "answer": "GIGN",
+   "accept": [],
+   "choices": [
+    "RAID",
+    "BRI",
+    "GIPN"
+   ],
+   "explanation": "Le RAID, lui, dépend de la police nationale.",
+   "wikipedia": "Groupe d'intervention de la Gendarmerie nationale"
+  },
+  {
+   "id": "societe-a077",
+   "difficulty": 2,
+   "question": "Quel couvre-chef blanc est l'emblème des légionnaires ?",
+   "answer": "képi",
+   "accept": [
+    "képi blanc"
+   ],
+   "choices": [
+    "béret",
+    "calot",
+    "casque"
+   ],
+   "explanation": "Les légionnaires défilent plus lentement que les autres troupes : 88 pas par minute.",
+   "wikipedia": "Légion étrangère"
+  },
+  {
+   "id": "societe-a078",
+   "difficulty": 1,
+   "question": "Quel jour férié célèbre la fête du Travail ?",
+   "answer": "1er mai",
+   "accept": [
+    "1 mai",
+    "premier mai"
+   ],
+   "choices": [
+    "8 mai",
+    "1er novembre",
+    "14 juillet"
+   ],
+   "explanation": "C'est le seul jour férié obligatoirement chômé et payé pour tous les salariés.",
+   "wikipedia": "Fête du Travail"
+  },
+  {
+   "id": "societe-a079",
+   "difficulty": 1,
+   "question": "Quelle guerre s'est terminée par l'armistice du 11 novembre ?",
+   "answer": "Première Guerre mondiale",
+   "accept": [
+    "14-18",
+    "Grande Guerre",
+    "guerre de 14",
+    "1914-1918",
+    "guerre de 14-18"
+   ],
+   "choices": [
+    "Seconde Guerre mondiale",
+    "guerre de 1870",
+    "guerre d'Algérie"
+   ],
+   "explanation": "L'armistice a été signé dans un wagon, en forêt de Compiègne.",
+   "wikipedia": "Armistice du 11 novembre 1918"
+  },
+  {
+   "id": "societe-a081",
+   "difficulty": 2,
+   "question": "Quel jour de la semaine tombe toujours l'Ascension ?",
+   "answer": "jeudi",
+   "accept": [],
+   "choices": [
+    "lundi",
+    "dimanche",
+    "vendredi"
+   ],
+   "explanation": "Elle est fêtée quarante jours après Pâques.",
+   "wikipedia": "Ascension (fête)"
+  },
+  {
+   "id": "societe-a082",
+   "difficulty": 1,
+   "question": "Quel organisme rembourse les soins médicaux en France ?",
+   "answer": "Sécurité sociale",
+   "accept": [
+    "Sécu",
+    "Assurance maladie",
+    "CPAM"
+   ],
+   "choices": [
+    "Pôle emploi",
+    "CAF",
+    "Trésor public"
+   ],
+   "explanation": "Elle a été créée en 1945, juste après la Libération.",
+   "wikipedia": "Sécurité sociale (France)"
+  },
+  {
+   "id": "societe-a083",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le salaire minimum en France ?",
+   "answer": "SMIC",
+   "accept": [
+    "smic"
+   ],
+   "choices": [
+    "RSA",
+    "RMI",
+    "minimum vieillesse"
+   ],
+   "explanation": "Il a remplacé en 1970 le SMIG, créé vingt ans plus tôt.",
+   "wikipedia": "Salaire minimum interprofessionnel de croissance"
+  },
+  {
+   "id": "societe-a084",
+   "difficulty": 1,
+   "question": "Quelle est la durée légale du travail par semaine en France ?",
+   "answer": "35 heures",
+   "accept": [
+    "35",
+    "trente-cinq heures",
+    "35h"
+   ],
+   "choices": [
+    "39 heures",
+    "40 heures",
+    "32 heures"
+   ],
+   "explanation": "Elle était de 39 heures avant les lois Aubry.",
+   "wikipedia": "Réduction du temps de travail en France"
+  },
+  {
+   "id": "societe-a085",
+   "difficulty": 1,
+   "question": "Quelle taxe s'ajoute au prix de presque tout ce qu'on achète ?",
+   "answer": "TVA",
+   "accept": [
+    "taxe sur la valeur ajoutée"
+   ],
+   "choices": [
+    "CSG",
+    "taxe foncière",
+    "ISF"
+   ],
+   "explanation": "C'est une invention française de 1954, copiée depuis par la plupart des pays du monde.",
+   "wikipedia": "Taxe sur la valeur ajoutée"
+  },
+  {
+   "id": "societe-a086",
+   "difficulty": 2,
+   "question": "Quel est l'indicatif téléphonique international de la France ?",
+   "answer": "33",
+   "accept": [
+    "+33",
+    "trente-trois"
+   ],
+   "choices": [
+    "32",
+    "34",
+    "44"
+   ],
+   "explanation": "Depuis l'étranger, on compose le +33 et on retire le zéro du début du numéro.",
+   "wikipedia": "Plan de numérotation en France"
+  },
+  {
+   "id": "societe-a089",
+   "difficulty": 1,
+   "question": "Par quel chiffre commence le numéro de sécurité sociale d'une femme ?",
+   "answer": "2",
+   "accept": [
+    "deux"
+   ],
+   "choices": [
+    "1",
+    "0",
+    "7"
+   ],
+   "explanation": "Celui des hommes commence par 1 ; viennent ensuite l'année et le mois de naissance.",
+   "wikipedia": "Numéro de sécurité sociale en France"
+  },
+  {
+   "id": "societe-a090",
+   "difficulty": 3,
+   "question": "Quel institut réalise le recensement de la population française ?",
+   "answer": "INSEE",
+   "accept": [
+    "Insee"
+   ],
+   "choices": [
+    "INA",
+    "IFOP",
+    "INRA"
+   ],
+   "explanation": "C'est aussi lui qui attribue le numéro de sécurité sociale à chaque naissance.",
+   "wikipedia": "Institut national de la statistique et des études économiques"
+  },
+  {
+   "id": "societe-a091",
+   "difficulty": 2,
+   "question": "Dans quel journal les lois françaises sont-elles publiées ?",
+   "answer": "Journal officiel",
+   "accept": [
+    "JO",
+    "Journal officiel de la République française"
+   ],
+   "choices": [
+    "Le Moniteur",
+    "Le Monde",
+    "La Gazette"
+   ],
+   "explanation": "Il n'existe plus sur papier : depuis 2016, il paraît uniquement sur Internet.",
+   "wikipedia": "Journal officiel de la République française"
+  },
+  {
+   "id": "societe-a092",
+   "difficulty": 2,
+   "question": "Quel pouvoir permet au président de renvoyer les députés devant les électeurs ?",
+   "answer": "dissolution",
+   "accept": [
+    "dissoudre",
+    "dissolution de l'Assemblée"
+   ],
+   "choices": [
+    "destitution",
+    "révocation",
+    "motion de censure"
+   ],
+   "explanation": "Le président ne peut pas y recourir deux fois en moins d'un an.",
+   "wikipedia": "Dissolution de l'Assemblée nationale (France)"
+  },
+  {
+   "id": "societe-a093",
+   "difficulty": 2,
+   "question": "Quel vote des députés peut renverser le gouvernement ?",
+   "answer": "motion de censure",
+   "accept": [
+    "censure"
+   ],
+   "choices": [
+    "motion de rejet",
+    "référendum",
+    "pétition"
+   ],
+   "explanation": "Sous la Ve République, la première à aboutir a renversé le gouvernement Pompidou en 1962.",
+   "wikipedia": "Motion de censure"
+  },
+  {
+   "id": "societe-a094",
+   "difficulty": 3,
+   "question": "Quelle institution vérifie que les lois respectent la Constitution ?",
+   "answer": "Conseil constitutionnel",
+   "accept": [],
+   "choices": [
+    "Conseil d'État",
+    "Cour de cassation",
+    "Cour des comptes"
+   ],
+   "explanation": "Les anciens présidents de la République en sont membres de droit.",
+   "wikipedia": "Conseil constitutionnel (France)"
+  },
+  {
+   "id": "societe-a096",
+   "difficulty": 1,
+   "question": "Que signifient les lettres « RF » sur les bâtiments publics ?",
+   "answer": "République française",
+   "accept": [],
+   "choices": [
+    "Royaume de France",
+    "Région française",
+    "Révolution française"
+   ],
+   "explanation": "On retrouve ces deux lettres sur les pièces françaises de un et deux euros.",
+   "wikipedia": "France"
+  },
+  {
+   "id": "societe-a098",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le vote d'un électeur qui glisse une enveloppe vide dans l'urne ?",
+   "answer": "vote blanc",
+   "accept": [
+    "blanc"
+   ],
+   "choices": [
+    "vote nul",
+    "vote neutre",
+    "vote vide"
+   ],
+   "explanation": "Depuis 2014, les votes blancs sont comptés à part des votes nuls.",
+   "wikipedia": "Vote blanc"
+  },
+  {
+   "id": "societe-a099",
+   "difficulty": 2,
+   "question": "Quel président a mis fin au service militaire obligatoire ?",
+   "answer": "Chirac",
+   "accept": [
+    "Jacques Chirac"
+   ],
+   "choices": [
+    "François Mitterrand",
+    "Nicolas Sarkozy",
+    "Valéry Giscard d'Estaing"
+   ],
+   "explanation": "Il l'a annoncé en 1996 ; les derniers appelés ont quitté leur caserne en 2001.",
+   "wikipedia": "Service militaire en France"
+  },
+  {
+   "id": "societe-a100",
+   "difficulty": 3,
+   "question": "Dans quel château les députés et les sénateurs se réunissent-ils en Congrès ?",
+   "answer": "Versailles",
+   "accept": [
+    "château de Versailles"
+   ],
+   "choices": [
+    "Fontainebleau",
+    "Rambouillet",
+    "Chambord"
+   ],
+   "explanation": "Le château possède une salle assez vaste pour accueillir ensemble tous les parlementaires.",
+   "wikipedia": "Congrès du Parlement français"
+  },
+  {
+   "id": "societe-a102",
+   "difficulty": 1,
+   "question": "Comment s'appelle le plan gouvernemental de vigilance contre les attentats ?",
+   "answer": "Vigipirate",
+   "accept": [
+    "plan Vigipirate"
+   ],
+   "choices": [
+    "Orsec",
+    "Épervier",
+    "Plan blanc"
+   ],
+   "explanation": "Ses origines remontent à 1978 ; on le reconnaît à son triangle rouge, affiché à l'entrée des lieux publics.",
+   "wikipedia": "Plan Vigipirate"
+  },
+  {
+   "id": "societe-a105",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on la période où il est interdit d'expulser un locataire ?",
+   "answer": "trêve hivernale",
+   "accept": [
+    "trêve d'hiver"
+   ],
+   "choices": [
+    "trêve des confiseurs",
+    "trêve estivale",
+    "trêve sociale"
+   ],
+   "explanation": "La trêve hivernale dure du 1er novembre au 31 mars.",
+   "wikipedia": "Expulsion d'un immeuble en droit civil français"
+  },
+  {
+   "id": "societe-a106",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on l'heure que l'on adopte le dernier dimanche de mars ?",
+   "answer": "heure d'été",
+   "accept": [],
+   "choices": [
+    "heure d'hiver",
+    "heure solaire",
+    "heure universelle"
+   ],
+   "explanation": "Elle a été rétablie en France en 1976, pour économiser l'énergie après le choc pétrolier.",
+   "wikipedia": "Heure d'été"
+  },
+  {
+   "id": "societe-a107",
+   "difficulty": 2,
+   "question": "Quelle scientifique fut la première femme admise au Panthéon pour ses propres mérites ?",
+   "answer": "Marie Curie",
+   "accept": [
+    "Curie"
+   ],
+   "choices": [
+    "Simone Veil",
+    "George Sand",
+    "Louise Michel"
+   ],
+   "explanation": "Elle est aussi la seule femme à avoir reçu deux prix Nobel.",
+   "wikipedia": "Marie Curie"
+  },
+  {
+   "id": "societe-b001",
+   "difficulty": 1,
+   "question": "Dans quelle ville siège la Commission européenne ?",
+   "answer": "Bruxelles",
+   "accept": [],
+   "choices": [
+    "Strasbourg",
+    "Luxembourg",
+    "Genève"
+   ],
+   "explanation": "Son bâtiment principal porte un nom bien connu des journalistes : le Berlaymont.",
+   "wikipedia": "Commission européenne"
+  },
+  {
+   "id": "societe-b002",
+   "difficulty": 3,
+   "question": "Dans quelle ville allemande siège la Banque centrale européenne ?",
+   "answer": "Francfort",
+   "accept": [
+    "Francfort-sur-le-Main",
+    "Frankfurt"
+   ],
+   "choices": [
+    "Berlin",
+    "Munich",
+    "Bonn"
+   ],
+   "explanation": "C'est elle qui fixe les taux d'intérêt de la zone euro et autorise l'émission des billets.",
+   "wikipedia": "Banque centrale européenne"
+  },
+  {
+   "id": "societe-b003",
+   "difficulty": 2,
+   "question": "Quel nom porte l'espace européen où l'on voyage sans contrôle aux frontières ?",
+   "answer": "Schengen",
+   "accept": [
+    "espace Schengen"
+   ],
+   "choices": [
+    "Maastricht",
+    "Erasmus",
+    "Benelux"
+   ],
+   "explanation": "Schengen est une petite commune du Luxembourg, où l'accord a été signé en 1985.",
+   "wikipedia": "Espace Schengen"
+  },
+  {
+   "id": "societe-b004",
+   "difficulty": 1,
+   "question": "Quel programme européen permet aux étudiants de partir étudier à l'étranger ?",
+   "answer": "Erasmus",
+   "accept": [
+    "Erasmus+"
+   ],
+   "choices": [
+    "Schengen",
+    "Eurostar",
+    "Europass"
+   ],
+   "explanation": "Il porte le nom d'Érasme, un savant de la Renaissance qui a voyagé à travers toute l'Europe.",
+   "wikipedia": "Erasmus"
+  },
+  {
+   "id": "societe-b005",
+   "difficulty": 2,
+   "question": "Quel pays forme le Benelux avec la Belgique et le Luxembourg ?",
+   "answer": "Pays-Bas",
+   "accept": [
+    "Hollande"
+   ],
+   "choices": [
+    "Allemagne",
+    "Danemark",
+    "Suisse"
+   ],
+   "explanation": "Le mot est fabriqué avec les premières syllabes des trois pays : BElgique, NEderland, LUXembourg.",
+   "wikipedia": "Benelux"
+  },
+  {
+   "id": "societe-b007",
+   "difficulty": 2,
+   "question": "En quelle année les pièces et les billets en euros sont-ils entrés dans nos porte-monnaie ?",
+   "answer": "2002",
+   "accept": [],
+   "choices": [
+    "2000",
+    "1999",
+    "2005"
+   ],
+   "explanation": "L'euro existait depuis 1999, mais seulement pour les banques et les marchés financiers.",
+   "wikipedia": "Euro"
+  },
+  {
+   "id": "societe-b010",
+   "difficulty": 2,
+   "question": "Quelle organisation a remplacé la Société des Nations en 1945 ?",
+   "answer": "ONU",
+   "accept": [
+    "Organisation des Nations unies",
+    "Nations unies"
+   ],
+   "choices": [
+    "OTAN",
+    "UNESCO",
+    "Union européenne"
+   ],
+   "explanation": "Elle comptait 51 membres à sa création, contre près de 200 aujourd'hui.",
+   "wikipedia": "Organisation des Nations unies"
+  },
+  {
+   "id": "societe-b011",
+   "difficulty": 1,
+   "question": "De quelle couleur sont les casques des soldats de la paix de l'ONU ?",
+   "answer": "bleu",
+   "accept": [
+    "bleue",
+    "bleus"
+   ],
+   "choices": [
+    "blanc",
+    "vert",
+    "rouge"
+   ],
+   "explanation": "Les Casques bleus ont reçu collectivement le prix Nobel de la paix en 1988.",
+   "wikipedia": "Force de maintien de la paix des Nations unies"
+  },
+  {
+   "id": "societe-b012",
+   "difficulty": 3,
+   "question": "Combien de pays sont membres permanents du Conseil de sécurité de l'ONU ?",
+   "answer": "5",
+   "accept": [
+    "cinq"
+   ],
+   "choices": [
+    "7",
+    "10",
+    "15"
+   ],
+   "explanation": "Ce sont les États-Unis, la Russie, la Chine, la France et le Royaume-Uni.",
+   "wikipedia": "Conseil de sécurité des Nations unies"
+  },
+  {
+   "id": "societe-b013",
+   "difficulty": 2,
+   "question": "Quel droit permet à un membre permanent du Conseil de sécurité de bloquer une décision ?",
+   "answer": "veto",
+   "accept": [
+    "droit de veto"
+   ],
+   "choices": [
+    "embargo",
+    "ultimatum",
+    "recours"
+   ],
+   "explanation": "Le mot vient du latin et signifie tout simplement « je m'oppose ».",
+   "wikipedia": "veto"
+  },
+  {
+   "id": "societe-b014",
+   "difficulty": 2,
+   "question": "Quelle organisation de l'ONU classe des sites au patrimoine mondial ?",
+   "answer": "UNESCO",
+   "accept": [
+    "Unesco"
+   ],
+   "choices": [
+    "UNICEF",
+    "OMS",
+    "FAO"
+   ],
+   "explanation": "Son siège se trouve à Paris, place de Fontenoy, tout près de la tour Eiffel.",
+   "wikipedia": "Organisation des Nations unies pour l'éducation, la science et la culture"
+  },
+  {
+   "id": "societe-b015",
+   "difficulty": 2,
+   "question": "Quelle agence de l'ONU se consacre à la protection des enfants ?",
+   "answer": "UNICEF",
+   "accept": [
+    "Unicef"
+   ],
+   "choices": [
+    "UNESCO",
+    "OMS",
+    "HCR"
+   ],
+   "explanation": "Elle a été créée en 1946 pour secourir les enfants d'une Europe ravagée par la guerre.",
+   "wikipedia": "Fonds des Nations unies pour l'enfance"
+  },
+  {
+   "id": "societe-b016",
+   "difficulty": 2,
+   "question": "Quelle organisation mondiale, installée à Genève, s'occupe de la santé ?",
+   "answer": "OMS",
+   "accept": [
+    "Organisation mondiale de la santé"
+   ],
+   "choices": [
+    "OMC",
+    "UNICEF",
+    "FMI"
+   ],
+   "explanation": "Elle a déclaré la variole éradiquée en 1980, grâce à une campagne mondiale de vaccination.",
+   "wikipedia": "Organisation mondiale de la santé"
+  },
+  {
+   "id": "societe-b018",
+   "difficulty": 2,
+   "question": "Quel emblème remplace la croix de la Croix-Rouge dans les pays musulmans ?",
+   "answer": "croissant rouge",
+   "accept": [
+    "croissant",
+    "Croissant-Rouge"
+   ],
+   "choices": [
+    "étoile rouge",
+    "main rouge",
+    "cœur rouge"
+   ],
+   "explanation": "Il existe aussi un troisième emblème, sans signification religieuse : le cristal rouge.",
+   "wikipedia": "Mouvement international de la Croix-Rouge et du Croissant-Rouge"
+  },
+  {
+   "id": "societe-b019",
+   "difficulty": 3,
+   "question": "Dans quelle ville des Pays-Bas siège la Cour internationale de justice ?",
+   "answer": "La Haye",
+   "accept": [
+    "Haye"
+   ],
+   "choices": [
+    "Amsterdam",
+    "Rotterdam",
+    "Maastricht"
+   ],
+   "explanation": "Elle siège dans un bâtiment au nom engageant : le palais de la Paix.",
+   "wikipedia": "Cour internationale de justice"
+  },
+  {
+   "id": "societe-b020",
+   "difficulty": 2,
+   "question": "Quelle organisation policière internationale a son siège à Lyon ?",
+   "answer": "Interpol",
+   "accept": [],
+   "choices": [
+    "Europol",
+    "FBI",
+    "Scotland Yard"
+   ],
+   "explanation": "Créée en 1923, elle aide les polices de près de 200 pays à coopérer.",
+   "wikipedia": "Interpol"
+  },
+  {
+   "id": "societe-b022",
+   "difficulty": 1,
+   "question": "Quelle matière première les pays de l'OPEP exportent-ils ?",
+   "answer": "pétrole",
+   "accept": [],
+   "choices": [
+    "charbon",
+    "or",
+    "uranium"
+   ],
+   "explanation": "L'organisation a été fondée en 1960 à Bagdad par cinq pays, dont l'Arabie saoudite et le Venezuela.",
+   "wikipedia": "Organisation des pays exportateurs de pétrole"
+  },
+  {
+   "id": "societe-b024",
+   "difficulty": 2,
+   "question": "Quelle organisation réunit le Royaume-Uni et la plupart de ses anciennes colonies ?",
+   "answer": "Commonwealth",
+   "accept": [],
+   "choices": [
+    "Francophonie",
+    "OTAN",
+    "G7"
+   ],
+   "explanation": "Ses membres s'affrontent tous les quatre ans lors des Jeux du Commonwealth.",
+   "wikipedia": "Commonwealth"
+  },
+  {
+   "id": "societe-b026",
+   "difficulty": 2,
+   "question": "Dans quel pays se tient chaque hiver le Forum économique de Davos ?",
+   "answer": "Suisse",
+   "accept": [],
+   "choices": [
+    "Autriche",
+    "Allemagne",
+    "Luxembourg"
+   ],
+   "explanation": "Davos est une station de ski du canton des Grisons.",
+   "wikipedia": "Forum économique mondial"
+  },
+  {
+   "id": "societe-b027",
+   "difficulty": 3,
+   "question": "Quelle organisation de défense des droits humains a pour logo une bougie entourée de barbelés ?",
+   "answer": "Amnesty International",
+   "accept": [
+    "Amnesty"
+   ],
+   "choices": [
+    "Croix-Rouge",
+    "Reporters sans frontières",
+    "Greenpeace"
+   ],
+   "explanation": "Elle a été fondée à Londres en 1961 par l'avocat britannique Peter Benenson.",
+   "wikipedia": "Amnesty International"
+  },
+  {
+   "id": "societe-b028",
+   "difficulty": 2,
+   "question": "Quelle organisation écologiste est célèbre pour son bateau, le Rainbow Warrior ?",
+   "answer": "Greenpeace",
+   "accept": [],
+   "choices": [
+    "WWF",
+    "Sea Shepherd",
+    "Les Amis de la Terre"
+   ],
+   "explanation": "Le premier Rainbow Warrior a été coulé en 1985 par les services secrets français, en Nouvelle-Zélande.",
+   "wikipedia": "Rainbow Warrior I"
+  },
+  {
+   "id": "societe-b029",
+   "difficulty": 1,
+   "question": "Quelle association l'abbé Pierre a-t-il fondée ?",
+   "answer": "Emmaüs",
+   "accept": [
+    "Emmaus"
+   ],
+   "choices": [
+    "Secours catholique",
+    "Armée du salut",
+    "Secours populaire"
+   ],
+   "explanation": "Les compagnons d'Emmaüs vivent de la récupération et de la revente d'objets.",
+   "wikipedia": "Mouvement Emmaüs"
+  },
+  {
+   "id": "societe-b030",
+   "difficulty": 1,
+   "question": "De quelle couleur est le ruban symbole de la lutte contre le sida ?",
+   "answer": "rouge",
+   "accept": [],
+   "choices": [
+    "rose",
+    "jaune",
+    "bleu"
+   ],
+   "explanation": "Il a été créé en 1991 par un groupe d'artistes américains.",
+   "wikipedia": "Ruban rouge"
+  },
+  {
+   "id": "societe-b031",
+   "difficulty": 1,
+   "question": "Contre quel cancer se mobilise-t-on chaque année pendant Octobre rose ?",
+   "answer": "cancer du sein",
+   "accept": [
+    "sein"
+   ],
+   "choices": [
+    "cancer de la peau",
+    "cancer du poumon",
+    "cancer de la prostate"
+   ],
+   "explanation": "Pour l'occasion, de nombreux monuments s'illuminent en rose, comme la tour Eiffel.",
+   "wikipedia": "Octobre rose"
+  },
+  {
+   "id": "societe-b032",
+   "difficulty": 2,
+   "question": "Que se laissent pousser les hommes en novembre pour l'opération Movember ?",
+   "answer": "moustache",
+   "accept": [
+    "la moustache",
+    "moustaches"
+   ],
+   "choices": [
+    "barbe",
+    "cheveux",
+    "favoris"
+   ],
+   "explanation": "Le mot mélange « mo », la moustache en anglais australien, et « november ».",
+   "wikipedia": "Movember"
+  },
+  {
+   "id": "societe-b034",
+   "difficulty": 3,
+   "question": "Dans quelle ville d'Égypte sœur Emmanuelle a-t-elle vécu parmi les chiffonniers ?",
+   "answer": "Le Caire",
+   "accept": [
+    "Caire"
+   ],
+   "choices": [
+    "Alexandrie",
+    "Louxor",
+    "Assouan"
+   ],
+   "explanation": "Elle s'y est installée en 1971, à l'âge où d'autres prennent leur retraite.",
+   "wikipedia": "Sœur Emmanuelle"
+  },
+  {
+   "id": "societe-b035",
+   "difficulty": 2,
+   "question": "Quel jour célèbre-t-on la Journée internationale des droits des femmes ?",
+   "answer": "8 mars",
+   "accept": [
+    "huit mars"
+   ],
+   "choices": [
+    "1er mai",
+    "25 novembre",
+    "8 mai"
+   ],
+   "explanation": "L'ONU a officialisé cette journée en 1977.",
+   "wikipedia": "Journée internationale des femmes"
+  },
+  {
+   "id": "societe-b036",
+   "difficulty": 1,
+   "question": "Quelle fête célèbre-t-on le 1er mai dans de nombreux pays du monde ?",
+   "answer": "fête du Travail",
+   "accept": [
+    "Travail",
+    "fête des travailleurs"
+   ],
+   "choices": [
+    "fête de la Victoire",
+    "fête de la Musique",
+    "fête de l'Europe"
+   ],
+   "explanation": "Les Américains et les Canadiens, eux, fêtent le travail le premier lundi de septembre.",
+   "wikipedia": "Fête du Travail"
+  },
+  {
+   "id": "societe-b037",
+   "difficulty": 1,
+   "question": "Quelle princesse britannique s'est engagée contre les mines antipersonnel ?",
+   "answer": "Diana",
+   "accept": [
+    "Lady Di",
+    "Lady Diana",
+    "Diana Spencer"
+   ],
+   "choices": [
+    "Anne",
+    "Margaret",
+    "Kate"
+   ],
+   "explanation": "En 1997, elle a traversé devant les caméras un champ de mines en cours de déminage, en Angola.",
+   "wikipedia": "Diana Spencer"
+  },
+  {
+   "id": "societe-b039",
+   "difficulty": 3,
+   "question": "Dans quelle ville japonaise a été signé en 1997 un célèbre protocole sur le climat ?",
+   "answer": "Kyoto",
+   "accept": [
+    "Kyōto"
+   ],
+   "choices": [
+    "Tokyo",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "explanation": "Le protocole n'est entré en vigueur qu'en 2005, huit ans après sa signature.",
+   "wikipedia": "Protocole de Kyoto"
+  },
+  {
+   "id": "societe-b040",
+   "difficulty": 3,
+   "question": "Les branches de quel arbre entourent le globe sur le drapeau de l'ONU ?",
+   "answer": "olivier",
+   "accept": [],
+   "choices": [
+    "laurier",
+    "chêne",
+    "palmier"
+   ],
+   "explanation": "La carte du monde y est vue depuis le pôle Nord.",
+   "wikipedia": "Drapeau des Nations unies"
+  },
+  {
+   "id": "societe-b041",
+   "difficulty": 3,
+   "question": "Comment appelait-on les militantes britanniques qui réclamaient le droit de vote des femmes ?",
+   "answer": "suffragettes",
+   "accept": [
+    "suffragette"
+   ],
+   "choices": [
+    "amazones",
+    "pétroleuses",
+    "garçonnes"
+   ],
+   "explanation": "Le mot venait de la presse : le suffixe « -ette » servait à rabaisser ces femmes et leur combat.",
+   "wikipedia": "Suffragette"
+  },
+  {
+   "id": "societe-b043",
+   "difficulty": 2,
+   "question": "Quel explosif a fait la fortune d'Alfred Nobel ?",
+   "answer": "dynamite",
+   "accept": [],
+   "choices": [
+    "TNT",
+    "poudre à canon",
+    "plastic"
+   ],
+   "explanation": "Par testament, il a consacré sa fortune à la création des prix qui portent son nom.",
+   "wikipedia": "Alfred Nobel"
+  },
+  {
+   "id": "societe-b045",
+   "difficulty": 3,
+   "question": "Quel écrivain français a refusé le prix Nobel de littérature en 1964 ?",
+   "answer": "Sartre",
+   "accept": [
+    "Jean-Paul Sartre"
+   ],
+   "choices": [
+    "Camus",
+    "Malraux",
+    "Gide"
+   ],
+   "explanation": "Il expliquait qu'un écrivain ne devait pas se laisser transformer en institution.",
+   "wikipedia": "Jean-Paul Sartre"
+  },
+  {
+   "id": "societe-b046",
+   "difficulty": 3,
+   "question": "Quelle jeune Pakistanaise a reçu le prix Nobel de la paix à 17 ans ?",
+   "answer": "Malala",
+   "accept": [
+    "Malala Yousafzai",
+    "Yousafzai"
+   ],
+   "choices": [
+    "Greta Thunberg",
+    "Benazir Bhutto",
+    "Aung San Suu Kyi"
+   ],
+   "explanation": "Elle reste la plus jeune lauréate de l'histoire des prix Nobel.",
+   "wikipedia": "Malala Yousafzai"
+  },
+  {
+   "id": "societe-b048",
+   "difficulty": 1,
+   "question": "Quel pays est dirigé par la famille Kim depuis 1948 ?",
+   "answer": "Corée du Nord",
+   "accept": [],
+   "choices": [
+    "Chine",
+    "Vietnam",
+    "Corée du Sud"
+   ],
+   "explanation": "Trois générations s'y sont succédé : le grand-père, le fils et le petit-fils.",
+   "wikipedia": "Corée du Nord"
+  },
+  {
+   "id": "societe-b051",
+   "difficulty": 1,
+   "question": "Quel titre porte le souverain du Japon ?",
+   "answer": "empereur",
+   "accept": [],
+   "choices": [
+    "shogun",
+    "roi",
+    "samouraï"
+   ],
+   "explanation": "Selon la légende, le premier empereur descendait d'Amaterasu, la déesse du Soleil.",
+   "wikipedia": "Empereur du Japon"
+  },
+  {
+   "id": "societe-b052",
+   "difficulty": 2,
+   "question": "Quel titre porte le chef du gouvernement en Allemagne ?",
+   "answer": "chancelier",
+   "accept": [
+    "chancelière",
+    "chancelier fédéral"
+   ],
+   "choices": [
+    "président",
+    "Premier ministre",
+    "kaiser"
+   ],
+   "explanation": "Il est élu par les députés du Bundestag, et non directement par les citoyens.",
+   "wikipedia": "Chancelier fédéral d'Allemagne"
+  },
+  {
+   "id": "societe-b054",
+   "difficulty": 1,
+   "question": "Quelle principauté européenne est dirigée par la famille Grimaldi ?",
+   "answer": "Monaco",
+   "accept": [],
+   "choices": [
+    "Andorre",
+    "Liechtenstein",
+    "Luxembourg"
+   ],
+   "explanation": "Selon la légende, le premier Grimaldi s'est emparé du Rocher en 1297 déguisé en moine.",
+   "wikipedia": "Maison Grimaldi"
+  },
+  {
+   "id": "societe-b055",
+   "difficulty": 2,
+   "question": "Quel petit pays des Pyrénées a pour coprince le président français ?",
+   "answer": "Andorre",
+   "accept": [],
+   "choices": [
+    "Monaco",
+    "Liechtenstein",
+    "Saint-Marin"
+   ],
+   "explanation": "L'autre coprince est un évêque espagnol, celui de la Seu d'Urgell.",
+   "wikipedia": "Andorre"
+  },
+  {
+   "id": "societe-b056",
+   "difficulty": 1,
+   "question": "Dans quel bâtiment de Washington vit le président des États-Unis ?",
+   "answer": "Maison-Blanche",
+   "accept": [
+    "Maison Blanche",
+    "White House"
+   ],
+   "choices": [
+    "Capitole",
+    "Pentagone",
+    "Fort Knox"
+   ],
+   "explanation": "Les Britanniques l'ont incendiée en 1814, et il a fallu la reconstruire.",
+   "wikipedia": "Maison-Blanche"
+  },
+  {
+   "id": "societe-b057",
+   "difficulty": 1,
+   "question": "Quelle forme a donné son nom au bureau du président américain ?",
+   "answer": "ovale",
+   "accept": [
+    "oval"
+   ],
+   "choices": [
+    "ronde",
+    "carrée",
+    "octogonale"
+   ],
+   "explanation": "Chaque nouveau président choisit la décoration du Bureau ovale : tapis, rideaux, tableaux.",
+   "wikipedia": "Bureau ovale"
+  },
+  {
+   "id": "societe-b058",
+   "difficulty": 1,
+   "question": "Quel bâtiment à cinq côtés abrite le ministère américain de la Défense ?",
+   "answer": "Pentagone",
+   "accept": [
+    "le Pentagone"
+   ],
+   "choices": [
+    "Capitole",
+    "Fort Knox",
+    "Maison-Blanche"
+   ],
+   "explanation": "C'est l'un des plus grands immeubles de bureaux du monde.",
+   "wikipedia": "Pentagone (États-Unis)"
+  },
+  {
+   "id": "societe-b059",
+   "difficulty": 3,
+   "question": "Quel animal est le symbole du Parti républicain américain ?",
+   "answer": "éléphant",
+   "accept": [
+    "elephant"
+   ],
+   "choices": [
+    "âne",
+    "aigle",
+    "bison"
+   ],
+   "explanation": "L'âne, lui, est le symbole du camp d'en face : le Parti démocrate.",
+   "wikipedia": "Parti républicain (États-Unis)"
+  },
+  {
+   "id": "societe-b060",
+   "difficulty": 2,
+   "question": "Dans quelle rue de Londres réside le Premier ministre britannique ?",
+   "answer": "Downing Street",
+   "accept": [
+    "10 Downing Street"
+   ],
+   "choices": [
+    "Baker Street",
+    "Abbey Road",
+    "Oxford Street"
+   ],
+   "explanation": "Avec sa simple porte noire, c'est l'une des adresses les plus célèbres de Londres.",
+   "wikipedia": "10 Downing Street"
+  },
+  {
+   "id": "societe-b063",
+   "difficulty": 1,
+   "question": "Quel pays est surnommé l'Empire du Milieu ?",
+   "answer": "Chine",
+   "accept": [],
+   "choices": [
+    "Japon",
+    "Inde",
+    "Mongolie"
+   ],
+   "explanation": "En chinois, le pays s'appelle Zhongguo, c'est-à-dire « le pays du milieu ».",
+   "wikipedia": "Chine"
+  },
+  {
+   "id": "societe-b064",
+   "difficulty": 1,
+   "question": "Dans quel pays les talibans ont-ils pris le pouvoir ?",
+   "answer": "Afghanistan",
+   "accept": [],
+   "choices": [
+    "Pakistan",
+    "Iran",
+    "Irak"
+   ],
+   "explanation": "Le mot « taliban » signifie « étudiants » en religion.",
+   "wikipedia": "Talibans"
+  },
+  {
+   "id": "societe-b065",
+   "difficulty": 2,
+   "question": "Quel territoire le Royaume-Uni a-t-il rendu à la Chine en 1997 ?",
+   "answer": "Hong Kong",
+   "accept": [
+    "Hongkong",
+    "Hong-Kong"
+   ],
+   "choices": [
+    "Macao",
+    "Taïwan",
+    "Singapour"
+   ],
+   "explanation": "Le territoire a gardé sa propre monnaie, le dollar de Hong Kong, et l'on y roule toujours à gauche.",
+   "wikipedia": "Hong Kong"
+  },
+  {
+   "id": "societe-b066",
+   "difficulty": 1,
+   "question": "Quel pays d'Europe a été réunifié en 1990 ?",
+   "answer": "Allemagne",
+   "accept": [],
+   "choices": [
+    "Yougoslavie",
+    "Pologne",
+    "Tchécoslovaquie"
+   ],
+   "explanation": "La réunification est fêtée chaque 3 octobre : c'est la fête nationale allemande.",
+   "wikipedia": "Réunification allemande"
+  },
+  {
+   "id": "societe-b067",
+   "difficulty": 2,
+   "question": "Quel pays s'appelait autrefois la Perse ?",
+   "answer": "Iran",
+   "accept": [],
+   "choices": [
+    "Irak",
+    "Turquie",
+    "Syrie"
+   ],
+   "explanation": "Le pays a demandé en 1935 à être appelé Iran par le reste du monde.",
+   "wikipedia": "Iran"
+  },
+  {
+   "id": "societe-b068",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on, d'un mot allemand, un coup d'État mené par des militaires ?",
+   "answer": "putsch",
+   "accept": [],
+   "choices": [
+    "blitz",
+    "diktat",
+    "krach"
+   ],
+   "explanation": "Le mot vient du suisse allemand, où il signifiait « coup » ou « choc ».",
+   "wikipedia": "Coup d'État"
+  },
+  {
+   "id": "societe-b071",
+   "difficulty": 2,
+   "question": "Comment surnomme-t-on le drapeau du Royaume-Uni ?",
+   "answer": "Union Jack",
+   "accept": [],
+   "choices": [
+    "Stars and Stripes",
+    "Old Glory",
+    "Jolly Roger"
+   ],
+   "explanation": "Il superpose les croix de l'Angleterre, de l'Écosse et de l'Irlande.",
+   "wikipedia": "Drapeau du Royaume-Uni"
+  },
+  {
+   "id": "societe-b075",
+   "difficulty": 3,
+   "question": "Quel animal fabuleux, tout rouge, orne le drapeau du pays de Galles ?",
+   "answer": "dragon",
+   "accept": [],
+   "choices": [
+    "licorne",
+    "griffon",
+    "phénix"
+   ],
+   "explanation": "Ce drapeau n'est officiel que depuis 1959, mais le dragon est lié au pays depuis des siècles.",
+   "wikipedia": "Drapeau du pays de Galles"
+  },
+  {
+   "id": "societe-b076",
+   "difficulty": 1,
+   "question": "Quel outil croisait le marteau sur le drapeau de l'URSS ?",
+   "answer": "faucille",
+   "accept": [],
+   "choices": [
+    "enclume",
+    "fourche",
+    "pioche"
+   ],
+   "explanation": "Le marteau représentait les ouvriers et la faucille les paysans.",
+   "wikipedia": "Drapeau de l'Union des républiques socialistes soviétiques"
+  },
+  {
+   "id": "societe-b077",
+   "difficulty": 1,
+   "question": "De quelle couleur est le drapeau que l'on agite pour se rendre ?",
+   "answer": "blanc",
+   "accept": [
+    "blanche"
+   ],
+   "choices": [
+    "rouge",
+    "noir",
+    "jaune"
+   ],
+   "explanation": "Depuis 1899, la convention de La Haye protège celui qui le porte : on ne lui tire pas dessus.",
+   "wikipedia": "Drapeau blanc"
+  },
+  {
+   "id": "societe-b078",
+   "difficulty": 2,
+   "question": "Sur le drapeau de quel pays lit-on la devise « Ordem e Progresso » ?",
+   "answer": "Brésil",
+   "accept": [
+    "Bresil"
+   ],
+   "choices": [
+    "Portugal",
+    "Angola",
+    "Argentine"
+   ],
+   "explanation": "Les étoiles du globe bleu représentent le ciel de Rio de Janeiro.",
+   "wikipedia": "Drapeau du Brésil"
+  },
+  {
+   "id": "societe-b080",
+   "difficulty": 2,
+   "question": "Quel pays a pour hymne national La Brabançonne ?",
+   "answer": "Belgique",
+   "accept": [],
+   "choices": [
+    "Pays-Bas",
+    "Luxembourg",
+    "Suisse"
+   ],
+   "explanation": "Son nom vient du Brabant, la région de Bruxelles.",
+   "wikipedia": "La Brabançonne"
+  },
+  {
+   "id": "societe-b082",
+   "difficulty": 2,
+   "question": "Quelle monnaie l'Espagne utilisait-elle avant l'euro ?",
+   "answer": "peseta",
+   "accept": [
+    "pesetas"
+   ],
+   "choices": [
+    "peso",
+    "lire",
+    "escudo"
+   ],
+   "explanation": "Son nom viendrait d'un mot catalan qui signifie « petite pièce ».",
+   "wikipedia": "Peseta espagnole"
+  },
+  {
+   "id": "societe-b083",
+   "difficulty": 3,
+   "question": "Quelle monnaie, née dans l'Antiquité, la Grèce a-t-elle abandonnée pour l'euro ?",
+   "answer": "drachme",
+   "accept": [
+    "drachmes"
+   ],
+   "choices": [
+    "sesterce",
+    "denier",
+    "lire"
+   ],
+   "explanation": "Son nom signifiait « poignée pleine », et il fallait six oboles pour faire une drachme.",
+   "wikipedia": "Drachme (Grèce antique)"
+  },
+  {
+   "id": "societe-b084",
+   "difficulty": 2,
+   "question": "Quelle est la monnaie de la Russie ?",
+   "answer": "rouble",
+   "accept": [],
+   "choices": [
+    "zloty",
+    "couronne",
+    "mark"
+   ],
+   "explanation": "Un rouble est divisé en cent kopecks.",
+   "wikipedia": "Rouble russe"
+  },
+  {
+   "id": "societe-b085",
+   "difficulty": 3,
+   "question": "Quelle est la monnaie de la Chine ?",
+   "answer": "yuan",
+   "accept": [
+    "renminbi"
+   ],
+   "choices": [
+    "yen",
+    "won",
+    "dong"
+   ],
+   "explanation": "Son nom officiel, renminbi, signifie « monnaie du peuple ».",
+   "wikipedia": "Yuan"
+  },
+  {
+   "id": "societe-b086",
+   "difficulty": 2,
+   "question": "Quelle est la monnaie de l'Inde ?",
+   "answer": "roupie",
+   "accept": [
+    "roupie indienne"
+   ],
+   "choices": [
+    "dinar",
+    "rial",
+    "baht"
+   ],
+   "explanation": "Le mot vient du sanskrit et désigne l'argent, le métal.",
+   "wikipedia": "Roupie indienne"
+  },
+  {
+   "id": "societe-b087",
+   "difficulty": 2,
+   "question": "Quelle monnaie utilise-t-on au Maroc ?",
+   "answer": "dirham",
+   "accept": [],
+   "choices": [
+    "dinar",
+    "livre",
+    "franc"
+   ],
+   "explanation": "Son nom vient de la drachme, la monnaie des Grecs de l'Antiquité.",
+   "wikipedia": "Dirham marocain"
+  },
+  {
+   "id": "societe-b088",
+   "difficulty": 3,
+   "question": "Quelle monnaie porte le même nom en Suède, en Norvège et au Danemark ?",
+   "answer": "couronne",
+   "accept": [],
+   "choices": [
+    "mark",
+    "florin",
+    "thaler"
+   ],
+   "explanation": "Les trois pays ont même partagé une union monétaire, de 1873 à la Première Guerre mondiale.",
+   "wikipedia": "Union monétaire scandinave"
+  },
+  {
+   "id": "societe-b089",
+   "difficulty": 1,
+   "question": "Quelle monnaie virtuelle, créée en 2009, est la plus connue au monde ?",
+   "answer": "bitcoin",
+   "accept": [],
+   "choices": [
+    "ethereum",
+    "dogecoin",
+    "PayPal"
+   ],
+   "explanation": "Son créateur se cache derrière le pseudonyme de Satoshi Nakamoto, et personne ne connaît sa véritable identité.",
+   "wikipedia": "Bitcoin"
+  },
+  {
+   "id": "societe-b091",
+   "difficulty": 1,
+   "question": "Sur les billets de quel pays lit-on « In God We Trust » ?",
+   "answer": "États-Unis",
+   "accept": [
+    "USA",
+    "Etats-Unis",
+    "Amérique"
+   ],
+   "choices": [
+    "Royaume-Uni",
+    "Canada",
+    "Australie"
+   ],
+   "explanation": "Cette phrase est la devise officielle du pays depuis 1956.",
+   "wikipedia": "In God We Trust"
+  },
+  {
+   "id": "societe-b092",
+   "difficulty": 1,
+   "question": "Quel président américain a été assassiné à Dallas en 1963 ?",
+   "answer": "Kennedy",
+   "accept": [
+    "John Kennedy",
+    "John Fitzgerald Kennedy",
+    "JFK"
+   ],
+   "choices": [
+    "Lincoln",
+    "Nixon",
+    "Roosevelt"
+   ],
+   "explanation": "Il reste le plus jeune président jamais élu aux États-Unis.",
+   "wikipedia": "John Fitzgerald Kennedy"
+  },
+  {
+   "id": "societe-b093",
+   "difficulty": 1,
+   "question": "Qui a été le premier président noir des États-Unis ?",
+   "answer": "Obama",
+   "accept": [
+    "Barack Obama"
+   ],
+   "choices": [
+    "Martin Luther King",
+    "Colin Powell",
+    "Jesse Jackson"
+   ],
+   "explanation": "Né à Hawaï, il a reçu le prix Nobel de la paix dès 2009.",
+   "wikipedia": "Barack Obama"
+  },
+  {
+   "id": "societe-b094",
+   "difficulty": 1,
+   "question": "Quel dirigeant sud-africain a passé 27 ans en prison avant de devenir président ?",
+   "answer": "Mandela",
+   "accept": [
+    "Nelson Mandela"
+   ],
+   "choices": [
+    "Desmond Tutu",
+    "Gandhi",
+    "Kofi Annan"
+   ],
+   "explanation": "Les Sud-Africains le surnomment affectueusement Madiba, le nom de son clan.",
+   "wikipedia": "Nelson Mandela"
+  },
+  {
+   "id": "societe-b097",
+   "difficulty": 1,
+   "question": "Quelle reine a régné 70 ans sur le Royaume-Uni ?",
+   "answer": "Élisabeth II",
+   "accept": [
+    "Elizabeth II",
+    "Elisabeth 2",
+    "Élisabeth 2",
+    "Elizabeth 2",
+    "Elisabeth II"
+   ],
+   "choices": [
+    "Victoria",
+    "Élisabeth Ire",
+    "Marie Stuart"
+   ],
+   "explanation": "Elle a vu se succéder quinze Premiers ministres, de Churchill à Liz Truss.",
+   "wikipedia": "Élisabeth II"
+  },
+  {
+   "id": "societe-b099",
+   "difficulty": 3,
+   "question": "Quel pays nordique a un drapeau rouge frappé d'une croix blanche ?",
+   "answer": "Danemark",
+   "accept": [],
+   "choices": [
+    "Norvège",
+    "Suède",
+    "Finlande"
+   ],
+   "explanation": "Selon la légende, ce drapeau serait tombé du ciel pendant une bataille, en 1219.",
+   "wikipedia": "Drapeau du Danemark"
+  },
+  {
+   "id": "societe-b100",
+   "difficulty": 3,
+   "question": "Quel président américain figure sur le billet d'un dollar ?",
+   "answer": "George Washington",
+   "accept": [
+    "Washington"
+   ],
+   "choices": [
+    "Abraham Lincoln",
+    "Benjamin Franklin",
+    "Thomas Jefferson"
+   ],
+   "explanation": "Benjamin Franklin, qui orne le billet de 100 dollars, n'a pourtant jamais été président.",
+   "wikipedia": "Billet de 1 dollar américain"
+  },
+  {
+   "id": "societe-b101",
+   "difficulty": 3,
+   "question": "Quelle ville était la capitale de l'Allemagne de l'Ouest ?",
+   "answer": "Bonn",
+   "accept": [],
+   "choices": [
+    "Francfort",
+    "Munich",
+    "Hambourg"
+   ],
+   "explanation": "Bonn est aussi la ville natale de Beethoven.",
+   "wikipedia": "Bonn"
+  },
+  {
+   "id": "societe-b104",
+   "difficulty": 2,
+   "question": "Quel dirigeant russe, embaumé, repose dans un mausolée sur la place Rouge ?",
+   "answer": "Lénine",
+   "accept": [
+    "Lenine"
+   ],
+   "choices": [
+    "Staline",
+    "Trotski",
+    "Gorbatchev"
+   ],
+   "explanation": "Son corps y est exposé au public depuis sa mort, en 1924.",
+   "wikipedia": "Mausolée de Lénine"
+  },
+  {
+   "id": "societe-b105",
+   "difficulty": 2,
+   "question": "Quel nom porte l'avion du président des États-Unis ?",
+   "answer": "Air Force One",
+   "accept": [],
+   "choices": [
+    "Marine One",
+    "Eagle One",
+    "America One"
+   ],
+   "explanation": "C'est en réalité un indicatif radio : il désigne n'importe quel avion de l'armée de l'air où le président se trouve.",
+   "wikipedia": "Air Force One"
+  },
+  {
+   "id": "societe-b106",
+   "difficulty": 2,
+   "question": "Combien d'années dure le mandat du président des États-Unis ?",
+   "answer": "4",
+   "accept": [
+    "quatre",
+    "4 ans",
+    "quatre ans"
+   ],
+   "choices": [
+    "5",
+    "6",
+    "7"
+   ],
+   "explanation": "La Constitution interdit d'être élu plus de deux fois.",
+   "wikipedia": "Président des États-Unis"
+  },
+  {
+   "id": "societe-c001",
+   "difficulty": 1,
+   "question": "Dans quel pays est née la marque de meubles Ikea ?",
+   "answer": "Suède",
+   "accept": [],
+   "choices": [
+    "Danemark",
+    "Norvège",
+    "Finlande"
+   ],
+   "explanation": "Le nom Ikea réunit les initiales du fondateur, Ingvar Kamprad, de sa ferme Elmtaryd et de son village Agunnaryd.",
+   "wikipedia": "Ikea"
+  },
+  {
+   "id": "societe-c002",
+   "difficulty": 1,
+   "question": "Quel animal cabré orne le logo de Ferrari ?",
+   "answer": "cheval",
+   "accept": [
+    "cheval cabré",
+    "étalon"
+   ],
+   "choices": [
+    "taureau",
+    "lion",
+    "cerf"
+   ],
+   "explanation": "Ce cheval cabré était peint sur l'avion de Francesco Baracca, as italien de la Première Guerre mondiale.",
+   "wikipedia": "Ferrari (entreprise)"
+  },
+  {
+   "id": "societe-c003",
+   "difficulty": 2,
+   "question": "Quel animal figure sur le logo de Lamborghini ?",
+   "answer": "taureau",
+   "accept": [],
+   "choices": [
+    "cheval",
+    "bélier",
+    "lion"
+   ],
+   "explanation": "Ferruccio Lamborghini, qui fabriquait d'abord des tracteurs, était né sous le signe du Taureau.",
+   "wikipedia": "Lamborghini"
+  },
+  {
+   "id": "societe-c004",
+   "difficulty": 1,
+   "question": "Quelle marque de sport a pour slogan « Just Do It » ?",
+   "answer": "Nike",
+   "accept": [],
+   "choices": [
+    "Adidas",
+    "Reebok",
+    "Puma"
+   ],
+   "explanation": "Nike porte le nom de la déesse grecque de la victoire, Niké.",
+   "wikipedia": "Nike"
+  },
+  {
+   "id": "societe-c005",
+   "difficulty": 3,
+   "question": "Quelle marque de sport a été fondée par le frère du créateur d'Adidas ?",
+   "answer": "Puma",
+   "accept": [],
+   "choices": [
+    "Nike",
+    "Reebok",
+    "Le Coq sportif"
+   ],
+   "explanation": "Fâchés, les frères Adolf et Rudolf Dassler ont installé leurs usines rivales dans la même petite ville allemande.",
+   "wikipedia": "Puma (entreprise)"
+  },
+  {
+   "id": "societe-c006",
+   "difficulty": 1,
+   "question": "Quel fabricant de pneus publie un célèbre guide rouge des restaurants ?",
+   "answer": "Michelin",
+   "accept": [],
+   "choices": [
+    "Goodyear",
+    "Pirelli",
+    "Dunlop"
+   ],
+   "explanation": "Le premier guide Michelin, en 1900, était offert aux automobilistes pour les inciter à rouler… et à user leurs pneus.",
+   "wikipedia": "Guide Michelin"
+  },
+  {
+   "id": "societe-c007",
+   "difficulty": 1,
+   "question": "Quelle marque de voitures a pour logo un losange ?",
+   "answer": "Renault",
+   "accept": [],
+   "choices": [
+    "Citroën",
+    "Peugeot",
+    "Dacia"
+   ],
+   "explanation": "L'entreprise a été fondée en 1899 par Louis Renault et ses frères, à Boulogne-Billancourt.",
+   "wikipedia": "Renault Group"
+  },
+  {
+   "id": "societe-c008",
+   "difficulty": 1,
+   "question": "Quel constructeur français a pour logo deux chevrons ?",
+   "answer": "Citroën",
+   "accept": [
+    "Citroen"
+   ],
+   "choices": [
+    "Renault",
+    "Peugeot",
+    "Simca"
+   ],
+   "explanation": "Les chevrons rappellent les engrenages à dents en forme de V qu'André Citroën fabriquait avant ses voitures.",
+   "wikipedia": "Citroën"
+  },
+  {
+   "id": "societe-c009",
+   "difficulty": 2,
+   "question": "Combien d'anneaux compte le logo d'Audi ?",
+   "answer": "quatre",
+   "accept": [
+    "4"
+   ],
+   "choices": [
+    "trois",
+    "cinq",
+    "six"
+   ],
+   "explanation": "Chaque anneau représente l'une des quatre marques allemandes qui se sont unies en 1932.",
+   "wikipedia": "Audi"
+  },
+  {
+   "id": "societe-c010",
+   "difficulty": 3,
+   "question": "Que signifie « Volkswagen » en allemand ?",
+   "answer": "voiture du peuple",
+   "accept": [
+    "la voiture du peuple",
+    "voiture populaire"
+   ],
+   "choices": [
+    "voiture rapide",
+    "voiture de ville",
+    "voiture du futur"
+   ],
+   "explanation": "Son modèle le plus célèbre, la Coccinelle, a été dessiné par Ferdinand Porsche.",
+   "wikipedia": "Volkswagen"
+  },
+  {
+   "id": "societe-c011",
+   "difficulty": 1,
+   "question": "Quel félin donne son nom à une marque britannique de voitures de luxe ?",
+   "answer": "jaguar",
+   "accept": [],
+   "choices": [
+    "puma",
+    "panthère",
+    "lynx"
+   ],
+   "explanation": "Un jaguar bondissant a longtemps orné le capot de ces voitures anglaises.",
+   "wikipedia": "Jaguar (entreprise)"
+  },
+  {
+   "id": "societe-c012",
+   "difficulty": 1,
+   "question": "Dans quel pays est née la marque Toyota ?",
+   "answer": "Japon",
+   "accept": [],
+   "choices": [
+    "Corée du Sud",
+    "Chine",
+    "États-Unis"
+   ],
+   "explanation": "Avant de construire des voitures, la famille Toyoda fabriquait des métiers à tisser.",
+   "wikipedia": "Toyota"
+  },
+  {
+   "id": "societe-c013",
+   "difficulty": 2,
+   "question": "Dans quel pays est née la marque Samsung ?",
+   "answer": "Corée du Sud",
+   "accept": [
+    "Corée"
+   ],
+   "choices": [
+    "Japon",
+    "Chine",
+    "Taïwan"
+   ],
+   "explanation": "En coréen, Samsung signifie « trois étoiles ».",
+   "wikipedia": "Groupe Samsung"
+  },
+  {
+   "id": "societe-c014",
+   "difficulty": 1,
+   "question": "Quelle enseigne de supermarchés a pour emblème les Mousquetaires ?",
+   "answer": "Intermarché",
+   "accept": [
+    "Intermarche"
+   ],
+   "choices": [
+    "Leclerc",
+    "Carrefour",
+    "Super U"
+   ],
+   "explanation": "L'enseigne appartient au Groupement Mousquetaires, fondé en 1969 par d'anciens adhérents de Leclerc.",
+   "wikipedia": "Intermarché"
+  },
+  {
+   "id": "societe-c024",
+   "difficulty": 1,
+   "question": "Dans une entreprise, que signifient les lettres « RH » ?",
+   "answer": "ressources humaines",
+   "accept": [],
+   "choices": [
+    "relations humaines",
+    "responsable hiérarchique",
+    "recrutement et horaires"
+   ],
+   "explanation": "Le service des ressources humaines s'appelait autrefois « le service du personnel ».",
+   "wikipedia": "Gestion des ressources humaines"
+  },
+  {
+   "id": "societe-c025",
+   "difficulty": 1,
+   "question": "Que signifie le « C » de KFC ?",
+   "answer": "chicken",
+   "accept": [
+    "poulet"
+   ],
+   "choices": [
+    "cheese",
+    "cuisine",
+    "company"
+   ],
+   "explanation": "KFC signifie « Kentucky Fried Chicken » : le poulet frit du Kentucky.",
+   "wikipedia": "Kentucky Fried Chicken"
+  },
+  {
+   "id": "societe-c026",
+   "difficulty": 2,
+   "question": "Combien d'entreprises composent le CAC, l'indice phare de la Bourse de Paris ?",
+   "answer": "40",
+   "accept": [
+    "quarante"
+   ],
+   "choices": [
+    "30",
+    "50",
+    "100"
+   ],
+   "explanation": "Le CAC 40 a été créé à la fin de 1987 avec une valeur de départ de 1 000 points.",
+   "wikipedia": "CAC 40"
+  },
+  {
+   "id": "societe-c027",
+   "difficulty": 1,
+   "question": "Quelle monnaie utilisait la France avant l'euro ?",
+   "answer": "franc",
+   "accept": [
+    "franc français"
+   ],
+   "choices": [
+    "écu",
+    "livre",
+    "mark"
+   ],
+   "explanation": "Le premier franc a été frappé en 1360 pour payer la rançon du roi Jean le Bon, prisonnier des Anglais.",
+   "wikipedia": "Franc français"
+  },
+  {
+   "id": "societe-c028",
+   "difficulty": 2,
+   "question": "De quelle couleur est le billet de 20 euros ?",
+   "answer": "bleu",
+   "accept": [
+    "bleue"
+   ],
+   "choices": [
+    "rouge",
+    "vert",
+    "orange"
+   ],
+   "explanation": "Chaque billet en euros a sa couleur : gris pour 5, rouge pour 10, bleu pour 20, orange pour 50.",
+   "wikipedia": "Billets de banque en euro"
+  },
+  {
+   "id": "societe-c029",
+   "difficulty": 1,
+   "question": "Quelle est la valeur de la plus petite pièce en euros ?",
+   "answer": "1 centime",
+   "accept": [
+    "un centime",
+    "1 cent",
+    "0,01 euro"
+   ],
+   "choices": [
+    "2 centimes",
+    "5 centimes",
+    "10 centimes"
+   ],
+   "explanation": "Il existe huit pièces en euros, de 1 centime à 2 euros.",
+   "wikipedia": "Pièces en euro destinées à la circulation"
+  },
+  {
+   "id": "societe-c030",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la hausse générale des prix ?",
+   "answer": "inflation",
+   "accept": [],
+   "choices": [
+    "déflation",
+    "récession",
+    "dévaluation"
+   ],
+   "explanation": "Le contraire existe aussi : une baisse générale des prix s'appelle la déflation.",
+   "wikipedia": "Inflation"
+  },
+  {
+   "id": "societe-c031",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on la situation où une seule entreprise contrôle tout un marché ?",
+   "answer": "monopole",
+   "accept": [],
+   "choices": [
+    "cartel",
+    "franchise",
+    "faillite"
+   ],
+   "explanation": "Le jeu Monopoly en tire son nom : pour gagner, il faut ruiner tous les autres joueurs.",
+   "wikipedia": "Monopole"
+  },
+  {
+   "id": "societe-c032",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on la part des bénéfices versée aux actionnaires ?",
+   "answer": "dividende",
+   "accept": [
+    "dividendes"
+   ],
+   "choices": [
+    "intérêt",
+    "commission",
+    "prime"
+   ],
+   "explanation": "Le mot vient du latin : il signifie « ce qui doit être divisé ».",
+   "wikipedia": "Dividende"
+  },
+  {
+   "id": "societe-c034",
+   "difficulty": 2,
+   "question": "Quel impôt est prélevé directement sur le salaire depuis 2019 ?",
+   "answer": "impôt sur le revenu",
+   "accept": [
+    "revenu",
+    "impôt sur les revenus"
+   ],
+   "choices": [
+    "TVA",
+    "taxe d'habitation",
+    "taxe foncière"
+   ],
+   "explanation": "Avant 2019, on payait l'impôt sur ses revenus de l'année précédente.",
+   "wikipedia": "Impôt retenu à la source"
+  },
+  {
+   "id": "societe-c035",
+   "difficulty": 1,
+   "question": "Quelle banque a pour emblème un écureuil ?",
+   "answer": "Caisse d'Épargne",
+   "accept": [
+    "Caisse d'Epargne",
+    "Écureuil"
+   ],
+   "choices": [
+    "Crédit agricole",
+    "La Banque postale",
+    "Crédit mutuel"
+   ],
+   "explanation": "L'écureuil, qui fait des provisions de noisettes pour l'hiver, symbolise l'épargne.",
+   "wikipedia": "Caisse d'épargne (banque)"
+  },
+  {
+   "id": "societe-c036",
+   "difficulty": 2,
+   "question": "Quelle banque française est surnommée « la banque verte » ?",
+   "answer": "Crédit agricole",
+   "accept": [],
+   "choices": [
+    "Crédit mutuel",
+    "BNP Paribas",
+    "Société générale"
+   ],
+   "explanation": "Elle a été créée à la fin du XIXe siècle pour prêter de l'argent aux paysans.",
+   "wikipedia": "Crédit agricole"
+  },
+  {
+   "id": "societe-c037",
+   "difficulty": 2,
+   "question": "Que fabrique la Monnaie de Paris ?",
+   "answer": "pièces",
+   "accept": [
+    "pièces de monnaie",
+    "des pièces",
+    "monnaie"
+   ],
+   "choices": [
+    "billets",
+    "timbres",
+    "chéquiers"
+   ],
+   "explanation": "Fondée en 864, la Monnaie de Paris est la plus ancienne institution de France encore en activité.",
+   "wikipedia": "Monnaie de Paris"
+  },
+  {
+   "id": "societe-c038",
+   "difficulty": 1,
+   "question": "Combien de chiffres compte le code secret d'une carte bancaire ?",
+   "answer": "quatre",
+   "accept": [
+    "4"
+   ],
+   "choices": [
+    "trois",
+    "cinq",
+    "six"
+   ],
+   "explanation": "La carte à puce a été inventée en France dans les années 1970 par Roland Moreno.",
+   "wikipedia": "Carte de paiement"
+  },
+  {
+   "id": "societe-c039",
+   "difficulty": 1,
+   "question": "Quel objet, souvent en forme de cochon, sert à garder ses économies ?",
+   "answer": "tirelire",
+   "accept": [],
+   "choices": [
+    "coffre-fort",
+    "bourse",
+    "porte-monnaie"
+   ],
+   "explanation": "Le cochon est un symbole d'abondance : autrefois, en élever un assurait de la viande pour tout l'hiver.",
+   "wikipedia": "Tirelire"
+  },
+  {
+   "id": "societe-c040",
+   "difficulty": 2,
+   "question": "En quel métal sont les lingots gardés à Fort Knox ?",
+   "answer": "or",
+   "accept": [],
+   "choices": [
+    "argent",
+    "platine",
+    "bronze"
+   ],
+   "explanation": "Fort Knox, dans le Kentucky, abrite une grande partie des réserves d'or des États-Unis.",
+   "wikipedia": "Fort Knox"
+  },
+  {
+   "id": "societe-c041",
+   "difficulty": 1,
+   "question": "Dans quel pays sont fabriquées les montres Rolex ?",
+   "answer": "Suisse",
+   "accept": [],
+   "choices": [
+    "Allemagne",
+    "France",
+    "Autriche"
+   ],
+   "explanation": "Rolex a pourtant été fondée à Londres, en 1905, avant de s'installer à Genève.",
+   "wikipedia": "Rolex"
+  },
+  {
+   "id": "societe-c042",
+   "difficulty": 1,
+   "question": "Combien de semaines de congés payés un salarié a-t-il par an en France ?",
+   "answer": "cinq",
+   "accept": [
+    "5"
+   ],
+   "choices": [
+    "quatre",
+    "six",
+    "trois"
+   ],
+   "explanation": "Les premiers congés payés, en 1936, duraient deux semaines.",
+   "wikipedia": "Congés payés"
+  },
+  {
+   "id": "societe-c043",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on l'arrêt collectif du travail pour protester ?",
+   "answer": "grève",
+   "accept": [],
+   "choices": [
+    "manifestation",
+    "boycott",
+    "pétition"
+   ],
+   "explanation": "Le mot vient de la place de Grève, à Paris, où les ouvriers sans travail attendaient l'embauche.",
+   "wikipedia": "Grève"
+  },
+  {
+   "id": "societe-c044",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on l'organisation qui défend les intérêts des salariés ?",
+   "answer": "syndicat",
+   "accept": [],
+   "choices": [
+    "patronat",
+    "comité",
+    "mutuelle"
+   ],
+   "explanation": "Les syndicats sont autorisés en France depuis 1884.",
+   "wikipedia": "Syndicat professionnel"
+  },
+  {
+   "id": "societe-c045",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la somme versée chaque mois au propriétaire de son logement ?",
+   "answer": "loyer",
+   "accept": [],
+   "choices": [
+    "caution",
+    "bail",
+    "charges"
+   ],
+   "explanation": "Le bail est le contrat signé entre le locataire et le propriétaire.",
+   "wikipedia": "Contrat de bail"
+  },
+  {
+   "id": "societe-c046",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la petite somme laissée au serveur en plus de l'addition ?",
+   "answer": "pourboire",
+   "accept": [],
+   "choices": [
+    "acompte",
+    "arrhes",
+    "supplément"
+   ],
+   "explanation": "Comme son nom l'indique, cet argent était donné à l'origine « pour boire » un verre.",
+   "wikipedia": "Pourboire"
+  },
+  {
+   "id": "societe-c047",
+   "difficulty": 1,
+   "question": "En anglais, comment appelle-t-on une jeune entreprise innovante ?",
+   "answer": "start-up",
+   "accept": [
+    "startup",
+    "start up",
+    "jeune pousse"
+   ],
+   "choices": [
+    "pop-up",
+    "check-up",
+    "back-up"
+   ],
+   "explanation": "Une start-up valorisée plus d'un milliard de dollars est surnommée une « licorne ».",
+   "wikipedia": "Start-up"
+  },
+  {
+   "id": "societe-c048",
+   "difficulty": 1,
+   "question": "Quel mode de transport partagé propose BlaBlaCar ?",
+   "answer": "covoiturage",
+   "accept": [],
+   "choices": [
+    "autopartage",
+    "taxi",
+    "location de vélos"
+   ],
+   "explanation": "Sur le site, chacun indique s'il est plutôt « Bla », « BlaBla » ou « BlaBlaBla », selon son envie de discuter.",
+   "wikipedia": "BlaBlaCar"
+  },
+  {
+   "id": "societe-c049",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le médecin spécialiste des yeux ?",
+   "answer": "ophtalmologue",
+   "accept": [
+    "ophtalmologiste",
+    "ophtalmo"
+   ],
+   "choices": [
+    "opticien",
+    "orthoptiste",
+    "orthophoniste"
+   ],
+   "explanation": "L'opticien, lui, n'est pas médecin : il fabrique et vend les lunettes.",
+   "wikipedia": "Ophtalmologie"
+  },
+  {
+   "id": "societe-c050",
+   "difficulty": 1,
+   "question": "Quel métier exerce un « toubib » ?",
+   "answer": "médecin",
+   "accept": [
+    "docteur"
+   ],
+   "choices": [
+    "infirmier",
+    "pharmacien",
+    "dentiste"
+   ],
+   "explanation": "« Toubib » vient d'un mot arabe rapporté d'Algérie par les soldats français.",
+   "wikipedia": "Médecin"
+  },
+  {
+   "id": "societe-c051",
+   "difficulty": 1,
+   "question": "Quel professionnel consulte-t-on pour rééduquer un genou après une entorse ?",
+   "answer": "kinésithérapeute",
+   "accept": [
+    "kiné",
+    "masseur-kinésithérapeute",
+    "kinesitherapeute"
+   ],
+   "choices": [
+    "podologue",
+    "rhumatologue",
+    "pédicure"
+   ],
+   "explanation": "Le mot vient du grec et signifie « soigner par le mouvement ».",
+   "wikipedia": "Kinésithérapie"
+  },
+  {
+   "id": "societe-c052",
+   "difficulty": 2,
+   "question": "Quel artisan ferre les chevaux ?",
+   "answer": "maréchal-ferrant",
+   "accept": [
+    "maréchal ferrant",
+    "marechal-ferrant"
+   ],
+   "choices": [
+    "forgeron",
+    "palefrenier",
+    "sellier"
+   ],
+   "explanation": "Les sabots d'un cheval poussent comme des ongles : il faut changer ses fers toutes les six à huit semaines.",
+   "wikipedia": "Maréchal-ferrant"
+  },
+  {
+   "id": "societe-c053",
+   "difficulty": 2,
+   "question": "Au restaurant, quel professionnel conseille les clients sur le choix du vin ?",
+   "answer": "sommelier",
+   "accept": [
+    "sommelière"
+   ],
+   "choices": [
+    "œnologue",
+    "caviste",
+    "maître d'hôtel"
+   ],
+   "explanation": "Au Moyen Âge, le sommelier était chargé des bêtes de somme qui transportaient les bagages.",
+   "wikipedia": "Sommelier"
+  },
+  {
+   "id": "societe-c054",
+   "difficulty": 2,
+   "question": "Dans quel métier appelle-t-on « nez » un créateur ?",
+   "answer": "parfumeur",
+   "accept": [
+    "parfumerie",
+    "parfum"
+   ],
+   "choices": [
+    "œnologue",
+    "cuisinier",
+    "fleuriste"
+   ],
+   "explanation": "Un « nez » peut reconnaître et mémoriser plusieurs milliers d'odeurs.",
+   "wikipedia": "Parfumeur"
+  },
+  {
+   "id": "societe-c055",
+   "difficulty": 1,
+   "question": "Quel professionnel plaide au tribunal pour défendre son client ?",
+   "answer": "avocat",
+   "accept": [],
+   "choices": [
+    "juge",
+    "procureur",
+    "greffier"
+   ],
+   "explanation": "Les avocats portent une robe noire, héritée de l'époque où beaucoup étaient des hommes d'Église.",
+   "wikipedia": "Avocat (métier)"
+  },
+  {
+   "id": "societe-c056",
+   "difficulty": 1,
+   "question": "Quel artisan pose et répare les toits ?",
+   "answer": "couvreur",
+   "accept": [],
+   "choices": [
+    "charpentier",
+    "maçon",
+    "ramoneur"
+   ],
+   "explanation": "Le charpentier, lui, construit l'ossature en bois sur laquelle le couvreur pose les tuiles ou les ardoises.",
+   "wikipedia": "Couvreur"
+  },
+  {
+   "id": "societe-c057",
+   "difficulty": 1,
+   "question": "Quel couvre-chef blanc porte traditionnellement un chef cuisinier ?",
+   "answer": "toque",
+   "accept": [],
+   "choices": [
+    "béret",
+    "calot",
+    "casquette"
+   ],
+   "explanation": "La haute toque blanche et plissée aurait été inventée en 1821 par le grand cuisinier Marie-Antoine Carême.",
+   "wikipedia": "Toque (couvre-chef)"
+  },
+  {
+   "id": "societe-c058",
+   "difficulty": 2,
+   "question": "Quelle chaîne de télévision française a été privatisée en 1987 ?",
+   "answer": "TF1",
+   "accept": [],
+   "choices": [
+    "Antenne 2",
+    "France 3",
+    "M6"
+   ],
+   "explanation": "C'est le groupe de construction Bouygues qui a racheté la première chaîne.",
+   "wikipedia": "TF1"
+  },
+  {
+   "id": "societe-c059",
+   "difficulty": 2,
+   "question": "Que signifient les lettres « TF » de TF1 ?",
+   "answer": "télévision française",
+   "accept": [
+    "télévision française 1"
+   ],
+   "choices": [
+    "télé France",
+    "télédiffusion de France",
+    "télévision familiale"
+   ],
+   "explanation": "TF1 est l'héritière de la toute première chaîne de télévision française, née dans les années 1930.",
+   "wikipedia": "TF1"
+  },
+  {
+   "id": "societe-c061",
+   "difficulty": 1,
+   "question": "Sous quel nom connaît-on aujourd'hui l'ancienne chaîne Antenne 2 ?",
+   "answer": "France 2",
+   "accept": [],
+   "choices": [
+    "France 3",
+    "France 5",
+    "TF1"
+   ],
+   "explanation": "Antenne 2 est devenue France 2 en 1992, en même temps que FR3 devenait France 3.",
+   "wikipedia": "France 2"
+  },
+  {
+   "id": "societe-c062",
+   "difficulty": 1,
+   "question": "Dans quel pays émet la BBC ?",
+   "answer": "Royaume-Uni",
+   "accept": [
+    "Angleterre",
+    "Grande-Bretagne"
+   ],
+   "choices": [
+    "États-Unis",
+    "Australie",
+    "Canada"
+   ],
+   "explanation": "Les Britanniques la surnomment familièrement « The Beeb ».",
+   "wikipedia": "BBC"
+  },
+  {
+   "id": "societe-c063",
+   "difficulty": 2,
+   "question": "Quelle chaîne américaine a été la première à diffuser de l'information 24 heures sur 24 ?",
+   "answer": "CNN",
+   "accept": [],
+   "choices": [
+    "Fox News",
+    "NBC",
+    "ABC"
+   ],
+   "explanation": "CNN a été lancée en 1980 à Atlanta, la ville du Coca-Cola.",
+   "wikipedia": "CNN"
+  },
+  {
+   "id": "societe-c064",
+   "difficulty": 1,
+   "question": "Quel est le grand quotidien sportif français ?",
+   "answer": "L'Équipe",
+   "accept": [
+    "Équipe",
+    "L'Equipe",
+    "Equipe"
+   ],
+   "choices": [
+    "France Football",
+    "Le Parisien",
+    "Midi olympique"
+   ],
+   "explanation": "Son ancêtre, le journal L'Auto, a créé le Tour de France en 1903.",
+   "wikipedia": "L'Équipe"
+  },
+  {
+   "id": "societe-c065",
+   "difficulty": 1,
+   "question": "Quel journal satirique paraît le mercredi avec un palmipède pour emblème ?",
+   "answer": "Le Canard enchaîné",
+   "accept": [
+    "Canard enchaîné",
+    "Canard enchaine",
+    "Le Canard"
+   ],
+   "choices": [
+    "Charlie Hebdo",
+    "Hara-Kiri",
+    "Le Gorafi"
+   ],
+   "explanation": "Le Canard enchaîné ne contient aucune publicité : il vit uniquement de ses ventes.",
+   "wikipedia": "Le Canard enchaîné"
+  },
+  {
+   "id": "societe-c066",
+   "difficulty": 1,
+   "question": "Quel hebdomadaire satirique a été visé par un attentat en janvier 2015 ?",
+   "answer": "Charlie Hebdo",
+   "accept": [
+    "Charlie"
+   ],
+   "choices": [
+    "Le Canard enchaîné",
+    "Le Monde",
+    "Libération"
+   ],
+   "explanation": "Son nom est un clin d'œil à Charlie Brown, le héros de la bande dessinée Peanuts.",
+   "wikipedia": "Charlie Hebdo"
+  },
+  {
+   "id": "societe-c067",
+   "difficulty": 3,
+   "question": "Quel quotidien français a été fondé en 1973 autour de Jean-Paul Sartre ?",
+   "answer": "Libération",
+   "accept": [
+    "Libé"
+   ],
+   "choices": [
+    "Le Monde",
+    "L'Humanité",
+    "Le Figaro"
+   ],
+   "explanation": "Ses lecteurs l'appellent simplement « Libé ».",
+   "wikipedia": "Libération (journal)"
+  },
+  {
+   "id": "societe-c068",
+   "difficulty": 3,
+   "question": "Quel quotidien français porte le nom d'un personnage de Beaumarchais ?",
+   "answer": "Le Figaro",
+   "accept": [
+    "Figaro"
+   ],
+   "choices": [
+    "Le Monde",
+    "Le Parisien",
+    "L'Aurore"
+   ],
+   "explanation": "Fondé en 1826, Le Figaro est le plus ancien quotidien français encore publié.",
+   "wikipedia": "Le Figaro"
+  },
+  {
+   "id": "societe-c069",
+   "difficulty": 3,
+   "question": "Quel grand quotidien français paraît l'après-midi, daté du lendemain ?",
+   "answer": "Le Monde",
+   "accept": [
+    "Monde"
+   ],
+   "choices": [
+    "Le Figaro",
+    "Libération",
+    "Les Échos"
+   ],
+   "explanation": "Le Monde a été fondé en 1944, à la Libération, par Hubert Beuve-Méry.",
+   "wikipedia": "Le Monde"
+  },
+  {
+   "id": "societe-c072",
+   "difficulty": 3,
+   "question": "Quel magazine américain désigne chaque année sa « personnalité de l'année » ?",
+   "answer": "Time",
+   "accept": [
+    "Time Magazine"
+   ],
+   "choices": [
+    "Newsweek",
+    "Forbes",
+    "Life"
+   ],
+   "explanation": "En 2006, la personnalité de l'année était « You » : vous, les internautes.",
+   "wikipedia": "Time (magazine)"
+  },
+  {
+   "id": "societe-c073",
+   "difficulty": 3,
+   "question": "Quel magazine américain publie le classement des plus grandes fortunes du monde ?",
+   "answer": "Forbes",
+   "accept": [],
+   "choices": [
+    "Fortune",
+    "Time",
+    "Newsweek"
+   ],
+   "explanation": "Le magazine a été fondé en 1917 par Bertie Charles Forbes, un journaliste d'origine écossaise.",
+   "wikipedia": "Forbes"
+  },
+  {
+   "id": "societe-c074",
+   "difficulty": 2,
+   "question": "Quel magazine a eu pour devise « Le poids des mots, le choc des photos » ?",
+   "answer": "Paris Match",
+   "accept": [
+    "Match",
+    "Paris-Match"
+   ],
+   "choices": [
+    "VSD",
+    "Le Point",
+    "L'Express"
+   ],
+   "explanation": "Le magazine s'appelait à l'origine Match et ne parlait que de sport.",
+   "wikipedia": "Paris Match"
+  },
+  {
+   "id": "societe-c076",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la première page d'un journal ?",
+   "answer": "une",
+   "accept": [
+    "la une"
+   ],
+   "choices": [
+    "couverture",
+    "manchette",
+    "édito"
+   ],
+   "explanation": "D'où l'expression « faire la une » : être le sujet dont tout le monde parle.",
+   "wikipedia": "Une (journalisme)"
+  },
+  {
+   "id": "societe-c077",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on une information exclusive publiée avant tous les concurrents ?",
+   "answer": "scoop",
+   "accept": [
+    "exclusivité",
+    "exclu"
+   ],
+   "choices": [
+    "buzz",
+    "flash",
+    "dépêche"
+   ],
+   "explanation": "« Scoop » est un mot anglais qui désigne aussi une pelle ou une cuillère à glace.",
+   "wikipedia": "Scoop"
+  },
+  {
+   "id": "societe-c079",
+   "difficulty": 2,
+   "question": "Que signifie le « L » de la radio RTL ?",
+   "answer": "Luxembourg",
+   "accept": [],
+   "choices": [
+    "Lyon",
+    "Liberté",
+    "Loisirs"
+   ],
+   "explanation": "Avant 1966, la station s'appelait tout simplement Radio Luxembourg.",
+   "wikipedia": "RTL"
+  },
+  {
+   "id": "societe-c080",
+   "difficulty": 2,
+   "question": "Quelle radio diffuse « Les Grosses Têtes » depuis 1977 ?",
+   "answer": "RTL",
+   "accept": [],
+   "choices": [
+    "Europe 1",
+    "France Inter",
+    "RMC"
+   ],
+   "explanation": "L'émission a été animée pendant près de quarante ans par Philippe Bouvard.",
+   "wikipedia": "Les Grosses Têtes"
+  },
+  {
+   "id": "societe-c081",
+   "difficulty": 1,
+   "question": "Quelle grande radio française porte le nom d'un continent ?",
+   "answer": "Europe 1",
+   "accept": [
+    "Europe n° 1",
+    "Europe"
+   ],
+   "choices": [
+    "RTL",
+    "France Inter",
+    "RMC"
+   ],
+   "explanation": "Fondée en 1955, la station émettait depuis la Sarre, en Allemagne.",
+   "wikipedia": "Europe 1"
+  },
+  {
+   "id": "societe-c082",
+   "difficulty": 1,
+   "question": "Quel mot entend-on en prononçant les trois lettres de la radio NRJ ?",
+   "answer": "énergie",
+   "accept": [
+    "energie"
+   ],
+   "choices": [
+    "synergie",
+    "orage",
+    "enjeu"
+   ],
+   "explanation": "NRJ est l'une des radios libres nées en 1981, quand la loi a autorisé les stations privées.",
+   "wikipedia": "NRJ"
+  },
+  {
+   "id": "societe-c083",
+   "difficulty": 2,
+   "question": "Quelle forme a la Maison de la Radio, à Paris ?",
+   "answer": "ronde",
+   "accept": [
+    "rond",
+    "cercle",
+    "circulaire"
+   ],
+   "choices": [
+    "carrée",
+    "triangulaire",
+    "ovale"
+   ],
+   "explanation": "On la surnomme « la Maison ronde » : son couloir circulaire fait plus de 500 mètres de tour.",
+   "wikipedia": "Maison de la Radio et de la Musique"
+  },
+  {
+   "id": "societe-c084",
+   "difficulty": 1,
+   "question": "Quelle entreprise possède YouTube, Gmail et Android ?",
+   "answer": "Google",
+   "accept": [
+    "Alphabet"
+   ],
+   "choices": [
+    "Microsoft",
+    "Apple",
+    "Amazon"
+   ],
+   "explanation": "Le nom Google vient de « gogol », un nombre qui s'écrit avec un 1 suivi de cent zéros.",
+   "wikipedia": "Google"
+  },
+  {
+   "id": "societe-c085",
+   "difficulty": 1,
+   "question": "Quelle application a pour logo un petit fantôme blanc sur fond jaune ?",
+   "answer": "Snapchat",
+   "accept": [
+    "Snap"
+   ],
+   "choices": [
+    "TikTok",
+    "WhatsApp",
+    "Telegram"
+   ],
+   "explanation": "Le fantôme rappelle que les messages disparaissent une fois regardés.",
+   "wikipedia": "Snapchat"
+  },
+  {
+   "id": "societe-c086",
+   "difficulty": 1,
+   "question": "Quel réseau social sert surtout à afficher son CV et à chercher un emploi ?",
+   "answer": "LinkedIn",
+   "accept": [
+    "Linkedin",
+    "Linked In"
+   ],
+   "choices": [
+    "Facebook",
+    "Instagram",
+    "Snapchat"
+   ],
+   "explanation": "LinkedIn appartient à Microsoft depuis 2016.",
+   "wikipedia": "LinkedIn"
+  },
+  {
+   "id": "societe-c088",
+   "difficulty": 1,
+   "question": "Quelle maison de luxe française a pour initiales LV ?",
+   "answer": "Louis Vuitton",
+   "accept": [
+    "Vuitton"
+   ],
+   "choices": [
+    "Lanvin",
+    "Longchamp",
+    "Lancel"
+   ],
+   "explanation": "Louis Vuitton a commencé comme fabricant de malles de voyage, à Paris, en 1854.",
+   "wikipedia": "Louis Vuitton Malletier"
+  },
+  {
+   "id": "societe-c089",
+   "difficulty": 1,
+   "question": "Quelle marque de cosmétiques a pour slogan « Parce que je le vaux bien » ?",
+   "answer": "L'Oréal",
+   "accept": [
+    "Oréal",
+    "L'Oreal",
+    "Loreal"
+   ],
+   "choices": [
+    "Nivea",
+    "Garnier",
+    "Dior"
+   ],
+   "explanation": "L'Oréal a été fondée en 1909 par un chimiste, Eugène Schueller, inventeur d'une teinture pour cheveux.",
+   "wikipedia": "L'Oréal"
+  },
+  {
+   "id": "societe-c090",
+   "difficulty": 1,
+   "question": "Quelle marque de café a pour slogan « What else ? » ?",
+   "answer": "Nespresso",
+   "accept": [],
+   "choices": [
+    "Carte Noire",
+    "Senseo",
+    "Lavazza"
+   ],
+   "explanation": "C'est l'acteur George Clooney qui prononce cette réplique dans les publicités depuis 2006.",
+   "wikipedia": "Nespresso"
+  },
+  {
+   "id": "societe-c091",
+   "difficulty": 1,
+   "question": "Quelle boisson « donne des ailes », selon son slogan ?",
+   "answer": "Red Bull",
+   "accept": [
+    "Redbull"
+   ],
+   "choices": [
+    "Monster",
+    "Coca-Cola",
+    "Orangina"
+   ],
+   "explanation": "Red Bull est une marque autrichienne inspirée d'une boisson thaïlandaise.",
+   "wikipedia": "Red Bull"
+  },
+  {
+   "id": "societe-c092",
+   "difficulty": 1,
+   "question": "Quelle enseigne d'électroménager promet « le contrat de confiance » ?",
+   "answer": "Darty",
+   "accept": [],
+   "choices": [
+    "Boulanger",
+    "Conforama",
+    "But"
+   ],
+   "explanation": "Darty a été fondée par trois frères, Natan, Marcel et Bernard Darty, en 1957.",
+   "wikipedia": "Darty"
+  },
+  {
+   "id": "societe-c094",
+   "difficulty": 1,
+   "question": "Quelle boisson à la pulpe d'orange faut-il secouer avant de boire ?",
+   "answer": "Orangina",
+   "accept": [],
+   "choices": [
+    "Fanta",
+    "Oasis",
+    "Schweppes"
+   ],
+   "explanation": "Orangina a été lancée à la foire de Marseille en 1936, et sa bouteille ronde imite la forme d'une orange.",
+   "wikipedia": "Orangina"
+  },
+  {
+   "id": "societe-c095",
+   "difficulty": 1,
+   "question": "Quelle marque complète le slogan « Des pâtes, oui, mais des… » ?",
+   "answer": "Panzani",
+   "accept": [],
+   "choices": [
+    "Barilla",
+    "Lustucru",
+    "Buitoni"
+   ],
+   "explanation": "Malgré son nom italien, Panzani est une marque française, née dans les Deux-Sèvres.",
+   "wikipedia": "Panzani"
+  },
+  {
+   "id": "societe-c096",
+   "difficulty": 1,
+   "question": "Complétez le slogan : « Haribo, c'est beau la vie, pour les grands et les… » ?",
+   "answer": "petits",
+   "accept": [],
+   "choices": [
+    "enfants",
+    "gourmands",
+    "parents"
+   ],
+   "explanation": "Haribo vient de Hans Riegel, le fondateur, et de Bonn, sa ville.",
+   "wikipedia": "Haribo"
+  },
+  {
+   "id": "societe-c097",
+   "difficulty": 1,
+   "question": "Quel personnage chauve et musclé est l'emblème d'un célèbre produit ménager ?",
+   "answer": "Monsieur Propre",
+   "accept": [
+    "M. Propre",
+    "Mr Propre",
+    "Mr. Propre"
+   ],
+   "choices": [
+    "Géant Vert",
+    "Père Dodu",
+    "Oncle Ben"
+   ],
+   "explanation": "Aux États-Unis, son pays d'origine, il s'appelle « Mr. Clean ».",
+   "wikipedia": "Monsieur Propre"
+  },
+  {
+   "id": "societe-c098",
+   "difficulty": 1,
+   "question": "Quel capitaine barbu vend des poissons panés ?",
+   "answer": "Capitaine Igloo",
+   "accept": [
+    "Igloo",
+    "Captain Iglo"
+   ],
+   "choices": [
+    "Capitaine Haddock",
+    "Capitaine Crochet",
+    "Capitaine Cook"
+   ],
+   "explanation": "Le personnage est né au Royaume-Uni en 1967, sous le nom de Captain Birds Eye.",
+   "wikipedia": "Iglo"
+  },
+  {
+   "id": "societe-c099",
+   "difficulty": 1,
+   "question": "Quelle marque suisse vend un chocolat en forme de triangles ?",
+   "answer": "Toblerone",
+   "accept": [],
+   "choices": [
+    "Lindt",
+    "Milka",
+    "Suchard"
+   ],
+   "explanation": "Toblerone mêle le nom de son créateur, Theodor Tobler, et « torrone », le nougat italien.",
+   "wikipedia": "Toblerone"
+  },
+  {
+   "id": "societe-c100",
+   "difficulty": 2,
+   "question": "Quelle marque de yaourts tient son nom du surnom du fils de son fondateur, Daniel ?",
+   "answer": "Danone",
+   "accept": [],
+   "choices": [
+    "Yoplait",
+    "Gervais",
+    "Chambourcy"
+   ],
+   "explanation": "Les premiers yaourts Danone, à Barcelone en 1919, étaient vendus en pharmacie.",
+   "wikipedia": "Danone"
+  },
+  {
+   "id": "societe-c101",
+   "difficulty": 1,
+   "question": "Quelle enseigne américaine de cafés a pour logo une sirène verte ?",
+   "answer": "Starbucks",
+   "accept": [],
+   "choices": [
+    "Subway",
+    "Nespresso",
+    "Columbus Café"
+   ],
+   "explanation": "Starbuck est le nom d'un personnage du roman Moby Dick.",
+   "wikipedia": "Starbucks"
+  },
+  {
+   "id": "societe-c102",
+   "difficulty": 2,
+   "question": "De quel pays vient l'enseigne de vêtements Zara ?",
+   "answer": "Espagne",
+   "accept": [],
+   "choices": [
+    "Italie",
+    "Portugal",
+    "France"
+   ],
+   "explanation": "Le premier magasin Zara a ouvert en 1975 à La Corogne, en Galice.",
+   "wikipedia": "Zara (enseigne)"
+  },
+  {
+   "id": "societe-c103",
+   "difficulty": 1,
+   "question": "Quel titre de paiement, fourni par l'employeur, sert à régler son déjeuner ?",
+   "answer": "ticket-restaurant",
+   "accept": [
+    "titre-restaurant",
+    "ticket resto",
+    "ticket restaurant",
+    "titre restaurant",
+    "chèque déjeuner",
+    "ticket repas"
+   ],
+   "choices": [
+    "chèque-vacances",
+    "bon d'achat",
+    "chèque-cadeau"
+   ],
+   "explanation": "L'employeur paie en général la moitié de la valeur du ticket, et le salarié l'autre moitié.",
+   "wikipedia": "Titre-restaurant"
+  },
+  {
+   "id": "societe-c104",
+   "difficulty": 1,
+   "question": "Dans quel pays est née la marque de voitures Fiat ?",
+   "answer": "Italie",
+   "accept": [],
+   "choices": [
+    "Espagne",
+    "France",
+    "Allemagne"
+   ],
+   "explanation": "Fiat est un sigle : le « T » final désigne Turin, la ville où la marque est née en 1899.",
+   "wikipedia": "Fiat"
+  },
+  {
+   "id": "societe-c105",
+   "difficulty": 1,
+   "question": "Quelle marque de voitures roumaine appartient à Renault ?",
+   "answer": "Dacia",
+   "accept": [],
+   "choices": [
+    "Skoda",
+    "Lada",
+    "Seat"
+   ],
+   "explanation": "La Dacie est le nom que portait la région de la Roumanie dans l'Antiquité.",
+   "wikipedia": "Dacia"
+  },
+  {
+   "id": "societe-c106",
+   "difficulty": 1,
+   "question": "Quelle enseigne française d'articles de sport est née près de Lille en 1976 ?",
+   "answer": "Decathlon",
+   "accept": [
+    "Décathlon"
+   ],
+   "choices": [
+    "Intersport",
+    "Go Sport",
+    "Sport 2000"
+   ],
+   "explanation": "Le décathlon est une épreuve d'athlétisme qui réunit dix disciplines.",
+   "wikipedia": "Decathlon (entreprise)"
+  }
+ ]
+}

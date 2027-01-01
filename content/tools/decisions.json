@@ -1,5 +1,10 @@
 {
-  "drop": {},
+  "drop": {
+    "nature-b046": "même fait que gastronomie-a069 (cochon et truffes)",
+    "sport-a051": "même fait que geographie-b061 (trèfle, Irlande)",
+    "geographie-b056": "même fait que societe-b055 (Andorre)",
+    "arts-litterature-b060": "même fait que cinema-tv-b063 (Gandalf)"
+  },
   "keep": [
     "arts-litterature-a003",
     "arts-litterature-a012",
@@ -16,6 +21,8 @@
     "cinema-tv-a028",
     "cinema-tv-a034",
     "cinema-tv-a100",
+    "gastronomie-a046",
+    "gastronomie-a118",
     "geographie-a048",
     "geographie-a072",
     "geographie-b014",
@@ -24,6 +31,8 @@
     "histoire-a012",
     "histoire-a018",
     "histoire-a070",
+    "histoire-a081",
+    "histoire-a082",
     "histoire-a084",
     "histoire-a099",
     "histoire-b008",
@@ -39,16 +48,24 @@
     "histoire-c103",
     "histoire-c107",
     "langue-a111",
+    "langue-b091",
+    "langue-c024",
     "musique-b020",
     "musique-b042",
     "musique-b060",
     "musique-b068",
+    "musique-c083",
+    "mythologie-b078",
+    "mythologie-c071",
     "nature-a036",
     "nature-a041",
+    "nature-a082",
     "nature-b016",
     "nature-b080",
     "nature-b097",
     "sciences-b006",
+    "societe-a072",
+    "societe-c098",
     "sport-a004",
     "sport-a007",
     "sport-a032",
@@ -56,12 +73,15 @@
     "sport-a067",
     "sport-a068",
     "sport-a093",
+    "sport-b094",
+    "sport-c020",
     "sport-c024",
     "sport-c065",
     "sport-c068",
     "sport-c069",
     "sport-c072",
-    "sport-c075"
+    "sport-c075",
+    "sport-c098"
   ],
   "patch": {
     "sport-c065": {
@@ -114,7 +134,7 @@
       "explanation": "Sa « corne » torsadée est en réalité une dent, qui peut dépasser deux mètres chez le mâle."
     },
     "nature-c047": {
-      "explanation": "La conférence doit son nom à un premier prix remporté à la conférence britannique de la poire, à Londres, en 1885."
+      "explanation": "La conférence doit son nom à un premier prix remporté à la conférence britannique de la poire, à Londres, à la fin du XIXe siècle."
     },
     "nature-c110": {
       "explanation": "Celui du Muséum de Paris, avec plusieurs millions d'échantillons, est l'un des plus importants du monde."
@@ -146,6 +166,76 @@
         "platane",
         "tilleul"
       ]
+    },
+    "histoire-a082": {
+      "accept": [
+        "fou",
+        "fou du roi"
+      ]
+    },
+    "histoire-a081": {
+      "accept": [
+        "troubadour",
+        "trouvère",
+        "trouvères"
+      ]
+    },
+    "nature-a082": {
+      "accept": [
+        "baleine blanche",
+        "cachalot",
+        "cachalot blanc"
+      ]
+    },
+    "societe-a072": {
+      "accept": [
+        "alcootest",
+        "ethylotest",
+        "éthylomètre"
+      ]
+    },
+    "gastronomie-a046": {
+      "accept": [
+        "emmenthal",
+        "gruyère"
+      ]
+    },
+    "mythologie-b078": {
+      "explanation": "Le latin reste aujourd'hui la langue officielle du Saint-Siège."
+    },
+    "langue-c024": {
+      "explanation": "Ces chapeaux équatoriens transitaient par Panama avant d'être vendus dans le monde entier, d'où leur nom."
+    },
+    "musique-c083": {
+      "explanation": "Le rap est l'un des piliers de la culture hip-hop, née au début des années 1970 dans le Bronx."
+    },
+    "sport-c020": {
+      "explanation": "L'expression nous vient du persan « shâh mât », dans laquelle « shâh » veut dire « roi »."
+    },
+    "sport-c098": {
+      "explanation": "La piste d'un cirque est ronde et mesure traditionnellement un peu plus de treize mètres de diamètre."
+    },
+    "mythologie-c071": {
+      "explanation": "On racontait que les lapins embarqués vivants rongeaient les cordages et la coque, et faisaient couler les navires."
+    },
+    "societe-c098": {
+      "explanation": "Le personnage est né au Royaume-Uni en 1967, sous le nom de Captain Birds Eye."
+    },
+    "langue-b091": {
+      "choices": [
+        "lion",
+        "ours",
+        "chameau"
+      ],
+      "explanation": "Le mot vient du latin « barrus », qui désignait justement l'éléphant."
+    },
+    "sport-b094": {
+      "choices": [
+        "télésiège",
+        "tapis roulant",
+        "télécabine"
+      ],
+      "explanation": "La perche se glisse entre les jambes du skieur, d'où ce surnom peu élégant."
     }
   }
 }

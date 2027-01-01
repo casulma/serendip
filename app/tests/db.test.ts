@@ -66,7 +66,7 @@ describe("pack import", () => {
     const real = fakeDb();
     await migrate(real);
     await importPackIfNeeded(real);
-    expect((await repo.overview(real)).total).toBeGreaterThanOrEqual(100);
+    expect((await repo.overview(real)).total).toBeGreaterThanOrEqual(3000);
   });
 });
 

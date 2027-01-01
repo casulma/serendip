@@ -499,24 +499,6 @@
    "wikipedia": "Les Champs-Élysées"
   },
   {
-   "id": "musique-a044",
-   "difficulty": 3,
-   "question": "Dans quel pays le chanteur Joe Dassin est-il né ?",
-   "answer": "États-Unis",
-   "accept": [
-    "USA",
-    "Etats-Unis",
-    "Amérique"
-   ],
-   "choices": [
-    "Canada",
-    "France",
-    "Grèce"
-   ],
-   "explanation": "Joe Dassin est né à New York ; son père était le cinéaste Jules Dassin.",
-   "wikipedia": "Joe Dassin"
-  },
-  {
    "id": "musique-a046",
    "difficulty": 2,
    "question": "Qui chante « Il venait d'avoir dix-huit ans » ?",
@@ -3678,6 +3660,24 @@
    ],
    "explanation": "Le mot vient de l'expression « blue devils », les « diables bleus », qui désignait les idées noires.",
    "wikipedia": "Blues"
+  },
+  {
+   "id": "musique-c083",
+   "difficulty": 2,
+   "question": "Quel genre musical est né dans le Bronx, à New York, dans les années 1970 ?",
+   "answer": "rap",
+   "accept": [
+    "hip-hop",
+    "hip hop",
+    "le rap"
+   ],
+   "choices": [
+    "disco",
+    "funk",
+    "techno"
+   ],
+   "explanation": "Le rap est l'un des piliers de la culture hip-hop, née au début des années 1970 dans le Bronx.",
+   "wikipedia": "Rap"
   },
   {
    "id": "musique-c084",

@@ -1041,6 +1041,24 @@
    "wikipedia": "Dodo (oiseau)"
   },
   {
+   "id": "nature-a082",
+   "difficulty": 1,
+   "question": "Dans le célèbre roman de Herman Melville, quel animal est Moby Dick ?",
+   "answer": "baleine",
+   "accept": [
+    "baleine blanche",
+    "cachalot",
+    "cachalot blanc"
+   ],
+   "choices": [
+    "requin",
+    "orque",
+    "pieuvre"
+   ],
+   "explanation": "Moby Dick est précisément un cachalot blanc, traqué par le capitaine Achab.",
+   "wikipedia": "Moby-Dick"
+  },
+  {
    "id": "nature-a084",
    "difficulty": 1,
    "question": "Quel animal des Andes est connu pour cracher quand il est agacé ?",
@@ -1855,23 +1873,6 @@
    ],
    "explanation": "Cette chèvre des hauts plateaux d'Asie est aussi appelée chèvre du Tibet.",
    "wikipedia": "Chèvre cachemire"
-  },
-  {
-   "id": "nature-b046",
-   "difficulty": 1,
-   "question": "Quel animal de la ferme utilise-t-on, comme le chien, pour chercher les truffes ?",
-   "answer": "cochon",
-   "accept": [
-    "porc",
-    "truie"
-   ],
-   "choices": [
-    "chèvre",
-    "mouton",
-    "âne"
-   ],
-   "explanation": "Les ramasseurs de truffes, appelés caveurs, lui préfèrent de plus en plus le chien.",
-   "wikipedia": "Truffe (champignon)"
   },
   {
    "id": "nature-b047",

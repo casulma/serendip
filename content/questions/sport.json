@@ -639,20 +639,6 @@
    "wikipedia": "Haka"
   },
   {
-   "id": "sport-a051",
-   "difficulty": 2,
-   "question": "Quelle plante est l'emblème de l'équipe de rugby d'Irlande ?",
-   "answer": "trèfle",
-   "accept": [],
-   "choices": [
-    "chardon",
-    "rose",
-    "poireau"
-   ],
-   "explanation": "Selon la légende, saint Patrick se servait du trèfle pour expliquer la Trinité aux Irlandais.",
-   "wikipedia": "Équipe d'Irlande de rugby à XV"
-  },
-  {
    "id": "sport-a052",
    "difficulty": 3,
    "question": "Quel légume est l'emblème du pays de Galles, arboré par ses supporters de rugby ?",
@@ -1926,22 +1912,6 @@
    "wikipedia": "Judo"
   },
   {
-   "id": "sport-b037",
-   "difficulty": 1,
-   "question": "Dans quel pays le judo est-il né ?",
-   "answer": "Japon",
-   "accept": [
-    "le Japon"
-   ],
-   "choices": [
-    "Chine",
-    "Corée du Sud",
-    "Thaïlande"
-   ],
-   "explanation": "Le judo a été créé en 1882 par Jigoro Kano, et son nom signifie « voie de la souplesse ».",
-   "wikipedia": "Judo"
-  },
-  {
    "id": "sport-b038",
    "difficulty": 1,
    "question": "Comment appelle-t-on le tapis sur lequel combattent les judokas ?",
@@ -2719,6 +2689,23 @@
    "wikipedia": "Philippe Candeloro"
   },
   {
+   "id": "sport-b094",
+   "difficulty": 1,
+   "question": "Quel est le surnom familier du téléski, qui tracte les skieurs en haut des pistes ?",
+   "answer": "tire-fesses",
+   "accept": [
+    "tire fesses",
+    "tire-fesse"
+   ],
+   "choices": [
+    "télésiège",
+    "tapis roulant",
+    "télécabine"
+   ],
+   "explanation": "La perche se glisse entre les jambes du skieur, d'où ce surnom peu élégant.",
+   "wikipedia": "Téléski"
+  },
+  {
    "id": "sport-b095",
    "difficulty": 2,
    "question": "Dans quel pays le hockey sur glace est-il le sport d'hiver national ?",
@@ -3293,6 +3280,23 @@
    ],
    "explanation": "La dame se déplace à la fois comme la tour et comme le fou.",
    "wikipedia": "Dame (échecs)"
+  },
+  {
+   "id": "sport-c020",
+   "difficulty": 1,
+   "question": "Aux échecs, que dit-on quand le roi adverse ne peut plus échapper à la prise ?",
+   "answer": "échec et mat",
+   "accept": [
+    "mat",
+    "échec et mat !"
+   ],
+   "choices": [
+    "pat",
+    "roque",
+    "banco"
+   ],
+   "explanation": "L'expression nous vient du persan « shâh mât », dans laquelle « shâh » veut dire « roi ».",
+   "wikipedia": "Échec et mat"
   },
   {
    "id": "sport-c024",
@@ -4339,6 +4343,20 @@
    ],
    "explanation": "La machine à barbe à papa a été inventée en 1897 par un confiseur et… un dentiste.",
    "wikipedia": "Barbe à papa"
+  },
+  {
+   "id": "sport-c098",
+   "difficulty": 1,
+   "question": "Sous quelle grande tente se déroule un spectacle de cirque ?",
+   "answer": "chapiteau",
+   "accept": [],
+   "choices": [
+    "tipi",
+    "barnum",
+    "yourte"
+   ],
+   "explanation": "La piste d'un cirque est ronde et mesure traditionnellement un peu plus de treize mètres de diamètre.",
+   "wikipedia": "Cirque"
   },
   {
    "id": "sport-c099",

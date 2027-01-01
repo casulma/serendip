@@ -1006,6 +1006,41 @@
    "wikipedia": "Écuyer (gentilhomme)"
   },
   {
+   "id": "histoire-a081",
+   "difficulty": 2,
+   "question": "Comment appelait-on les poètes musiciens qui chantaient l'amour au Moyen Âge ?",
+   "answer": "troubadours",
+   "accept": [
+    "troubadour",
+    "trouvère",
+    "trouvères"
+   ],
+   "choices": [
+    "bardes",
+    "bouffons",
+    "hérauts"
+   ],
+   "explanation": "Les troubadours chantaient en langue d'oc, dans le Midi ; au nord, on les appelait trouvères.",
+   "wikipedia": "Troubadour"
+  },
+  {
+   "id": "histoire-a082",
+   "difficulty": 1,
+   "question": "Quel personnage était chargé de faire rire le roi à la cour ?",
+   "answer": "bouffon",
+   "accept": [
+    "fou",
+    "fou du roi"
+   ],
+   "choices": [
+    "troubadour",
+    "chambellan",
+    "écuyer"
+   ],
+   "explanation": "Le fou du roi avait le droit de se moquer du souverain, ce qu'aucun courtisan n'aurait osé.",
+   "wikipedia": "Bouffon"
+  },
+  {
    "id": "histoire-a083",
    "difficulty": 3,
    "question": "Quelle arme médiévale tire des projectiles appelés carreaux ?",
@@ -2107,22 +2142,6 @@
    ],
    "explanation": "Ancêtre du tennis, ce jeu se pratiquait d'abord à main nue, d'où son nom.",
    "wikipedia": "Serment du Jeu de paume"
-  },
-  {
-   "id": "histoire-b063",
-   "difficulty": 3,
-   "question": "Sur le drapeau tricolore, quelle couleur représentait le roi ?",
-   "answer": "blanc",
-   "accept": [
-    "le blanc"
-   ],
-   "choices": [
-    "bleu",
-    "rouge",
-    "jaune"
-   ],
-   "explanation": "Le bleu et le rouge sont les couleurs de Paris : en 1789, on a glissé entre elles le blanc du roi.",
-   "wikipedia": "Drapeau de la France"
   },
   {
    "id": "histoire-b064",

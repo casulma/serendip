@@ -1,0 +1,3616 @@
+{
+ "category": "mythologie",
+ "questions": [
+  {
+   "id": "mythologie-a001",
+   "difficulty": 1,
+   "question": "Qui est le roi des dieux dans la mythologie grecque ?",
+   "answer": "Zeus",
+   "accept": [],
+   "choices": [
+    "Apollon",
+    "Poséidon",
+    "Hadès"
+   ],
+   "explanation": "Ses frères se sont partagé le reste du monde : la mer pour Poséidon, les Enfers pour Hadès.",
+   "wikipedia": "Zeus"
+  },
+  {
+   "id": "mythologie-a002",
+   "difficulty": 2,
+   "question": "Quel dieu grec de la mer est armé d'un trident ?",
+   "answer": "Poséidon",
+   "accept": [],
+   "choices": [
+    "Hadès",
+    "Apollon",
+    "Hermès"
+   ],
+   "explanation": "On le tenait aussi pour responsable des tremblements de terre.",
+   "wikipedia": "Poséidon"
+  },
+  {
+   "id": "mythologie-a004",
+   "difficulty": 2,
+   "question": "Quel est le nom grec de Vénus, la déesse de l'amour ?",
+   "answer": "Aphrodite",
+   "accept": [],
+   "choices": [
+    "Athéna",
+    "Artémis",
+    "Héra"
+   ],
+   "explanation": "Son nom a donné le mot « aphrodisiaque ».",
+   "wikipedia": "Aphrodite"
+  },
+  {
+   "id": "mythologie-a005",
+   "difficulty": 1,
+   "question": "De quoi Mars est-il le dieu chez les Romains ?",
+   "answer": "guerre",
+   "accept": [
+    "la guerre"
+   ],
+   "choices": [
+    "amour",
+    "mer",
+    "vin"
+   ],
+   "explanation": "Il passait pour le père de Romulus et Rémus, les fondateurs de Rome.",
+   "wikipedia": "Mars (mythologie)"
+  },
+  {
+   "id": "mythologie-a006",
+   "difficulty": 1,
+   "question": "De quelle boisson Bacchus est-il le dieu chez les Romains ?",
+   "answer": "vin",
+   "accept": [
+    "le vin"
+   ],
+   "choices": [
+    "bière",
+    "hydromel",
+    "cidre"
+   ],
+   "explanation": "Son équivalent grec s'appelle Dionysos, dieu de la vigne, de la fête et du théâtre.",
+   "wikipedia": "Bacchus"
+  },
+  {
+   "id": "mythologie-a007",
+   "difficulty": 1,
+   "question": "Quel petit dieu romain ailé rend amoureux en tirant des flèches ?",
+   "answer": "Cupidon",
+   "accept": [
+    "Éros"
+   ],
+   "choices": [
+    "Apollon",
+    "Mercure",
+    "Bacchus"
+   ],
+   "explanation": "Son équivalent grec s'appelle Éros, et on le représente souvent avec un arc et des ailes.",
+   "wikipedia": "Cupidon"
+  },
+  {
+   "id": "mythologie-a008",
+   "difficulty": 1,
+   "question": "Quelle déesse grecque de la sagesse a donné son nom à la capitale de la Grèce ?",
+   "answer": "Athéna",
+   "accept": [],
+   "choices": [
+    "Héra",
+    "Artémis",
+    "Aphrodite"
+   ],
+   "explanation": "Selon le mythe, elle est sortie tout armée du crâne de son père Zeus.",
+   "wikipedia": "Athéna"
+  },
+  {
+   "id": "mythologie-a010",
+   "difficulty": 2,
+   "question": "Quel dieu grec règne sur le royaume des morts ?",
+   "answer": "Hadès",
+   "accept": [
+    "Pluton"
+   ],
+   "choices": [
+    "Arès",
+    "Poséidon",
+    "Hermès"
+   ],
+   "explanation": "Il possède un casque qui rend invisible celui qui le porte.",
+   "wikipedia": "Hadès"
+  },
+  {
+   "id": "mythologie-a011",
+   "difficulty": 1,
+   "question": "Quel dieu grec, messager de l'Olympe, porte le même nom qu'une maison de luxe française ?",
+   "answer": "Hermès",
+   "accept": [],
+   "choices": [
+    "Apollon",
+    "Dionysos",
+    "Arès"
+   ],
+   "explanation": "Dieu des voyageurs et des commerçants, il est aussi celui des voleurs.",
+   "wikipedia": "Hermès"
+  },
+  {
+   "id": "mythologie-a012",
+   "difficulty": 3,
+   "question": "Qui est l'épouse de Zeus, le roi des dieux grecs ?",
+   "answer": "Héra",
+   "accept": [
+    "Junon"
+   ],
+   "choices": [
+    "Aphrodite",
+    "Athéna",
+    "Déméter"
+   ],
+   "explanation": "Très jalouse, elle se venge sans cesse des nombreuses conquêtes de son mari.",
+   "wikipedia": "Héra"
+  },
+  {
+   "id": "mythologie-a013",
+   "difficulty": 3,
+   "question": "Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?",
+   "answer": "Artémis",
+   "accept": [
+    "Diane"
+   ],
+   "choices": [
+    "Athéna",
+    "Aphrodite",
+    "Héra"
+   ],
+   "explanation": "Elle est souvent représentée avec un arc, un carquois et une biche.",
+   "wikipedia": "Artémis"
+  },
+  {
+   "id": "mythologie-a014",
+   "difficulty": 3,
+   "question": "De quel instrument à cordes joue le dieu Apollon ?",
+   "answer": "lyre",
+   "accept": [],
+   "choices": [
+    "harpe",
+    "guitare",
+    "violon"
+   ],
+   "explanation": "Selon la légende, la première lyre fut fabriquée par Hermès avec une carapace de tortue.",
+   "wikipedia": "Lyre"
+  },
+  {
+   "id": "mythologie-a015",
+   "difficulty": 1,
+   "question": "Quel dieu grec a donné son nom au programme spatial américain vers la Lune ?",
+   "answer": "Apollon",
+   "accept": [
+    "Apollo"
+   ],
+   "choices": [
+    "Zeus",
+    "Hermès",
+    "Arès"
+   ],
+   "explanation": "Le programme Apollo a permis aux premiers hommes de marcher sur la Lune, en juillet 1969.",
+   "wikipedia": "Programme Apollo"
+  },
+  {
+   "id": "mythologie-a016",
+   "difficulty": 2,
+   "question": "Quel dieu romain du feu a donné son nom aux volcans ?",
+   "answer": "Vulcain",
+   "accept": [],
+   "choices": [
+    "Mars",
+    "Pluton",
+    "Saturne"
+   ],
+   "explanation": "On plaçait sa forge sous l'Etna, en Sicile, où les Cyclopes l'aidaient à fabriquer des armes.",
+   "wikipedia": "Vulcain (mythologie)"
+  },
+  {
+   "id": "mythologie-a017",
+   "difficulty": 3,
+   "question": "Comment appelle-t-on la boisson des dieux de l'Olympe ?",
+   "answer": "nectar",
+   "accept": [],
+   "choices": [
+    "hydromel",
+    "élixir",
+    "philtre"
+   ],
+   "explanation": "Les dieux l'accompagnaient d'ambroisie, leur nourriture.",
+   "wikipedia": "Nectar (mythologie)"
+  },
+  {
+   "id": "mythologie-a018",
+   "difficulty": 2,
+   "question": "Quel est le nom romain de Zeus, le roi des dieux ?",
+   "answer": "Jupiter",
+   "accept": [],
+   "choices": [
+    "Saturne",
+    "Neptune",
+    "Mars"
+   ],
+   "explanation": "Le rayon de la planète Jupiter vaut environ onze fois celui de la Terre.",
+   "wikipedia": "Jupiter (planète)"
+  },
+  {
+   "id": "mythologie-a019",
+   "difficulty": 1,
+   "question": "Quel jour de la semaine doit son nom au dieu Mars ?",
+   "answer": "mardi",
+   "accept": [],
+   "choices": [
+    "mercredi",
+    "lundi",
+    "jeudi"
+   ],
+   "explanation": "En latin, on disait « Martis dies », le jour de Mars.",
+   "wikipedia": "Mardi"
+  },
+  {
+   "id": "mythologie-a023",
+   "difficulty": 1,
+   "question": "Combien de travaux Hercule a-t-il dû accomplir ?",
+   "answer": "douze",
+   "accept": [
+    "12"
+   ],
+   "choices": [
+    "sept",
+    "dix",
+    "neuf"
+   ],
+   "explanation": "Il doit notamment tuer le lion de Némée et l'hydre de Lerne.",
+   "wikipedia": "Travaux d'Héraclès"
+  },
+  {
+   "id": "mythologie-a024",
+   "difficulty": 3,
+   "question": "Quel est le nom grec du héros que les Romains appellent Hercule ?",
+   "answer": "Héraclès",
+   "accept": [],
+   "choices": [
+    "Achille",
+    "Persée",
+    "Thésée"
+   ],
+   "explanation": "Son nom signifie « gloire d'Héra », alors que la déesse le poursuivait de sa haine.",
+   "wikipedia": "Héraclès"
+  },
+  {
+   "id": "mythologie-a026",
+   "difficulty": 1,
+   "question": "Quelle partie du corps était le seul point faible d'Achille ?",
+   "answer": "talon",
+   "accept": [
+    "le talon",
+    "cheville"
+   ],
+   "choices": [
+    "genou",
+    "cœur",
+    "épaule"
+   ],
+   "explanation": "On appelle « tendon d'Achille » le tendon qui relie le mollet au talon.",
+   "wikipedia": "Talon d'Achille"
+  },
+  {
+   "id": "mythologie-a027",
+   "difficulty": 3,
+   "question": "Dans quel fleuve des Enfers la mère d'Achille l'a-t-elle plongé pour le rendre invulnérable ?",
+   "answer": "Styx",
+   "accept": [],
+   "choices": [
+    "Léthé",
+    "Achéron",
+    "Tibre"
+   ],
+   "explanation": "Elle le tenait par le talon, qui n'a pas été mouillé : d'où son unique point faible.",
+   "wikipedia": "Achille"
+  },
+  {
+   "id": "mythologie-a029",
+   "difficulty": 3,
+   "question": "Quel faux nom Ulysse donne-t-il au Cyclope pour le tromper ?",
+   "answer": "Personne",
+   "accept": [],
+   "choices": [
+    "Nul",
+    "Étranger",
+    "Ombre"
+   ],
+   "explanation": "Blessé, le Cyclope crie que « Personne » l'attaque… et aucun voisin ne vient à son secours.",
+   "wikipedia": "Polyphème"
+  },
+  {
+   "id": "mythologie-a030",
+   "difficulty": 2,
+   "question": "Quelle reine, la plus belle femme du monde, est à l'origine de la guerre de Troie ?",
+   "answer": "Hélène",
+   "accept": [],
+   "choices": [
+    "Pénélope",
+    "Cléopâtre",
+    "Andromaque"
+   ],
+   "explanation": "Elle était l'épouse de Ménélas, roi de Sparte, quand le Troyen Pâris l'a enlevée.",
+   "wikipedia": "Hélène (mythologie)"
+  },
+  {
+   "id": "mythologie-a031",
+   "difficulty": 2,
+   "question": "Quel fruit en or Pâris doit-il remettre à la plus belle des déesses ?",
+   "answer": "pomme",
+   "accept": [
+    "pomme d'or"
+   ],
+   "choices": [
+    "poire",
+    "figue",
+    "grenade"
+   ],
+   "explanation": "Jetée au milieu d'un banquet, c'est elle qu'on appelle la « pomme de discorde ».",
+   "wikipedia": "Pomme d'or de la discorde"
+  },
+  {
+   "id": "mythologie-a033",
+   "difficulty": 3,
+   "question": "Quelle princesse troyenne prédisait les malheurs sans jamais être crue ?",
+   "answer": "Cassandre",
+   "accept": [],
+   "choices": [
+    "Andromaque",
+    "Antigone",
+    "Électre"
+   ],
+   "explanation": "On dit encore « jouer les Cassandre » de quelqu'un qui annonce toujours des catastrophes.",
+   "wikipedia": "Cassandre"
+  },
+  {
+   "id": "mythologie-a034",
+   "difficulty": 1,
+   "question": "Quel monstre mi-homme mi-taureau était enfermé dans le Labyrinthe ?",
+   "answer": "Minotaure",
+   "accept": [],
+   "choices": [
+    "centaure",
+    "cyclope",
+    "satyre"
+   ],
+   "explanation": "Athènes devait lui livrer en tribut sept jeunes gens et sept jeunes filles.",
+   "wikipedia": "Minotaure"
+  },
+  {
+   "id": "mythologie-a035",
+   "difficulty": 1,
+   "question": "Quel personnage s'est brûlé les ailes en volant trop près du soleil ?",
+   "answer": "Icare",
+   "accept": [],
+   "choices": [
+    "Dédale",
+    "Hermès",
+    "Persée"
+   ],
+   "explanation": "Ses ailes étaient collées avec de la cire, qui a fondu à la chaleur.",
+   "wikipedia": "Icare"
+  },
+  {
+   "id": "mythologie-a036",
+   "difficulty": 1,
+   "question": "Comment s'appelle le cheval ailé de la mythologie grecque ?",
+   "answer": "Pégase",
+   "accept": [],
+   "choices": [
+    "Bucéphale",
+    "Phénix",
+    "Centaure"
+   ],
+   "explanation": "Il est né du sang de Méduse lorsque Persée lui a tranché la tête.",
+   "wikipedia": "Pégase"
+  },
+  {
+   "id": "mythologie-a037",
+   "difficulty": 1,
+   "question": "Qu'a Méduse sur la tête à la place des cheveux ?",
+   "answer": "serpents",
+   "accept": [
+    "serpent",
+    "des serpents"
+   ],
+   "choices": [
+    "flammes",
+    "plumes",
+    "algues"
+   ],
+   "explanation": "Méduse est l'une des trois Gorgones, et la seule à être mortelle.",
+   "wikipedia": "Méduse (mythologie)"
+  },
+  {
+   "id": "mythologie-a038",
+   "difficulty": 1,
+   "question": "En quoi étaient changés ceux qui croisaient le regard de Méduse ?",
+   "answer": "pierre",
+   "accept": [
+    "statue",
+    "statue de pierre",
+    "en pierre"
+   ],
+   "choices": [
+    "sel",
+    "or",
+    "glace"
+   ],
+   "explanation": "Même coupée, sa tête gardait ce pouvoir : Athéna l'a fixée sur son bouclier.",
+   "wikipedia": "Méduse (mythologie)"
+  },
+  {
+   "id": "mythologie-a040",
+   "difficulty": 2,
+   "question": "Combien de têtes possède Cerbère, le chien qui garde les Enfers ?",
+   "answer": "trois",
+   "accept": [
+    "3"
+   ],
+   "choices": [
+    "deux",
+    "sept",
+    "cinq"
+   ],
+   "explanation": "Hercule a dû le maîtriser à mains nues pour le ramener à la surface.",
+   "wikipedia": "Cerbère"
+  },
+  {
+   "id": "mythologie-a042",
+   "difficulty": 1,
+   "question": "Quelle créature de la mythologie est mi-homme, mi-cheval ?",
+   "answer": "centaure",
+   "accept": [],
+   "choices": [
+    "satyre",
+    "Minotaure",
+    "faune"
+   ],
+   "explanation": "Le plus sage d'entre eux, Chiron, a été le professeur d'Achille.",
+   "wikipedia": "Centaure"
+  },
+  {
+   "id": "mythologie-a043",
+   "difficulty": 1,
+   "question": "Dans l'Odyssée, quelles créatures attirent les marins par leur chant ?",
+   "answer": "sirènes",
+   "accept": [
+    "sirène"
+   ],
+   "choices": [
+    "nymphes",
+    "harpies",
+    "muses"
+   ],
+   "explanation": "Chez les Grecs, elles n'avaient pas une queue de poisson mais un corps d'oiseau.",
+   "wikipedia": "Sirène (mythologie grecque)"
+  },
+  {
+   "id": "mythologie-a044",
+   "difficulty": 2,
+   "question": "Quel monstre posait une énigme aux voyageurs devant la ville de Thèbes ?",
+   "answer": "Sphinx",
+   "accept": [
+    "sphinge"
+   ],
+   "choices": [
+    "Minotaure",
+    "Cerbère",
+    "chimère"
+   ],
+   "explanation": "Vaincu par la bonne réponse d'Œdipe, le monstre se jette du haut de son rocher.",
+   "wikipedia": "Sphinx (mythologie grecque)"
+  },
+  {
+   "id": "mythologie-a045",
+   "difficulty": 2,
+   "question": "Quel héros grec a tué son père et épousé sa mère sans le savoir ?",
+   "answer": "Œdipe",
+   "accept": [
+    "Oedipe"
+   ],
+   "choices": [
+    "Oreste",
+    "Thésée",
+    "Narcisse"
+   ],
+   "explanation": "Freud s'est inspiré de lui pour nommer le « complexe d'Œdipe ».",
+   "wikipedia": "Œdipe"
+  },
+  {
+   "id": "mythologie-a046",
+   "difficulty": 2,
+   "question": "Dans l'énigme du Sphinx, sur combien de pattes l'homme marche-t-il le soir ?",
+   "answer": "trois",
+   "accept": [
+    "3"
+   ],
+   "choices": [
+    "quatre",
+    "deux",
+    "une"
+   ],
+   "explanation": "Quatre pattes le matin, deux à midi, trois le soir : le bébé, l'adulte, puis le vieillard avec sa canne.",
+   "wikipedia": "Sphinx (mythologie grecque)"
+  },
+  {
+   "id": "mythologie-a047",
+   "difficulty": 2,
+   "question": "Dans la mythologie grecque, qui a ouvert la boîte renfermant tous les maux de l'humanité ?",
+   "answer": "Pandore",
+   "accept": [],
+   "choices": [
+    "Cassandre",
+    "Psyché",
+    "Hélène"
+   ],
+   "explanation": "Dans le mythe d'origine, ce n'était pas une boîte mais une jarre.",
+   "wikipedia": "Pandore"
+  },
+  {
+   "id": "mythologie-a049",
+   "difficulty": 2,
+   "question": "Qu'a volé Prométhée aux dieux pour le donner aux hommes ?",
+   "answer": "feu",
+   "accept": [
+    "le feu"
+   ],
+   "choices": [
+    "foudre",
+    "vin",
+    "or"
+   ],
+   "explanation": "Furieux, Zeus l'a fait enchaîner sur une montagne du Caucase.",
+   "wikipedia": "Prométhée"
+  },
+  {
+   "id": "mythologie-a050",
+   "difficulty": 2,
+   "question": "Que Sisyphe doit-il pousser éternellement jusqu'au sommet d'une montagne ?",
+   "answer": "rocher",
+   "accept": [
+    "pierre",
+    "roche",
+    "un rocher"
+   ],
+   "choices": [
+    "tonneau",
+    "char",
+    "tronc d'arbre"
+   ],
+   "explanation": "À peine arrivé en haut, le rocher redescend : tout est à recommencer.",
+   "wikipedia": "Sisyphe"
+  },
+  {
+   "id": "mythologie-a051",
+   "difficulty": 1,
+   "question": "En quel métal le roi Midas changeait-il tout ce qu'il touchait ?",
+   "answer": "or",
+   "accept": [
+    "en or"
+   ],
+   "choices": [
+    "argent",
+    "bronze",
+    "fer"
+   ],
+   "explanation": "Pour s'en délivrer, il s'est lavé dans le Pactole, une rivière qui charrie depuis des paillettes d'or.",
+   "wikipedia": "Midas"
+  },
+  {
+   "id": "mythologie-a052",
+   "difficulty": 3,
+   "question": "Quelles oreilles d'animal le roi Midas a-t-il reçues en punition ?",
+   "answer": "âne",
+   "accept": [
+    "oreilles d'âne",
+    "ane"
+   ],
+   "choices": [
+    "cochon",
+    "lapin",
+    "chèvre"
+   ],
+   "explanation": "Il les cachait sous une coiffe, mais le secret a fini par s'ébruiter.",
+   "wikipedia": "Midas"
+  },
+  {
+   "id": "mythologie-a053",
+   "difficulty": 3,
+   "question": "Quel Titan est condamné à porter le ciel sur ses épaules ?",
+   "answer": "Atlas",
+   "accept": [],
+   "choices": [
+    "Prométhée",
+    "Cronos",
+    "Sisyphe"
+   ],
+   "explanation": "Selon une légende, il a été changé en montagnes : le massif de l'Atlas, en Afrique du Nord.",
+   "wikipedia": "Atlas (mythologie)"
+  },
+  {
+   "id": "mythologie-a054",
+   "difficulty": 3,
+   "question": "Quel musicien descend aux Enfers pour ramener son épouse Eurydice ?",
+   "answer": "Orphée",
+   "accept": [],
+   "choices": [
+    "Ulysse",
+    "Narcisse",
+    "Thésée"
+   ],
+   "explanation": "Il la perd pour toujours en se retournant pour la regarder avant d'être sorti des Enfers.",
+   "wikipedia": "Orphée"
+  },
+  {
+   "id": "mythologie-a055",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on les femmes guerrières de la mythologie grecque ?",
+   "answer": "Amazones",
+   "accept": [
+    "amazone"
+   ],
+   "choices": [
+    "Walkyries",
+    "Sirènes",
+    "Muses"
+   ],
+   "explanation": "Le fleuve Amazone leur doit son nom.",
+   "wikipedia": "Amazones"
+  },
+  {
+   "id": "mythologie-a057",
+   "difficulty": 1,
+   "question": "Quel lieu culturel doit son nom aux Muses ?",
+   "answer": "musée",
+   "accept": [],
+   "choices": [
+    "théâtre",
+    "bibliothèque",
+    "opéra"
+   ],
+   "explanation": "À l'origine, c'était un temple consacré aux Muses.",
+   "wikipedia": "Musée"
+  },
+  {
+   "id": "mythologie-a058",
+   "difficulty": 2,
+   "question": "Quel trésor Jason et les Argonautes partent-ils conquérir ?",
+   "answer": "Toison d'or",
+   "accept": [
+    "toison"
+   ],
+   "choices": [
+    "Graal",
+    "pommes d'or",
+    "corne d'abondance"
+   ],
+   "explanation": "C'est la toison d'un bélier merveilleux, parfois représenté avec de grandes ailes.",
+   "wikipedia": "Toison d'or"
+  },
+  {
+   "id": "mythologie-a059",
+   "difficulty": 2,
+   "question": "Selon la légende, lequel des deux jumeaux a fondé Rome et lui a donné son nom ?",
+   "answer": "Romulus",
+   "accept": [],
+   "choices": [
+    "Rémus",
+    "César",
+    "Énée"
+   ],
+   "explanation": "Il a tué son frère Rémus, qui avait franchi par moquerie le sillon de la future ville.",
+   "wikipedia": "Romulus et Rémus"
+  },
+  {
+   "id": "mythologie-a060",
+   "difficulty": 1,
+   "question": "Quelle arme Zeus lance-t-il du haut du ciel ?",
+   "answer": "foudre",
+   "accept": [
+    "éclair",
+    "éclairs",
+    "la foudre",
+    "tonnerre"
+   ],
+   "choices": [
+    "trident",
+    "lance",
+    "flèches"
+   ],
+   "explanation": "Ce sont les Cyclopes qui la lui ont offerte.",
+   "wikipedia": "Zeus"
+  },
+  {
+   "id": "mythologie-a061",
+   "difficulty": 2,
+   "question": "Quelle princesse enlevée par Zeus a donné son nom à un continent ?",
+   "answer": "Europe",
+   "accept": [],
+   "choices": [
+    "Asie",
+    "Hélène",
+    "Ariane"
+   ],
+   "explanation": "Zeus s'était changé en taureau blanc pour l'emporter sur son dos jusqu'en Crète.",
+   "wikipedia": "Europe (fille d'Agénor)"
+  },
+  {
+   "id": "mythologie-a062",
+   "difficulty": 2,
+   "question": "De quoi Éole est-il le maître dans la mythologie grecque ?",
+   "answer": "vents",
+   "accept": [
+    "vent",
+    "le vent",
+    "les vents"
+   ],
+   "choices": [
+    "mers",
+    "rêves",
+    "saisons"
+   ],
+   "explanation": "Les îles Éoliennes, au nord de la Sicile, portent son nom.",
+   "wikipedia": "Éole"
+  },
+  {
+   "id": "mythologie-a063",
+   "difficulty": 1,
+   "question": "Quel mot, venu du dieu Pan, désigne une peur soudaine et incontrôlable ?",
+   "answer": "panique",
+   "accept": [],
+   "choices": [
+    "phobie",
+    "terreur",
+    "angoisse"
+   ],
+   "explanation": "Les Grecs parlaient de « peur de Pan » pour désigner une terreur soudaine.",
+   "wikipedia": "Pan"
+  },
+  {
+   "id": "mythologie-a064",
+   "difficulty": 2,
+   "question": "Quelle nymphe était condamnée à répéter les derniers mots qu'elle entendait ?",
+   "answer": "Écho",
+   "accept": [
+    "Echo"
+   ],
+   "choices": [
+    "Calypso",
+    "Daphné",
+    "Eurydice"
+   ],
+   "explanation": "Amoureuse de Narcisse qui la repousse, elle dépérit jusqu'à n'être plus qu'une voix.",
+   "wikipedia": "Écho (mythologie)"
+  },
+  {
+   "id": "mythologie-a068",
+   "difficulty": 3,
+   "question": "Quelle déesse romaine des fleurs a donné son nom à l'ensemble des plantes d'une région ?",
+   "answer": "Flore",
+   "accept": [
+    "Flora"
+   ],
+   "choices": [
+    "Diane",
+    "Vesta",
+    "Pomone"
+   ],
+   "explanation": "Les Romains la fêtaient chaque année au mois d'avril.",
+   "wikipedia": "Flore (mythologie)"
+  },
+  {
+   "id": "mythologie-a069",
+   "difficulty": 2,
+   "question": "Quel héros grec a donné son nom à un club de football d'Amsterdam ?",
+   "answer": "Ajax",
+   "accept": [],
+   "choices": [
+    "Hector",
+    "Achille",
+    "Ulysse"
+   ],
+   "explanation": "Le logo du club représente le visage du héros.",
+   "wikipedia": "Ajax Amsterdam"
+  },
+  {
+   "id": "mythologie-a071",
+   "difficulty": 1,
+   "question": "En quel animal Athéna a-t-elle changé la tisseuse Arachné ?",
+   "answer": "araignée",
+   "accept": [],
+   "choices": [
+    "ver à soie",
+    "papillon",
+    "abeille"
+   ],
+   "explanation": "Arachné avait osé défier la déesse dans un concours de tissage.",
+   "wikipedia": "Arachné"
+  },
+  {
+   "id": "mythologie-a074",
+   "difficulty": 3,
+   "question": "Quel moyen de transport Charon conduit-il pour mener les morts aux Enfers ?",
+   "answer": "barque",
+   "accept": [
+    "bateau",
+    "une barque"
+   ],
+   "choices": [
+    "char",
+    "traîneau",
+    "cheval"
+   ],
+   "explanation": "On plaçait une pièce dans la bouche des morts pour payer leur passage.",
+   "wikipedia": "Charon (mythologie)"
+  },
+  {
+   "id": "mythologie-a075",
+   "difficulty": 1,
+   "question": "Quelles divinités géantes, rivales de Zeus, ont donné leur nom au paquebot Titanic ?",
+   "answer": "Titans",
+   "accept": [
+    "Titan",
+    "les Titans"
+   ],
+   "choices": [
+    "Cyclopes",
+    "Centaures",
+    "Atlantes"
+   ],
+   "explanation": "Leur chef Cronos a été renversé par son propre fils, Zeus.",
+   "wikipedia": "Titan (mythologie)"
+  },
+  {
+   "id": "mythologie-a077",
+   "difficulty": 3,
+   "question": "Quel mois de l'année doit son nom à la déesse romaine Junon ?",
+   "answer": "juin",
+   "accept": [],
+   "choices": [
+    "juillet",
+    "janvier",
+    "mai"
+   ],
+   "explanation": "Junon, épouse de Jupiter, était la protectrice des femmes et du mariage.",
+   "wikipedia": "Juin"
+  },
+  {
+   "id": "mythologie-a080",
+   "difficulty": 1,
+   "question": "Quelle célèbre avenue parisienne porte le nom du paradis des héros grecs ?",
+   "answer": "Champs-Élysées",
+   "accept": [
+    "Champs Élysées",
+    "avenue des Champs-Élysées"
+   ],
+   "choices": [
+    "Rivoli",
+    "Montaigne",
+    "Opéra"
+   ],
+   "explanation": "Le palais de l'Élysée, tout proche, tire son nom du même endroit.",
+   "wikipedia": "Avenue des Champs-Élysées"
+  },
+  {
+   "id": "mythologie-a082",
+   "difficulty": 3,
+   "question": "Quelle mer située entre la Grèce et la Turquie porte le nom du père de Thésée ?",
+   "answer": "Égée",
+   "accept": [
+    "mer Égée"
+   ],
+   "choices": [
+    "Ionienne",
+    "Adriatique",
+    "Noire"
+   ],
+   "explanation": "Croyant son fils mort en voyant revenir des voiles noires, le roi Égée s'est jeté dans la mer.",
+   "wikipedia": "Mer Égée"
+  },
+  {
+   "id": "mythologie-a083",
+   "difficulty": 2,
+   "question": "Quelle saison revient quand Perséphone quitte les Enfers pour retrouver sa mère ?",
+   "answer": "printemps",
+   "accept": [
+    "le printemps"
+   ],
+   "choices": [
+    "hiver",
+    "été",
+    "automne"
+   ],
+   "explanation": "Sa mère Déméter, déesse des moissons, laisse la terre sans récoltes tant que sa fille est aux Enfers.",
+   "wikipedia": "Perséphone"
+  },
+  {
+   "id": "mythologie-a085",
+   "difficulty": 3,
+   "question": "Quel héros grec a tué le Minotaure ?",
+   "answer": "Thésée",
+   "accept": [],
+   "choices": [
+    "Persée",
+    "Hercule",
+    "Ulysse"
+   ],
+   "explanation": "Il est ressorti du Labyrinthe grâce au fil que lui avait donné la princesse Ariane.",
+   "wikipedia": "Thésée"
+  },
+  {
+   "id": "mythologie-a088",
+   "difficulty": 3,
+   "question": "Quel organe de Prométhée un aigle venait-il dévorer chaque jour ?",
+   "answer": "foie",
+   "accept": [
+    "le foie"
+   ],
+   "choices": [
+    "cœur",
+    "estomac",
+    "rein"
+   ],
+   "explanation": "Son foie repoussait sans cesse, si bien que le supplice recommençait chaque jour.",
+   "wikipedia": "Prométhée"
+  },
+  {
+   "id": "mythologie-a089",
+   "difficulty": 3,
+   "question": "De quel animal le dieu Pan a-t-il les pattes et les cornes ?",
+   "answer": "bouc",
+   "accept": [
+    "chèvre"
+   ],
+   "choices": [
+    "cheval",
+    "taureau",
+    "cerf"
+   ],
+   "explanation": "Il a donné son nom à la flûte de Pan, faite de roseaux de longueurs différentes.",
+   "wikipedia": "Pan"
+  },
+  {
+   "id": "mythologie-a090",
+   "difficulty": 2,
+   "question": "Quel dieu romain des Enfers a donné son nom à une planète naine ?",
+   "answer": "Pluton",
+   "accept": [],
+   "choices": [
+    "Neptune",
+    "Saturne",
+    "Vulcain"
+   ],
+   "explanation": "Pluton a été considérée comme la neuvième planète du système solaire jusqu'en 2006.",
+   "wikipedia": "Pluton (planète naine)"
+  },
+  {
+   "id": "mythologie-b001",
+   "difficulty": 1,
+   "question": "Quel fruit Adam et Ève croquent-ils, selon la tradition populaire ?",
+   "answer": "pomme",
+   "accept": [],
+   "choices": [
+    "figue",
+    "raisin",
+    "poire"
+   ],
+   "explanation": "La Bible parle seulement d'un « fruit » : la pomme s'est imposée plus tard dans les tableaux et les esprits.",
+   "wikipedia": "Fruit défendu"
+  },
+  {
+   "id": "mythologie-b002",
+   "difficulty": 1,
+   "question": "Comment s'appelle le jardin où vivaient Adam et Ève ?",
+   "answer": "Éden",
+   "accept": [
+    "jardin d'Éden",
+    "paradis",
+    "paradis terrestre"
+   ],
+   "choices": [
+    "Gethsémani",
+    "Canaan",
+    "Babylone"
+   ],
+   "explanation": "Selon la Genèse, quatre fleuves sortaient de ce jardin, dont le Tigre et l'Euphrate.",
+   "wikipedia": "Éden"
+  },
+  {
+   "id": "mythologie-b003",
+   "difficulty": 1,
+   "question": "De quelle partie du corps d'Adam Ève est-elle tirée, selon la Bible ?",
+   "answer": "côte",
+   "accept": [
+    "une côte",
+    "côtes"
+   ],
+   "choices": [
+    "cœur",
+    "main",
+    "épaule"
+   ],
+   "explanation": "Dieu plonge Adam dans un profond sommeil avant de lui prendre une côte.",
+   "wikipedia": "Ève"
+  },
+  {
+   "id": "mythologie-b004",
+   "difficulty": 2,
+   "question": "Qui tue son frère Abel dans la Bible ?",
+   "answer": "Caïn",
+   "accept": [],
+   "choices": [
+    "Ésaü",
+    "Jacob",
+    "Seth"
+   ],
+   "explanation": "Caïn était cultivateur et Abel berger : c'est la jalousie qui pousse l'aîné au tout premier meurtre de la Bible.",
+   "wikipedia": "Caïn"
+  },
+  {
+   "id": "mythologie-b005",
+   "difficulty": 1,
+   "question": "Quel personnage de la Bible construit une arche pour échapper au Déluge ?",
+   "answer": "Noé",
+   "accept": [],
+   "choices": [
+    "Moïse",
+    "Abraham",
+    "Jonas"
+   ],
+   "explanation": "Dans la Bible, Noé est aussi le premier homme à planter une vigne… et à s'enivrer.",
+   "wikipedia": "Noé (patriarche)"
+  },
+  {
+   "id": "mythologie-b007",
+   "difficulty": 2,
+   "question": "Quel phénomène du ciel apparaît après le Déluge en signe d'alliance ?",
+   "answer": "arc-en-ciel",
+   "accept": [
+    "arc en ciel"
+   ],
+   "choices": [
+    "éclipse",
+    "comète",
+    "étoile filante"
+   ],
+   "explanation": "Dans la Genèse, l'arc-en-ciel est la promesse de Dieu de ne plus jamais noyer la Terre.",
+   "wikipedia": "Arc-en-ciel"
+  },
+  {
+   "id": "mythologie-b008",
+   "difficulty": 2,
+   "question": "Quelle tour les hommes voulaient-ils élever jusqu'au ciel dans la Bible ?",
+   "answer": "Babel",
+   "accept": [
+    "tour de Babel"
+   ],
+   "choices": [
+    "Jéricho",
+    "Sodome",
+    "Ninive"
+   ],
+   "explanation": "Pour les arrêter, Dieu brouille leur langue : c'est l'origine légendaire de la diversité des langues.",
+   "wikipedia": "Tour de Babel"
+  },
+  {
+   "id": "mythologie-b009",
+   "difficulty": 3,
+   "question": "Quel patriarche accepte de sacrifier son fils Isaac ?",
+   "answer": "Abraham",
+   "accept": [],
+   "choices": [
+    "Moïse",
+    "Jacob",
+    "Noé"
+   ],
+   "explanation": "Un ange arrête son bras au dernier moment, et un bélier est sacrifié à la place de l'enfant.",
+   "wikipedia": "Abraham"
+  },
+  {
+   "id": "mythologie-b010",
+   "difficulty": 1,
+   "question": "Quel prophète ouvre la mer Rouge en deux pour faire passer son peuple ?",
+   "answer": "Moïse",
+   "accept": [],
+   "choices": [
+    "Abraham",
+    "Noé",
+    "Élie"
+   ],
+   "explanation": "Son nom signifierait « tiré des eaux » : bébé, il avait été recueilli par la fille de Pharaon.",
+   "wikipedia": "Moïse"
+  },
+  {
+   "id": "mythologie-b011",
+   "difficulty": 1,
+   "question": "Combien de commandements Moïse reçoit-il sur le mont Sinaï ?",
+   "answer": "10",
+   "accept": [
+    "dix"
+   ],
+   "choices": [
+    "12",
+    "7",
+    "40"
+   ],
+   "explanation": "Ils étaient gravés sur deux tables de pierre, que l'on appelle les Tables de la Loi.",
+   "wikipedia": "Décalogue"
+  },
+  {
+   "id": "mythologie-b012",
+   "difficulty": 2,
+   "question": "Sur quel fleuve le bébé Moïse est-il déposé dans un panier ?",
+   "answer": "Nil",
+   "accept": [],
+   "choices": [
+    "Jourdain",
+    "Euphrate",
+    "Tigre"
+   ],
+   "explanation": "C'est la fille de Pharaon elle-même qui trouve le panier et adopte l'enfant.",
+   "wikipedia": "Moïse"
+  },
+  {
+   "id": "mythologie-b013",
+   "difficulty": 1,
+   "question": "En quel métal est le veau que les Hébreux adorent dans le désert ?",
+   "answer": "or",
+   "accept": [],
+   "choices": [
+    "argent",
+    "bronze",
+    "fer"
+   ],
+   "explanation": "En le découvrant, Moïse, furieux, brise les Tables de la Loi.",
+   "wikipedia": "Veau d'or"
+  },
+  {
+   "id": "mythologie-b014",
+   "difficulty": 3,
+   "question": "Quelle ville voit ses murailles s'écrouler au son des trompettes dans la Bible ?",
+   "answer": "Jéricho",
+   "accept": [],
+   "choices": [
+    "Babylone",
+    "Jérusalem",
+    "Troie"
+   ],
+   "explanation": "Jéricho est considérée comme l'une des plus anciennes villes du monde.",
+   "wikipedia": "Jéricho"
+  },
+  {
+   "id": "mythologie-b015",
+   "difficulty": 1,
+   "question": "Quel jeune berger terrasse le géant Goliath avec une fronde ?",
+   "answer": "David",
+   "accept": [],
+   "choices": [
+    "Samson",
+    "Salomon",
+    "Josué"
+   ],
+   "explanation": "Le petit berger deviendra roi d'Israël.",
+   "wikipedia": "David (roi d'Israël)"
+  },
+  {
+   "id": "mythologie-b016",
+   "difficulty": 2,
+   "question": "Quel héros de la Bible perd sa force quand on lui coupe les cheveux ?",
+   "answer": "Samson",
+   "accept": [],
+   "choices": [
+    "Goliath",
+    "David",
+    "Salomon"
+   ],
+   "explanation": "C'est Dalila qui découvre son secret et le livre à ses ennemis, les Philistins.",
+   "wikipedia": "Samson"
+  },
+  {
+   "id": "mythologie-b017",
+   "difficulty": 2,
+   "question": "Quel roi de la Bible est resté célèbre pour sa sagesse ?",
+   "answer": "Salomon",
+   "accept": [],
+   "choices": [
+    "David",
+    "Hérode",
+    "Saül"
+   ],
+   "explanation": "Pour départager deux femmes qui se disputaient un bébé, il proposa de le couper en deux : la vraie mère se trahit en refusant.",
+   "wikipedia": "Salomon (roi d'Israël)"
+  },
+  {
+   "id": "mythologie-b018",
+   "difficulty": 2,
+   "question": "Quel prophète passe trois jours dans le ventre d'un gros poisson ?",
+   "answer": "Jonas",
+   "accept": [],
+   "choices": [
+    "Noé",
+    "Daniel",
+    "Job"
+   ],
+   "explanation": "La Bible parle d'un « grand poisson » : la tradition en a fait une baleine.",
+   "wikipedia": "Jonas"
+  },
+  {
+   "id": "mythologie-b019",
+   "difficulty": 3,
+   "question": "Dans la fosse de quels animaux le prophète Daniel est-il jeté ?",
+   "answer": "lions",
+   "accept": [
+    "lion",
+    "aux lions"
+   ],
+   "choices": [
+    "serpents",
+    "ours",
+    "loups"
+   ],
+   "explanation": "Le roi le retrouve sain et sauf : un ange aurait fermé la gueule des lions.",
+   "wikipedia": "Daniel (prophète)"
+  },
+  {
+   "id": "mythologie-b020",
+   "difficulty": 2,
+   "question": "Complétez l'expression tirée de la Bible : « pauvre comme… » ?",
+   "answer": "Job",
+   "accept": [],
+   "choices": [
+    "Lazare",
+    "Jonas",
+    "Jérémie"
+   ],
+   "explanation": "Riche et heureux, Job perd tout, biens, enfants et santé, sans jamais renier sa foi.",
+   "wikipedia": "Job (Bible)"
+  },
+  {
+   "id": "mythologie-b021",
+   "difficulty": 2,
+   "question": "Quel est le premier livre de la Bible ?",
+   "answer": "Genèse",
+   "accept": [
+    "la Genèse"
+   ],
+   "choices": [
+    "Exode",
+    "Apocalypse",
+    "Psaumes"
+   ],
+   "explanation": "Il s'ouvre sur les mots « Au commencement ».",
+   "wikipedia": "Livre de la Genèse"
+  },
+  {
+   "id": "mythologie-b022",
+   "difficulty": 3,
+   "question": "Quel est le dernier livre de la Bible ?",
+   "answer": "Apocalypse",
+   "accept": [
+    "l'Apocalypse"
+   ],
+   "choices": [
+    "Genèse",
+    "Exode",
+    "Actes des Apôtres"
+   ],
+   "explanation": "Le mot grec « apocalypse » ne veut pas dire catastrophe, mais « révélation ».",
+   "wikipedia": "Apocalypse"
+  },
+  {
+   "id": "mythologie-b023",
+   "difficulty": 2,
+   "question": "Dans quelle ville Jésus est-il né ?",
+   "answer": "Bethléem",
+   "accept": [
+    "Bethléhem"
+   ],
+   "choices": [
+    "Nazareth",
+    "Jérusalem",
+    "Jéricho"
+   ],
+   "explanation": "Le nom de Bethléem signifie « maison du pain » en hébreu.",
+   "wikipedia": "Bethléem"
+  },
+  {
+   "id": "mythologie-b024",
+   "difficulty": 2,
+   "question": "Dans quelle ville de Galilée Jésus a-t-il grandi ?",
+   "answer": "Nazareth",
+   "accept": [],
+   "choices": [
+    "Bethléem",
+    "Jérusalem",
+    "Jéricho"
+   ],
+   "explanation": "C'est pourquoi on appelle Jésus « le Nazaréen ».",
+   "wikipedia": "Nazareth"
+  },
+  {
+   "id": "mythologie-b026",
+   "difficulty": 1,
+   "question": "Quel métier exerce Joseph, l'époux de Marie ?",
+   "answer": "charpentier",
+   "accept": [
+    "menuisier"
+   ],
+   "choices": [
+    "berger",
+    "pêcheur",
+    "forgeron"
+   ],
+   "explanation": "Joseph est devenu tout naturellement le saint patron des charpentiers et des travailleurs.",
+   "wikipedia": "Joseph (Nouveau Testament)"
+  },
+  {
+   "id": "mythologie-b027",
+   "difficulty": 3,
+   "question": "Quel ange annonce à Marie qu'elle attend un enfant ?",
+   "answer": "Gabriel",
+   "accept": [
+    "archange Gabriel"
+   ],
+   "choices": [
+    "Michel",
+    "Raphaël",
+    "Daniel"
+   ],
+   "explanation": "Cette scène, l'Annonciation, est l'une des plus peintes de toute l'histoire de l'art.",
+   "wikipedia": "Gabriel (archange)"
+  },
+  {
+   "id": "mythologie-b028",
+   "difficulty": 1,
+   "question": "Quel animal réchauffe l'enfant Jésus dans la crèche, aux côtés du bœuf ?",
+   "answer": "âne",
+   "accept": [
+    "ane"
+   ],
+   "choices": [
+    "mouton",
+    "chameau",
+    "cheval"
+   ],
+   "explanation": "Ni l'âne ni le bœuf ne figurent dans les Évangiles : la tradition les a ajoutés plus tard.",
+   "wikipedia": "Crèche de Noël"
+  },
+  {
+   "id": "mythologie-b029",
+   "difficulty": 1,
+   "question": "Combien de Rois mages viennent adorer l'enfant Jésus, selon la tradition ?",
+   "answer": "3",
+   "accept": [
+    "trois"
+   ],
+   "choices": [
+    "4",
+    "2",
+    "12"
+   ],
+   "explanation": "Ils apportent trois cadeaux : de l'or, de l'encens et de la myrrhe.",
+   "wikipedia": "Rois mages"
+  },
+  {
+   "id": "mythologie-b030",
+   "difficulty": 2,
+   "question": "Quel Roi mage complète le trio formé par Gaspard et Melchior ?",
+   "answer": "Balthazar",
+   "accept": [
+    "Balthasar"
+   ],
+   "choices": [
+    "Barnabé",
+    "Barthélemy",
+    "Salomon"
+   ],
+   "explanation": "Son nom désigne aussi une très grosse bouteille de champagne, de 12 litres.",
+   "wikipedia": "Rois mages"
+  },
+  {
+   "id": "mythologie-b032",
+   "difficulty": 3,
+   "question": "Dans quel fleuve Jésus est-il baptisé ?",
+   "answer": "Jourdain",
+   "accept": [
+    "le Jourdain"
+   ],
+   "choices": [
+    "Nil",
+    "Euphrate",
+    "Tibre"
+   ],
+   "explanation": "Le Jourdain se jette dans la mer Morte.",
+   "wikipedia": "Jourdain"
+  },
+  {
+   "id": "mythologie-b033",
+   "difficulty": 2,
+   "question": "Qui baptise Jésus dans les Évangiles ?",
+   "answer": "Jean-Baptiste",
+   "accept": [
+    "Jean le Baptiste",
+    "saint Jean-Baptiste",
+    "Jean Baptiste",
+    "Jean"
+   ],
+   "choices": [
+    "Pierre",
+    "Paul",
+    "Moïse"
+   ],
+   "explanation": "Les feux de la Saint-Jean, le 24 juin, fêtent sa naissance.",
+   "wikipedia": "Jean le Baptiste"
+  },
+  {
+   "id": "mythologie-b034",
+   "difficulty": 1,
+   "question": "Combien d'apôtres entourent Jésus ?",
+   "answer": "12",
+   "accept": [
+    "douze"
+   ],
+   "choices": [
+    "10",
+    "7",
+    "13"
+   ],
+   "explanation": "Après la trahison de Judas, un nouvel apôtre, Matthias, est choisi pour revenir à douze.",
+   "wikipedia": "Apôtre"
+  },
+  {
+   "id": "mythologie-b035",
+   "difficulty": 1,
+   "question": "En quoi Jésus change-t-il l'eau aux noces de Cana ?",
+   "answer": "vin",
+   "accept": [
+    "en vin",
+    "du vin"
+   ],
+   "choices": [
+    "lait",
+    "huile",
+    "miel"
+   ],
+   "explanation": "C'est le tout premier miracle de Jésus dans l'Évangile de Jean.",
+   "wikipedia": "Noces de Cana"
+  },
+  {
+   "id": "mythologie-b036",
+   "difficulty": 1,
+   "question": "Quel aliment Jésus multiplie-t-il avec les poissons pour nourrir la foule ?",
+   "answer": "pain",
+   "accept": [
+    "pains",
+    "du pain",
+    "les pains"
+   ],
+   "choices": [
+    "figues",
+    "olives",
+    "œufs"
+   ],
+   "explanation": "Avec cinq pains et deux poissons, il aurait nourri cinq mille hommes.",
+   "wikipedia": "Multiplication des pains"
+  },
+  {
+   "id": "mythologie-b038",
+   "difficulty": 3,
+   "question": "Quel ami Jésus ramène-t-il à la vie dans les Évangiles ?",
+   "answer": "Lazare",
+   "accept": [],
+   "choices": [
+    "Barabbas",
+    "Zachée",
+    "Matthieu"
+   ],
+   "explanation": "Lazare était mort depuis quatre jours.",
+   "wikipedia": "Lazare de Béthanie"
+  },
+  {
+   "id": "mythologie-b039",
+   "difficulty": 3,
+   "question": "Quel apôtre renie Jésus trois fois avant le chant du coq ?",
+   "answer": "Pierre",
+   "accept": [
+    "saint Pierre",
+    "Simon-Pierre"
+   ],
+   "choices": [
+    "Judas",
+    "Thomas",
+    "Jean"
+   ],
+   "explanation": "Pierre avait pourtant juré qu'il ne l'abandonnerait jamais.",
+   "wikipedia": "Reniement de Pierre"
+  },
+  {
+   "id": "mythologie-b040",
+   "difficulty": 1,
+   "question": "Quel saint tient les clés du paradis ?",
+   "answer": "Pierre",
+   "accept": [
+    "saint Pierre"
+   ],
+   "choices": [
+    "Paul",
+    "Michel",
+    "Jean"
+   ],
+   "explanation": "Les deux clés de saint Pierre figurent sur les armoiries du Vatican.",
+   "wikipedia": "Pierre (apôtre)"
+  },
+  {
+   "id": "mythologie-b041",
+   "difficulty": 2,
+   "question": "Quel apôtre ne croit que ce qu'il voit ?",
+   "answer": "Thomas",
+   "accept": [
+    "saint Thomas"
+   ],
+   "choices": [
+    "Pierre",
+    "Judas",
+    "Matthieu"
+   ],
+   "explanation": "Il refusait de croire à la résurrection de Jésus avant d'avoir touché ses plaies.",
+   "wikipedia": "Thomas (apôtre)"
+  },
+  {
+   "id": "mythologie-b042",
+   "difficulty": 3,
+   "question": "Combien de pièces d'argent Judas reçoit-il pour trahir Jésus ?",
+   "answer": "30",
+   "accept": [
+    "trente"
+   ],
+   "choices": [
+    "12",
+    "40",
+    "100"
+   ],
+   "explanation": "On parle encore des « trente deniers » de Judas pour désigner le prix d'une trahison.",
+   "wikipedia": "Judas Iscariote"
+  },
+  {
+   "id": "mythologie-b043",
+   "difficulty": 1,
+   "question": "De quoi est faite la couronne posée sur la tête de Jésus avant sa mort ?",
+   "answer": "épines",
+   "accept": [
+    "d'épines",
+    "épine"
+   ],
+   "choices": [
+    "laurier",
+    "or",
+    "olivier"
+   ],
+   "explanation": "La relique de la couronne d'épines, achetée par Saint Louis, est conservée à Notre-Dame de Paris.",
+   "wikipedia": "Sainte Couronne"
+  },
+  {
+   "id": "mythologie-b046",
+   "difficulty": 2,
+   "question": "À quel âge Jésus meurt-il, selon la tradition ?",
+   "answer": "33 ans",
+   "accept": [
+    "33",
+    "trente-trois",
+    "trente-trois ans"
+   ],
+   "choices": [
+    "30 ans",
+    "40 ans",
+    "27 ans"
+   ],
+   "explanation": "Selon les Évangiles, il aurait commencé à prêcher vers l'âge de trente ans.",
+   "wikipedia": "Jésus de Nazareth"
+  },
+  {
+   "id": "mythologie-b047",
+   "difficulty": 3,
+   "question": "Quel évangéliste complète le quatuor formé par Matthieu, Marc et Luc ?",
+   "answer": "Jean",
+   "accept": [
+    "saint Jean"
+   ],
+   "choices": [
+    "Pierre",
+    "Paul",
+    "Thomas"
+   ],
+   "explanation": "Chaque évangéliste a son symbole : celui de Jean est l'aigle.",
+   "wikipedia": "Jean (apôtre)"
+  },
+  {
+   "id": "mythologie-b050",
+   "difficulty": 1,
+   "question": "Quelle fête chrétienne célèbre la résurrection de Jésus ?",
+   "answer": "Pâques",
+   "accept": [],
+   "choices": [
+    "Ascension",
+    "Pentecôte",
+    "Noël"
+   ],
+   "explanation": "Sa date change chaque année, car elle dépend de la pleine lune de printemps.",
+   "wikipedia": "Pâques"
+  },
+  {
+   "id": "mythologie-b052",
+   "difficulty": 2,
+   "question": "De quelle ville les cloches de Pâques reviennent-elles, selon la tradition ?",
+   "answer": "Rome",
+   "accept": [],
+   "choices": [
+    "Jérusalem",
+    "Bethléem",
+    "Lourdes"
+   ],
+   "explanation": "Les cloches des églises se taisent du Jeudi saint au dimanche de Pâques : on raconte aux enfants qu'elles sont parties.",
+   "wikipedia": "Pâques"
+  },
+  {
+   "id": "mythologie-b053",
+   "difficulty": 2,
+   "question": "Combien de jours dure le carême ?",
+   "answer": "40",
+   "accept": [
+    "quarante",
+    "40 jours",
+    "quarante jours"
+   ],
+   "choices": [
+    "30",
+    "7",
+    "50"
+   ],
+   "explanation": "Le mot « carême » vient d'ailleurs du latin « quadragesima », qui veut dire quarantième.",
+   "wikipedia": "Carême"
+  },
+  {
+   "id": "mythologie-b054",
+   "difficulty": 2,
+   "question": "Quel jour de fête précède le mercredi des Cendres ?",
+   "answer": "Mardi gras",
+   "accept": [],
+   "choices": [
+    "Vendredi saint",
+    "Jeudi saint",
+    "lundi de Pâques"
+   ],
+   "explanation": "C'est le dernier jour où l'on mange « gras » avant les privations du carême.",
+   "wikipedia": "Mardi gras"
+  },
+  {
+   "id": "mythologie-b055",
+   "difficulty": 2,
+   "question": "Quelle fête chrétienne a lieu cinquante jours après Pâques ?",
+   "answer": "Pentecôte",
+   "accept": [],
+   "choices": [
+    "Ascension",
+    "Assomption",
+    "Toussaint"
+   ],
+   "explanation": "Son nom vient d'un mot grec qui veut dire « cinquantième ».",
+   "wikipedia": "Pentecôte"
+  },
+  {
+   "id": "mythologie-b056",
+   "difficulty": 2,
+   "question": "Quelle fête catholique célèbre-t-on le 15 août ?",
+   "answer": "Assomption",
+   "accept": [
+    "l'Assomption"
+   ],
+   "choices": [
+    "Ascension",
+    "Pentecôte",
+    "Toussaint"
+   ],
+   "explanation": "Elle célèbre la montée au ciel de la Vierge Marie, à ne pas confondre avec l'Ascension de Jésus.",
+   "wikipedia": "Assomption"
+  },
+  {
+   "id": "mythologie-b057",
+   "difficulty": 1,
+   "question": "Quelle fête catholique est célébrée le 1er novembre ?",
+   "answer": "Toussaint",
+   "accept": [
+    "la Toussaint"
+   ],
+   "choices": [
+    "fête des Morts",
+    "Halloween",
+    "Chandeleur"
+   ],
+   "explanation": "Comme son nom l'indique, on y fête tous les saints ; le jour des morts, c'est le lendemain.",
+   "wikipedia": "Toussaint"
+  },
+  {
+   "id": "mythologie-b058",
+   "difficulty": 2,
+   "question": "Quelle fête célèbre-t-on en mangeant la galette des rois ?",
+   "answer": "Épiphanie",
+   "accept": [
+    "l'Épiphanie",
+    "fête des Rois"
+   ],
+   "choices": [
+    "Chandeleur",
+    "Mardi gras",
+    "Pâques"
+   ],
+   "explanation": "Elle rappelle la visite des Rois mages à l'enfant Jésus.",
+   "wikipedia": "Épiphanie"
+  },
+  {
+   "id": "mythologie-b059",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on les petits personnages des crèches de Provence ?",
+   "answer": "santons",
+   "accept": [
+    "santon"
+   ],
+   "choices": [
+    "lutins",
+    "korrigans",
+    "marmousets"
+   ],
+   "explanation": "Leur nom vient du provençal « santoun », qui veut dire « petit saint ».",
+   "wikipedia": "Santon de Provence"
+  },
+  {
+   "id": "mythologie-b061",
+   "difficulty": 3,
+   "question": "De qui saint Christophe est-il le saint patron ?",
+   "answer": "voyageurs",
+   "accept": [
+    "voyageur",
+    "automobilistes",
+    "des voyageurs"
+   ],
+   "choices": [
+    "marins",
+    "pompiers",
+    "chasseurs"
+   ],
+   "explanation": "Selon la légende, ce géant aurait porté l'enfant Jésus sur ses épaules pour traverser une rivière.",
+   "wikipedia": "Christophe de Lycie"
+  },
+  {
+   "id": "mythologie-b062",
+   "difficulty": 2,
+   "question": "De quelle ville italienne saint François, l'ami des animaux, porte-t-il le nom ?",
+   "answer": "Assise",
+   "accept": [],
+   "choices": [
+    "Padoue",
+    "Sienne",
+    "Florence"
+   ],
+   "explanation": "On raconte qu'il prêchait aux oiseaux et qu'il apprivoisa un loup.",
+   "wikipedia": "François d'Assise"
+  },
+  {
+   "id": "mythologie-b064",
+   "difficulty": 2,
+   "question": "Quel vêtement saint Martin partage-t-il en deux avec un mendiant ?",
+   "answer": "manteau",
+   "accept": [
+    "cape",
+    "son manteau"
+   ],
+   "choices": [
+    "tunique",
+    "chemise",
+    "écharpe"
+   ],
+   "explanation": "Martin était alors soldat romain ; il devint plus tard évêque de Tours.",
+   "wikipedia": "Martin de Tours"
+  },
+  {
+   "id": "mythologie-b065",
+   "difficulty": 2,
+   "question": "Quelle créature saint Georges terrasse-t-il ?",
+   "answer": "dragon",
+   "accept": [
+    "un dragon"
+   ],
+   "choices": [
+    "lion",
+    "ours",
+    "loup"
+   ],
+   "explanation": "Saint Georges est le patron de l'Angleterre : sa croix rouge sur fond blanc en est le drapeau.",
+   "wikipedia": "Georges de Lydda"
+  },
+  {
+   "id": "mythologie-b066",
+   "difficulty": 2,
+   "question": "De quelle ville normande sainte Thérèse porte-t-elle le nom ?",
+   "answer": "Lisieux",
+   "accept": [],
+   "choices": [
+    "Bayeux",
+    "Rouen",
+    "Caen"
+   ],
+   "explanation": "Entrée au carmel à 15 ans, elle y est morte à seulement 24 ans.",
+   "wikipedia": "Thérèse de Lisieux"
+  },
+  {
+   "id": "mythologie-b067",
+   "difficulty": 1,
+   "question": "Vers quelle ville d'Espagne marchent les pèlerins qui portent une coquille ?",
+   "answer": "Saint-Jacques-de-Compostelle",
+   "accept": [
+    "Compostelle",
+    "Saint-Jacques",
+    "Santiago",
+    "Saint Jacques de Compostelle"
+   ],
+   "choices": [
+    "Séville",
+    "Saragosse",
+    "Tolède"
+   ],
+   "explanation": "Le pèlerinage est si célèbre que le coquillage en a pris le nom : la coquille Saint-Jacques.",
+   "wikipedia": "Pèlerinage de Saint-Jacques-de-Compostelle"
+  },
+  {
+   "id": "mythologie-b068",
+   "difficulty": 2,
+   "question": "Dans quel pays se trouve le sanctuaire de Fatima ?",
+   "answer": "Portugal",
+   "accept": [],
+   "choices": [
+    "Espagne",
+    "Italie",
+    "Mexique"
+   ],
+   "explanation": "Trois petits bergers ont affirmé y avoir vu la Vierge en 1917.",
+   "wikipedia": "Fátima"
+  },
+  {
+   "id": "mythologie-b070",
+   "difficulty": 2,
+   "question": "Dans quelle ville italienne est conservé le célèbre saint suaire ?",
+   "answer": "Turin",
+   "accept": [],
+   "choices": [
+    "Rome",
+    "Milan",
+    "Assise"
+   ],
+   "explanation": "Ce drap de lin porte l'image d'un homme ; une datation au carbone 14 l'a situé au Moyen Âge.",
+   "wikipedia": "Suaire de Turin"
+  },
+  {
+   "id": "mythologie-b071",
+   "difficulty": 1,
+   "question": "Quelle ville est protégée par Notre-Dame de la Garde, la « Bonne Mère » ?",
+   "answer": "Marseille",
+   "accept": [],
+   "choices": [
+    "Nice",
+    "Lyon",
+    "Toulon"
+   ],
+   "explanation": "La basilique est surmontée d'une statue dorée de la Vierge haute de plus de onze mètres.",
+   "wikipedia": "Basilique Notre-Dame-de-la-Garde"
+  },
+  {
+   "id": "mythologie-b072",
+   "difficulty": 1,
+   "question": "De quelle couleur est la fumée qui annonce l'élection d'un nouveau pape ?",
+   "answer": "blanche",
+   "accept": [
+    "blanc"
+   ],
+   "choices": [
+    "noire",
+    "grise",
+    "jaune"
+   ],
+   "explanation": "Tant que les cardinaux ne sont pas d'accord, la fumée qui sort de la cheminée est noire.",
+   "wikipedia": "Conclave"
+  },
+  {
+   "id": "mythologie-b073",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on la réunion des cardinaux qui élit le pape ?",
+   "answer": "conclave",
+   "accept": [],
+   "choices": [
+    "concile",
+    "synode",
+    "consistoire"
+   ],
+   "explanation": "Le mot vient du latin « cum clave », « avec clé » : les cardinaux sont enfermés jusqu'au vote final.",
+   "wikipedia": "Conclave"
+  },
+  {
+   "id": "mythologie-b075",
+   "difficulty": 2,
+   "question": "De quel pays venait le pape François ?",
+   "answer": "Argentine",
+   "accept": [],
+   "choices": [
+    "Brésil",
+    "Italie",
+    "Espagne"
+   ],
+   "explanation": "Il a été le premier pape venu du continent américain.",
+   "wikipedia": "François (pape)"
+  },
+  {
+   "id": "mythologie-b076",
+   "difficulty": 2,
+   "question": "Quel pape allemand a renoncé à sa charge en 2013 ?",
+   "answer": "Benoît XVI",
+   "accept": [
+    "Benoit XVI",
+    "Benoît 16",
+    "Ratzinger"
+   ],
+   "choices": [
+    "Jean-Paul II",
+    "Jean XXIII",
+    "Pie XII"
+   ],
+   "explanation": "Il a ensuite porté le titre de « pape émérite » jusqu'à sa mort, en 2022.",
+   "wikipedia": "Benoît XVI"
+  },
+  {
+   "id": "mythologie-b077",
+   "difficulty": 2,
+   "question": "Quelle couleur portent les cardinaux ?",
+   "answer": "rouge",
+   "accept": [
+    "pourpre",
+    "écarlate"
+   ],
+   "choices": [
+    "violet",
+    "blanc",
+    "noir"
+   ],
+   "explanation": "Un petit oiseau d'Amérique au plumage rouge vif s'appelle d'ailleurs le cardinal.",
+   "wikipedia": "Cardinal (religion)"
+  },
+  {
+   "id": "mythologie-b078",
+   "difficulty": 1,
+   "question": "En quelle langue ancienne la messe catholique a-t-elle longtemps été dite ?",
+   "answer": "latin",
+   "accept": [
+    "en latin"
+   ],
+   "choices": [
+    "grec",
+    "hébreu",
+    "araméen"
+   ],
+   "explanation": "Le latin reste aujourd'hui la langue officielle du Saint-Siège.",
+   "wikipedia": "Latin ecclésiastique"
+  },
+  {
+   "id": "mythologie-b079",
+   "difficulty": 1,
+   "question": "Quel mot conclut les prières chrétiennes ?",
+   "answer": "amen",
+   "accept": [
+    "ainsi soit-il"
+   ],
+   "choices": [
+    "alléluia",
+    "hosanna",
+    "credo"
+   ],
+   "explanation": "C'est un mot hébreu, utilisé aussi par les juifs et les musulmans.",
+   "wikipedia": "Amen"
+  },
+  {
+   "id": "mythologie-b080",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le collier de grains qui sert à compter les prières ?",
+   "answer": "chapelet",
+   "accept": [
+    "rosaire"
+   ],
+   "choices": [
+    "scapulaire",
+    "goupillon",
+    "missel"
+   ],
+   "explanation": "Le mot vient de « chapel », le petit chapeau ou la couronne de fleurs dont on ornait les statues de la Vierge.",
+   "wikipedia": "Chapelet"
+  },
+  {
+   "id": "mythologie-b081",
+   "difficulty": 1,
+   "question": "Quel sacrement fait entrer un bébé dans l'Église ?",
+   "answer": "baptême",
+   "accept": [
+    "le baptême"
+   ],
+   "choices": [
+    "communion",
+    "confirmation",
+    "bénédiction"
+   ],
+   "explanation": "Le mot vient d'un verbe grec qui signifie « plonger », « immerger ».",
+   "wikipedia": "Baptême"
+  },
+  {
+   "id": "mythologie-b082",
+   "difficulty": 1,
+   "question": "Combien de péchés capitaux compte-t-on ?",
+   "answer": "7",
+   "accept": [
+    "sept"
+   ],
+   "choices": [
+    "10",
+    "12",
+    "5"
+   ],
+   "explanation": "« Capital » ne veut pas dire « très grave » : ce sont les péchés dont découlent tous les autres.",
+   "wikipedia": "Péché capital"
+  },
+  {
+   "id": "mythologie-b083",
+   "difficulty": 1,
+   "question": "Quel péché capital est celui des gros mangeurs ?",
+   "answer": "gourmandise",
+   "accept": [
+    "la gourmandise"
+   ],
+   "choices": [
+    "avarice",
+    "paresse",
+    "luxure"
+   ],
+   "explanation": "Les six autres sont l'orgueil, l'avarice, l'envie, la colère, la luxure et la paresse.",
+   "wikipedia": "Péché capital"
+  },
+  {
+   "id": "mythologie-b084",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la cabine où l'on avoue ses péchés au prêtre ?",
+   "answer": "confessionnal",
+   "accept": [
+    "confessional"
+   ],
+   "choices": [
+    "isoloir",
+    "sacristie",
+    "parloir"
+   ],
+   "explanation": "Le prêtre n'a pas le droit de répéter ce qu'il y entend : c'est le secret de la confession.",
+   "wikipedia": "Confessionnal"
+  },
+  {
+   "id": "mythologie-b086",
+   "difficulty": 2,
+   "question": "Quel ange déchu est devenu le diable ?",
+   "answer": "Lucifer",
+   "accept": [
+    "Satan"
+   ],
+   "choices": [
+    "Gabriel",
+    "Michel",
+    "Raphaël"
+   ],
+   "explanation": "Son nom latin signifie pourtant « porteur de lumière ».",
+   "wikipedia": "Lucifer"
+  },
+  {
+   "id": "mythologie-b087",
+   "difficulty": 1,
+   "question": "Quel nombre à trois chiffres est associé au diable ?",
+   "answer": "666",
+   "accept": [
+    "six cent soixante-six"
+   ],
+   "choices": [
+    "999",
+    "777",
+    "333"
+   ],
+   "explanation": "Il vient de l'Apocalypse, où il est appelé le « nombre de la Bête ».",
+   "wikipedia": "Nombre de la Bête"
+  },
+  {
+   "id": "mythologie-b089",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on le ministre du culte chez les protestants ?",
+   "answer": "pasteur",
+   "accept": [],
+   "choices": [
+    "pope",
+    "curé",
+    "rabbin"
+   ],
+   "explanation": "Contrairement aux prêtres catholiques, les pasteurs peuvent se marier et fonder une famille.",
+   "wikipedia": "Pasteur (christianisme)"
+  },
+  {
+   "id": "mythologie-b091",
+   "difficulty": 1,
+   "question": "Quel est le livre saint des musulmans ?",
+   "answer": "Coran",
+   "accept": [
+    "le Coran"
+   ],
+   "choices": [
+    "Torah",
+    "Bible",
+    "Talmud"
+   ],
+   "explanation": "Il est divisé en 114 chapitres appelés sourates.",
+   "wikipedia": "Coran"
+  },
+  {
+   "id": "mythologie-b092",
+   "difficulty": 1,
+   "question": "Qui est le prophète de l'islam ?",
+   "answer": "Mahomet",
+   "accept": [
+    "Muhammad",
+    "Mohammed",
+    "Mohamed",
+    "Mohammad"
+   ],
+   "choices": [
+    "Abraham",
+    "Ali",
+    "Moïse"
+   ],
+   "explanation": "Il est né à La Mecque vers 570 et mort à Médine en 632.",
+   "wikipedia": "Mahomet"
+  },
+  {
+   "id": "mythologie-b093",
+   "difficulty": 2,
+   "question": "Combien de fois par jour un musulman pratiquant doit-il prier ?",
+   "answer": "5",
+   "accept": [
+    "cinq"
+   ],
+   "choices": [
+    "3",
+    "7",
+    "2"
+   ],
+   "explanation": "La première prière se fait à l'aube, la dernière à la nuit tombée, toujours tourné vers La Mecque.",
+   "wikipedia": "Salat (islam)"
+  },
+  {
+   "id": "mythologie-b094",
+   "difficulty": 1,
+   "question": "Quelle viande le Coran interdit-il de manger ?",
+   "answer": "porc",
+   "accept": [
+    "cochon",
+    "le porc"
+   ],
+   "choices": [
+    "bœuf",
+    "cheval",
+    "lapin"
+   ],
+   "explanation": "Le judaïsme interdit lui aussi la viande de porc.",
+   "wikipedia": "Halal"
+  },
+  {
+   "id": "mythologie-b095",
+   "difficulty": 1,
+   "question": "Comment qualifie-t-on un aliment conforme aux règles de l'islam ?",
+   "answer": "halal",
+   "accept": [
+    "hallal"
+   ],
+   "choices": [
+    "casher",
+    "haram",
+    "hadj"
+   ],
+   "explanation": "Son contraire est « haram », qui veut dire interdit.",
+   "wikipedia": "Halal"
+  },
+  {
+   "id": "mythologie-b096",
+   "difficulty": 1,
+   "question": "Qui dirige la prière à la mosquée ?",
+   "answer": "imam",
+   "accept": [
+    "l'imam"
+   ],
+   "choices": [
+    "muezzin",
+    "rabbin",
+    "mufti"
+   ],
+   "explanation": "Le mot arabe « imam » désigne celui qui se tient devant.",
+   "wikipedia": "Imam"
+  },
+  {
+   "id": "mythologie-b098",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on le chef religieux d'une communauté juive ?",
+   "answer": "rabbin",
+   "accept": [
+    "le rabbin"
+   ],
+   "choices": [
+    "imam",
+    "pasteur",
+    "pope"
+   ],
+   "explanation": "Le mot vient de l'hébreu « rabbi », qui signifie « mon maître ».",
+   "wikipedia": "Rabbin"
+  },
+  {
+   "id": "mythologie-b099",
+   "difficulty": 1,
+   "question": "Comment s'appelle la petite calotte portée par les juifs pratiquants ?",
+   "answer": "kippa",
+   "accept": [
+    "kippah",
+    "kipa"
+   ],
+   "choices": [
+    "chéchia",
+    "fez",
+    "béret"
+   ],
+   "explanation": "Son nom hébreu signifie tout simplement « coupole ».",
+   "wikipedia": "Kippa"
+  },
+  {
+   "id": "mythologie-b100",
+   "difficulty": 2,
+   "question": "Comment s'appelle le jour de repos hebdomadaire des juifs ?",
+   "answer": "shabbat",
+   "accept": [
+    "chabbat",
+    "sabbat",
+    "shabbath",
+    "chabat",
+    "shabat"
+   ],
+   "choices": [
+    "Yom Kippour",
+    "Hanoukka",
+    "Pourim"
+   ],
+   "explanation": "Il commence le vendredi au coucher du soleil et se termine le samedi soir.",
+   "wikipedia": "Shabbat"
+  },
+  {
+   "id": "mythologie-b101",
+   "difficulty": 3,
+   "question": "Quelle fête juive est appelée le jour du Grand Pardon ?",
+   "answer": "Yom Kippour",
+   "accept": [
+    "Kippour",
+    "Yom Kippur"
+   ],
+   "choices": [
+    "Hanoukka",
+    "Roch Hachana",
+    "Pourim"
+   ],
+   "explanation": "Ce jour-là, les fidèles jeûnent pendant environ vingt-cinq heures.",
+   "wikipedia": "Yom Kippour"
+  },
+  {
+   "id": "mythologie-b102",
+   "difficulty": 2,
+   "question": "De quel roi l'étoile à six branches, symbole du judaïsme, porte-t-elle le nom ?",
+   "answer": "David",
+   "accept": [
+    "roi David"
+   ],
+   "choices": [
+    "Salomon",
+    "Hérode",
+    "Saül"
+   ],
+   "explanation": "En hébreu, on l'appelle « Magen David », c'est-à-dire le bouclier de David.",
+   "wikipedia": "Étoile de David"
+  },
+  {
+   "id": "mythologie-b104",
+   "difficulty": 1,
+   "question": "Quel titre porte le chef spirituel des bouddhistes tibétains ?",
+   "answer": "dalaï-lama",
+   "accept": [
+    "dalai-lama",
+    "dalaï lama",
+    "dalai lama"
+   ],
+   "choices": [
+    "gourou",
+    "bonze",
+    "maharadjah"
+   ],
+   "explanation": "Le quatorzième dalaï-lama a reçu le prix Nobel de la paix en 1989.",
+   "wikipedia": "Dalaï-lama"
+  },
+  {
+   "id": "mythologie-b105",
+   "difficulty": 2,
+   "question": "Quel état de paix suprême les bouddhistes cherchent-ils à atteindre ?",
+   "answer": "nirvana",
+   "accept": [
+    "le nirvana"
+   ],
+   "choices": [
+    "karma",
+    "mantra",
+    "dharma"
+   ],
+   "explanation": "En sanskrit, le mot signifie « extinction », comme celle d'une flamme que l'on souffle.",
+   "wikipedia": "Nirvana (monde indien)"
+  },
+  {
+   "id": "mythologie-b106",
+   "difficulty": 1,
+   "question": "Quel mot désigne le retour de l'âme dans un nouveau corps après la mort ?",
+   "answer": "réincarnation",
+   "accept": [
+    "la réincarnation"
+   ],
+   "choices": [
+    "résurrection",
+    "rédemption",
+    "transfiguration"
+   ],
+   "explanation": "C'est une croyance partagée par l'hindouisme et le bouddhisme.",
+   "wikipedia": "Réincarnation"
+  },
+  {
+   "id": "mythologie-b107",
+   "difficulty": 2,
+   "question": "Quel mot indien désigne la loi selon laquelle nos actes nous reviennent ?",
+   "answer": "karma",
+   "accept": [
+    "le karma"
+   ],
+   "choices": [
+    "nirvana",
+    "mantra",
+    "yoga"
+   ],
+   "explanation": "En sanskrit, le mot veut simplement dire « acte ».",
+   "wikipedia": "Karma"
+  },
+  {
+   "id": "mythologie-b108",
+   "difficulty": 2,
+   "question": "De quelle fleur la position assise en tailleur des bouddhistes porte-t-elle le nom ?",
+   "answer": "lotus",
+   "accept": [
+    "le lotus"
+   ],
+   "choices": [
+    "nénuphar",
+    "orchidée",
+    "jasmin"
+   ],
+   "explanation": "Chaque pied repose sur la cuisse opposée : c'est aussi une posture classique du yoga.",
+   "wikipedia": "Position du lotus"
+  },
+  {
+   "id": "mythologie-b109",
+   "difficulty": 1,
+   "question": "Quel animal, sacré pour les hindous, se promène librement dans les rues en Inde ?",
+   "answer": "vache",
+   "accept": [
+    "la vache",
+    "vaches"
+   ],
+   "choices": [
+    "éléphant",
+    "singe",
+    "tigre"
+   ],
+   "explanation": "Dans la plupart des États de l'Inde, il est interdit d'abattre une vache.",
+   "wikipedia": "Vache sacrée"
+  },
+  {
+   "id": "mythologie-c001",
+   "difficulty": 1,
+   "question": "Quelle créature ailée des légendes crache du feu ?",
+   "answer": "dragon",
+   "accept": [],
+   "choices": [
+    "griffon",
+    "phénix",
+    "licorne"
+   ],
+   "explanation": "Serpent géant ailé en Occident, le dragon se retrouve dans les légendes de presque tous les continents.",
+   "wikipedia": "Dragon"
+  },
+  {
+   "id": "mythologie-c002",
+   "difficulty": 1,
+   "question": "Quelle créature légendaire ressemble à un cheval blanc avec une corne sur le front ?",
+   "answer": "licorne",
+   "accept": [],
+   "choices": [
+    "Pégase",
+    "griffon",
+    "centaure"
+   ],
+   "explanation": "Au Moyen Âge, on prêtait à sa corne le pouvoir de purifier l'eau et de neutraliser les poisons.",
+   "wikipedia": "Licorne"
+  },
+  {
+   "id": "mythologie-c003",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on une créature mi-femme, mi-poisson ?",
+   "answer": "sirène",
+   "accept": [],
+   "choices": [
+    "ondine",
+    "nymphe",
+    "naïade"
+   ],
+   "explanation": "Les sirènes de la mythologie grecque, elles, étaient souvent décrites comme mi-femmes, mi-oiseaux.",
+   "wikipedia": "Sirène (mythologie grecque)"
+  },
+  {
+   "id": "mythologie-c004",
+   "difficulty": 2,
+   "question": "Quel surnom affectueux donne-t-on au monstre du Loch Ness ?",
+   "answer": "Nessie",
+   "accept": [],
+   "choices": [
+    "Lochie",
+    "Scotty",
+    "Nounours"
+   ],
+   "explanation": "On le décrit souvent comme un plésiosaure, un reptile marin de l'époque des dinosaures.",
+   "wikipedia": "Monstre du loch Ness"
+  },
+  {
+   "id": "mythologie-c005",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on l'abominable homme des neiges de l'Himalaya ?",
+   "answer": "yéti",
+   "accept": [
+    "yeti"
+   ],
+   "choices": [
+    "Bigfoot",
+    "troll",
+    "King Kong"
+   ],
+   "explanation": "Dans Tintin au Tibet, il se révèle bien plus tendre que sa réputation.",
+   "wikipedia": "Yéti"
+  },
+  {
+   "id": "mythologie-c006",
+   "difficulty": 2,
+   "question": "Sur quel continent le Bigfoot est-il censé vivre ?",
+   "answer": "Amérique du Nord",
+   "accept": [
+    "Amérique"
+   ],
+   "choices": [
+    "Asie",
+    "Europe",
+    "Océanie"
+   ],
+   "explanation": "Son nom signifie « grand pied » : on lui attribue des empreintes géantes.",
+   "wikipedia": "Bigfoot"
+  },
+  {
+   "id": "mythologie-c007",
+   "difficulty": 1,
+   "question": "Sur quel objet ménager une sorcière vole-t-elle dans les airs ?",
+   "answer": "balai",
+   "accept": [],
+   "choices": [
+    "tapis",
+    "plumeau",
+    "râteau"
+   ],
+   "explanation": "Balai, chapeau pointu et chat noir : c'est la panoplie complète de la sorcière des contes.",
+   "wikipedia": "Sorcière"
+  },
+  {
+   "id": "mythologie-c008",
+   "difficulty": 1,
+   "question": "Dans quel récipient la sorcière prépare-t-elle ses potions ?",
+   "answer": "chaudron",
+   "accept": [],
+   "choices": [
+    "alambic",
+    "tonneau",
+    "bocal"
+   ],
+   "explanation": "Les gravures anciennes montrent les sorcières réunies autour d'un chaudron pendant le sabbat.",
+   "wikipedia": "Sorcière"
+  },
+  {
+   "id": "mythologie-c013",
+   "difficulty": 2,
+   "question": "Quel mot venu d'Haïti désigne un mort-vivant ?",
+   "answer": "zombie",
+   "accept": [
+    "zombi"
+   ],
+   "choices": [
+    "vampire",
+    "momie",
+    "goule"
+   ],
+   "explanation": "Dans la culture vaudou, c'est un mort ranimé et placé sous le contrôle total d'un sorcier.",
+   "wikipedia": "Zombie"
+  },
+  {
+   "id": "mythologie-c014",
+   "difficulty": 1,
+   "question": "Dans le vaudou, dans quel objet plante-t-on des aiguilles pour jeter un sort ?",
+   "answer": "poupée",
+   "accept": [
+    "poupée vaudou"
+   ],
+   "choices": [
+    "statue",
+    "bougie",
+    "photo"
+   ],
+   "explanation": "Cette image vient surtout du cinéma : le vaudou haïtien n'utilise guère ces poupées.",
+   "wikipedia": "Poupée vaudou"
+  },
+  {
+   "id": "mythologie-c015",
+   "difficulty": 2,
+   "question": "Selon la légende irlandaise, au pied de quoi un lutin cache-t-il son chaudron d'or ?",
+   "answer": "arc-en-ciel",
+   "accept": [
+    "arc en ciel"
+   ],
+   "choices": [
+    "chêne",
+    "colline",
+    "cascade"
+   ],
+   "explanation": "Ce lutin, le leprechaun, passe son temps à fabriquer des chaussures et à compter ses pièces d'or.",
+   "wikipedia": "Leprechaun"
+  },
+  {
+   "id": "mythologie-c018",
+   "difficulty": 3,
+   "question": "Quel monstre marin géant des légendes scandinaves ressemble à une pieuvre ?",
+   "answer": "kraken",
+   "accept": [],
+   "choices": [
+    "Léviathan",
+    "hydre",
+    "Moby Dick"
+   ],
+   "explanation": "Il aurait été inspiré par de vrais calmars géants aperçus par les marins.",
+   "wikipedia": "Kraken"
+  },
+  {
+   "id": "mythologie-c019",
+   "difficulty": 2,
+   "question": "Quelle « Bête » a terrorisé la Lozère sous Louis XV ?",
+   "answer": "Bête du Gévaudan",
+   "accept": [
+    "Gévaudan"
+   ],
+   "choices": [
+    "Bête des Vosges",
+    "Bête du Limousin",
+    "Bête de l'Aubrac"
+   ],
+   "explanation": "Elle a fait une centaine de morts entre 1764 et 1767.",
+   "wikipedia": "Bête du Gévaudan"
+  },
+  {
+   "id": "mythologie-c021",
+   "difficulty": 2,
+   "question": "Quel animal imaginaire des montagnes a les pattes plus courtes d'un côté ?",
+   "answer": "dahu",
+   "accept": [
+    "dahut"
+   ],
+   "choices": [
+    "yéti",
+    "griffon",
+    "basilic"
+   ],
+   "explanation": "La chasse au dahu est une farce que l'on fait aux naïfs.",
+   "wikipedia": "Dahu"
+  },
+  {
+   "id": "mythologie-c022",
+   "difficulty": 1,
+   "question": "Quel géant des contes dévore les petits enfants ?",
+   "answer": "ogre",
+   "accept": [],
+   "choices": [
+    "troll",
+    "cyclope",
+    "loup-garou"
+   ],
+   "explanation": "Celui du Petit Poucet possède des bottes de sept lieues.",
+   "wikipedia": "Ogre"
+  },
+  {
+   "id": "mythologie-c024",
+   "difficulty": 1,
+   "question": "Quel condiment est réputé faire fuir les vampires ?",
+   "answer": "ail",
+   "accept": [],
+   "choices": [
+    "oignon",
+    "piment",
+    "moutarde"
+   ],
+   "explanation": "Crucifix, chapelet et eau bénite sont aussi censés les repousser.",
+   "wikipedia": "Vampire"
+  },
+  {
+   "id": "mythologie-c026",
+   "difficulty": 1,
+   "question": "En quel animal volant Dracula peut-il se transformer ?",
+   "answer": "chauve-souris",
+   "accept": [
+    "chauve souris"
+   ],
+   "choices": [
+    "corbeau",
+    "hibou",
+    "papillon de nuit"
+   ],
+   "explanation": "Dans le roman, une chauve-souris vient frapper la nuit à la fenêtre d'une de ses victimes.",
+   "wikipedia": "Dracula"
+  },
+  {
+   "id": "mythologie-c027",
+   "difficulty": 1,
+   "question": "Quel comte vampire est le héros d'un roman de Bram Stoker ?",
+   "answer": "Dracula",
+   "accept": [],
+   "choices": [
+    "Nosferatu",
+    "Frankenstein",
+    "Monte-Cristo"
+   ],
+   "explanation": "Hôte inquiétant, le comte ne partage jamais les repas de son invité.",
+   "wikipedia": "Dracula"
+  },
+  {
+   "id": "mythologie-c028",
+   "difficulty": 1,
+   "question": "Lors de quelle phase de la Lune l'homme se change-t-il en loup-garou ?",
+   "answer": "pleine lune",
+   "accept": [
+    "pleine"
+   ],
+   "choices": [
+    "nouvelle lune",
+    "premier quartier",
+    "éclipse de Lune"
+   ],
+   "explanation": "Le nom savant du loup-garou est « lycanthrope ».",
+   "wikipedia": "Lycanthrope"
+  },
+  {
+   "id": "mythologie-c029",
+   "difficulty": 2,
+   "question": "En quel métal doit être la balle qui tue un loup-garou ?",
+   "answer": "argent",
+   "accept": [],
+   "choices": [
+    "or",
+    "plomb",
+    "fer"
+   ],
+   "explanation": "C'est surtout le cinéma hollywoodien qui a répandu cette idée.",
+   "wikipedia": "Lycanthrope"
+  },
+  {
+   "id": "mythologie-c030",
+   "difficulty": 1,
+   "question": "Dans l'astrologie de quel pays trouve-t-on les signes du Rat, du Tigre et du Dragon ?",
+   "answer": "Chine",
+   "accept": [],
+   "choices": [
+    "Japon",
+    "Inde",
+    "Égypte"
+   ],
+   "explanation": "Douze animaux s'y succèdent d'année en année : on est du signe de son année de naissance.",
+   "wikipedia": "Astrologie chinoise"
+  },
+  {
+   "id": "mythologie-c031",
+   "difficulty": 1,
+   "question": "Quels monuments pointus servaient de tombeaux aux pharaons ?",
+   "answer": "pyramides",
+   "accept": [
+    "pyramide"
+   ],
+   "choices": [
+    "obélisques",
+    "temples",
+    "phares"
+   ],
+   "explanation": "La plus grande, celle de Khéops, est la seule des Sept Merveilles du monde encore debout.",
+   "wikipedia": "Pyramides d'Égypte"
+  },
+  {
+   "id": "mythologie-c032",
+   "difficulty": 2,
+   "question": "Dans quel grand coffre de pierre plaçait-on la momie d'un pharaon ?",
+   "answer": "sarcophage",
+   "accept": [],
+   "choices": [
+    "urne",
+    "amphore",
+    "mausolée"
+   ],
+   "explanation": "Son nom vient du grec et signifie « mangeur de chair ».",
+   "wikipedia": "Sarcophage"
+  },
+  {
+   "id": "mythologie-c033",
+   "difficulty": 3,
+   "question": "Quel dieu égyptien a une tête de chacal ?",
+   "answer": "Anubis",
+   "accept": [],
+   "choices": [
+    "Horus",
+    "Osiris",
+    "Seth"
+   ],
+   "explanation": "Dieu des embaumeurs, il veille sur les momies.",
+   "wikipedia": "Anubis"
+  },
+  {
+   "id": "mythologie-c034",
+   "difficulty": 3,
+   "question": "Comment s'appelle le dieu du Soleil chez les anciens Égyptiens ?",
+   "answer": "Rê",
+   "accept": [
+    "Râ",
+    "Ra",
+    "Re"
+   ],
+   "choices": [
+    "Osiris",
+    "Anubis",
+    "Thot"
+   ],
+   "explanation": "Chaque nuit, il traverse le monde souterrain en barque avant de renaître à l'aube.",
+   "wikipedia": "Rê"
+  },
+  {
+   "id": "mythologie-c039",
+   "difficulty": 1,
+   "question": "Quel reptile du Nil les Égyptiens vénéraient-ils sous le nom de Sobek ?",
+   "answer": "crocodile",
+   "accept": [],
+   "choices": [
+    "cobra",
+    "lézard",
+    "tortue"
+   ],
+   "explanation": "Les Grecs appelaient l'une de ses villes Crocodilopolis.",
+   "wikipedia": "Sobek"
+  },
+  {
+   "id": "mythologie-c040",
+   "difficulty": 3,
+   "question": "Quel organe les Égyptiens croyaient-ils pesé sur une balance après la mort ?",
+   "answer": "cœur",
+   "accept": [
+    "coeur"
+   ],
+   "choices": [
+    "cerveau",
+    "foie",
+    "poumons"
+   ],
+   "explanation": "Le défunt était sauvé si son cœur pesait le même poids que la plume de la déesse Maât.",
+   "wikipedia": "Pesée des âmes"
+  },
+  {
+   "id": "mythologie-c041",
+   "difficulty": 2,
+   "question": "Quelle partie du visage manque au Sphinx de Gizeh ?",
+   "answer": "nez",
+   "accept": [],
+   "choices": [
+    "oreille",
+    "menton",
+    "bouche"
+   ],
+   "explanation": "La légende accuse un boulet de canon des soldats de Bonaparte, mais elle est fausse.",
+   "wikipedia": "Sphinx de Gizeh"
+  },
+  {
+   "id": "mythologie-c042",
+   "difficulty": 3,
+   "question": "Qui est le roi des dieux dans la mythologie nordique ?",
+   "answer": "Odin",
+   "accept": [
+    "Wotan"
+   ],
+   "choices": [
+    "Thor",
+    "Loki",
+    "Zeus"
+   ],
+   "explanation": "Il est borgne : il a laissé un œil à la fontaine de Mímir.",
+   "wikipedia": "Odin"
+  },
+  {
+   "id": "mythologie-c043",
+   "difficulty": 2,
+   "question": "Quel dieu nordique rusé est joué par Tom Hiddleston dans les films Marvel ?",
+   "answer": "Loki",
+   "accept": [],
+   "choices": [
+    "Odin",
+    "Balder",
+    "Heimdall"
+   ],
+   "explanation": "Dans les mythes, il n'est pas le frère de Thor, mais le « frère de sang » d'Odin.",
+   "wikipedia": "Loki"
+  },
+  {
+   "id": "mythologie-c044",
+   "difficulty": 3,
+   "question": "Comment s'appelle le paradis des guerriers vikings ?",
+   "answer": "Valhalla",
+   "accept": [
+    "Walhalla",
+    "Valhöll"
+   ],
+   "choices": [
+    "Asgard",
+    "Ragnarök",
+    "Midgard"
+   ],
+   "explanation": "Chaque jour, les guerriers s'y entretuent, puis ressuscitent à temps pour le banquet.",
+   "wikipedia": "Valhalla"
+  },
+  {
+   "id": "mythologie-c045",
+   "difficulty": 3,
+   "question": "Quelles guerrières de la mythologie nordique ont inspiré une célèbre « chevauchée » à Wagner ?",
+   "answer": "Walkyries",
+   "accept": [
+    "Valkyries",
+    "Valkyrie",
+    "Walkyrie"
+   ],
+   "choices": [
+    "Amazones",
+    "Nornes",
+    "Furies"
+   ],
+   "explanation": "Leur nom signifie « celles qui choisissent les morts » sur le champ de bataille.",
+   "wikipedia": "Valkyrie"
+  },
+  {
+   "id": "mythologie-c047",
+   "difficulty": 3,
+   "question": "Quel jour de la semaine, en anglais, doit son nom au dieu Thor ?",
+   "answer": "Thursday",
+   "accept": [
+    "jeudi"
+   ],
+   "choices": [
+    "Tuesday",
+    "Friday",
+    "Wednesday"
+   ],
+   "explanation": "En français, jeudi est le jour de Jupiter, autre maître de la foudre.",
+   "wikipedia": "Jeudi"
+  },
+  {
+   "id": "mythologie-c048",
+   "difficulty": 2,
+   "question": "Sur quel type de bateau naviguaient les Vikings ?",
+   "answer": "drakkar",
+   "accept": [
+    "drakkars"
+   ],
+   "choices": [
+    "galère",
+    "caravelle",
+    "jonque"
+   ],
+   "explanation": "Les Vikings n'employaient pas ce mot, apparu en France en 1840.",
+   "wikipedia": "Bateau viking"
+  },
+  {
+   "id": "mythologie-c051",
+   "difficulty": 1,
+   "question": "De quelle forme est la table des chevaliers du roi Arthur ?",
+   "answer": "ronde",
+   "accept": [
+    "rond",
+    "table ronde"
+   ],
+   "choices": [
+    "carrée",
+    "ovale",
+    "rectangulaire"
+   ],
+   "explanation": "Ainsi, aucun chevalier n'a de place d'honneur.",
+   "wikipedia": "Table ronde"
+  },
+  {
+   "id": "mythologie-c052",
+   "difficulty": 2,
+   "question": "Quel chevalier de la Table ronde est l'amant de la reine Guenièvre ?",
+   "answer": "Lancelot",
+   "accept": [
+    "Lancelot du Lac"
+   ],
+   "choices": [
+    "Perceval",
+    "Gauvain",
+    "Tristan"
+   ],
+   "explanation": "Il a été élevé par la Dame du Lac, d'où son nom complet.",
+   "wikipedia": "Lancelot du Lac"
+  },
+  {
+   "id": "mythologie-c054",
+   "difficulty": 1,
+   "question": "Dans quoi était plantée l'épée que seul le jeune Arthur a pu retirer ?",
+   "answer": "rocher",
+   "accept": [
+    "pierre",
+    "roc",
+    "enclume"
+   ],
+   "choices": [
+    "tronc d'arbre",
+    "bloc de glace",
+    "mur du château"
+   ],
+   "explanation": "Cet exploit le désigne comme roi légitime.",
+   "wikipedia": "Roi Arthur"
+  },
+  {
+   "id": "mythologie-c055",
+   "difficulty": 3,
+   "question": "Comment s'appelle le château du roi Arthur ?",
+   "answer": "Camelot",
+   "accept": [
+    "Kaamelott"
+   ],
+   "choices": [
+    "Tintagel",
+    "Avalon",
+    "Brocéliande"
+   ],
+   "explanation": "Personne ne sait où le situer.",
+   "wikipedia": "Camelot"
+  },
+  {
+   "id": "mythologie-c056",
+   "difficulty": 2,
+   "question": "Dans quelle forêt bretonne situe-t-on les aventures de Merlin l'Enchanteur ?",
+   "answer": "Brocéliande",
+   "accept": [],
+   "choices": [
+    "Sherwood",
+    "Huelgoat",
+    "Tronçais"
+   ],
+   "explanation": "On l'identifie à la forêt de Paimpont, où l'on montre le « tombeau de Merlin ».",
+   "wikipedia": "Brocéliande"
+  },
+  {
+   "id": "mythologie-c057",
+   "difficulty": 3,
+   "question": "Quelle fée, demi-sœur du roi Arthur, est sa grande ennemie ?",
+   "answer": "Morgane",
+   "accept": [
+    "fée Morgane"
+   ],
+   "choices": [
+    "Viviane",
+    "Mélusine",
+    "Guenièvre"
+   ],
+   "explanation": "Elle a donné son nom à un mirage, la « fata morgana ».",
+   "wikipedia": "Fée Morgane"
+  },
+  {
+   "id": "mythologie-c058",
+   "difficulty": 2,
+   "question": "De quel pays Guillaume Tell est-il le héros national ?",
+   "answer": "Suisse",
+   "accept": [],
+   "choices": [
+    "Autriche",
+    "Allemagne",
+    "Angleterre"
+   ],
+   "explanation": "Rien ne prouve qu'il ait réellement existé.",
+   "wikipedia": "Guillaume Tell"
+  },
+  {
+   "id": "mythologie-c059",
+   "difficulty": 2,
+   "question": "Quelle contrée légendaire d'Amérique du Sud regorgerait d'or ?",
+   "answer": "Eldorado",
+   "accept": [
+    "El Dorado"
+   ],
+   "choices": [
+    "Atlantide",
+    "Shangri-La",
+    "Pays de Cocagne"
+   ],
+   "explanation": "« El Dorado » désignait d'abord un homme : un chef recouvert de poudre d'or.",
+   "wikipedia": "Eldorado"
+  },
+  {
+   "id": "mythologie-c060",
+   "difficulty": 2,
+   "question": "Quelle fontaine légendaire rend jeune celui qui boit son eau ?",
+   "answer": "fontaine de Jouvence",
+   "accept": [
+    "Jouvence"
+   ],
+   "choices": [
+    "fontaine de Trevi",
+    "fontaine de vie",
+    "fontaine des Innocents"
+   ],
+   "explanation": "L'explorateur Ponce de León l'aurait cherchée en Floride.",
+   "wikipedia": "Fontaine de Jouvence"
+  },
+  {
+   "id": "mythologie-c061",
+   "difficulty": 1,
+   "question": "De quelle couleur sont les « petits hommes » venus de Mars ?",
+   "answer": "verts",
+   "accept": [
+    "vert"
+   ],
+   "choices": [
+    "gris",
+    "bleus",
+    "rouges"
+   ],
+   "explanation": "Dans les années 1950, l'expression désigne couramment les extraterrestres des soucoupes volantes.",
+   "wikipedia": "Petits hommes verts"
+  },
+  {
+   "id": "mythologie-c062",
+   "difficulty": 1,
+   "question": "Par où le Père Noël entre-t-il dans les maisons ?",
+   "answer": "cheminée",
+   "accept": [],
+   "choices": [
+    "fenêtre",
+    "grenier",
+    "cave"
+   ],
+   "explanation": "Son habit rouge a été popularisé par la publicité au XXe siècle.",
+   "wikipedia": "Père Noël"
+  },
+  {
+   "id": "mythologie-c063",
+   "difficulty": 2,
+   "question": "Dans les pays anglo-saxons, qui ramasse les dents de lait à la place de la petite souris ?",
+   "answer": "fée",
+   "accept": [
+    "fée des dents"
+   ],
+   "choices": [
+    "lutin",
+    "ange",
+    "lapin"
+   ],
+   "explanation": "Au Canada francophone aussi, c'est la fée des dents qui passe, et non la petite souris.",
+   "wikipedia": "Fée des dents"
+  },
+  {
+   "id": "mythologie-c065",
+   "difficulty": 3,
+   "question": "Quel animal annonce la fin de l'hiver aux États-Unis chaque 2 février ?",
+   "answer": "marmotte",
+   "accept": [],
+   "choices": [
+    "castor",
+    "écureuil",
+    "raton laveur"
+   ],
+   "explanation": "Si elle voit son ombre en sortant du terrier, l'hiver durera six semaines de plus.",
+   "wikipedia": "Jour de la marmotte"
+  },
+  {
+   "id": "mythologie-c068",
+   "difficulty": 1,
+   "question": "Quel aliment ne faut-il jamais poser à l'envers sur la table ?",
+   "answer": "pain",
+   "accept": [],
+   "choices": [
+    "fromage",
+    "gâteau",
+    "œuf"
+   ],
+   "explanation": "Le pain retourné était autrefois celui que le boulanger réservait au bourreau.",
+   "wikipedia": "Superstition"
+  },
+  {
+   "id": "mythologie-c069",
+   "difficulty": 1,
+   "question": "Combien de convives à table sont censés porter malheur ?",
+   "answer": "treize",
+   "accept": [
+    "13"
+   ],
+   "choices": [
+    "sept",
+    "neuf",
+    "douze"
+   ],
+   "explanation": "C'est le nombre de convives de la Cène, le dernier repas de Jésus.",
+   "wikipedia": "Triskaïdékaphobie"
+  },
+  {
+   "id": "mythologie-c070",
+   "difficulty": 1,
+   "question": "Quel condiment renversé sur la table porte malheur ?",
+   "answer": "sel",
+   "accept": [],
+   "choices": [
+    "poivre",
+    "sucre",
+    "moutarde"
+   ],
+   "explanation": "Pour conjurer le sort, on en jette une pincée par-dessus son épaule gauche.",
+   "wikipedia": "Sel alimentaire"
+  },
+  {
+   "id": "mythologie-c071",
+   "difficulty": 3,
+   "question": "Quel animal les marins refusent-ils de nommer à bord d'un bateau ?",
+   "answer": "lapin",
+   "accept": [],
+   "choices": [
+    "rat",
+    "chat",
+    "requin"
+   ],
+   "explanation": "On racontait que les lapins embarqués vivants rongeaient les cordages et la coque, et faisaient couler les navires.",
+   "wikipedia": "Lapin"
+  },
+  {
+   "id": "mythologie-c072",
+   "difficulty": 1,
+   "question": "Que faut-il faire en voyant passer une étoile filante ?",
+   "answer": "un vœu",
+   "accept": [
+    "vœu",
+    "faire un vœu",
+    "voeu"
+   ],
+   "choices": [
+    "une prière",
+    "un signe de croix",
+    "une révérence"
+   ],
+   "explanation": "Une étoile filante n'est pas une étoile : c'est une poussière qui brûle en entrant dans l'atmosphère.",
+   "wikipedia": "Étoile filante"
+  },
+  {
+   "id": "mythologie-c073",
+   "difficulty": 2,
+   "question": "Quel objet amérindien suspendu au-dessus du lit retient les cauchemars ?",
+   "answer": "attrape-rêves",
+   "accept": [
+    "attrape-rêve",
+    "capteur de rêves",
+    "attrape rêves"
+   ],
+   "choices": [
+    "totem",
+    "calumet",
+    "tipi"
+   ],
+   "explanation": "Il laisse passer les beaux rêves à travers sa toile.",
+   "wikipedia": "Capteur de rêves"
+  },
+  {
+   "id": "mythologie-c074",
+   "difficulty": 1,
+   "question": "Dans quel objet rond et transparent la voyante lit-elle l'avenir ?",
+   "answer": "boule de cristal",
+   "accept": [
+    "boule",
+    "cristal"
+   ],
+   "choices": [
+    "loupe",
+    "bocal",
+    "miroir"
+   ],
+   "explanation": "Malgré son nom, elle est le plus souvent en verre.",
+   "wikipedia": "Boule de cristal"
+  },
+  {
+   "id": "mythologie-c075",
+   "difficulty": 1,
+   "question": "Quel jeu de cartes les voyantes utilisent-elles pour prédire l'avenir ?",
+   "answer": "tarot",
+   "accept": [
+    "tarots",
+    "tarot de Marseille"
+   ],
+   "choices": [
+    "belote",
+    "bridge",
+    "poker"
+   ],
+   "explanation": "Le tarot est d'abord un jeu de cartes ordinaire, auquel on joue toujours.",
+   "wikipedia": "Tarot divinatoire"
+  },
+  {
+   "id": "mythologie-c076",
+   "difficulty": 1,
+   "question": "Dans le marc de quelle boisson certaines voyantes lisent-elles l'avenir ?",
+   "answer": "café",
+   "accept": [],
+   "choices": [
+    "thé",
+    "vin",
+    "chocolat"
+   ],
+   "explanation": "Le marc est le dépôt resté au fond de la tasse : on y cherche des formes.",
+   "wikipedia": "Cafédomancie"
+  },
+  {
+   "id": "mythologie-c077",
+   "difficulty": 1,
+   "question": "Sur quelle partie du corps lit-on les lignes de vie et de cœur ?",
+   "answer": "main",
+   "accept": [
+    "paume",
+    "mains"
+   ],
+   "choices": [
+    "pied",
+    "front",
+    "visage"
+   ],
+   "explanation": "Cet art divinatoire s'appelle la chiromancie.",
+   "wikipedia": "Chiromancie"
+  },
+  {
+   "id": "mythologie-c078",
+   "difficulty": 1,
+   "question": "Combien de signes compte le zodiaque ?",
+   "answer": "douze",
+   "accept": [
+    "12"
+   ],
+   "choices": [
+    "dix",
+    "treize",
+    "quatorze"
+   ],
+   "explanation": "Le Soleil traverse en réalité une treizième constellation, le Serpentaire, ignorée des horoscopes.",
+   "wikipedia": "Zodiaque"
+  },
+  {
+   "id": "mythologie-c079",
+   "difficulty": 1,
+   "question": "Comment appelle-t-on la rubrique qui prédit votre journée selon votre signe ?",
+   "answer": "horoscope",
+   "accept": [],
+   "choices": [
+    "éphéméride",
+    "almanach",
+    "météo"
+   ],
+   "explanation": "La mode des horoscopes dans les journaux remonte à la fin du XIXe siècle.",
+   "wikipedia": "Astrologie populaire"
+  },
+  {
+   "id": "mythologie-c080",
+   "difficulty": 2,
+   "question": "Quel est le premier signe du zodiaque ?",
+   "answer": "Bélier",
+   "accept": [],
+   "choices": [
+    "Capricorne",
+    "Verseau",
+    "Taureau"
+   ],
+   "explanation": "Il commence le 21 mars, avec le printemps.",
+   "wikipedia": "Bélier (astrologie)"
+  },
+  {
+   "id": "mythologie-c081",
+   "difficulty": 2,
+   "question": "Quel signe du zodiaque est représenté par un crabe ?",
+   "answer": "Cancer",
+   "accept": [],
+   "choices": [
+    "Scorpion",
+    "Poissons",
+    "Capricorne"
+   ],
+   "explanation": "« Cancer » est tout simplement le mot latin pour « crabe ».",
+   "wikipedia": "Cancer (astrologie)"
+  },
+  {
+   "id": "mythologie-c082",
+   "difficulty": 2,
+   "question": "Quel signe du zodiaque est représenté par un archer mi-homme, mi-cheval ?",
+   "answer": "Sagittaire",
+   "accept": [],
+   "choices": [
+    "Capricorne",
+    "Verseau",
+    "Lion"
+   ],
+   "explanation": "Chez les Mésopotamiens, cette constellation s'appelait déjà « l'archer ».",
+   "wikipedia": "Sagittaire (astrologie)"
+  },
+  {
+   "id": "mythologie-c083",
+   "difficulty": 2,
+   "question": "Quel est le seul signe du zodiaque représenté par un objet ?",
+   "answer": "Balance",
+   "accept": [],
+   "choices": [
+    "Verseau",
+    "Sagittaire",
+    "Vierge"
+   ],
+   "explanation": "Tous les autres signes sont des animaux ou des personnages.",
+   "wikipedia": "Balance (astrologie)"
+  },
+  {
+   "id": "mythologie-c084",
+   "difficulty": 2,
+   "question": "Quel signe du zodiaque est représenté par un porteur d'eau ?",
+   "answer": "Verseau",
+   "accept": [],
+   "choices": [
+    "Poissons",
+    "Cancer",
+    "Balance"
+   ],
+   "explanation": "Ce signe commence autour du 20 janvier.",
+   "wikipedia": "Verseau (astrologie)"
+  },
+  {
+   "id": "mythologie-c085",
+   "difficulty": 1,
+   "question": "Quel dieu nordique déclenche le tonnerre et les éclairs ?",
+   "answer": "Thor",
+   "accept": [],
+   "choices": [
+    "Odin",
+    "Loki",
+    "Tyr"
+   ],
+   "explanation": "Il traverse le ciel sur un char tiré par deux boucs, armé de son marteau Mjöllnir.",
+   "wikipedia": "Thor"
+  },
+  {
+   "id": "mythologie-c087",
+   "difficulty": 1,
+   "question": "Quel roi légendaire possède l'épée Excalibur ?",
+   "answer": "Arthur",
+   "accept": [
+    "roi Arthur"
+   ],
+   "choices": [
+    "Charlemagne",
+    "Richard Cœur de Lion",
+    "Dagobert"
+   ],
+   "explanation": "Dans certains récits, c'est la Dame du Lac qui lui offre cette épée.",
+   "wikipedia": "Excalibur"
+  },
+  {
+   "id": "mythologie-c089",
+   "difficulty": 3,
+   "question": "De quelle ville anglaise le shérif est-il l'ennemi juré de Robin des Bois ?",
+   "answer": "Nottingham",
+   "accept": [],
+   "choices": [
+    "Sherwood",
+    "Londres",
+    "Manchester"
+   ],
+   "explanation": "La forêt de Sherwood, où se cache le hors-la-loi, est toute proche.",
+   "wikipedia": "Robin des Bois"
+  },
+  {
+   "id": "mythologie-c090",
+   "difficulty": 2,
+   "question": "Quel corps d'animal possède le Sphinx de Gizeh ?",
+   "answer": "lion",
+   "accept": [],
+   "choices": [
+    "chat",
+    "chien",
+    "taureau"
+   ],
+   "explanation": "Long de plus de 70 mètres, il a été taillé directement dans la roche.",
+   "wikipedia": "Sphinx de Gizeh"
+  },
+  {
+   "id": "mythologie-c091",
+   "difficulty": 2,
+   "question": "De quelle couleur est la « dame » fantôme qui fait de l'auto-stop dans les légendes ?",
+   "answer": "blanche",
+   "accept": [
+    "blanc",
+    "dame blanche"
+   ],
+   "choices": [
+    "noire",
+    "grise",
+    "rouge"
+   ],
+   "explanation": "On trouve des légendes de dames blanches un peu partout en Europe.",
+   "wikipedia": "Dame blanche (légende)"
+  },
+  {
+   "id": "mythologie-c092",
+   "difficulty": 1,
+   "question": "Quel lien unit la bonne fée à Cendrillon ?",
+   "answer": "marraine",
+   "accept": [
+    "sa marraine"
+   ],
+   "choices": [
+    "tante",
+    "grand-mère",
+    "cousine"
+   ],
+   "explanation": "D'un coup de baguette, elle change une citrouille en carrosse.",
+   "wikipedia": "Cendrillon"
+  },
+  {
+   "id": "mythologie-c093",
+   "difficulty": 1,
+   "question": "Comment les Américains appellent-ils le Père Noël ?",
+   "answer": "Santa Claus",
+   "accept": [
+    "Santa"
+   ],
+   "choices": [
+    "Jack Frost",
+    "Uncle Sam",
+    "Papa Noël"
+   ],
+   "explanation": "Son nom vient de saint Nicolas, « Sinterklaas » en néerlandais.",
+   "wikipedia": "Père Noël"
+  },
+  {
+   "id": "mythologie-c094",
+   "difficulty": 1,
+   "question": "Quel objet de vaisselle « volant » désigne un vaisseau extraterrestre ?",
+   "answer": "soucoupe",
+   "accept": [
+    "soucoupe volante"
+   ],
+   "choices": [
+    "assiette",
+    "tasse",
+    "bol"
+   ],
+   "explanation": "L'expression naît en 1947, après le témoignage du pilote américain Kenneth Arnold.",
+   "wikipedia": "Objet volant non identifié"
+  },
+  {
+   "id": "mythologie-c095",
+   "difficulty": 2,
+   "question": "Dans quel pays se trouve Roswell, célèbre pour son prétendu crash d'ovni ?",
+   "answer": "États-Unis",
+   "accept": [
+    "USA",
+    "Etats-Unis"
+   ],
+   "choices": [
+    "Royaume-Uni",
+    "Australie",
+    "Canada"
+   ],
+   "explanation": "Selon l'armée, c'était un ballon-sonde tombé en 1947.",
+   "wikipedia": "Affaire de Roswell"
+  },
+  {
+   "id": "mythologie-c096",
+   "difficulty": 2,
+   "question": "Le calendrier de quel peuple d'Amérique centrale devait annoncer la fin du monde en 2012 ?",
+   "answer": "Mayas",
+   "accept": [
+    "Maya"
+   ],
+   "choices": [
+    "Aztèques",
+    "Incas",
+    "Olmèques"
+   ],
+   "explanation": "Le 21 décembre 2012 marquait seulement la fin d'un grand cycle de leur calendrier.",
+   "wikipedia": "Prédictions pour décembre 2012"
+  },
+  {
+   "id": "mythologie-c097",
+   "difficulty": 2,
+   "question": "Comment appelle-t-on l'art de prédire l'avenir d'après la position des astres ?",
+   "answer": "astrologie",
+   "accept": [],
+   "choices": [
+    "astronomie",
+    "astrophysique",
+    "cosmologie"
+   ],
+   "explanation": "Le mot signifie « discours sur les astres » ; à ne pas confondre avec l'astronomie, qui est une science.",
+   "wikipedia": "Astrologie"
+  },
+  {
+   "id": "mythologie-c098",
+   "difficulty": 1,
+   "question": "Que croise-t-on pour se porter chance ?",
+   "answer": "doigts",
+   "accept": [
+    "les doigts"
+   ],
+   "choices": [
+    "bras",
+    "jambes",
+    "pieds"
+   ],
+   "explanation": "C'est l'un des gestes porte-bonheur les plus répandus, avec celui de toucher du bois.",
+   "wikipedia": "Superstition"
+  },
+  {
+   "id": "mythologie-c101",
+   "difficulty": 1,
+   "question": "Quel signe du zodiaque porte le nom d'un animal à la queue venimeuse ?",
+   "answer": "Scorpion",
+   "accept": [],
+   "choices": [
+    "Cancer",
+    "Serpent",
+    "Capricorne"
+   ],
+   "explanation": "Dans le mythe grec, un scorpion géant est envoyé pour tuer le chasseur Orion.",
+   "wikipedia": "Scorpion (astrologie)"
+  }
+ ]
+}
