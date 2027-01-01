@@ -1,0 +1,1387 @@
+{
+ "category": "musique",
+ "questions": [
+  {
+   "id": "musique-a001",
+   "difficulty": 1,
+   "question": "Qui chante « La Vie en rose » ?",
+   "answer": "Édith Piaf",
+   "accept": [],
+   "choices": [
+    "Dalida",
+    "Barbara",
+    "Mireille Mathieu"
+   ],
+   "explanation": "Piaf a écrit elle-même les paroles de cette chanson, devenue un classique repris dans le monde entier, notamment par Louis Armstrong.",
+   "wikipedia": "Édith Piaf"
+  },
+  {
+   "id": "musique-a003",
+   "difficulty": 3,
+   "question": "Pour quel champion de boxe Édith Piaf a-t-elle écrit « Hymne à l'amour » ?",
+   "answer": "Marcel Cerdan",
+   "accept": [],
+   "choices": [
+    "Georges Carpentier",
+    "Rocky Marciano",
+    "Jean-Claude Bouttier"
+   ],
+   "explanation": "Marcel Cerdan est mort en 1949 dans un accident d'avion, alors qu'il partait rejoindre Piaf à New York.",
+   "wikipedia": "Hymne à l'amour"
+  },
+  {
+   "id": "musique-a004",
+   "difficulty": 1,
+   "question": "Quel chanteur belge supplie « Ne me quitte pas » ?",
+   "answer": "Jacques Brel",
+   "accept": [],
+   "choices": [
+    "Salvatore Adamo",
+    "Charles Aznavour",
+    "Georges Brassens"
+   ],
+   "explanation": "La chanson a été reprise dans de nombreuses langues, notamment en anglais sous le titre « If You Go Away ».",
+   "wikipedia": "Ne me quitte pas"
+  },
+  {
+   "id": "musique-a005",
+   "difficulty": 1,
+   "question": "Dans quel port Jacques Brel chante-t-il « des marins qui chantent » ?",
+   "answer": "Amsterdam",
+   "accept": [],
+   "choices": [
+    "Rotterdam",
+    "Anvers",
+    "Hambourg"
+   ],
+   "explanation": "Brel n'a jamais enregistré cette chanson en studio : la version que tout le monde connaît a été captée en public à l'Olympia.",
+   "wikipedia": "Amsterdam (chanson)"
+  },
+  {
+   "id": "musique-a006",
+   "difficulty": 3,
+   "question": "Sur quelles îles du Pacifique Jacques Brel est-il enterré ?",
+   "answer": "Marquises",
+   "accept": [
+    "îles Marquises",
+    "les Marquises"
+   ],
+   "choices": [
+    "Tahiti",
+    "Hawaï",
+    "Fidji"
+   ],
+   "explanation": "Brel repose sur l'île d'Hiva Oa, à quelques mètres de la tombe du peintre Paul Gauguin.",
+   "wikipedia": "Jacques Brel"
+  },
+  {
+   "id": "musique-a007",
+   "difficulty": 2,
+   "question": "De quel instrument Georges Brassens s'accompagnait-il sur scène ?",
+   "answer": "guitare",
+   "accept": [
+    "la guitare"
+   ],
+   "choices": [
+    "piano",
+    "accordéon",
+    "violon"
+   ],
+   "explanation": "Moustache, pipe et guitare : la silhouette de Brassens est si célèbre qu'un parc parisien porte aujourd'hui son nom.",
+   "wikipedia": "Georges Brassens"
+  },
+  {
+   "id": "musique-a008",
+   "difficulty": 2,
+   "question": "Quel animal s'échappe de sa cage dans une célèbre chanson de Brassens ?",
+   "answer": "gorille",
+   "accept": [
+    "un gorille",
+    "le gorille"
+   ],
+   "choices": [
+    "lion",
+    "ours",
+    "tigre"
+   ],
+   "explanation": "Jugée scandaleuse à sa sortie, la chanson « Le Gorille » a longtemps été interdite à la radio.",
+   "wikipedia": "Le Gorille (chanson)"
+  },
+  {
+   "id": "musique-a009",
+   "difficulty": 2,
+   "question": "Qui chante « Emmenez-moi au bout de la terre » ?",
+   "answer": "Charles Aznavour",
+   "accept": [],
+   "choices": [
+    "Gilbert Bécaud",
+    "Yves Montand",
+    "Jacques Brel"
+   ],
+   "explanation": "Aznavour a chanté sur scène jusqu'à plus de quatre-vingt-dix ans et enregistré dans plusieurs langues.",
+   "wikipedia": "Emmenez-moi (chanson)"
+  },
+  {
+   "id": "musique-a010",
+   "difficulty": 2,
+   "question": "Dans quel quartier de Paris se déroule « La Bohème » d'Aznavour ?",
+   "answer": "Montmartre",
+   "accept": [
+    "butte Montmartre"
+   ],
+   "choices": [
+    "Montparnasse",
+    "Quartier latin",
+    "Pigalle"
+   ],
+   "explanation": "La chanson raconte les souvenirs d'un peintre sans le sou qui ne reconnaît plus le quartier de ses vingt ans.",
+   "wikipedia": "La Bohème (chanson)"
+  },
+  {
+   "id": "musique-a013",
+   "difficulty": 2,
+   "question": "Avec quelle actrice anglaise Gainsbourg chante-t-il « Je t'aime… moi non plus » ?",
+   "answer": "Jane Birkin",
+   "accept": [],
+   "choices": [
+    "Brigitte Bardot",
+    "Catherine Deneuve",
+    "Charlotte Rampling"
+   ],
+   "explanation": "La chanson avait d'abord été enregistrée avec Brigitte Bardot, mais c'est la version avec Jane Birkin qui a fait scandale en 1969.",
+   "wikipedia": "Je t'aime… moi non plus"
+  },
+  {
+   "id": "musique-a014",
+   "difficulty": 2,
+   "question": "Quel hymne Serge Gainsbourg a-t-il repris en version reggae ?",
+   "answer": "Marseillaise",
+   "accept": [
+    "La Marseillaise"
+   ],
+   "choices": [
+    "Le Chant des partisans",
+    "L'Internationale",
+    "God Save the Queen"
+   ],
+   "explanation": "Enregistrée en Jamaïque en 1979, « Aux armes et cætera » a provoqué la colère d'anciens parachutistes.",
+   "wikipedia": "Aux armes et cætera (chanson)"
+  },
+  {
+   "id": "musique-a015",
+   "difficulty": 2,
+   "question": "Quel est le vrai prénom de Johnny Hallyday ?",
+   "answer": "Jean-Philippe",
+   "accept": [
+    "Jean Philippe"
+   ],
+   "choices": [
+    "Jean-Pierre",
+    "Jean-Claude",
+    "Jean-Jacques"
+   ],
+   "explanation": "Il s'appelait Jean-Philippe Smet et a emprunté son nom de scène à un cousin américain par alliance, Lee Halliday.",
+   "wikipedia": "Johnny Hallyday"
+  },
+  {
+   "id": "musique-a016",
+   "difficulty": 1,
+   "question": "Qui chante « Allumer le feu » ?",
+   "answer": "Johnny Hallyday",
+   "accept": [
+    "Johnny"
+   ],
+   "choices": [
+    "Eddy Mitchell",
+    "Michel Sardou",
+    "Florent Pagny"
+   ],
+   "explanation": "Les paroles de ce tube de 1998 ont été écrites par la chanteuse Zazie, sur une musique de Pascal Obispo.",
+   "wikipedia": "Allumer le feu"
+  },
+  {
+   "id": "musique-a017",
+   "difficulty": 2,
+   "question": "Quelle chanteuse Johnny Hallyday a-t-il épousée en 1965 ?",
+   "answer": "Sylvie Vartan",
+   "accept": [],
+   "choices": [
+    "Françoise Hardy",
+    "Sheila",
+    "France Gall"
+   ],
+   "explanation": "Leur fils David Hallyday est devenu chanteur et compositeur à son tour.",
+   "wikipedia": "Sylvie Vartan"
+  },
+  {
+   "id": "musique-a018",
+   "difficulty": 1,
+   "question": "Quel chanteur a connu un immense succès avec « Les Lacs du Connemara » ?",
+   "answer": "Michel Sardou",
+   "accept": [],
+   "choices": [
+    "Michel Delpech",
+    "Johnny Hallyday",
+    "Michel Fugain"
+   ],
+   "explanation": "Sortie en 1981, la chanson est devenue l'un des plus grands succès de Michel Sardou, reprise en chœur dans les fêtes.",
+   "wikipedia": "Les Lacs du Connemara (chanson)"
+  },
+  {
+   "id": "musique-a020",
+   "difficulty": 1,
+   "question": "Qui chante « Quand la musique est bonne » ?",
+   "answer": "Jean-Jacques Goldman",
+   "accept": [],
+   "choices": [
+    "Daniel Balavoine",
+    "Michel Berger",
+    "Francis Cabrel"
+   ],
+   "explanation": "Goldman a aussi écrit pour les autres, de Céline Dion à Johnny Hallyday, parfois sous pseudonyme.",
+   "wikipedia": "Jean-Jacques Goldman"
+  },
+  {
+   "id": "musique-a021",
+   "difficulty": 1,
+   "question": "Pour quelle chanteuse québécoise Goldman a-t-il écrit « Pour que tu m'aimes encore » ?",
+   "answer": "Céline Dion",
+   "accept": [],
+   "choices": [
+    "Lara Fabian",
+    "Isabelle Boulay",
+    "Natasha St-Pier"
+   ],
+   "explanation": "La chanson figure sur « D'eux », l'album en français le plus vendu de l'histoire.",
+   "wikipedia": "Pour que tu m'aimes encore"
+  },
+  {
+   "id": "musique-a024",
+   "difficulty": 2,
+   "question": "Qui chante « Je m'présente, je m'appelle Henri » ?",
+   "answer": "Daniel Balavoine",
+   "accept": [],
+   "choices": [
+    "Michel Berger",
+    "Jean-Jacques Goldman",
+    "Alain Souchon"
+   ],
+   "explanation": "Dans cette chanson de 1978, Balavoine imagine toute la carrière d'une vedette, de la gloire à la chute.",
+   "wikipedia": "Le Chanteur (chanson)"
+  },
+  {
+   "id": "musique-a025",
+   "difficulty": 2,
+   "question": "Lors de quel rallye Daniel Balavoine est-il mort dans un accident d'hélicoptère ?",
+   "answer": "Paris-Dakar",
+   "accept": [
+    "Dakar",
+    "rallye Dakar",
+    "Paris Dakar"
+   ],
+   "choices": [
+    "Monte-Carlo",
+    "Tour de Corse",
+    "24 Heures du Mans"
+   ],
+   "explanation": "En janvier 1986, Balavoine ne courait pas : il participait à une opération humanitaire pour installer des pompes à eau.",
+   "wikipedia": "Daniel Balavoine"
+  },
+  {
+   "id": "musique-a026",
+   "difficulty": 1,
+   "question": "Qui chante « Je l'aime à mourir » ?",
+   "answer": "Francis Cabrel",
+   "accept": [],
+   "choices": [
+    "Alain Souchon",
+    "Renaud",
+    "Maxime Le Forestier"
+   ],
+   "explanation": "La chanteuse colombienne Shakira a repris ce tube de 1979, en mêlant l'espagnol et le français.",
+   "wikipedia": "Je l'aime à mourir"
+  },
+  {
+   "id": "musique-a028",
+   "difficulty": 1,
+   "question": "Quel chanteur au bandana rouge interprète « Mistral gagnant » ?",
+   "answer": "Renaud",
+   "accept": [
+    "Renaud Séchan"
+   ],
+   "choices": [
+    "Alain Souchon",
+    "Francis Cabrel",
+    "Bernard Lavilliers"
+   ],
+   "explanation": "Renaud a écrit cette chanson pour sa fille Lolita ; il ne voulait pas la mettre sur l'album.",
+   "wikipedia": "Mistral gagnant (chanson)"
+  },
+  {
+   "id": "musique-a029",
+   "difficulty": 2,
+   "question": "Dans une célèbre chanson, qu'est-ce qu'un « Mistral gagnant » ?",
+   "answer": "bonbon",
+   "accept": [
+    "un bonbon",
+    "confiserie",
+    "une confiserie",
+    "poudre sucrée"
+   ],
+   "choices": [
+    "billet de loterie",
+    "jouet",
+    "manège"
+   ],
+   "explanation": "Renaud y énumère les confiseries de son enfance : Mistral gagnant, roudoudou, Coco Boer, car en sac…",
+   "wikipedia": "Mistral gagnant (chanson)"
+  },
+  {
+   "id": "musique-a030",
+   "difficulty": 1,
+   "question": "Que veut dire « laisse béton », titre en verlan d'un tube de Renaud ?",
+   "answer": "laisse tomber",
+   "accept": [],
+   "choices": [
+    "laisse passer",
+    "tais-toi",
+    "reste tranquille"
+   ],
+   "explanation": "Le verlan consiste à inverser les syllabes : « tomber » devient « béton ».",
+   "wikipedia": "Laisse béton (chanson)"
+  },
+  {
+   "id": "musique-a031",
+   "difficulty": 1,
+   "question": "Quelle chanteuse rousse interprète « Désenchantée » ?",
+   "answer": "Mylène Farmer",
+   "accept": [],
+   "choices": [
+    "Axelle Red",
+    "Jeanne Mas",
+    "Zazie"
+   ],
+   "explanation": "De son vrai nom Mylène Gautier, elle a choisi son pseudonyme en hommage à l'actrice américaine Frances Farmer.",
+   "wikipedia": "Mylène Farmer"
+  },
+  {
+   "id": "musique-a032",
+   "difficulty": 3,
+   "question": "Quel mot complète ces paroles de Mylène Farmer : « Je suis libertine, je suis une… » ?",
+   "answer": "catin",
+   "accept": [
+    "une catin"
+   ],
+   "choices": [
+    "coquine",
+    "gamine",
+    "orpheline"
+   ],
+   "explanation": "Le clip de « Libertine », tourné en costumes du XVIIIe siècle, ressemble à un véritable court-métrage.",
+   "wikipedia": "Libertine (chanson)"
+  },
+  {
+   "id": "musique-a033",
+   "difficulty": 1,
+   "question": "Quel chanteur belge a fait danser l'Europe avec « Alors on danse » ?",
+   "answer": "Stromae",
+   "accept": [],
+   "choices": [
+    "Maître Gims",
+    "Soprano",
+    "Orelsan"
+   ],
+   "explanation": "Stromae s'appelle en réalité Paul Van Haver et a grandi à Bruxelles.",
+   "wikipedia": "Stromae"
+  },
+  {
+   "id": "musique-a036",
+   "difficulty": 3,
+   "question": "Quel chanteur était surnommé « le Fou chantant » ?",
+   "answer": "Charles Trenet",
+   "accept": [],
+   "choices": [
+    "Gilbert Bécaud",
+    "Henri Salvador",
+    "Maurice Chevalier"
+   ],
+   "explanation": "On lui doit « Douce France », « Y'a d'la joie » et « Que reste-t-il de nos amours ? ».",
+   "wikipedia": "Charles Trenet"
+  },
+  {
+   "id": "musique-a037",
+   "difficulty": 2,
+   "question": "Dans une chanson de Charles Trenet, qu'est-ce qu'on « voit danser le long des golfes clairs » ?",
+   "answer": "mer",
+   "accept": [
+    "la mer"
+   ],
+   "choices": [
+    "lune",
+    "pluie",
+    "neige"
+   ],
+   "explanation": "« La Mer » a fait le tour du monde, notamment en anglais sous le titre « Beyond the Sea ».",
+   "wikipedia": "La Mer (chanson de Charles Trenet)"
+  },
+  {
+   "id": "musique-a039",
+   "difficulty": 3,
+   "question": "Dans quelle ville se déroule la chanson « Nathalie » de Gilbert Bécaud ?",
+   "answer": "Moscou",
+   "accept": [],
+   "choices": [
+    "Saint-Pétersbourg",
+    "Varsovie",
+    "Prague"
+   ],
+   "explanation": "Le café Pouchkine de la chanson était inventé : un vrai a ouvert à Moscou des années plus tard.",
+   "wikipedia": "Nathalie (chanson)"
+  },
+  {
+   "id": "musique-a040",
+   "difficulty": 2,
+   "question": "Quel chanteur a créé « Comme d'habitude », devenue « My Way » en anglais ?",
+   "answer": "Claude François",
+   "accept": [],
+   "choices": [
+    "Michel Sardou",
+    "Joe Dassin",
+    "Mike Brant"
+   ],
+   "explanation": "Adaptée en anglais par Paul Anka pour Frank Sinatra, c'est l'une des chansons les plus reprises au monde.",
+   "wikipedia": "Comme d'habitude"
+  },
+  {
+   "id": "musique-a041",
+   "difficulty": 1,
+   "question": "Comment appelait-on les danseuses de Claude François ?",
+   "answer": "Clodettes",
+   "accept": [
+    "Claudettes",
+    "les Clodettes",
+    "les Claudettes"
+   ],
+   "choices": [
+    "Coco Girls",
+    "Françoises",
+    "Blue Bell Girls"
+   ],
+   "explanation": "Leur nom vient de « Cloclo », le surnom du chanteur.",
+   "wikipedia": "Claudettes"
+  },
+  {
+   "id": "musique-a042",
+   "difficulty": 1,
+   "question": "Quel mot complète ce titre de Claude François : « Le Lundi au… » ?",
+   "answer": "soleil",
+   "accept": [],
+   "choices": [
+    "bureau",
+    "lit",
+    "travail"
+   ],
+   "explanation": "La chanson rêve d'échapper au bureau : le lundi au soleil, « c'est une chose qu'on n'aura jamais ».",
+   "wikipedia": "Le Lundi au soleil"
+  },
+  {
+   "id": "musique-a043",
+   "difficulty": 2,
+   "question": "Qui chante « Les Champs-Élysées » ?",
+   "answer": "Joe Dassin",
+   "accept": [],
+   "choices": [
+    "Claude François",
+    "Charles Aznavour",
+    "Yves Montand"
+   ],
+   "explanation": "Cette chanson si parisienne est en réalité l'adaptation d'un titre anglais, « Waterloo Road ».",
+   "wikipedia": "Les Champs-Élysées"
+  },
+  {
+   "id": "musique-a044",
+   "difficulty": 3,
+   "question": "Dans quel pays le chanteur Joe Dassin est-il né ?",
+   "answer": "États-Unis",
+   "accept": [
+    "USA",
+    "Etats-Unis",
+    "Amérique"
+   ],
+   "choices": [
+    "Canada",
+    "France",
+    "Grèce"
+   ],
+   "explanation": "Joe Dassin est né à New York ; son père était le cinéaste Jules Dassin.",
+   "wikipedia": "Joe Dassin"
+  },
+  {
+   "id": "musique-a046",
+   "difficulty": 2,
+   "question": "Qui chante « Il venait d'avoir dix-huit ans » ?",
+   "answer": "Dalida",
+   "accept": [],
+   "choices": [
+    "Sheila",
+    "Mireille Mathieu",
+    "Nana Mouskouri"
+   ],
+   "explanation": "Avant de chanter, Dalida avait été élue Miss Égypte.",
+   "wikipedia": "Dalida"
+  },
+  {
+   "id": "musique-a047",
+   "difficulty": 2,
+   "question": "Avec quel acteur Dalida chante-t-elle « Paroles, paroles » ?",
+   "answer": "Alain Delon",
+   "accept": [],
+   "choices": [
+    "Jean-Paul Belmondo",
+    "Yves Montand",
+    "Jean Gabin"
+   ],
+   "explanation": "Delon ne chante pas : il murmure des mots doux, et Dalida lui répond « encore des mots, toujours des mots ».",
+   "wikipedia": "Paroles... Paroles..."
+  },
+  {
+   "id": "musique-a048",
+   "difficulty": 3,
+   "question": "Dans quel pays la chanteuse Dalida est-elle née ?",
+   "answer": "Égypte",
+   "accept": [
+    "Egypte"
+   ],
+   "choices": [
+    "Italie",
+    "Liban",
+    "Grèce"
+   ],
+   "explanation": "Dalida est née au Caire, dans une famille italienne ; elle s'appelait Iolanda Gigliotti.",
+   "wikipedia": "Dalida"
+  },
+  {
+   "id": "musique-a049",
+   "difficulty": 2,
+   "question": "Qui chante « Tous les garçons et les filles » ?",
+   "answer": "Françoise Hardy",
+   "accept": [],
+   "choices": [
+    "Sylvie Vartan",
+    "France Gall",
+    "Sheila"
+   ],
+   "explanation": "Elle a écrit elle-même ce premier tube, sorti en 1962 alors qu'elle avait dix-huit ans.",
+   "wikipedia": "Tous les garçons et les filles"
+  },
+  {
+   "id": "musique-a050",
+   "difficulty": 3,
+   "question": "Quelle chanteuse a gagné l'Eurovision 1965 avec « Poupée de cire, poupée de son » ?",
+   "answer": "France Gall",
+   "accept": [],
+   "choices": [
+    "Sylvie Vartan",
+    "Sheila",
+    "Françoise Hardy"
+   ],
+   "explanation": "La chanson était signée Serge Gainsbourg, et France Gall représentait le Luxembourg.",
+   "wikipedia": "Poupée de cire, poupée de son"
+  },
+  {
+   "id": "musique-a051",
+   "difficulty": 2,
+   "question": "À quelle chanteuse de jazz France Gall rend-elle hommage dans « Ella, elle l'a » ?",
+   "answer": "Ella Fitzgerald",
+   "accept": [
+    "Fitzgerald"
+   ],
+   "choices": [
+    "Billie Holiday",
+    "Nina Simone",
+    "Aretha Franklin"
+   ],
+   "explanation": "Écrite par Michel Berger, la chanson a été un tube dans toute l'Europe, notamment en Allemagne.",
+   "wikipedia": "Ella, elle l'a"
+  },
+  {
+   "id": "musique-a052",
+   "difficulty": 3,
+   "question": "De quelle couleur étaient les « Chaussettes » du premier groupe d'Eddy Mitchell ?",
+   "answer": "noires",
+   "accept": [
+    "noir",
+    "noire"
+   ],
+   "choices": [
+    "rouges",
+    "blanches",
+    "bleues"
+   ],
+   "explanation": "Le groupe devait son nom à un contrat publicitaire passé avec une marque de chaussettes.",
+   "wikipedia": "Les Chaussettes noires"
+  },
+  {
+   "id": "musique-a053",
+   "difficulty": 1,
+   "question": "Quel mot complète ce titre de Jacques Dutronc : « Il est cinq heures, Paris… » ?",
+   "answer": "s'éveille",
+   "accept": [
+    "s éveille",
+    "se réveille"
+   ],
+   "choices": [
+    "s'endort",
+    "se lève",
+    "s'ennuie"
+   ],
+   "explanation": "Le célèbre air de flûte de la chanson a été improvisé en studio par un musicien de passage.",
+   "wikipedia": "Il est cinq heures, Paris s'éveille"
+  },
+  {
+   "id": "musique-a054",
+   "difficulty": 2,
+   "question": "Quel chanteur a épousé Françoise Hardy ?",
+   "answer": "Jacques Dutronc",
+   "accept": [],
+   "choices": [
+    "Serge Gainsbourg",
+    "Johnny Hallyday",
+    "Michel Berger"
+   ],
+   "explanation": "Leur fils Thomas Dutronc est devenu chanteur et guitariste.",
+   "wikipedia": "Jacques Dutronc"
+  },
+  {
+   "id": "musique-a056",
+   "difficulty": 2,
+   "question": "Qui chante « Foule sentimentale » ?",
+   "answer": "Alain Souchon",
+   "accept": [],
+   "choices": [
+    "Laurent Voulzy",
+    "Francis Cabrel",
+    "Michel Jonasz"
+   ],
+   "explanation": "Souchon y critique la société de consommation : « On nous fait croire que le bonheur c'est d'avoir ».",
+   "wikipedia": "Foule sentimentale"
+  },
+  {
+   "id": "musique-a057",
+   "difficulty": 1,
+   "question": "Quel mot complète ce titre d'Alain Souchon : « Allô maman… » ?",
+   "answer": "bobo",
+   "accept": [],
+   "choices": [
+    "dodo",
+    "bisou",
+    "bébé"
+   ],
+   "explanation": "La musique est de Laurent Voulzy, le complice de toujours d'Alain Souchon.",
+   "wikipedia": "Allô maman bobo"
+  },
+  {
+   "id": "musique-a058",
+   "difficulty": 3,
+   "question": "Qui a composé la musique de l'opéra rock « Starmania » ?",
+   "answer": "Michel Berger",
+   "accept": [],
+   "choices": [
+    "Jean-Jacques Goldman",
+    "Daniel Balavoine",
+    "Richard Cocciante"
+   ],
+   "explanation": "Les paroles sont du Québécois Luc Plamondon ; le spectacle a notamment révélé Daniel Balavoine.",
+   "wikipedia": "Starmania"
+  },
+  {
+   "id": "musique-a060",
+   "difficulty": 2,
+   "question": "Quelle chanteuse interprète « L'Aigle noir » ?",
+   "answer": "Barbara",
+   "accept": [],
+   "choices": [
+    "Juliette Gréco",
+    "Édith Piaf",
+    "Dalida"
+   ],
+   "explanation": "De son vrai nom Monique Serf, Barbara s'accompagnait elle-même au piano.",
+   "wikipedia": "L'Aigle noir"
+  },
+  {
+   "id": "musique-a061",
+   "difficulty": 3,
+   "question": "Qui chante « La Montagne », au refrain « Pourtant, que la montagne est belle » ?",
+   "answer": "Jean Ferrat",
+   "accept": [
+    "Ferrat"
+   ],
+   "choices": [
+    "Léo Ferré",
+    "Georges Brassens",
+    "Jacques Brel"
+   ],
+   "explanation": "Ferrat y chante l'Ardèche, où il s'était installé, dans le village d'Antraigues.",
+   "wikipedia": "Jean Ferrat"
+  },
+  {
+   "id": "musique-a062",
+   "difficulty": 2,
+   "question": "Quel groupe français chante « L'Aventurier » ?",
+   "answer": "Indochine",
+   "accept": [],
+   "choices": [
+    "Téléphone",
+    "Noir Désir",
+    "Niagara"
+   ],
+   "explanation": "Fondé en 1981 autour de Nicola Sirkis, Indochine remplit encore les stades plus de quarante ans après.",
+   "wikipedia": "L'Aventurier (chanson)"
+  },
+  {
+   "id": "musique-a063",
+   "difficulty": 2,
+   "question": "Quel héros de romans d'aventures est chanté dans « L'Aventurier » ?",
+   "answer": "Bob Morane",
+   "accept": [
+    "Morane"
+   ],
+   "choices": [
+    "Indiana Jones",
+    "Tintin",
+    "Corto Maltese"
+   ],
+   "explanation": "Bob Morane a été créé par le romancier belge Henri Vernes ; la chanson cite aussi son ennemi, l'Ombre jaune.",
+   "wikipedia": "L'Aventurier (chanson)"
+  },
+  {
+   "id": "musique-a064",
+   "difficulty": 2,
+   "question": "Quel groupe de rock français chante « Un autre monde » ?",
+   "answer": "Téléphone",
+   "accept": [
+    "Telephone"
+   ],
+   "choices": [
+    "Indochine",
+    "Trust",
+    "Noir Désir"
+   ],
+   "explanation": "Le groupe s'est séparé en 1986, au sommet de sa gloire.",
+   "wikipedia": "Un autre monde (chanson)"
+  },
+  {
+   "id": "musique-a065",
+   "difficulty": 1,
+   "question": "Quel prénom le chanteur Christophe crie-t-il « pour qu'elle revienne » ?",
+   "answer": "Aline",
+   "accept": [],
+   "choices": [
+    "Céline",
+    "Hélène",
+    "Michèle"
+   ],
+   "explanation": "Dans la chanson, il a dessiné sur le sable « son doux visage qui lui souriait ».",
+   "wikipedia": "Aline (chanson)"
+  },
+  {
+   "id": "musique-a066",
+   "difficulty": 2,
+   "question": "Quel chanteur a popularisé « Santiano » et son refrain « Hisse et ho » ?",
+   "answer": "Hugues Aufray",
+   "accept": [
+    "Aufray"
+   ],
+   "choices": [
+    "Renaud",
+    "Yves Duteil",
+    "Graeme Allwright"
+   ],
+   "explanation": "« Santiano » est l'adaptation en français d'un vieux chant de marins anglo-saxon.",
+   "wikipedia": "Santiano"
+  },
+  {
+   "id": "musique-a067",
+   "difficulty": 2,
+   "question": "Qui chante « Les Jolies Colonies de vacances » ?",
+   "answer": "Pierre Perret",
+   "accept": [
+    "Perret"
+   ],
+   "choices": [
+    "Carlos",
+    "Henri Salvador",
+    "Bourvil"
+   ],
+   "explanation": "On doit aussi à Pierre Perret « Le Zizi » et « Lily ».",
+   "wikipedia": "Pierre Perret"
+  },
+  {
+   "id": "musique-a068",
+   "difficulty": 1,
+   "question": "Quel mot complète ce refrain de Pierre Perret : « Ouvrez, ouvrez la cage aux… » ?",
+   "answer": "oiseaux",
+   "accept": [
+    "oiseau"
+   ],
+   "choices": [
+    "lions",
+    "poules",
+    "enfants"
+   ],
+   "explanation": "La suite : « Regardez-les s'envoler, c'est beau ».",
+   "wikipedia": "La Cage aux oiseaux"
+  },
+  {
+   "id": "musique-a069",
+   "difficulty": 2,
+   "question": "Comment s'appelle le chien que Nino Ferrer cherche partout en chanson ?",
+   "answer": "Mirza",
+   "accept": [],
+   "choices": [
+    "Médor",
+    "Rex",
+    "Milou"
+   ],
+   "explanation": "« Z'avez pas vu Mirza ? » : ce tube de 1965 a fait connaître Nino Ferrer.",
+   "wikipedia": "Mirza (chanson)"
+  },
+  {
+   "id": "musique-a070",
+   "difficulty": 1,
+   "question": "Dans une chanson d'Henri Salvador, quel animal « est mort ce soir » dans la jungle ?",
+   "answer": "lion",
+   "accept": [
+    "le lion",
+    "un lion"
+   ],
+   "choices": [
+    "tigre",
+    "éléphant",
+    "gorille"
+   ],
+   "explanation": "C'est l'adaptation française du tube « The Lion Sleeps Tonight ».",
+   "wikipedia": "The Lion Sleeps Tonight"
+  },
+  {
+   "id": "musique-a071",
+   "difficulty": 3,
+   "question": "Quel chanteur et acteur a rendu célèbre « Les Feuilles mortes » ?",
+   "answer": "Yves Montand",
+   "accept": [
+    "Montand"
+   ],
+   "choices": [
+    "Charles Trenet",
+    "Serge Reggiani",
+    "Jean Gabin"
+   ],
+   "explanation": "Les paroles sont du poète Jacques Prévert, la musique de Joseph Kosma.",
+   "wikipedia": "Les Feuilles mortes"
+  },
+  {
+   "id": "musique-a072",
+   "difficulty": 2,
+   "question": "Quelle chanteuse est surnommée « la demoiselle d'Avignon » ?",
+   "answer": "Mireille Mathieu",
+   "accept": [],
+   "choices": [
+    "Nana Mouskouri",
+    "Sheila",
+    "Dalida"
+   ],
+   "explanation": "Mireille Mathieu est l'aînée d'une famille de quatorze enfants.",
+   "wikipedia": "Mireille Mathieu"
+  },
+  {
+   "id": "musique-a073",
+   "difficulty": 2,
+   "question": "De quel pays vient la chanteuse Nana Mouskouri ?",
+   "answer": "Grèce",
+   "accept": [
+    "Grece"
+   ],
+   "choices": [
+    "Italie",
+    "Espagne",
+    "Portugal"
+   ],
+   "explanation": "Ses grosses lunettes à monture noire sont devenues sa signature.",
+   "wikipedia": "Nana Mouskouri"
+  },
+  {
+   "id": "musique-a074",
+   "difficulty": 2,
+   "question": "Quel chanteur est célèbre pour ses lunettes blanches et ses boucles blondes ?",
+   "answer": "Michel Polnareff",
+   "accept": [
+    "Polnareff"
+   ],
+   "choices": [
+    "Christophe",
+    "Plastic Bertrand",
+    "Dave"
+   ],
+   "explanation": "En 1972, une affiche où il montrait ses fesses lui a valu une amende.",
+   "wikipedia": "Michel Polnareff"
+  },
+  {
+   "id": "musique-a075",
+   "difficulty": 2,
+   "question": "Qui chante « Fais comme l'oiseau » ?",
+   "answer": "Michel Fugain",
+   "accept": [
+    "Fugain"
+   ],
+   "choices": [
+    "Michel Delpech",
+    "Gérard Lenorman",
+    "Pierre Perret"
+   ],
+   "explanation": "Ce tube de 1972 est l'adaptation d'une chanson brésilienne.",
+   "wikipedia": "Fais comme l'oiseau"
+  },
+  {
+   "id": "musique-a076",
+   "difficulty": 3,
+   "question": "Qui chante « Ma préférence » et « Femmes, je vous aime » ?",
+   "answer": "Julien Clerc",
+   "accept": [
+    "Clerc"
+   ],
+   "choices": [
+    "Maxime Le Forestier",
+    "Alain Souchon",
+    "Michel Berger"
+   ],
+   "explanation": "Julien Clerc s'appelle en réalité Paul-Alain Leclerc.",
+   "wikipedia": "Julien Clerc"
+  },
+  {
+   "id": "musique-a077",
+   "difficulty": 1,
+   "question": "De quelle couleur est la maison de « San Francisco » chantée par Maxime Le Forestier ?",
+   "answer": "bleue",
+   "accept": [
+    "bleu"
+   ],
+   "choices": [
+    "rose",
+    "blanche",
+    "jaune"
+   ],
+   "explanation": "La maison existe vraiment : elle a été repeinte en bleu en l'honneur de la chanson.",
+   "wikipedia": "San Francisco (chanson de Maxime Le Forestier)"
+  },
+  {
+   "id": "musique-a078",
+   "difficulty": 1,
+   "question": "Qui chante « Casser la voix » ?",
+   "answer": "Patrick Bruel",
+   "accept": [
+    "Bruel"
+   ],
+   "choices": [
+    "Florent Pagny",
+    "Pascal Obispo",
+    "Jean-Jacques Goldman"
+   ],
+   "explanation": "Au début des années 1990, l'hystérie de ses fans a reçu un nom : la « Bruelmania ».",
+   "wikipedia": "Patrick Bruel"
+  },
+  {
+   "id": "musique-a079",
+   "difficulty": 1,
+   "question": "Dans « Place des grands hommes », dans combien d'années les amis se donnent-ils rendez-vous ?",
+   "answer": "dix ans",
+   "accept": [
+    "10 ans",
+    "10",
+    "dix"
+   ],
+   "choices": [
+    "vingt ans",
+    "cinq ans",
+    "trente ans"
+   ],
+   "explanation": "« On s'était dit rendez-vous dans dix ans, même jour, même heure, mêmes pommes. »",
+   "wikipedia": "Place des Grands Hommes"
+  },
+  {
+   "id": "musique-a080",
+   "difficulty": 2,
+   "question": "Qui chante « Savoir aimer » ?",
+   "answer": "Florent Pagny",
+   "accept": [
+    "Pagny"
+   ],
+   "choices": [
+    "Patrick Bruel",
+    "Pascal Obispo",
+    "Calogero"
+   ],
+   "explanation": "Dans le clip, Florent Pagny interprète toute la chanson en langue des signes.",
+   "wikipedia": "Savoir aimer"
+  },
+  {
+   "id": "musique-a081",
+   "difficulty": 2,
+   "question": "Quelle chanteuse lorraine interprète « Mon mec à moi » ?",
+   "answer": "Patricia Kaas",
+   "accept": [
+    "Kaas"
+   ],
+   "choices": [
+    "Lara Fabian",
+    "Vanessa Paradis",
+    "Jeanne Mas"
+   ],
+   "explanation": "Née à Forbach, Patricia Kaas est aussi une vedette en Allemagne et en Russie.",
+   "wikipedia": "Patricia Kaas"
+  },
+  {
+   "id": "musique-a084",
+   "difficulty": 1,
+   "question": "Quel mot complète ce titre de Jeanne Mas : « En rouge et… » ?",
+   "answer": "noir",
+   "accept": [],
+   "choices": [
+    "blanc",
+    "bleu",
+    "or"
+   ],
+   "explanation": "Avec ses cheveux en pétard et son maquillage sombre, Jeanne Mas a été l'une des stars des années 1980.",
+   "wikipedia": "En rouge et noir"
+  },
+  {
+   "id": "musique-a085",
+   "difficulty": 2,
+   "question": "Dans quelle ville italienne Étienne Daho passe-t-il un « week-end » en chanson ?",
+   "answer": "Rome",
+   "accept": [],
+   "choices": [
+    "Venise",
+    "Florence",
+    "Milan"
+   ],
+   "explanation": "« Week-end à Rome » date de 1984 : « tous les deux, sans personne ».",
+   "wikipedia": "Week-end à Rome"
+  },
+  {
+   "id": "musique-a086",
+   "difficulty": 1,
+   "question": "Quel mot complète ce titre d'Hervé Vilard : « Capri, c'est… » ?",
+   "answer": "fini",
+   "accept": [],
+   "choices": [
+    "joli",
+    "parti",
+    "ici"
+   ],
+   "explanation": "L'idée du titre lui serait venue en voyant une affiche vantant l'île italienne de Capri.",
+   "wikipedia": "Capri c'est fini"
+  },
+  {
+   "id": "musique-a087",
+   "difficulty": 2,
+   "question": "Quelle chanteuse belge à l'éternelle bonne humeur interprète « Tata Yoyo » ?",
+   "answer": "Annie Cordy",
+   "accept": [
+    "Cordy"
+   ],
+   "choices": [
+    "Chantal Goya",
+    "Dorothée",
+    "Sheila"
+   ],
+   "explanation": "Le roi des Belges l'a faite baronne.",
+   "wikipedia": "Annie Cordy"
+  },
+  {
+   "id": "musique-a088",
+   "difficulty": 1,
+   "question": "Dans une chanson de Chantal Goya, quel animal « a tué un chasseur » ?",
+   "answer": "lapin",
+   "accept": [
+    "un lapin"
+   ],
+   "choices": [
+    "renard",
+    "sanglier",
+    "ours"
+   ],
+   "explanation": "« Ce matin, un lapin a tué un chasseur » : « c'était un lapin qui avait un fusil ».",
+   "wikipedia": "Chantal Goya"
+  },
+  {
+   "id": "musique-a089",
+   "difficulty": 1,
+   "question": "Quel ancien champion de tennis chante « Saga Africa » ?",
+   "answer": "Yannick Noah",
+   "accept": [
+    "Noah"
+   ],
+   "choices": [
+    "Henri Leconte",
+    "Guy Forget",
+    "Jo-Wilfried Tsonga"
+   ],
+   "explanation": "Vainqueur de Roland-Garros en 1983, Noah a ensuite fait une vraie carrière de chanteur.",
+   "wikipedia": "Yannick Noah"
+  },
+  {
+   "id": "musique-a090",
+   "difficulty": 2,
+   "question": "Quel rappeur s'est fait connaître avec « Bouge de là » ?",
+   "answer": "MC Solaar",
+   "accept": [
+    "Solaar"
+   ],
+   "choices": [
+    "Doc Gynéco",
+    "Passi",
+    "Joey Starr"
+   ],
+   "explanation": "MC Solaar, de son vrai nom Claude M'Barali, est né à Dakar.",
+   "wikipedia": "MC Solaar"
+  },
+  {
+   "id": "musique-a091",
+   "difficulty": 2,
+   "question": "De quelle ville vient le groupe de rap IAM ?",
+   "answer": "Marseille",
+   "accept": [],
+   "choices": [
+    "Paris",
+    "Lyon",
+    "Toulouse"
+   ],
+   "explanation": "Leur tube « Je danse le mia » raconte les boîtes de nuit marseillaises des années 1980.",
+   "wikipedia": "IAM"
+  },
+  {
+   "id": "musique-a092",
+   "difficulty": 2,
+   "question": "Quel personnage Garou incarne-t-il dans la comédie musicale « Notre-Dame de Paris » ?",
+   "answer": "Quasimodo",
+   "accept": [],
+   "choices": [
+    "Frollo",
+    "Phœbus",
+    "Gringoire"
+   ],
+   "explanation": "Le chanteur québécois a été révélé par ce rôle de sonneur de cloches bossu, en 1998.",
+   "wikipedia": "Notre-Dame de Paris (comédie musicale)"
+  },
+  {
+   "id": "musique-a093",
+   "difficulty": 2,
+   "question": "Quelle chanteuse a remporté la première saison de « Star Academy » ?",
+   "answer": "Jenifer",
+   "accept": [
+    "Jenifer Bartoli"
+   ],
+   "choices": [
+    "Nolwenn Leroy",
+    "Élodie Frégé",
+    "Lorie"
+   ],
+   "explanation": "Nolwenn Leroy, elle, a gagné la deuxième saison.",
+   "wikipedia": "Jenifer"
+  },
+  {
+   "id": "musique-a094",
+   "difficulty": 2,
+   "question": "Quelle ancienne mannequin chante « Quelqu'un m'a dit » ?",
+   "answer": "Carla Bruni",
+   "accept": [
+    "Bruni",
+    "Carla Bruni-Sarkozy"
+   ],
+   "choices": [
+    "Vanessa Paradis",
+    "Laetitia Casta",
+    "Estelle Lefébure"
+   ],
+   "explanation": "Carla Bruni est devenue première dame de France en épousant Nicolas Sarkozy en 2008.",
+   "wikipedia": "Carla Bruni"
+  },
+  {
+   "id": "musique-a095",
+   "difficulty": 2,
+   "question": "Quelle actrice a chanté « La Madrague » ?",
+   "answer": "Brigitte Bardot",
+   "accept": [
+    "Bardot",
+    "BB"
+   ],
+   "choices": [
+    "Catherine Deneuve",
+    "Jeanne Moreau",
+    "Jane Birkin"
+   ],
+   "explanation": "La Madrague est le nom de la maison de Brigitte Bardot à Saint-Tropez.",
+   "wikipedia": "La Madrague (chanson)"
+  },
+  {
+   "id": "musique-a097",
+   "difficulty": 1,
+   "question": "Quelle troupe de chanteurs se réunit chaque année au profit des Restos du cœur ?",
+   "answer": "Les Enfoirés",
+   "accept": [
+    "Enfoirés",
+    "Enfoires"
+   ],
+   "choices": [
+    "Les Inconnus",
+    "Les Copains d'abord",
+    "Les Charlots"
+   ],
+   "explanation": "« Enfoirés » était l'insulte affectueuse que Coluche lançait à son public.",
+   "wikipedia": "Les Enfoirés"
+  },
+  {
+   "id": "musique-a098",
+   "difficulty": 2,
+   "question": "Quel chanteur belge a connu un succès mondial avec « Ça plane pour moi » ?",
+   "answer": "Plastic Bertrand",
+   "accept": [],
+   "choices": [
+    "Patrick Hernandez",
+    "Richard Gotainer",
+    "Dave"
+   ],
+   "explanation": "Des années plus tard, on a appris que la voix du disque était en fait celle de son producteur.",
+   "wikipedia": "Ça plane pour moi"
+  },
+  {
+   "id": "musique-a099",
+   "difficulty": 1,
+   "question": "Dans le tube du groupe Zebda, quel vêtement faut-il « tomber » ?",
+   "answer": "chemise",
+   "accept": [
+    "la chemise"
+   ],
+   "choices": [
+    "veste",
+    "cravate",
+    "pantalon"
+   ],
+   "explanation": "Le groupe toulousain a fait danser toute la France avec ce titre en 1999.",
+   "wikipedia": "Tomber la chemise"
+  },
+  {
+   "id": "musique-a100",
+   "difficulty": 2,
+   "question": "Quelle chanteuse révélée par « The Voice » joue dans « La Famille Bélier » ?",
+   "answer": "Louane",
+   "accept": [
+    "Louane Emera"
+   ],
+   "choices": [
+    "Jenifer",
+    "Zaz",
+    "Nolwenn Leroy"
+   ],
+   "explanation": "Ce rôle lui a valu le César du meilleur espoir féminin.",
+   "wikipedia": "Louane"
+  },
+  {
+   "id": "musique-a102",
+   "difficulty": 2,
+   "question": "Quelle chanteuse à la voix éraillée interprète « Je veux » ?",
+   "answer": "Zaz",
+   "accept": [],
+   "choices": [
+    "Zazie",
+    "Louane",
+    "Olivia Ruiz"
+   ],
+   "explanation": "Avant le succès, Zaz chantait dans les rues de Montmartre.",
+   "wikipedia": "Zaz (chanteuse)"
+  },
+  {
+   "id": "musique-a103",
+   "difficulty": 2,
+   "question": "Quel groupe antillais chante « Le Bal masqué » et « C'est bon pour le moral » ?",
+   "answer": "La Compagnie créole",
+   "accept": [
+    "Compagnie créole"
+   ],
+   "choices": [
+    "Kassav'",
+    "Zouk Machine",
+    "Les Forbans"
+   ],
+   "explanation": "« Décalecatan, décalecatan, ohé, ohé » : le groupe a enchaîné les tubes dans les années 1980.",
+   "wikipedia": "La Compagnie créole"
+  },
+  {
+   "id": "musique-a104",
+   "difficulty": 1,
+   "question": "Quels poissons Patrick Sébastien chante-t-il, « serrés au fond de cette boîte » ?",
+   "answer": "sardines",
+   "accept": [
+    "les sardines",
+    "sardine"
+   ],
+   "choices": [
+    "anchois",
+    "thons",
+    "maquereaux"
+   ],
+   "explanation": "« Les Sardines » est devenu un classique des fêtes et des mariages.",
+   "wikipedia": "Patrick Sébastien"
+  },
+  {
+   "id": "musique-a107",
+   "difficulty": 2,
+   "question": "Qui chante la version la plus célèbre de « Petit Papa Noël » ?",
+   "answer": "Tino Rossi",
+   "accept": [
+    "Rossi"
+   ],
+   "choices": [
+    "Luis Mariano",
+    "Charles Trenet",
+    "Bourvil"
+   ],
+   "explanation": "Enregistrée en 1946, la chanson reste l'un des disques les plus vendus en France.",
+   "wikipedia": "Petit Papa Noël (chanson)"
+  },
+  {
+   "id": "musique-a108",
+   "difficulty": 1,
+   "question": "Quels oiseaux donnent leur nom à une danse incontournable des mariages depuis 1981 ?",
+   "answer": "canards",
+   "accept": [
+    "canard",
+    "les canards"
+   ],
+   "choices": [
+    "pingouins",
+    "poulets",
+    "dindons"
+   ],
+   "explanation": "« La Danse des canards » s'est vendue à plus de deux millions d'exemplaires et figure au livre Guinness des records.",
+   "wikipedia": "La Danse des canards"
+  },
+  {
+   "id": "musique-a109",
+   "difficulty": 2,
+   "question": "Quelle princesse de Monaco a chanté « Ouragan » en 1986 ?",
+   "answer": "Stéphanie",
+   "accept": [
+    "Stéphanie de Monaco",
+    "Stephanie"
+   ],
+   "choices": [
+    "Caroline",
+    "Grace",
+    "Charlène"
+   ],
+   "explanation": "La fille du prince Rainier et de Grace Kelly a vendu plus d'un million de disques avec ce titre.",
+   "wikipedia": "Ouragan (chanson)"
+  }
+ ]
+}

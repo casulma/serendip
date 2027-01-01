@@ -74,20 +74,6 @@
    "wikipedia": "Système solaire"
   },
   {
-   "id": "sciences-b006",
-   "difficulty": 2,
-   "question": "Quelle ancienne planète a été reclassée en planète naine en 2006 ?",
-   "answer": "Pluton",
-   "accept": [],
-   "choices": [
-    "Neptune",
-    "Uranus",
-    "Mercure"
-   ],
-   "explanation": "Découverte en 1930, Pluton est plus petite que notre Lune.",
-   "wikipedia": "Pluton (planète naine)"
-  },
-  {
    "id": "sciences-b007",
    "difficulty": 3,
    "question": "Quelle planète est surnommée l'étoile du Berger ?",
@@ -580,20 +566,6 @@
    "wikipedia": "Année (calendrier)"
   },
   {
-   "id": "sciences-b040",
-   "difficulty": 1,
-   "question": "Quel mois gagne un jour les années bissextiles ?",
-   "answer": "février",
-   "accept": [],
-   "choices": [
-    "janvier",
-    "décembre",
-    "mars"
-   ],
-   "explanation": "Sans ce jour ajouté tous les quatre ans, notre calendrier se décalerait peu à peu par rapport aux saisons.",
-   "wikipedia": "Année bissextile"
-  },
-  {
    "id": "sciences-b041",
    "difficulty": 2,
    "question": "Quelle saison commence en décembre dans l'hémisphère Sud ?",
@@ -606,23 +578,6 @@
    ],
    "explanation": "Les saisons y sont inversées par rapport aux nôtres : en Australie, on peut fêter Noël à la plage.",
    "wikipedia": "Saison"
-  },
-  {
-   "id": "sciences-b042",
-   "difficulty": 1,
-   "question": "Dans quelle direction le Soleil se lève-t-il ?",
-   "answer": "est",
-   "accept": [
-    "à l'est",
-    "l'est"
-   ],
-   "choices": [
-    "ouest",
-    "nord",
-    "sud"
-   ],
-   "explanation": "Le Soleil se lève à l'est parce que la Terre tourne sur elle-même d'ouest en est.",
-   "wikipedia": "Lever de soleil"
   },
   {
    "id": "sciences-b043",
@@ -923,22 +878,6 @@
    "wikipedia": "Couche d'ozone"
   },
   {
-   "id": "sciences-b065",
-   "difficulty": 1,
-   "question": "Quel gaz de l'air est indispensable à notre respiration ?",
-   "answer": "oxygène",
-   "accept": [
-    "dioxygène"
-   ],
-   "choices": [
-    "azote",
-    "hydrogène",
-    "hélium"
-   ],
-   "explanation": "L'oxygène ne représente qu'environ un cinquième de l'air que nous respirons.",
-   "wikipedia": "Oxygène"
-  },
-  {
    "id": "sciences-b066",
    "difficulty": 2,
    "question": "Quel gaz est le principal accusé du réchauffement climatique ?",
@@ -982,24 +921,6 @@
    ],
    "explanation": "Néon vient d'un mot grec qui signifie « nouveau ».",
    "wikipedia": "Néon"
-  },
-  {
-   "id": "sciences-b069",
-   "difficulty": 1,
-   "question": "À quelle température l'eau gèle-t-elle, en degrés Celsius ?",
-   "answer": "0",
-   "accept": [
-    "zéro",
-    "0 degré",
-    "0 °C"
-   ],
-   "choices": [
-    "4",
-    "-10",
-    "32"
-   ],
-   "explanation": "Dans l'échelle américaine Fahrenheit, l'eau gèle à 32 degrés.",
-   "wikipedia": "Degré Celsius"
   },
   {
    "id": "sciences-b070",
@@ -1277,22 +1198,6 @@
    "wikipedia": "Boussole"
   },
   {
-   "id": "sciences-b088",
-   "difficulty": 1,
-   "question": "Quel « mur » un avion supersonique franchit-il ?",
-   "answer": "mur du son",
-   "accept": [
-    "son"
-   ],
-   "choices": [
-    "mur de la chaleur",
-    "mur du vent",
-    "mur de l'air"
-   ],
-   "explanation": "Le pilote américain Chuck Yeager a été le premier à le franchir, en 1947.",
-   "wikipedia": "Mur du son"
-  },
-  {
    "id": "sciences-b089",
    "difficulty": 2,
    "question": "Quelle unité mesure le niveau sonore ?",
@@ -1361,40 +1266,6 @@
    "wikipedia": "Anders Celsius"
   },
   {
-   "id": "sciences-b093",
-   "difficulty": 1,
-   "question": "Combien de kilogrammes compte une tonne ?",
-   "answer": "1000",
-   "accept": [
-    "mille",
-    "1 000"
-   ],
-   "choices": [
-    "100",
-    "500",
-    "10 000"
-   ],
-   "explanation": "Une tonne, c'est aussi le poids d'un mètre cube d'eau.",
-   "wikipedia": "Tonne"
-  },
-  {
-   "id": "sciences-b094",
-   "difficulty": 2,
-   "question": "Combien de secondes compte une heure ?",
-   "answer": "3600",
-   "accept": [
-    "3 600",
-    "trois mille six cents"
-   ],
-   "choices": [
-    "360",
-    "600",
-    "6000"
-   ],
-   "explanation": "Soixante minutes de soixante secondes : ce découpage nous vient des Babyloniens, qui comptaient en base 60.",
-   "wikipedia": "Heure"
-  },
-  {
    "id": "sciences-b095",
    "difficulty": 1,
    "question": "Quelle figure géométrique sert de surnom à la France métropolitaine ?",
@@ -1407,22 +1278,6 @@
    ],
    "explanation": "Un hexagone a six côtés, comme les alvéoles construites par les abeilles.",
    "wikipedia": "Hexagone"
-  },
-  {
-   "id": "sciences-b096",
-   "difficulty": 1,
-   "question": "Combien de côtés possède un pentagone ?",
-   "answer": "5",
-   "accept": [
-    "cinq"
-   ],
-   "choices": [
-    "6",
-    "4",
-    "8"
-   ],
-   "explanation": "Le Pentagone, siège de l'armée américaine près de Washington, doit son nom à sa forme à cinq côtés.",
-   "wikipedia": "Pentagone"
   },
   {
    "id": "sciences-b097",
@@ -1442,51 +1297,6 @@
    "wikipedia": "Panneau stop"
   },
   {
-   "id": "sciences-b098",
-   "difficulty": 1,
-   "question": "Quelle figure géométrique a quatre côtés égaux et quatre angles droits ?",
-   "answer": "carré",
-   "accept": [],
-   "choices": [
-    "losange",
-    "rectangle",
-    "trapèze"
-   ],
-   "explanation": "Le carré est à la fois un losange et un rectangle.",
-   "wikipedia": "Carré"
-  },
-  {
-   "id": "sciences-b099",
-   "difficulty": 1,
-   "question": "Quel solide possède six faces carrées ?",
-   "answer": "cube",
-   "accept": [],
-   "choices": [
-    "pyramide",
-    "cylindre",
-    "cône"
-   ],
-   "explanation": "Sur un dé, le plus célèbre des cubes, deux faces opposées totalisent toujours sept.",
-   "wikipedia": "Cube"
-  },
-  {
-   "id": "sciences-b100",
-   "difficulty": 1,
-   "question": "Combien de degrés mesure un angle droit ?",
-   "answer": "90",
-   "accept": [
-    "90 degrés",
-    "quatre-vingt-dix"
-   ],
-   "choices": [
-    "45",
-    "180",
-    "100"
-   ],
-   "explanation": "Pour tracer ou vérifier un angle droit, on utilise une équerre.",
-   "wikipedia": "Angle droit"
-  },
-  {
    "id": "sciences-b101",
    "difficulty": 2,
    "question": "Combien de degrés vaut la somme des angles d'un triangle ?",
@@ -1502,36 +1312,6 @@
    ],
    "explanation": "C'est vrai pour tous les triangles, qu'ils soient minuscules ou immenses, pointus ou aplatis.",
    "wikipedia": "Triangle"
-  },
-  {
-   "id": "sciences-b102",
-   "difficulty": 2,
-   "question": "Comment appelle-t-on un triangle dont les trois côtés sont égaux ?",
-   "answer": "équilatéral",
-   "accept": [
-    "triangle équilatéral"
-   ],
-   "choices": [
-    "isocèle",
-    "rectangle",
-    "scalène"
-   ],
-   "explanation": "Ses trois angles sont eux aussi égaux : ils mesurent chacun 60 degrés.",
-   "wikipedia": "Triangle équilatéral"
-  },
-  {
-   "id": "sciences-b103",
-   "difficulty": 2,
-   "question": "Comment appelle-t-on la distance entre le centre d'un cercle et son bord ?",
-   "answer": "rayon",
-   "accept": [],
-   "choices": [
-    "diamètre",
-    "périmètre",
-    "corde"
-   ],
-   "explanation": "Le diamètre, lui, vaut exactement deux fois le rayon.",
-   "wikipedia": "Rayon (géométrie)"
   },
   {
    "id": "sciences-b104",
@@ -1592,54 +1372,6 @@
    ],
    "explanation": "2 est le seul nombre premier qui soit pair.",
    "wikipedia": "Nombre premier"
-  },
-  {
-   "id": "sciences-b108",
-   "difficulty": 1,
-   "question": "Combien font 7 fois 8 ?",
-   "answer": "56",
-   "accept": [
-    "cinquante-six"
-   ],
-   "choices": [
-    "54",
-    "48",
-    "64"
-   ],
-   "explanation": "Une astuce pour la retenir : 5, 6, 7, 8, soit 56 = 7 × 8.",
-   "wikipedia": "Table de multiplication"
-  },
-  {
-   "id": "sciences-b109",
-   "difficulty": 3,
-   "question": "Combien de zéros faut-il pour écrire un milliard ?",
-   "answer": "9",
-   "accept": [
-    "neuf"
-   ],
-   "choices": [
-    "6",
-    "8",
-    "12"
-   ],
-   "explanation": "Attention au faux ami : aux États-Unis, un milliard se dit « billion ».",
-   "wikipedia": "Milliard"
-  },
-  {
-   "id": "sciences-b110",
-   "difficulty": 3,
-   "question": "Quel nombre la lettre L représente-t-elle en chiffres romains ?",
-   "answer": "50",
-   "accept": [
-    "cinquante"
-   ],
-   "choices": [
-    "100",
-    "500",
-    "5"
-   ],
-   "explanation": "La série complète : I vaut 1, V 5, X 10, L 50, C 100, D 500 et M 1 000.",
-   "wikipedia": "Numération romaine"
   }
  ]
 }

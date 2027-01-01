@@ -76,20 +76,6 @@
    "wikipedia": "Sahara"
   },
   {
-   "id": "geographie-c006",
-   "difficulty": 1,
-   "question": "Dans quel pays se trouve la Grande Muraille ?",
-   "answer": "Chine",
-   "accept": [],
-   "choices": [
-    "Japon",
-    "Mongolie",
-    "Inde"
-   ],
-   "explanation": "Contrairement à une idée reçue, la Grande Muraille n'est pas visible à l'œil nu depuis la Lune.",
-   "wikipedia": "Grande Muraille"
-  },
-  {
    "id": "geographie-c007",
    "difficulty": 1,
    "question": "Quelle ville américaine est surnommée « la Grosse Pomme » ?",
@@ -222,20 +208,6 @@
    "wikipedia": "Brasilia"
   },
   {
-   "id": "geographie-c017",
-   "difficulty": 1,
-   "question": "Quel fleuve traverse l'Égypte ?",
-   "answer": "Nil",
-   "accept": [],
-   "choices": [
-    "Tigre",
-    "Euphrate",
-    "Niger"
-   ],
-   "explanation": "Selon l'historien grec Hérodote, l'Égypte est « un don du Nil ».",
-   "wikipedia": "Nil"
-  },
-  {
    "id": "geographie-c018",
    "difficulty": 1,
    "question": "Quel fleuve géant traverse la plus grande forêt tropicale du monde ?",
@@ -292,22 +264,6 @@
    ],
    "explanation": "Situé en Tanzanie, tout près de l'équateur, il porte pourtant des neiges à son sommet.",
    "wikipedia": "Kilimandjaro"
-  },
-  {
-   "id": "geographie-c022",
-   "difficulty": 2,
-   "question": "Combien d'étoiles compte le drapeau des États-Unis ?",
-   "answer": "50",
-   "accept": [
-    "cinquante"
-   ],
-   "choices": [
-    "52",
-    "51",
-    "48"
-   ],
-   "explanation": "Une étoile par État ; les treize bandes rappellent les treize colonies d'origine.",
-   "wikipedia": "Drapeau des États-Unis"
   },
   {
    "id": "geographie-c023",
@@ -625,22 +581,6 @@
    "wikipedia": "Chutes du Niagara"
   },
   {
-   "id": "geographie-c045",
-   "difficulty": 3,
-   "question": "Quelle reine a donné son nom aux plus célèbres chutes d'Afrique ?",
-   "answer": "Victoria",
-   "accept": [
-    "reine Victoria"
-   ],
-   "choices": [
-    "Élisabeth",
-    "Anne",
-    "Marie"
-   ],
-   "explanation": "L'explorateur Livingstone les a baptisées ainsi ; leur nom local signifie « le tonnerre de fumée ».",
-   "wikipedia": "Chutes Victoria"
-  },
-  {
    "id": "geographie-c046",
    "difficulty": 3,
    "question": "Quelle est la plus grande île du monde ?",
@@ -745,34 +685,6 @@
    "wikipedia": "Marrakech"
   },
   {
-   "id": "geographie-c053",
-   "difficulty": 1,
-   "question": "Quelle est la capitale de l'Algérie ?",
-   "answer": "Alger",
-   "accept": [],
-   "choices": [
-    "Oran",
-    "Constantine",
-    "Tunis"
-   ],
-   "explanation": "On la surnomme « Alger la Blanche », pour la couleur de ses façades.",
-   "wikipedia": "Alger"
-  },
-  {
-   "id": "geographie-c054",
-   "difficulty": 1,
-   "question": "Quelle est la capitale de la Tunisie ?",
-   "answer": "Tunis",
-   "accept": [],
-   "choices": [
-    "Sfax",
-    "Sousse",
-    "Djerba"
-   ],
-   "explanation": "Les ruines de l'antique Carthage se trouvent dans la banlieue de Tunis.",
-   "wikipedia": "Tunis"
-  },
-  {
    "id": "geographie-c055",
    "difficulty": 2,
    "question": "Quelle est la capitale du Sénégal ?",
@@ -846,36 +758,6 @@
    ],
    "explanation": "Tombouctou est surnommée « la ville aux 333 saints ».",
    "wikipedia": "Tombouctou"
-  },
-  {
-   "id": "geographie-c062",
-   "difficulty": 1,
-   "question": "Quelle ville égyptienne fondée par Alexandre le Grand porte son nom ?",
-   "answer": "Alexandrie",
-   "accept": [],
-   "choices": [
-    "Louxor",
-    "Assouan",
-    "Suez"
-   ],
-   "explanation": "Alexandre le Grand a fondé de nombreuses villes à son nom ; celle d'Égypte est de loin la plus célèbre.",
-   "wikipedia": "Alexandrie"
-  },
-  {
-   "id": "geographie-c063",
-   "difficulty": 1,
-   "question": "Quelle statue à corps de lion garde les pyramides de Gizeh ?",
-   "answer": "Sphinx",
-   "accept": [
-    "Sphinx de Gizeh"
-   ],
-   "choices": [
-    "Chimère",
-    "Griffon",
-    "Minotaure"
-   ],
-   "explanation": "Le Sphinx a un corps de lion, une tête d'homme… et il a perdu son nez.",
-   "wikipedia": "Sphinx de Gizeh"
   },
   {
    "id": "geographie-c064",
@@ -1028,20 +910,6 @@
    "wikipedia": "Sri Lanka"
   },
   {
-   "id": "geographie-c074",
-   "difficulty": 1,
-   "question": "Dans quelle chaîne de montagnes se trouve l'Everest ?",
-   "answer": "Himalaya",
-   "accept": [],
-   "choices": [
-    "Andes",
-    "Rocheuses",
-    "Atlas"
-   ],
-   "explanation": "Himalaya signifie « demeure des neiges » en sanskrit.",
-   "wikipedia": "Himalaya"
-  },
-  {
    "id": "geographie-c075",
    "difficulty": 3,
    "question": "Quelle est la capitale du Népal ?",
@@ -1119,24 +987,6 @@
    "wikipedia": "Rétrocession de Hong Kong à la Chine"
   },
   {
-   "id": "geographie-c080",
-   "difficulty": 2,
-   "question": "Quel volcan est le point culminant et le symbole du Japon ?",
-   "answer": "mont Fuji",
-   "accept": [
-    "Fuji",
-    "Fujiyama",
-    "Fuji-Yama"
-   ],
-   "choices": [
-    "mont Aso",
-    "Krakatoa",
-    "Pinatubo"
-   ],
-   "explanation": "Le mont Fuji est un volcan toujours considéré comme actif ; sa dernière éruption date de 1707.",
-   "wikipedia": "Mont Fuji"
-  },
-  {
    "id": "geographie-c081",
    "difficulty": 2,
    "question": "Quelle est la monnaie du Japon ?",
@@ -1177,20 +1027,6 @@
    ],
    "explanation": "Son nom signifie « ville du lion ».",
    "wikipedia": "Singapour"
-  },
-  {
-   "id": "geographie-c084",
-   "difficulty": 2,
-   "question": "Quel est le continent le plus vaste et le plus peuplé ?",
-   "answer": "Asie",
-   "accept": [],
-   "choices": [
-    "Afrique",
-    "Amérique",
-    "Europe"
-   ],
-   "explanation": "L'Asie abrite plus de la moitié de la population mondiale.",
-   "wikipedia": "Asie"
   },
   {
    "id": "geographie-c085",
@@ -1249,20 +1085,6 @@
    "wikipedia": "Jérusalem"
   },
   {
-   "id": "geographie-c090",
-   "difficulty": 1,
-   "question": "Quel pays a pour drapeau une étoile de David bleue sur fond blanc ?",
-   "answer": "Israël",
-   "accept": [],
-   "choices": [
-    "Liban",
-    "Jordanie",
-    "Chypre"
-   ],
-   "explanation": "Le bleu et le blanc rappellent le châle de prière juif.",
-   "wikipedia": "Drapeau d'Israël"
-  },
-  {
    "id": "geographie-c091",
    "difficulty": 3,
    "question": "Quelle « mer » est en réalité le plus grand lac du monde ?",
@@ -1291,34 +1113,6 @@
    ],
    "explanation": "Magellan est mort aux Philippines : c'est son équipage qui a achevé le premier tour du monde.",
    "wikipedia": "Fernand de Magellan"
-  },
-  {
-   "id": "geographie-c095",
-   "difficulty": 1,
-   "question": "Quel pays se trouve juste au sud des États-Unis ?",
-   "answer": "Mexique",
-   "accept": [],
-   "choices": [
-    "Cuba",
-    "Guatemala",
-    "Canada"
-   ],
-   "explanation": "La frontière suit en grande partie un fleuve, le Rio Grande.",
-   "wikipedia": "Frontière entre les États-Unis et le Mexique"
-  },
-  {
-   "id": "geographie-c096",
-   "difficulty": 1,
-   "question": "Quelle est la capitale du Mexique ?",
-   "answer": "Mexico",
-   "accept": [],
-   "choices": [
-    "Cancún",
-    "Acapulco",
-    "Guadalajara"
-   ],
-   "explanation": "Mexico est bâtie sur les ruines de Tenochtitlan, la capitale des Aztèques.",
-   "wikipedia": "Mexico"
   },
   {
    "id": "geographie-c097",
@@ -1409,20 +1203,6 @@
    "wikipedia": "Buenos Aires"
   },
   {
-   "id": "geographie-c103",
-   "difficulty": 3,
-   "question": "Quel astre figure au centre du drapeau de l'Argentine ?",
-   "answer": "soleil",
-   "accept": [],
-   "choices": [
-    "lune",
-    "étoile",
-    "comète"
-   ],
-   "explanation": "On l'appelle le « soleil de Mai », en souvenir de la révolution de mai 1810.",
-   "wikipedia": "Drapeau de l'Argentine"
-  },
-  {
    "id": "geographie-c104",
    "difficulty": 2,
    "question": "Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire ?",
@@ -1482,39 +1262,6 @@
    ],
    "explanation": "L'île doit son nom au jour où un navigateur néerlandais l'a découverte : le dimanche de Pâques 1722.",
    "wikipedia": "Île de Pâques"
-  },
-  {
-   "id": "geographie-c108",
-   "difficulty": 1,
-   "question": "Quel océan sépare l'Amérique de l'Europe et de l'Afrique ?",
-   "answer": "Atlantique",
-   "accept": [
-    "océan Atlantique"
-   ],
-   "choices": [
-    "Pacifique",
-    "Indien",
-    "Arctique"
-   ],
-   "explanation": "Son nom viendrait du titan Atlas, de la mythologie grecque.",
-   "wikipedia": "Océan Atlantique"
-  },
-  {
-   "id": "geographie-c109",
-   "difficulty": 2,
-   "question": "Quel océan entoure le pôle Nord ?",
-   "answer": "Arctique",
-   "accept": [
-    "océan Arctique",
-    "océan glacial Arctique"
-   ],
-   "choices": [
-    "Antarctique",
-    "Atlantique",
-    "Pacifique"
-   ],
-   "explanation": "Arctique vient du grec arktos, « ours », en référence à la constellation de la Grande Ourse.",
-   "wikipedia": "Océan Arctique"
   },
   {
    "id": "geographie-c110",

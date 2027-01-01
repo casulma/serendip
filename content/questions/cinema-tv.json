@@ -79,22 +79,6 @@
    "wikipedia": "Bienvenue chez les Ch'tis"
   },
   {
-   "id": "cinema-tv-a006",
-   "difficulty": 1,
-   "question": "Dans « Bienvenue chez les Ch'tis », pour quelle entreprise travaille le héros muté dans le Nord ?",
-   "answer": "La Poste",
-   "accept": [
-    "Poste"
-   ],
-   "choices": [
-    "SNCF",
-    "EDF",
-    "France Télécom"
-   ],
-   "explanation": "Philippe Abrams rêvait de la Côte d'Azur : pour l'obtenir, il s'est fait passer pour handicapé, et il est puni par une mutation à Bergues.",
-   "wikipedia": "Bienvenue chez les Ch'tis"
-  },
-  {
    "id": "cinema-tv-a007",
    "difficulty": 2,
    "question": "Quel fromage du Nord à l'odeur forte Kad Merad découvre-t-il dans « Bienvenue chez les Ch'tis » ?",
@@ -202,23 +186,6 @@
     "le piolet"
    ],
    "explanation": "« Tout est dans le planté du bâton » : la leçon de ski de Jean-Claude Dusse est devenue une réplique culte.",
-   "wikipedia": "Les Bronzés font du ski"
-  },
-  {
-   "id": "cinema-tv-a014",
-   "difficulty": 3,
-   "question": "Dans « Les Bronzés font du ski », quelle spécialité Gigi vend-elle dans sa boutique ?",
-   "answer": "crêpes",
-   "accept": [
-    "crêpe",
-    "des crêpes"
-   ],
-   "choices": [
-    "gaufres",
-    "fondue",
-    "raclette"
-   ],
-   "explanation": "Gigi tient la crêperie pendant que son mari Jérôme soigne les skieurs dans son cabinet médical.",
    "wikipedia": "Les Bronzés font du ski"
   },
   {
@@ -420,20 +387,6 @@
    "wikipedia": "Brice de Nice"
   },
   {
-   "id": "cinema-tv-a028",
-   "difficulty": 1,
-   "question": "Dans quelle ville se tient chaque année en mai le plus célèbre festival de cinéma du monde ?",
-   "answer": "Cannes",
-   "accept": [],
-   "choices": [
-    "Deauville",
-    "Nice",
-    "Venise"
-   ],
-   "explanation": "Le premier festival devait avoir lieu en septembre 1939 : la guerre l'a repoussé à 1946.",
-   "wikipedia": "Festival de Cannes"
-  },
-  {
    "id": "cinema-tv-a029",
    "difficulty": 1,
    "question": "Comment s'appelle la récompense suprême du Festival de Cannes ?",
@@ -515,20 +468,6 @@
    ],
    "explanation": "Leur première projection publique payante a eu lieu à Paris le 28 décembre 1895.",
    "wikipedia": "Auguste et Louis Lumière"
-  },
-  {
-   "id": "cinema-tv-a034",
-   "difficulty": 3,
-   "question": "Dans quelle ville les frères Lumière ont-ils tourné leur tout premier film, en 1895 ?",
-   "answer": "Lyon",
-   "accept": [],
-   "choices": [
-    "Paris",
-    "Marseille",
-    "Besançon"
-   ],
-   "explanation": "On y voit simplement les ouvriers sortir de l'usine familiale.",
-   "wikipedia": "La Sortie de l'usine Lumière à Lyon"
   },
   {
    "id": "cinema-tv-a035",
@@ -780,23 +719,6 @@
    "wikipedia": "Léon (film)"
   },
   {
-   "id": "cinema-tv-a052",
-   "difficulty": 1,
-   "question": "Avec quel animal marin Jacques Mayol nage-t-il dans « Le Grand Bleu » ?",
-   "answer": "dauphin",
-   "accept": [
-    "dauphins",
-    "un dauphin"
-   ],
-   "choices": [
-    "requin",
-    "baleine",
-    "orque"
-   ],
-   "explanation": "Le film s'inspire de deux vrais champions de plongée, le Français Jacques Mayol et l'Italien Enzo Maiorca.",
-   "wikipedia": "Le Grand Bleu"
-  },
-  {
    "id": "cinema-tv-a053",
    "difficulty": 2,
    "question": "Quelle discipline sous-marine pratiquent les deux rivaux du « Grand Bleu » ?",
@@ -916,22 +838,6 @@
    "wikipedia": "Fernandel"
   },
   {
-   "id": "cinema-tv-a061",
-   "difficulty": 2,
-   "question": "Quel acteur français joue dans « La Piscine » aux côtés de Romy Schneider ?",
-   "answer": "Alain Delon",
-   "accept": [
-    "Delon"
-   ],
-   "choices": [
-    "Jean-Paul Belmondo",
-    "Yves Montand",
-    "Jean-Louis Trintignant"
-   ],
-   "explanation": "Romy Schneider et Alain Delon avaient été fiancés quelques années plus tôt.",
-   "wikipedia": "La Piscine (film)"
-  },
-  {
    "id": "cinema-tv-a062",
    "difficulty": 1,
    "question": "Quel acteur français était surnommé « Bébel » ?",
@@ -1037,22 +943,6 @@
    "wikipedia": "Le Grand Blond avec une chaussure noire"
   },
   {
-   "id": "cinema-tv-a069",
-   "difficulty": 3,
-   "question": "De quel instrument joue le héros du « Grand Blond avec une chaussure noire » ?",
-   "answer": "violon",
-   "accept": [
-    "le violon"
-   ],
-   "choices": [
-    "piano",
-    "violoncelle",
-    "flûte"
-   ],
-   "explanation": "Ce violoniste distrait est pris par erreur pour un redoutable agent secret.",
-   "wikipedia": "Le Grand Blond avec une chaussure noire"
-  },
-  {
    "id": "cinema-tv-a070",
    "difficulty": 2,
    "question": "Avec quel acteur Pierre Richard forme-t-il un duo dans « La Chèvre » ?",
@@ -1147,22 +1037,6 @@
    "wikipedia": "Tanguy (film)"
   },
   {
-   "id": "cinema-tv-a076",
-   "difficulty": 2,
-   "question": "Quelle vieille dame odieuse donne son nom à un film d'Étienne Chatiliez sorti en 1990 ?",
-   "answer": "Tatie Danielle",
-   "accept": [
-    "Danielle"
-   ],
-   "choices": [
-    "Mamie Nova",
-    "Tante Yvonne",
-    "Mémé Jeanne"
-   ],
-   "explanation": "L'affiche prévenait : « Vous ne la connaissez pas encore, mais elle vous déteste déjà. »",
-   "wikipedia": "Tatie Danielle"
-  },
-  {
    "id": "cinema-tv-a077",
    "difficulty": 2,
    "question": "Dans quelle principauté s'installent les Tuche après avoir gagné au Loto ?",
@@ -1175,22 +1049,6 @@
    ],
    "explanation": "La famille vient du village imaginaire de Bouzolles ; le père, Jeff, est un chômeur fier de l'être.",
    "wikipedia": "Les Tuche (série de films)"
-  },
-  {
-   "id": "cinema-tv-a078",
-   "difficulty": 2,
-   "question": "Combien de filles ont les Verneuil dans « Qu'est-ce qu'on a fait au Bon Dieu ? » ?",
-   "answer": "quatre",
-   "accept": [
-    "4"
-   ],
-   "choices": [
-    "trois",
-    "cinq",
-    "deux"
-   ],
-   "explanation": "Les parents, catholiques et provinciaux, voient chacune de leurs filles épouser un homme d'une autre origine.",
-   "wikipedia": "Qu'est-ce qu'on a fait au Bon Dieu ?"
   },
   {
    "id": "cinema-tv-a079",
@@ -1207,23 +1065,6 @@
    ],
    "explanation": "Cette simple blague lancée à l'apéritif fait exploser tout le dîner de famille.",
    "wikipedia": "Le Prénom (film)"
-  },
-  {
-   "id": "cinema-tv-a081",
-   "difficulty": 1,
-   "question": "Dans quel pays se déroule « Astérix et Obélix : Mission Cléopâtre » ?",
-   "answer": "Égypte",
-   "accept": [
-    "Egypte",
-    "l'Égypte"
-   ],
-   "choices": [
-    "Grèce",
-    "Italie",
-    "Gaule"
-   ],
-   "explanation": "Le tournage a eu lieu en grande partie au Maroc, dans la région de Ouarzazate.",
-   "wikipedia": "Astérix et Obélix : Mission Cléopâtre"
   },
   {
    "id": "cinema-tv-a082",
@@ -1565,38 +1406,6 @@
    "wikipedia": "La Cage aux folles (film)"
   },
   {
-   "id": "cinema-tv-a105",
-   "difficulty": 3,
-   "question": "De quel pays la famille de Louis de Funès était-elle originaire ?",
-   "answer": "Espagne",
-   "accept": [
-    "l'Espagne"
-   ],
-   "choices": [
-    "Portugal",
-    "Italie",
-    "Argentine"
-   ],
-   "explanation": "Ses parents avaient quitté Séville pour la France : lui est né à Courbevoie, près de Paris.",
-   "wikipedia": "Louis de Funès"
-  },
-  {
-   "id": "cinema-tv-a106",
-   "difficulty": 3,
-   "question": "De quelle région française Bourvil était-il originaire ?",
-   "answer": "Normandie",
-   "accept": [
-    "la Normandie"
-   ],
-   "choices": [
-    "Bretagne",
-    "Auvergne",
-    "Picardie"
-   ],
-   "explanation": "Son nom de scène vient de Bourville, le village normand où il a passé son enfance.",
-   "wikipedia": "Bourvil"
-  },
-  {
    "id": "cinema-tv-a107",
    "difficulty": 3,
    "question": "Quel réalisateur a signé « Un homme et une femme », célèbre pour son « chabadabada » ?",
@@ -1661,22 +1470,6 @@
    ],
    "explanation": "La bande dessinée, elle, est le neuvième art ; la télévision et la photographie se disputent le huitième.",
    "wikipedia": "Classification des arts"
-  },
-  {
-   "id": "cinema-tv-a111",
-   "difficulty": 1,
-   "question": "Dans le titre d'une comédie à succès de 1985, combien d'hommes s'occupent d'un couffin ?",
-   "answer": "trois",
-   "accept": [
-    "3"
-   ],
-   "choices": [
-    "deux",
-    "quatre",
-    "cinq"
-   ],
-   "explanation": "Hollywood en a tiré une nouvelle version, « Trois Hommes et un bébé », réalisée par Leonard Nimoy, le Spock de « Star Trek ».",
-   "wikipedia": "Trois Hommes et un couffin"
   }
  ]
 }
