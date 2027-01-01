@@ -42,7 +42,7 @@
         "George Harrison",
         "Ringo Starr"
       ],
-      "explanation": "À Central Park, une mosaïque portant le seul mot « Imagine » rend hommage à John Lennon, assassiné à New York en 1980.",
+      "explanation": "À Central Park, le mémorial Strawberry Fields rend hommage à John Lennon avec un seul mot : « Imagine ».",
       "wikipedia": "Imagine"
     },
     {
@@ -56,7 +56,7 @@
         "Paul McCartney",
         "David Bowie"
       ],
-      "explanation": "Anobli par la reine, le rockeur peut se faire appeler Sir Mick.",
+      "explanation": "Fait chevalier par le prince Charles, le rockeur peut se faire appeler Sir Mick.",
       "wikipedia": "Mick Jagger"
     },
     {
@@ -104,7 +104,7 @@
         "Frank Sinatra",
         "Chuck Berry"
       ],
-      "explanation": "Elvis n'a jamais donné un seul concert en Europe.",
+      "explanation": "Elvis a fait son service militaire en Allemagne, où il a rencontré sa future épouse, Priscilla.",
       "wikipedia": "Elvis Presley"
     },
     {
@@ -118,7 +118,7 @@
         "Disneyland",
         "Sunset Boulevard"
       ],
-      "explanation": "Elvis y est enterré, et la maison, devenue musée, attire des centaines de milliers de visiteurs chaque année.",
+      "explanation": "Elvis y repose dans le jardin, auprès de ses parents et de sa grand-mère.",
       "wikipedia": "Graceland"
     },
     {
@@ -466,7 +466,7 @@
         "Bob Geldof",
         "The Edge"
       ],
-      "explanation": "Bono est aussi connu pour ses engagements humanitaires et ses éternelles lunettes teintées.",
+      "explanation": "Son vrai nom est Paul Hewson : « Bono » est un surnom qui date de son adolescence.",
       "wikipedia": "Bono (chanteur)"
     },
     {
@@ -762,7 +762,7 @@
         "Jennifer Lopez",
         "Avril Lavigne"
       ],
-      "explanation": "Dans le clip, la chanteuse, encore adolescente, danse en uniforme d'écolière.",
+      "explanation": "C'est son tout premier single : elle n'avait que seize ans quand elle l'a enregistré.",
       "wikipedia": "…Baby One More Time (chanson)"
     },
     {
@@ -843,7 +843,7 @@
         "papier",
         "plumes"
       ],
-      "explanation": "Cette robe en viande crue a ensuite été conservée et exposée dans un musée.",
+      "explanation": "Elle voulait dire que chacun finit traité comme « un morceau de viande » s'il ne défend pas ses droits.",
       "wikipedia": "Lady Gaga"
     },
     {
@@ -890,7 +890,7 @@
         "Duffy"
       ],
       "explanation": "Reconnaissable à son immense chignon, elle est morte en 2011, à 27 ans.",
-      "wikipedia": "Rehab (chanson d'Amy Winehouse)"
+      "wikipedia": "Amy Winehouse"
     },
     {
       "id": "musique-b061",
@@ -1011,7 +1011,7 @@
         "Alicia Keys",
         "Jennifer Lopez"
       ],
-      "explanation": "Le couple a tourné un clip au musée du Louvre, devant la Joconde.",
+      "explanation": "Jay-Z s'appelle en réalité Shawn Carter, et le couple a trois enfants, dont des jumeaux.",
       "wikipedia": "Jay-Z"
     },
     {
@@ -1058,7 +1058,7 @@
         "Ivan le Terrible",
         "Staline"
       ],
-      "explanation": "Boney M. a été créé en Allemagne par le producteur Frank Farian.",
+      "explanation": "La chanson raconte, sur un rythme endiablé, la vie du guérisseur favori de la famille du tsar.",
       "wikipedia": "Rasputin (chanson)"
     },
     {
@@ -1072,7 +1072,7 @@
         "Eye of the Tiger",
         "Y.M.C.A."
       ],
-      "explanation": "Les joueurs de l'équipe de France l'avaient adoptée dans leur vestiaire pendant la Coupe du monde.",
+      "explanation": "C'est le défenseur Vincent Candela qui a lancé le fameux « la, la, la » pour chambrer ses coéquipiers.",
       "wikipedia": "I Will Survive"
     },
     {
@@ -1253,7 +1253,7 @@
         "chapeau",
         "journal"
       ],
-      "explanation": "Gene Kelly a tourné cette scène alors qu'il avait une forte fièvre.",
+      "explanation": "Sorti en 1952, le film raconte avec humour le passage du cinéma muet au parlant.",
       "wikipedia": "Chantons sous la pluie"
     },
     {
@@ -1271,7 +1271,7 @@
         "montagnes",
         "océan"
       ],
-      "explanation": "« Over the Rainbow » a failli être coupée au montage du film.",
+      "explanation": "« Over the Rainbow », chantée par Judy Garland, a remporté l'Oscar de la meilleure chanson originale.",
       "wikipedia": "Le Magicien d'Oz (film, 1939)"
     },
     {
@@ -1344,7 +1344,7 @@
         "Nicoletta",
         "Sheila"
       ],
-      "explanation": "Née au Congo belge de parents portugais, elle n'avait que vingt ans le soir de sa victoire.",
+      "explanation": "Elle est née au Congo belge, dans une famille portugaise.",
       "wikipedia": "Marie Myriam"
     },
     {
@@ -1500,7 +1500,7 @@
         "planche à voile",
         "skateboard"
       ],
-      "explanation": "Dennis Wilson, le batteur, était le seul vrai surfeur du groupe.",
+      "explanation": "Le groupe a été fondé en Californie par trois frères, leur cousin et un ami.",
       "wikipedia": "The Beach Boys"
     },
     {
@@ -1516,7 +1516,7 @@
         "basket-ball",
         "cyclisme"
       ],
-      "explanation": "Gardien de but, il a dû renoncer après un grave accident de voiture.",
+      "explanation": "Un grave accident de voiture, en 1962, a mis fin à ses rêves de footballeur et l'a conduit vers la chanson.",
       "wikipedia": "Julio Iglesias"
     },
     {
@@ -1550,17 +1550,17 @@
     {
       "id": "musique-b104",
       "difficulty": 3,
-      "question": "Quel ancien appareil à pavillon représente le trophée des Grammy Awards ?",
+      "question": "Quel ancien appareil de musique représente le trophée des Grammy Awards ?",
       "answer": "gramophone",
       "accept": [
         "phonographe"
       ],
       "choices": [
         "microphone",
-        "trompette",
-        "juke-box"
+        "juke-box",
+        "transistor"
       ],
-      "explanation": "Le mot « Grammy » est d'ailleurs un diminutif de gramophone.",
+      "explanation": "Ces récompenses s'appelaient d'ailleurs à l'origine les « Gramophone Awards ».",
       "wikipedia": "Grammy Awards"
     },
     {
@@ -1596,7 +1596,7 @@
         "Eisenhower",
         "Reagan"
       ],
-      "explanation": "Sa robe était si moulante qu'elle a dû être cousue directement sur elle.",
+      "explanation": "Sa robe très moulante s'est revendue près de cinq millions de dollars aux enchères en 2016.",
       "wikipedia": "Happy Birthday, Mr. President"
     },
     {

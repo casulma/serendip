@@ -179,7 +179,7 @@
         "Bumblebee"
       ],
       "explanation": "KITT est une Pontiac Trans Am noire, reconnaissable à la lumière rouge qui balaie son capot.",
-      "wikipedia": "K 2000"
+      "wikipedia": "K 2000 (série télévisée)"
     },
     {
       "id": "cinema-tv-c012",
@@ -198,15 +198,13 @@
     {
       "id": "cinema-tv-c013",
       "difficulty": 1,
-      "question": "De quelle couleur sont les maillots de bain des sauveteurs d'« Alerte à Malibu » ?",
-      "answer": "rouge",
-      "accept": [
-        "rouges"
-      ],
+      "question": "Dans quel État américain les sauveteurs d'« Alerte à Malibu » surveillent-ils les plages ?",
+      "answer": "Californie",
+      "accept": [],
       "choices": [
-        "orange",
-        "bleu",
-        "jaune"
+        "Floride",
+        "Hawaï",
+        "Texas"
       ],
       "explanation": "La série a fait de Pamela Anderson une star mondiale.",
       "wikipedia": "Alerte à Malibu"
@@ -423,7 +421,7 @@
         "Ewing"
       ],
       "explanation": "La série s'inspire des souvenirs d'enfance de la vraie Laura Ingalls, devenue romancière.",
-      "wikipedia": "La Petite Maison dans la prairie (série télévisée)"
+      "wikipedia": "La Petite Maison dans la prairie"
     },
     {
       "id": "cinema-tv-c027",
@@ -488,7 +486,7 @@
         "menton"
       ],
       "explanation": "Spock est à moitié humain et à moitié vulcain.",
-      "wikipedia": "Spock"
+      "wikipedia": "Spock (Star Trek)"
     },
     {
       "id": "cinema-tv-c031",
@@ -550,7 +548,7 @@
         "Munster"
       ],
       "explanation": "La famille a été inventée par un dessinateur américain qui lui a donné son nom : Charles Addams.",
-      "wikipedia": "La Famille Addams"
+      "wikipedia": "La Famille Addams (dessins humoristiques)"
     },
     {
       "id": "cinema-tv-c035",
@@ -631,7 +629,7 @@
         "Un gars, une fille"
       ],
       "explanation": "Bruno Solo et Yvan Le Bolloc'h y jouent Hervé Dumont et Jean-Claude Convenant.",
-      "wikipedia": "Caméra Café"
+      "wikipedia": "Caméra Café (série télévisée, 2001)"
     },
     {
       "id": "cinema-tv-c040",
@@ -696,7 +694,7 @@
         "biche"
       ],
       "explanation": "Belle est une grande chienne blanche des Pyrénées.",
-      "wikipedia": "Belle et Sébastien"
+      "wikipedia": "Belle et Sébastien (série télévisée)"
     },
     {
       "id": "cinema-tv-c044",
@@ -712,7 +710,7 @@
         "Sherlock Holmes"
       ],
       "explanation": "Le personnage a été créé en 1905 par le romancier Maurice Leblanc.",
-      "wikipedia": "Lupin (homonymie)"
+      "wikipedia": "Lupin (série télévisée, 2021)"
     },
     {
       "id": "cinema-tv-c045",
@@ -754,7 +752,7 @@
         "Princesse Sarah"
       ],
       "explanation": "Heidi est née dans un roman de la Suissesse Johanna Spyri.",
-      "wikipedia": "Heidi"
+      "wikipedia": "Heidi (roman)"
     },
     {
       "id": "cinema-tv-c048",
@@ -1150,7 +1148,7 @@
         "entonnoir"
       ],
       "explanation": "Le petit poussin noir répète sans cesse : « C'est vraiment trop injuste ! »",
-      "wikipedia": "Calimero"
+      "wikipedia": "Calimero (personnage)"
     },
     {
       "id": "cinema-tv-c073",
@@ -1168,20 +1166,6 @@
     },
     {
       "id": "cinema-tv-c074",
-      "difficulty": 3,
-      "question": "Complétez le générique : « Capitaine Flam, tu n'es pas de notre… » ?",
-      "answer": "galaxie",
-      "accept": [],
-      "choices": [
-        "planète",
-        "monde",
-        "époque"
-      ],
-      "explanation": "La suite : « … mais du fond de la nuit, d'aussi loin que l'infini, tu descends jusqu'ici. »",
-      "wikipedia": "Capitaine Flam"
-    },
-    {
-      "id": "cinema-tv-c075",
       "difficulty": 1,
       "question": "Quel animal est Kermit dans le « Muppet Show » ?",
       "answer": "grenouille",
@@ -1197,7 +1181,7 @@
       "wikipedia": "Kermit la grenouille"
     },
     {
-      "id": "cinema-tv-c076",
+      "id": "cinema-tv-c075",
       "difficulty": 1,
       "question": "Quel vieux sage à longue barbe pose des énigmes en haut de Fort Boyard ?",
       "answer": "Père Fouras",
@@ -1214,7 +1198,7 @@
       "wikipedia": "Personnages du jeu Fort Boyard"
     },
     {
-      "id": "cinema-tv-c077",
+      "id": "cinema-tv-c076",
       "difficulty": 1,
       "question": "Quels fauves ont longtemps gardé la salle du trésor de Fort Boyard ?",
       "answer": "tigres",
@@ -1231,7 +1215,7 @@
       "wikipedia": "Fort Boyard (jeu télévisé)"
     },
     {
-      "id": "cinema-tv-c078",
+      "id": "cinema-tv-c077",
       "difficulty": 2,
       "question": "Sur quoi les finalistes de « Koh-Lanta » doivent-ils tenir debout le plus longtemps ?",
       "answer": "poteaux",
@@ -1249,7 +1233,7 @@
       "wikipedia": "Koh-Lanta"
     },
     {
-      "id": "cinema-tv-c079",
+      "id": "cinema-tv-c078",
       "difficulty": 1,
       "question": "Quel animateur demandait « C'est votre dernier mot ? » dans « Qui veut gagner des millions ? » ?",
       "answer": "Jean-Pierre Foucault",
@@ -1265,7 +1249,7 @@
       "wikipedia": "Qui veut gagner des millions ?"
     },
     {
-      "id": "cinema-tv-c080",
+      "id": "cinema-tv-c079",
       "difficulty": 1,
       "question": "Quel animateur a présenté « Questions pour un champion » pendant plus de vingt-cinq ans ?",
       "answer": "Julien Lepers",
@@ -1281,7 +1265,7 @@
       "wikipedia": "Julien Lepers"
     },
     {
-      "id": "cinema-tv-c081",
+      "id": "cinema-tv-c080",
       "difficulty": 2,
       "question": "Dans « Des chiffres et des lettres », quelle épreuve de calcul suit « Le mot le plus long » ?",
       "answer": "Le compte est bon",
@@ -1297,7 +1281,7 @@
       "wikipedia": "Des chiffres et des lettres"
     },
     {
-      "id": "cinema-tv-c082",
+      "id": "cinema-tv-c081",
       "difficulty": 2,
       "question": "De quelle couleur sont les boules qu'il ne faut pas tirer dans le jeu « Motus » ?",
       "answer": "noire",
@@ -1315,7 +1299,7 @@
       "wikipedia": "Motus (jeu télévisé)"
     },
     {
-      "id": "cinema-tv-c083",
+      "id": "cinema-tv-c082",
       "difficulty": 1,
       "question": "Dans quel jeu télévisé faut-il deviner le prix exact d'objets présentés en vitrine ?",
       "answer": "Le Juste Prix",
@@ -1331,7 +1315,7 @@
       "wikipedia": "Le Juste Prix"
     },
     {
-      "id": "cinema-tv-c084",
+      "id": "cinema-tv-c083",
       "difficulty": 1,
       "question": "Quels animaux poursuivent les candidats dans l'arène d'« Intervilles » ?",
       "answer": "vachettes",
@@ -1349,7 +1333,7 @@
       "wikipedia": "Intervilles"
     },
     {
-      "id": "cinema-tv-c085",
+      "id": "cinema-tv-c084",
       "difficulty": 1,
       "question": "Quel animateur a présenté « Champs-Élysées » puis « Vivement dimanche » ?",
       "answer": "Michel Drucker",
@@ -1365,7 +1349,7 @@
       "wikipedia": "Michel Drucker"
     },
     {
-      "id": "cinema-tv-c086",
+      "id": "cinema-tv-c085",
       "difficulty": 2,
       "question": "Quel animateur interrogeait les enfants dans « L'École des fans » ?",
       "answer": "Jacques Martin",
@@ -1378,10 +1362,10 @@
         "Pierre Bellemare"
       ],
       "explanation": "Aucun perdant : tous les enfants repartaient avec des cadeaux.",
-      "wikipedia": "L'École des fans"
+      "wikipedia": "L'École des fans (France)"
     },
     {
-      "id": "cinema-tv-c087",
+      "id": "cinema-tv-c086",
       "difficulty": 2,
       "question": "Quel journaliste animait l'émission littéraire « Apostrophes » ?",
       "answer": "Bernard Pivot",
@@ -1397,7 +1381,7 @@
       "wikipedia": "Bernard Pivot"
     },
     {
-      "id": "cinema-tv-c088",
+      "id": "cinema-tv-c087",
       "difficulty": 1,
       "question": "À quel univers l'émission « Thalassa » était-elle consacrée ?",
       "answer": "mer",
@@ -1416,7 +1400,7 @@
       "wikipedia": "Thalassa (émission de télévision)"
     },
     {
-      "id": "cinema-tv-c089",
+      "id": "cinema-tv-c088",
       "difficulty": 1,
       "question": "Quel animateur d'« Ushuaïa » est ensuite devenu ministre de l'Écologie ?",
       "answer": "Nicolas Hulot",
@@ -1432,7 +1416,7 @@
       "wikipedia": "Nicolas Hulot"
     },
     {
-      "id": "cinema-tv-c090",
+      "id": "cinema-tv-c089",
       "difficulty": 1,
       "question": "Quel véhicule sert de laboratoire à Jamy dans « C'est pas sorcier » ?",
       "answer": "camion",
@@ -1448,7 +1432,7 @@
       "wikipedia": "C'est pas sorcier"
     },
     {
-      "id": "cinema-tv-c091",
+      "id": "cinema-tv-c090",
       "difficulty": 1,
       "question": "Quel journaliste a présenté le journal de 13 heures de TF1 pendant plus de trente ans ?",
       "answer": "Jean-Pierre Pernaut",
@@ -1465,7 +1449,7 @@
       "wikipedia": "Jean-Pierre Pernaut"
     },
     {
-      "id": "cinema-tv-c092",
+      "id": "cinema-tv-c091",
       "difficulty": 2,
       "question": "De quel présentateur du journal de TF1 la marionnette PPD était-elle la caricature ?",
       "answer": "Patrick Poivre d'Arvor",
@@ -1482,7 +1466,7 @@
       "wikipedia": "Les Guignols de l'info"
     },
     {
-      "id": "cinema-tv-c093",
+      "id": "cinema-tv-c092",
       "difficulty": 1,
       "question": "Quelle chaîne payante, lancée en 1984, diffusait « Les Guignols de l'info » ?",
       "answer": "Canal+",
@@ -1499,7 +1483,7 @@
       "wikipedia": "Canal+"
     },
     {
-      "id": "cinema-tv-c094",
+      "id": "cinema-tv-c093",
       "difficulty": 1,
       "question": "Quelle chaîne culturelle est à la fois française et allemande ?",
       "answer": "Arte",
@@ -1513,7 +1497,7 @@
       "wikipedia": "Arte"
     },
     {
-      "id": "cinema-tv-c095",
+      "id": "cinema-tv-c094",
       "difficulty": 1,
       "question": "Dans « The Voice », sur quoi les coachs appuient-ils pour retourner leur fauteuil ?",
       "answer": "buzzer",
@@ -1531,7 +1515,7 @@
       "wikipedia": "The Voice : La Plus Belle Voix"
     },
     {
-      "id": "cinema-tv-c096",
+      "id": "cinema-tv-c095",
       "difficulty": 2,
       "question": "Quelle dame au chapeau a longtemps incarné le concours Miss France ?",
       "answer": "Geneviève de Fontenay",
@@ -1548,7 +1532,7 @@
       "wikipedia": "Geneviève de Fontenay"
     },
     {
-      "id": "cinema-tv-c097",
+      "id": "cinema-tv-c096",
       "difficulty": 3,
       "question": "Quel animateur a créé l'émission musicale « Taratata » ?",
       "answer": "Nagui",
@@ -1562,7 +1546,7 @@
       "wikipedia": "Nagui"
     },
     {
-      "id": "cinema-tv-c098",
+      "id": "cinema-tv-c097",
       "difficulty": 3,
       "question": "Quel jeu télévisé de Guy Lux Coluche a-t-il parodié dans un sketch resté célèbre ?",
       "answer": "Le Schmilblick",
@@ -1579,7 +1563,7 @@
       "wikipedia": "Le Schmilblic"
     },
     {
-      "id": "cinema-tv-c099",
+      "id": "cinema-tv-c098",
       "difficulty": 1,
       "question": "Quel animateur et imitateur présentait « Le Plus Grand Cabaret du monde » ?",
       "answer": "Patrick Sébastien",
@@ -1595,7 +1579,7 @@
       "wikipedia": "Patrick Sébastien"
     },
     {
-      "id": "cinema-tv-c100",
+      "id": "cinema-tv-c099",
       "difficulty": 3,
       "question": "Quel chanteur présentait l'émission de cinéma « La Dernière Séance » ?",
       "answer": "Eddy Mitchell",
@@ -1611,7 +1595,7 @@
       "wikipedia": "La Dernière Séance (émission de télévision)"
     },
     {
-      "id": "cinema-tv-c101",
+      "id": "cinema-tv-c100",
       "difficulty": 1,
       "question": "Quel métier exercent les célibataires de l'émission « L'amour est dans le pré » ?",
       "answer": "agriculteur",
@@ -1632,7 +1616,7 @@
       "wikipedia": "L'amour est dans le pré"
     },
     {
-      "id": "cinema-tv-c102",
+      "id": "cinema-tv-c101",
       "difficulty": 3,
       "question": "Quel homme d'affaires italien a lancé la chaîne française La Cinq en 1986 ?",
       "answer": "Berlusconi",
@@ -1648,7 +1632,7 @@
       "wikipedia": "La Cinq"
     },
     {
-      "id": "cinema-tv-c103",
+      "id": "cinema-tv-c102",
       "difficulty": 1,
       "question": "Comment s'appelle le frère de Mario, habillé en vert ?",
       "answer": "Luigi",
@@ -1662,7 +1646,7 @@
       "wikipedia": "Luigi"
     },
     {
-      "id": "cinema-tv-c104",
+      "id": "cinema-tv-c103",
       "difficulty": 2,
       "question": "Quelle princesse Mario doit-il sans cesse délivrer ?",
       "answer": "Peach",
@@ -1678,7 +1662,7 @@
       "wikipedia": "Princesse Peach"
     },
     {
-      "id": "cinema-tv-c105",
+      "id": "cinema-tv-c104",
       "difficulty": 3,
       "question": "Dans « The Legend of Zelda », comment s'appelle le héros en tunique verte ?",
       "answer": "Link",
@@ -1692,7 +1676,7 @@
       "wikipedia": "Link (The Legend of Zelda)"
     },
     {
-      "id": "cinema-tv-c106",
+      "id": "cinema-tv-c105",
       "difficulty": 1,
       "question": "Quel animal est Sonic, la mascotte bleue de Sega ?",
       "answer": "hérisson",
@@ -1708,7 +1692,7 @@
       "wikipedia": "Sonic"
     },
     {
-      "id": "cinema-tv-c107",
+      "id": "cinema-tv-c106",
       "difficulty": 1,
       "question": "Quelle marque japonaise a créé la PlayStation ?",
       "answer": "Sony",
@@ -1722,7 +1706,7 @@
       "wikipedia": "PlayStation"
     },
     {
-      "id": "cinema-tv-c108",
+      "id": "cinema-tv-c107",
       "difficulty": 2,
       "question": "Quelle entreprise américaine fabrique la console Xbox ?",
       "answer": "Microsoft",
@@ -1736,7 +1720,7 @@
       "wikipedia": "Xbox"
     },
     {
-      "id": "cinema-tv-c109",
+      "id": "cinema-tv-c108",
       "difficulty": 1,
       "question": "Quelle console portable de Nintendo, sortie en 1989, a fait le succès de Tetris ?",
       "answer": "Game Boy",
@@ -1752,7 +1736,7 @@
       "wikipedia": "Game Boy"
     },
     {
-      "id": "cinema-tv-c110",
+      "id": "cinema-tv-c109",
       "difficulty": 3,
       "question": "Dans quel pays le jeu Tetris a-t-il été inventé ?",
       "answer": "Russie",
@@ -1769,7 +1753,7 @@
       "wikipedia": "Tetris"
     },
     {
-      "id": "cinema-tv-c111",
+      "id": "cinema-tv-c110",
       "difficulty": 1,
       "question": "Quelle aventurière est l'héroïne des jeux « Tomb Raider » ?",
       "answer": "Lara Croft",
@@ -1785,7 +1769,7 @@
       "wikipedia": "Lara Croft"
     },
     {
-      "id": "cinema-tv-c112",
+      "id": "cinema-tv-c111",
       "difficulty": 1,
       "question": "Quel jeu vidéo propose de gérer la vie quotidienne de personnages dans leur maison ?",
       "answer": "Les Sims",
@@ -1802,7 +1786,7 @@
       "wikipedia": "Les Sims"
     },
     {
-      "id": "cinema-tv-c113",
+      "id": "cinema-tv-c112",
       "difficulty": 1,
       "question": "Quel animal est Donkey Kong ?",
       "answer": "gorille",
@@ -1819,7 +1803,7 @@
       "wikipedia": "Donkey Kong (personnage)"
     },
     {
-      "id": "cinema-tv-c114",
+      "id": "cinema-tv-c113",
       "difficulty": 3,
       "question": "Quel héros de jeu vidéo français n'a ni bras ni jambes ?",
       "answer": "Rayman",
@@ -1830,10 +1814,10 @@
         "Crash Bandicoot"
       ],
       "explanation": "Il a été créé en 1995 par Michel Ancel pour l'éditeur Ubisoft.",
-      "wikipedia": "Rayman"
+      "wikipedia": "Rayman (série de jeux vidéo)"
     },
     {
-      "id": "cinema-tv-c115",
+      "id": "cinema-tv-c114",
       "difficulty": 3,
       "question": "Quel sport imite « Pong », l'un des tout premiers jeux vidéo ?",
       "answer": "tennis de table",
@@ -1851,7 +1835,7 @@
       "wikipedia": "Pong"
     },
     {
-      "id": "cinema-tv-c116",
+      "id": "cinema-tv-c115",
       "difficulty": 1,
       "question": "Quelle console de Nintendo, sortie en 2006, se joue en agitant la manette ?",
       "answer": "Wii",
@@ -1865,7 +1849,7 @@
       "wikipedia": "Wii"
     },
     {
-      "id": "cinema-tv-c117",
+      "id": "cinema-tv-c116",
       "difficulty": 1,
       "question": "De quel pays vient l'entreprise Nintendo ?",
       "answer": "Japon",
@@ -1879,7 +1863,7 @@
       "wikipedia": "Nintendo"
     },
     {
-      "id": "cinema-tv-c118",
+      "id": "cinema-tv-c117",
       "difficulty": 1,
       "question": "Quel animal dirige-t-on dans le jeu culte des vieux téléphones Nokia ?",
       "answer": "serpent",
@@ -1896,7 +1880,7 @@
       "wikipedia": "Snake (genre de jeu vidéo)"
     },
     {
-      "id": "cinema-tv-c119",
+      "id": "cinema-tv-c118",
       "difficulty": 1,
       "question": "Quelle console de Nintendo, sortie en 2017, se joue sur la télé comme dans le train ?",
       "answer": "Switch",
