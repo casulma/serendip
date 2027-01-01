@@ -1,0 +1,1714 @@
+{
+  "category": "langue",
+  "questions": [
+    {
+      "id": "langue-c001",
+      "difficulty": 2,
+      "question": "Quel métier exerçait Eugène Poubelle, qui a donné son nom à nos poubelles ?",
+      "answer": "préfet",
+      "accept": [
+        "préfet de la Seine"
+      ],
+      "choices": [
+        "éboueur",
+        "maire",
+        "médecin"
+      ],
+      "explanation": "En 1883, le préfet Poubelle impose aux Parisiens des boîtes à ordures fermées : ses adversaires les baptisent aussitôt de son nom.",
+      "wikipedia": "Eugène Poubelle"
+    },
+    {
+      "id": "langue-c002",
+      "difficulty": 1,
+      "question": "Quel en-cas doit son nom à un comte anglais passionné de jeux de cartes ?",
+      "answer": "sandwich",
+      "accept": [],
+      "choices": [
+        "hamburger",
+        "hot-dog",
+        "toast"
+      ],
+      "explanation": "Selon la légende, le comte de Sandwich se faisait servir de la viande entre deux tranches de pain pour ne pas quitter sa table de jeu.",
+      "wikipedia": "Sandwich"
+    },
+    {
+      "id": "langue-c003",
+      "difficulty": 2,
+      "question": "Quel mot désignant le contour d'une personne vient du nom d'un ministre de Louis XV ?",
+      "answer": "silhouette",
+      "accept": [],
+      "choices": [
+        "profil",
+        "portrait",
+        "ombre"
+      ],
+      "explanation": "Étienne de Silhouette, ministre des Finances très impopulaire, ne resta en poste que quelques mois en 1759.",
+      "wikipedia": "Étienne de Silhouette"
+    },
+    {
+      "id": "langue-c004",
+      "difficulty": 2,
+      "question": "Quel métier exerçait Joseph Guillotin, qui a donné son nom à la guillotine ?",
+      "answer": "médecin",
+      "accept": [
+        "docteur"
+      ],
+      "choices": [
+        "bourreau",
+        "avocat",
+        "menuisier"
+      ],
+      "explanation": "Le docteur Guillotin voulait une exécution identique pour tous et sans souffrance ; il regretta toute sa vie que la machine porte son nom.",
+      "wikipedia": "Joseph-Ignace Guillotin"
+    },
+    {
+      "id": "langue-c005",
+      "difficulty": 2,
+      "question": "Quelle sauce blanche au lait porte le nom d'un marquis de la cour de Louis XIV ?",
+      "answer": "béchamel",
+      "accept": [
+        "sauce béchamel"
+      ],
+      "choices": [
+        "béarnaise",
+        "mayonnaise",
+        "hollandaise"
+      ],
+      "explanation": "Louis de Béchameil était maître d'hôtel de Louis XIV ; la sauce lui a été dédiée, mais il ne l'a sans doute pas inventée.",
+      "wikipedia": "Sauce béchamel"
+    },
+    {
+      "id": "langue-c006",
+      "difficulty": 2,
+      "question": "De quelle nationalité était Adolphe Sax, l'inventeur du saxophone ?",
+      "answer": "belge",
+      "accept": [
+        "Belgique",
+        "Belge"
+      ],
+      "choices": [
+        "française",
+        "allemande",
+        "américaine"
+      ],
+      "explanation": "Né à Dinant, en Belgique, Adolphe Sax a fait breveter son saxophone à Paris en 1846.",
+      "wikipedia": "Adolphe Sax"
+    },
+    {
+      "id": "langue-c007",
+      "difficulty": 1,
+      "question": "Quel dieu romain de la guerre a donné son nom à un mois de l'année ?",
+      "answer": "Mars",
+      "accept": [],
+      "choices": [
+        "Jupiter",
+        "Neptune",
+        "Apollon"
+      ],
+      "explanation": "Mars était le premier mois de l'ancien calendrier romain : c'est pourquoi septembre, octobre, novembre et décembre portent les numéros sept à dix.",
+      "wikipedia": "Mars (mois)"
+    },
+    {
+      "id": "langue-c008",
+      "difficulty": 1,
+      "question": "À quel astre le lundi doit-il son nom ?",
+      "answer": "Lune",
+      "accept": [
+        "la Lune"
+      ],
+      "choices": [
+        "Soleil",
+        "Mars",
+        "Vénus"
+      ],
+      "explanation": "Lundi vient du latin « lunae dies », le jour de la Lune ; les Anglais disent de même « Monday ».",
+      "wikipedia": "Lundi"
+    },
+    {
+      "id": "langue-c009",
+      "difficulty": 2,
+      "question": "Quelle planète, aussi déesse de l'amour, a donné son nom au vendredi ?",
+      "answer": "Vénus",
+      "accept": [],
+      "choices": [
+        "Mars",
+        "Jupiter",
+        "Saturne"
+      ],
+      "explanation": "Mardi, mercredi, jeudi et vendredi viennent de Mars, Mercure, Jupiter et Vénus.",
+      "wikipedia": "Vendredi"
+    },
+    {
+      "id": "langue-c010",
+      "difficulty": 2,
+      "question": "De quel personnage de Molière emploie-t-on le nom pour parler d'un avare ?",
+      "answer": "Harpagon",
+      "accept": [],
+      "choices": [
+        "Tartuffe",
+        "Scapin",
+        "Argan"
+      ],
+      "explanation": "Dans « L'Avare », Harpagon devient fou quand on lui vole sa cassette pleine d'or enterrée dans le jardin.",
+      "wikipedia": "L'Avare"
+    },
+    {
+      "id": "langue-c011",
+      "difficulty": 2,
+      "question": "Quel aventurier vénitien a donné son nom aux grands séducteurs ?",
+      "answer": "Casanova",
+      "accept": [
+        "Giacomo Casanova"
+      ],
+      "choices": [
+        "Don Juan",
+        "Roméo",
+        "Valentino"
+      ],
+      "explanation": "Casanova est aussi célèbre pour s'être évadé de la prison des Plombs, à Venise, en passant par les toits.",
+      "wikipedia": "Giacomo Casanova"
+    },
+    {
+      "id": "langue-c012",
+      "difficulty": 3,
+      "question": "Quel dieu grec aux pieds de bouc a donné son nom à la panique ?",
+      "answer": "Pan",
+      "accept": [],
+      "choices": [
+        "Hadès",
+        "Arès",
+        "Dionysos"
+      ],
+      "explanation": "Dieu des bergers, Pan a aussi donné son nom à la flûte de Pan, faite de roseaux de longueurs différentes.",
+      "wikipedia": "Pan"
+    },
+    {
+      "id": "langue-c013",
+      "difficulty": 3,
+      "question": "Quel architecte du labyrinthe du Minotaure a donné son nom à un lieu où l'on se perd ?",
+      "answer": "Dédale",
+      "accept": [],
+      "choices": [
+        "Icare",
+        "Thésée",
+        "Minos"
+      ],
+      "explanation": "Enfermé à son tour dans le labyrinthe, Dédale s'en échappe par les airs avec son fils Icare, grâce à des ailes de plumes et de cire.",
+      "wikipedia": "Dédale"
+    },
+    {
+      "id": "langue-c014",
+      "difficulty": 2,
+      "question": "Quel philosophe grec a donné son nom à l'amour sans relation charnelle ?",
+      "answer": "Platon",
+      "accept": [],
+      "choices": [
+        "Socrate",
+        "Aristote",
+        "Épicure"
+      ],
+      "explanation": "Platon était l'élève de Socrate et le maître d'Aristote.",
+      "wikipedia": "Amour platonique"
+    },
+    {
+      "id": "langue-c015",
+      "difficulty": 2,
+      "question": "Quel gamin de Paris des « Misérables » a donné son nom à une casquette ?",
+      "answer": "Gavroche",
+      "accept": [],
+      "choices": [
+        "Cosette",
+        "Marius",
+        "Poulbot"
+      ],
+      "explanation": "Gavroche meurt sur une barricade en chantant « c'est la faute à Voltaire… c'est la faute à Rousseau ».",
+      "wikipedia": "Gavroche"
+    },
+    {
+      "id": "langue-c016",
+      "difficulty": 3,
+      "question": "Quel vêtement doit son nom à un personnage de la comédie italienne ?",
+      "answer": "pantalon",
+      "accept": [],
+      "choices": [
+        "gilet",
+        "caleçon",
+        "redingote"
+      ],
+      "explanation": "Pantalon est un vieillard de la commedia dell'arte, comme Arlequin et Colombine.",
+      "wikipedia": "Pantalon"
+    },
+    {
+      "id": "langue-c017",
+      "difficulty": 2,
+      "question": "Quel peuple barbare a donné son nom à ceux qui saccagent tout ?",
+      "answer": "Vandales",
+      "accept": [
+        "Vandale"
+      ],
+      "choices": [
+        "Huns",
+        "Goths",
+        "Vikings"
+      ],
+      "explanation": "Les Vandales ont pillé Rome en 455 ; le mot « vandalisme » a été lancé sous la Révolution par l'abbé Grégoire.",
+      "wikipedia": "Vandalisme"
+    },
+    {
+      "id": "langue-c018",
+      "difficulty": 1,
+      "question": "Quel nom de marque est devenu le nom courant du ruban adhésif ?",
+      "answer": "scotch",
+      "accept": [],
+      "choices": [
+        "sparadrap",
+        "velcro",
+        "rustine"
+      ],
+      "explanation": "En anglais, « Scotch » veut dire « écossais » : le nom se moquait, dit-on, d'un fabricant jugé radin sur la colle.",
+      "wikipedia": "Scotch (ruban adhésif)"
+    },
+    {
+      "id": "langue-c019",
+      "difficulty": 1,
+      "question": "Quel appareil de la cuisine appelle-t-on « frigidaire », du nom d'une marque ?",
+      "answer": "réfrigérateur",
+      "accept": [
+        "frigo",
+        "frigidaire"
+      ],
+      "choices": [
+        "congélateur",
+        "lave-vaisselle",
+        "four"
+      ],
+      "explanation": "Frigidaire est une marque américaine ; « frigo », lui, est l'abréviation de « frigorifique ».",
+      "wikipedia": "Réfrigérateur"
+    },
+    {
+      "id": "langue-c020",
+      "difficulty": 1,
+      "question": "Quel sport doit son nom à une ville d'Angleterre et à son collège ?",
+      "answer": "rugby",
+      "accept": [],
+      "choices": [
+        "cricket",
+        "football",
+        "golf"
+      ],
+      "explanation": "La légende raconte qu'en 1823, au collège de Rugby, l'élève William Webb Ellis prit le ballon dans ses bras en plein match de football.",
+      "wikipedia": "Rugby (Royaume-Uni)"
+    },
+    {
+      "id": "langue-c021",
+      "difficulty": 2,
+      "question": "De quelle ville française vient le mot « denim », la toile des jeans ?",
+      "answer": "Nîmes",
+      "accept": [],
+      "choices": [
+        "Lyon",
+        "Marseille",
+        "Toulouse"
+      ],
+      "explanation": "« Denim » est tout simplement la contraction de « de Nîmes ».",
+      "wikipedia": "Denim"
+    },
+    {
+      "id": "langue-c022",
+      "difficulty": 1,
+      "question": "Quel maillot de bain porte le nom d'un atoll du Pacifique ?",
+      "answer": "bikini",
+      "accept": [],
+      "choices": [
+        "paréo",
+        "monokini",
+        "boxer"
+      ],
+      "explanation": "Le bikini est lancé à Paris en 1946, quelques jours après un essai nucléaire américain sur l'atoll de Bikini.",
+      "wikipedia": "Bikini (vêtement)"
+    },
+    {
+      "id": "langue-c023",
+      "difficulty": 3,
+      "question": "De quel peuple des Balkans le mot « cravate » tire-t-il son nom ?",
+      "answer": "Croates",
+      "accept": [
+        "Croate",
+        "Croatie"
+      ],
+      "choices": [
+        "Serbes",
+        "Bulgares",
+        "Grecs"
+      ],
+      "explanation": "Les cavaliers croates au service du roi de France portaient un foulard noué autour du cou, vite imité à la cour.",
+      "wikipedia": "Cravate"
+    },
+    {
+      "id": "langue-c024",
+      "difficulty": 2,
+      "question": "Quel pays a donné son nom à un chapeau de paille fabriqué en réalité en Équateur ?",
+      "answer": "Panama",
+      "accept": [],
+      "choices": [
+        "Mexique",
+        "Cuba",
+        "Colombie"
+      ],
+      "explanation": "Le chapeau doit son nom aux ouvriers du canal de Panama, qui le portaient pour se protéger du soleil.",
+      "wikipedia": "Panama (chapeau)"
+    },
+    {
+      "id": "langue-c025",
+      "difficulty": 1,
+      "question": "Quelle capitale européenne a donné son nom à de tout petits choux verts ?",
+      "answer": "Bruxelles",
+      "accept": [],
+      "choices": [
+        "Amsterdam",
+        "Vienne",
+        "Copenhague"
+      ],
+      "explanation": "Les choux de Bruxelles poussent le long d'une haute tige, qui peut en porter plusieurs dizaines.",
+      "wikipedia": "Chou de Bruxelles"
+    },
+    {
+      "id": "langue-c026",
+      "difficulty": 1,
+      "question": "Quelle île de la Méditerranée a donné son nom à la sardine ?",
+      "answer": "Sardaigne",
+      "accept": [],
+      "choices": [
+        "Sicile",
+        "Corse",
+        "Crète"
+      ],
+      "explanation": "Les Grecs de l'Antiquité appelaient déjà ce petit poisson du nom de la Sardaigne, où on le pêchait en abondance.",
+      "wikipedia": "Sardina pilchardus"
+    },
+    {
+      "id": "langue-c027",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouve Cologne, la ville qui a donné son nom à une eau parfumée ?",
+      "answer": "Allemagne",
+      "accept": [],
+      "choices": [
+        "Italie",
+        "Suisse",
+        "Belgique"
+      ],
+      "explanation": "L'eau de Cologne a été créée au début du XVIIIe siècle par un parfumeur italien installé dans cette ville allemande.",
+      "wikipedia": "Eau de Cologne"
+    },
+    {
+      "id": "langue-c028",
+      "difficulty": 1,
+      "question": "De quel pays la maroquinerie, le travail du cuir, tire-t-elle son nom ?",
+      "answer": "Maroc",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Turquie",
+        "Italie"
+      ],
+      "explanation": "Le maroquin est un cuir de chèvre teint, dont le Maroc s'était fait une spécialité.",
+      "wikipedia": "Maroquinerie"
+    },
+    {
+      "id": "langue-c029",
+      "difficulty": 1,
+      "question": "Quelle ville du Pays basque a donné son nom à la lame fixée au bout d'un fusil ?",
+      "answer": "Bayonne",
+      "accept": [],
+      "choices": [
+        "Biarritz",
+        "Pau",
+        "Bilbao"
+      ],
+      "explanation": "La baïonnette tire son nom de Bayonne, où l'on fabriquait des armes blanches.",
+      "wikipedia": "Baïonnette (arme)"
+    },
+    {
+      "id": "langue-c030",
+      "difficulty": 1,
+      "question": "Quel pays des Balkans porte le même nom qu'un mélange de légumes coupés en dés ?",
+      "answer": "Macédoine",
+      "accept": [
+        "Macédoine du Nord"
+      ],
+      "choices": [
+        "Bulgarie",
+        "Serbie",
+        "Albanie"
+      ],
+      "explanation": "Le plat doit son nom à l'empire d'Alexandre le Grand, parti de Macédoine, qui mélangeait des peuples très différents.",
+      "wikipedia": "Macédoine (cuisine)"
+    },
+    {
+      "id": "langue-c031",
+      "difficulty": 1,
+      "question": "Quel pays d'Amérique du Sud doit son nom à Christophe Colomb ?",
+      "answer": "Colombie",
+      "accept": [],
+      "choices": [
+        "Bolivie",
+        "Chili",
+        "Équateur"
+      ],
+      "explanation": "Colomb n'a pourtant jamais mis les pieds en Colombie ; la Bolivie, elle, porte le nom de Simón Bolívar.",
+      "wikipedia": "Colombie"
+    },
+    {
+      "id": "langue-c032",
+      "difficulty": 2,
+      "question": "Le mot « salaire » vient du nom latin de quel produit de la cuisine ?",
+      "answer": "sel",
+      "accept": [],
+      "choices": [
+        "blé",
+        "huile",
+        "pain"
+      ],
+      "explanation": "Chez les Romains, le « salarium » était à l'origine la somme versée aux soldats pour acheter leur sel.",
+      "wikipedia": "Salaire"
+    },
+    {
+      "id": "langue-c033",
+      "difficulty": 1,
+      "question": "D'après l'origine du mot, que partage-t-on avec un « copain » ?",
+      "answer": "pain",
+      "accept": [
+        "le pain"
+      ],
+      "choices": [
+        "vin",
+        "toit",
+        "travail"
+      ],
+      "explanation": "Copain et compagnon ont la même origine latine : celui avec qui l'on partage le pain.",
+      "wikipedia": "Compagnon"
+    },
+    {
+      "id": "langue-c034",
+      "difficulty": 3,
+      "question": "Le mot « canicule » vient du nom latin de quel animal ?",
+      "answer": "chien",
+      "accept": [
+        "petite chienne",
+        "chienne"
+      ],
+      "choices": [
+        "lion",
+        "serpent",
+        "lézard"
+      ],
+      "explanation": "« Canicula », la petite chienne, désignait l'étoile Sirius, qui se lève avec le Soleil au plus chaud de l'été.",
+      "wikipedia": "Canicule"
+    },
+    {
+      "id": "langue-c035",
+      "difficulty": 3,
+      "question": "Que signifie « hippopotame » en grec ancien ?",
+      "answer": "cheval du fleuve",
+      "accept": [
+        "cheval de fleuve",
+        "cheval de rivière",
+        "cheval des fleuves"
+      ],
+      "choices": [
+        "gros cochon",
+        "bœuf des marais",
+        "grande bouche"
+      ],
+      "explanation": "On retrouve « hippos », le cheval, dans hippodrome et hippique, et « potamos », le fleuve, dans Mésopotamie.",
+      "wikipedia": "Hippopotamidae"
+    },
+    {
+      "id": "langue-c036",
+      "difficulty": 3,
+      "question": "Que signifie « dinosaure » en grec ancien ?",
+      "answer": "lézard terrible",
+      "accept": [
+        "terrible lézard",
+        "terriblement grand lézard"
+      ],
+      "choices": [
+        "dragon ancien",
+        "monstre géant",
+        "grand oiseau"
+      ],
+      "explanation": "Le mot a été inventé en 1842 par le savant anglais Richard Owen.",
+      "wikipedia": "Dinosauria"
+    },
+    {
+      "id": "langue-c037",
+      "difficulty": 2,
+      "question": "De quel mot « vélo » est-il l'abréviation ?",
+      "answer": "vélocipède",
+      "accept": [],
+      "choices": [
+        "vélomoteur",
+        "vélodrome",
+        "véloce"
+      ],
+      "explanation": "Vélocipède veut dire « pieds rapides » en latin.",
+      "wikipedia": "Vélocipède"
+    },
+    {
+      "id": "langue-c038",
+      "difficulty": 1,
+      "question": "De quel mot « métro » est-il l'abréviation ?",
+      "answer": "métropolitain",
+      "accept": [
+        "chemin de fer métropolitain"
+      ],
+      "choices": [
+        "métronome",
+        "métropole",
+        "métrique"
+      ],
+      "explanation": "La première ligne du « chemin de fer métropolitain » de Paris a ouvert en 1900, pour l'Exposition universelle.",
+      "wikipedia": "Métro de Paris"
+    },
+    {
+      "id": "langue-c039",
+      "difficulty": 2,
+      "question": "De quel mot « cinéma » est-il l'abréviation ?",
+      "answer": "cinématographe",
+      "accept": [],
+      "choices": [
+        "cinémascope",
+        "cinémathèque",
+        "cinéphile"
+      ],
+      "explanation": "Le Cinématographe est l'appareil breveté par les frères Lumière en 1895, qui servait à la fois de caméra et de projecteur.",
+      "wikipedia": "Caméra Cinématographe"
+    },
+    {
+      "id": "langue-c040",
+      "difficulty": 1,
+      "question": "Le mot « alphabet » est formé des deux premières lettres de quelle langue ?",
+      "answer": "grec",
+      "accept": [
+        "grecque",
+        "le grec"
+      ],
+      "choices": [
+        "latin",
+        "hébreu",
+        "arabe"
+      ],
+      "explanation": "Alpha et bêta : c'est exactement comme quand on dit « l'ABC » en français.",
+      "wikipedia": "Alphabet"
+    },
+    {
+      "id": "langue-c041",
+      "difficulty": 1,
+      "question": "De quelle langue viennent les mots « piano », « opéra » et « spaghetti » ?",
+      "answer": "italien",
+      "accept": [
+        "l'italien"
+      ],
+      "choices": [
+        "espagnol",
+        "latin",
+        "grec"
+      ],
+      "explanation": "L'italien nous a aussi donné banque, balcon, carnaval et pantalon.",
+      "wikipedia": "Italien"
+    },
+    {
+      "id": "langue-c042",
+      "difficulty": 1,
+      "question": "De quelle langue viennent les mots « judo », « karaoké » et « manga » ?",
+      "answer": "japonais",
+      "accept": [
+        "le japonais"
+      ],
+      "choices": [
+        "chinois",
+        "coréen",
+        "thaï"
+      ],
+      "explanation": "Karaoké signifie littéralement « orchestre vide ».",
+      "wikipedia": "Karaoké"
+    },
+    {
+      "id": "langue-c043",
+      "difficulty": 2,
+      "question": "De quelle langue viennent les mots « algèbre », « zéro » et « hasard » ?",
+      "answer": "arabe",
+      "accept": [
+        "l'arabe"
+      ],
+      "choices": [
+        "grec",
+        "latin",
+        "hébreu"
+      ],
+      "explanation": "L'arabe a aussi donné au français abricot, café, sucre, magasin et jupe.",
+      "wikipedia": "Mots français d'origine arabe"
+    },
+    {
+      "id": "langue-c044",
+      "difficulty": 1,
+      "question": "De quelle langue viennent les mots « sieste », « moustique » et « camarade » ?",
+      "answer": "espagnol",
+      "accept": [
+        "l'espagnol",
+        "castillan"
+      ],
+      "choices": [
+        "italien",
+        "portugais",
+        "latin"
+      ],
+      "explanation": "La sieste vient du latin « sexta », la sixième heure du jour, c'est-à-dire midi.",
+      "wikipedia": "Sieste"
+    },
+    {
+      "id": "langue-c045",
+      "difficulty": 2,
+      "question": "De quelle langue viennent les mots « redingote », « paquebot » et « bifteck » ?",
+      "answer": "anglais",
+      "accept": [
+        "l'anglais"
+      ],
+      "choices": [
+        "allemand",
+        "néerlandais",
+        "italien"
+      ],
+      "explanation": "Ce sont « riding-coat », « packet-boat » et « beefsteak », écrits comme les Français les entendaient.",
+      "wikipedia": "Redingote"
+    },
+    {
+      "id": "langue-c046",
+      "difficulty": 3,
+      "question": "De quelle langue viennent les mots « kayak », « anorak » et « igloo » ?",
+      "answer": "inuit",
+      "accept": [
+        "inuktitut",
+        "esquimau",
+        "eskimo",
+        "langue inuite"
+      ],
+      "choices": [
+        "russe",
+        "finnois",
+        "norvégien"
+      ],
+      "explanation": "En inuit, « igloo » désigne n'importe quelle maison, pas seulement celle de neige.",
+      "wikipedia": "Igloo"
+    },
+    {
+      "id": "langue-c047",
+      "difficulty": 3,
+      "question": "De quelle langue vient le mot « yaourt » ?",
+      "answer": "turc",
+      "accept": [
+        "le turc"
+      ],
+      "choices": [
+        "grec",
+        "bulgare",
+        "arabe"
+      ],
+      "explanation": "C'est pourquoi on écrit aussi « yoghourt », plus proche du mot turc d'origine.",
+      "wikipedia": "Yaourt"
+    },
+    {
+      "id": "langue-c048",
+      "difficulty": 3,
+      "question": "De quelle langue vient le mot « robot » ?",
+      "answer": "tchèque",
+      "accept": [
+        "le tchèque"
+      ],
+      "choices": [
+        "russe",
+        "anglais",
+        "allemand"
+      ],
+      "explanation": "Le mot apparaît en 1920 dans une pièce de théâtre de Karel Čapek ; il vient de « robota », la corvée.",
+      "wikipedia": "Robot"
+    },
+    {
+      "id": "langue-c049",
+      "difficulty": 2,
+      "question": "De quelle langue vient le mot « sauna » ?",
+      "answer": "finnois",
+      "accept": [
+        "finlandais",
+        "le finnois"
+      ],
+      "choices": [
+        "suédois",
+        "norvégien",
+        "russe"
+      ],
+      "explanation": "La Finlande compte plusieurs millions de saunas, presque un pour deux habitants.",
+      "wikipedia": "Sauna"
+    },
+    {
+      "id": "langue-c050",
+      "difficulty": 3,
+      "question": "De quelle langue vient le mot « ski » ?",
+      "answer": "norvégien",
+      "accept": [
+        "le norvégien"
+      ],
+      "choices": [
+        "suédois",
+        "finnois",
+        "allemand"
+      ],
+      "explanation": "En norvégien, le mot désigne à l'origine une simple bûche fendue, un morceau de bois.",
+      "wikipedia": "Ski"
+    },
+    {
+      "id": "langue-c051",
+      "difficulty": 2,
+      "question": "Quel peuple du Mexique nous a légué les mots « tomate », « chocolat » et « avocat » ?",
+      "answer": "Aztèques",
+      "accept": [
+        "Aztèque",
+        "les Aztèques"
+      ],
+      "choices": [
+        "Mayas",
+        "Incas",
+        "Apaches"
+      ],
+      "explanation": "Leur langue, le nahuatl, est encore parlée aujourd'hui par plus d'un million de Mexicains.",
+      "wikipedia": "Nahuatl"
+    },
+    {
+      "id": "langue-c052",
+      "difficulty": 2,
+      "question": "Quelle langue d'Afrique de l'Est nous a donné « safari » et « hakuna matata » ?",
+      "answer": "swahili",
+      "accept": [
+        "le swahili",
+        "kiswahili"
+      ],
+      "choices": [
+        "zoulou",
+        "wolof",
+        "arabe"
+      ],
+      "explanation": "En swahili, « safari » veut simplement dire « voyage », et « simba » signifie « lion ».",
+      "wikipedia": "Swahili"
+    },
+    {
+      "id": "langue-c053",
+      "difficulty": 2,
+      "question": "Quel mot désignant une petite fenêtre vient de la question allemande « Was ist das ? » ?",
+      "answer": "vasistas",
+      "accept": [],
+      "choices": [
+        "lucarne",
+        "hublot",
+        "soupirail"
+      ],
+      "explanation": "« Was ist das ? » signifie « Qu'est-ce que c'est ? » : la question que l'on posait à travers ce petit guichet.",
+      "wikipedia": "Vasistas"
+    },
+    {
+      "id": "langue-c054",
+      "difficulty": 2,
+      "question": "Quel sport doit son nom au mot français « tenez », lancé au moment du service ?",
+      "answer": "tennis",
+      "accept": [],
+      "choices": [
+        "badminton",
+        "ping-pong",
+        "volley"
+      ],
+      "explanation": "Le tennis descend du jeu de paume français ; les Anglais ont déformé « tenez » en « tennis ».",
+      "wikipedia": "Tennis"
+    },
+    {
+      "id": "langue-c055",
+      "difficulty": 2,
+      "question": "Quel mot japonais signifiant « vent divin » désigne un pilote-suicide ?",
+      "answer": "kamikaze",
+      "accept": [],
+      "choices": [
+        "samouraï",
+        "ninja",
+        "hara-kiri"
+      ],
+      "explanation": "Le « vent divin » est à l'origine le typhon qui, au XIIIe siècle, détruisit la flotte mongole venue envahir le Japon.",
+      "wikipedia": "Kamikaze"
+    },
+    {
+      "id": "langue-c056",
+      "difficulty": 1,
+      "question": "Quel mot japonais désigne l'art de plier le papier ?",
+      "answer": "origami",
+      "accept": [],
+      "choices": [
+        "ikebana",
+        "bonsaï",
+        "sudoku"
+      ],
+      "explanation": "Au Japon, la tradition veut que plier mille grues en papier permette de voir un vœu exaucé.",
+      "wikipedia": "Origami"
+    },
+    {
+      "id": "langue-c057",
+      "difficulty": 2,
+      "question": "Quel mot français, inventé au Québec, remplace le mot « e-mail » ?",
+      "answer": "courriel",
+      "accept": [],
+      "choices": [
+        "mél",
+        "texto",
+        "pourriel"
+      ],
+      "explanation": "Courriel est la contraction de « courrier électronique » ; le « pourriel », lui, désigne le courrier indésirable.",
+      "wikipedia": "Courrier électronique"
+    },
+    {
+      "id": "langue-c058",
+      "difficulty": 2,
+      "question": "Quel mot français a été inventé en 1955 pour traduire l'anglais « computer » ?",
+      "answer": "ordinateur",
+      "accept": [],
+      "choices": [
+        "calculateur",
+        "logiciel",
+        "processeur"
+      ],
+      "explanation": "Le mot a été proposé à IBM France par un professeur de latin de la Sorbonne, Jacques Perret.",
+      "wikipedia": "Ordinateur"
+    },
+    {
+      "id": "langue-c059",
+      "difficulty": 1,
+      "question": "En verlan, que signifie « une meuf » ?",
+      "answer": "femme",
+      "accept": [
+        "une femme"
+      ],
+      "choices": [
+        "fille",
+        "mère",
+        "fête"
+      ],
+      "explanation": "« Meuf » a lui-même été remis à l'envers pour donner « feumeu ».",
+      "wikipedia": "Verlan"
+    },
+    {
+      "id": "langue-c060",
+      "difficulty": 1,
+      "question": "En verlan, que signifie « relou » ?",
+      "answer": "lourd",
+      "accept": [],
+      "choices": [
+        "louche",
+        "roulé",
+        "loup"
+      ],
+      "explanation": "Le verlan a aussi donné « chelou » pour louche, « ouf » pour fou et « zarbi » pour bizarre.",
+      "wikipedia": "Verlan"
+    },
+    {
+      "id": "langue-c061",
+      "difficulty": 1,
+      "question": "Le mot « verlan » est lui-même le verlan de quelle expression ?",
+      "answer": "l'envers",
+      "accept": [
+        "à l'envers",
+        "envers",
+        "lenvers"
+      ],
+      "choices": [
+        "la verve",
+        "le vers",
+        "la langue"
+      ],
+      "explanation": "Le chanteur Renaud a popularisé le procédé en 1978 avec « Laisse béton », verlan de « laisse tomber ».",
+      "wikipedia": "Verlan"
+    },
+    {
+      "id": "langue-c062",
+      "difficulty": 1,
+      "question": "En argot, que désignent « le fric », « le blé » et « l'oseille » ?",
+      "answer": "argent",
+      "accept": [
+        "l'argent"
+      ],
+      "choices": [
+        "travail",
+        "nourriture",
+        "police"
+      ],
+      "explanation": "L'argot a des dizaines de mots pour l'argent : pognon, thune, flouze, pèze, grisbi…",
+      "wikipedia": "Argot"
+    },
+    {
+      "id": "langue-c063",
+      "difficulty": 1,
+      "question": "En argot, que désigne une « bagnole » ?",
+      "answer": "voiture",
+      "accept": [
+        "automobile",
+        "auto"
+      ],
+      "choices": [
+        "maison",
+        "moto",
+        "valise"
+      ],
+      "explanation": "On dit aussi une caisse, une tire ou une chignole.",
+      "wikipedia": "Bagnole"
+    },
+    {
+      "id": "langue-c064",
+      "difficulty": 1,
+      "question": "En argot, que sont des « godasses » ou des « pompes » ?",
+      "answer": "chaussures",
+      "accept": [
+        "chaussure",
+        "souliers"
+      ],
+      "choices": [
+        "chaussettes",
+        "lunettes",
+        "mains"
+      ],
+      "explanation": "On dit aussi des grolles, des tatanes ou des godillots, du nom d'un fabricant de chaussures militaires.",
+      "wikipedia": "Chaussure"
+    },
+    {
+      "id": "langue-c065",
+      "difficulty": 1,
+      "question": "En argot, quelle boisson appelle-t-on « le pinard » ?",
+      "answer": "vin",
+      "accept": [
+        "vin rouge",
+        "le vin"
+      ],
+      "choices": [
+        "bière",
+        "café",
+        "eau"
+      ],
+      "explanation": "Le mot a été popularisé par les soldats de la Première Guerre mondiale, les poilus.",
+      "wikipedia": "Pinard (vin)"
+    },
+    {
+      "id": "langue-c066",
+      "difficulty": 1,
+      "question": "En argot, quel animal est un « clébard » ?",
+      "answer": "chien",
+      "accept": [],
+      "choices": [
+        "chat",
+        "cheval",
+        "cochon"
+      ],
+      "explanation": "« Clébard » et « clebs » viennent de l'arabe « kelb », qui veut dire chien.",
+      "wikipedia": "Chien"
+    },
+    {
+      "id": "langue-c067",
+      "difficulty": 1,
+      "question": "Dans quelle province du Canada le français est-il la seule langue officielle ?",
+      "answer": "Québec",
+      "accept": [
+        "le Québec"
+      ],
+      "choices": [
+        "Ontario",
+        "Nouveau-Brunswick",
+        "Manitoba"
+      ],
+      "explanation": "Le Nouveau-Brunswick, lui, est la seule province officiellement bilingue du Canada.",
+      "wikipedia": "Québec"
+    },
+    {
+      "id": "langue-c068",
+      "difficulty": 2,
+      "question": "Combien de langues nationales la Suisse compte-t-elle ?",
+      "answer": "quatre",
+      "accept": [
+        "4"
+      ],
+      "choices": [
+        "trois",
+        "deux",
+        "cinq"
+      ],
+      "explanation": "L'allemand, le français, l'italien et le romanche, parlé par quelques dizaines de milliers de personnes dans les Grisons.",
+      "wikipedia": "Langues en Suisse"
+    },
+    {
+      "id": "langue-c069",
+      "difficulty": 3,
+      "question": "Combien de langues officielles la Belgique compte-t-elle ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "deux",
+        "quatre",
+        "une"
+      ],
+      "explanation": "On oublie souvent la troisième : l'allemand, parlé dans l'est du pays, à côté du néerlandais et du français.",
+      "wikipedia": "Langues en Belgique"
+    },
+    {
+      "id": "langue-c070",
+      "difficulty": 3,
+      "question": "Quelle langue parle-t-on en Iran ?",
+      "answer": "persan",
+      "accept": [
+        "farsi",
+        "le persan",
+        "perse"
+      ],
+      "choices": [
+        "arabe",
+        "turc",
+        "hébreu"
+      ],
+      "explanation": "Le persan s'écrit avec l'alphabet arabe, mais ce n'est pas du tout une langue de la même famille.",
+      "wikipedia": "Persan"
+    },
+    {
+      "id": "langue-c071",
+      "difficulty": 2,
+      "question": "Quelle est la langue la plus parlée en Inde ?",
+      "answer": "hindi",
+      "accept": [
+        "le hindi",
+        "hindoustani"
+      ],
+      "choices": [
+        "anglais",
+        "bengali",
+        "arabe"
+      ],
+      "explanation": "L'Inde reconnaît officiellement vingt-deux langues, et l'anglais y sert de langue commune.",
+      "wikipedia": "Hindi"
+    },
+    {
+      "id": "langue-c072",
+      "difficulty": 3,
+      "question": "Quelle langue a été inventée par le docteur Zamenhof pour être parlée dans le monde entier ?",
+      "answer": "espéranto",
+      "accept": [
+        "esperanto",
+        "l'espéranto"
+      ],
+      "choices": [
+        "latin",
+        "volapük",
+        "globish"
+      ],
+      "explanation": "Le mot « espéranto » signifie « celui qui espère » : c'était le pseudonyme de son inventeur.",
+      "wikipedia": "Espéranto"
+    },
+    {
+      "id": "langue-c073",
+      "difficulty": 1,
+      "question": "Quelle langue ancienne apprend-on en récitant « rosa, rosa, rosam » ?",
+      "answer": "latin",
+      "accept": [
+        "le latin"
+      ],
+      "choices": [
+        "grec ancien",
+        "hébreu",
+        "italien"
+      ],
+      "explanation": "Jacques Brel en a fait une chanson, « Rosa », souvenir de ses années de collège.",
+      "wikipedia": "Latin"
+    },
+    {
+      "id": "langue-c074",
+      "difficulty": 1,
+      "question": "Quelle région de France est le pays des Ch'tis ?",
+      "answer": "Nord",
+      "accept": [
+        "Hauts-de-France",
+        "Nord-Pas-de-Calais",
+        "le Nord"
+      ],
+      "choices": [
+        "Alsace",
+        "Bretagne",
+        "Normandie"
+      ],
+      "explanation": "Le film « Bienvenue chez les Ch'tis » a attiré plus de vingt millions de spectateurs en France.",
+      "wikipedia": "Bienvenue chez les Ch'tis"
+    },
+    {
+      "id": "langue-c075",
+      "difficulty": 1,
+      "question": "Quelle langue régionale parle-t-on à Biarritz comme à Bilbao ?",
+      "answer": "basque",
+      "accept": [
+        "le basque",
+        "euskara"
+      ],
+      "choices": [
+        "catalan",
+        "occitan",
+        "gascon"
+      ],
+      "explanation": "Le basque ne ressemble à aucune autre langue d'Europe, et son origine reste un mystère.",
+      "wikipedia": "Basque"
+    },
+    {
+      "id": "langue-c076",
+      "difficulty": 2,
+      "question": "Quelle langue parle-t-on à Barcelone, en plus de l'espagnol ?",
+      "answer": "catalan",
+      "accept": [
+        "le catalan"
+      ],
+      "choices": [
+        "basque",
+        "occitan",
+        "portugais"
+      ],
+      "explanation": "Le catalan est aussi la seule langue officielle d'Andorre.",
+      "wikipedia": "Catalan"
+    },
+    {
+      "id": "langue-c077",
+      "difficulty": 2,
+      "question": "Quelle langue parle-t-on en Haïti, avec le français ?",
+      "answer": "créole",
+      "accept": [
+        "créole haïtien",
+        "le créole"
+      ],
+      "choices": [
+        "espagnol",
+        "anglais",
+        "portugais"
+      ],
+      "explanation": "Haïti partage son île avec la République dominicaine, où l'on parle espagnol.",
+      "wikipedia": "Créole haïtien"
+    },
+    {
+      "id": "langue-c078",
+      "difficulty": 3,
+      "question": "Quelle langue parlait Jésus ?",
+      "answer": "araméen",
+      "accept": [
+        "l'araméen"
+      ],
+      "choices": [
+        "hébreu",
+        "latin",
+        "grec"
+      ],
+      "explanation": "L'araméen était alors la langue de tous les jours en Galilée ; quelques villages du Proche-Orient le parlent encore.",
+      "wikipedia": "Araméen"
+    },
+    {
+      "id": "langue-c079",
+      "difficulty": 1,
+      "question": "Combien de voyelles l'alphabet français compte-t-il ?",
+      "answer": "six",
+      "accept": [
+        "6"
+      ],
+      "choices": [
+        "cinq",
+        "sept",
+        "quatre"
+      ],
+      "explanation": "A, E, I, O, U et Y, qui restent vingt consonnes aux autres lettres.",
+      "wikipedia": "Alphabet du français"
+    },
+    {
+      "id": "langue-c080",
+      "difficulty": 1,
+      "question": "Quelle est la première lettre de l'alphabet grec ?",
+      "answer": "alpha",
+      "accept": [],
+      "choices": [
+        "bêta",
+        "oméga",
+        "delta"
+      ],
+      "explanation": "Elle a donné l'expression « l'alpha et l'oméga », le début et la fin de toute chose.",
+      "wikipedia": "Alpha"
+    },
+    {
+      "id": "langue-c081",
+      "difficulty": 2,
+      "question": "Quelle est la dernière lettre de l'alphabet grec ?",
+      "answer": "oméga",
+      "accept": [],
+      "choices": [
+        "zêta",
+        "epsilon",
+        "sigma"
+      ],
+      "explanation": "Oméga veut dire « grand O », par opposition à omicron, le « petit O ».",
+      "wikipedia": "Oméga"
+    },
+    {
+      "id": "langue-c082",
+      "difficulty": 2,
+      "question": "Quel alphabet utilise-t-on pour écrire le russe ?",
+      "answer": "cyrillique",
+      "accept": [
+        "alphabet cyrillique"
+      ],
+      "choices": [
+        "grec",
+        "latin",
+        "arabe"
+      ],
+      "explanation": "Il porte le nom de saint Cyrille, un missionnaire du IXe siècle parti évangéliser les peuples slaves.",
+      "wikipedia": "Alphabet cyrillique"
+    },
+    {
+      "id": "langue-c083",
+      "difficulty": 1,
+      "question": "Dans quel sens écrit-on l'arabe ?",
+      "answer": "de droite à gauche",
+      "accept": [
+        "droite à gauche",
+        "droite vers la gauche",
+        "de la droite vers la gauche"
+      ],
+      "choices": [
+        "de gauche à droite",
+        "de haut en bas",
+        "de bas en haut"
+      ],
+      "explanation": "L'hébreu s'écrit lui aussi de droite à gauche.",
+      "wikipedia": "Alphabet arabe"
+    },
+    {
+      "id": "langue-c084",
+      "difficulty": 2,
+      "question": "Quel signe surmonte le n de l'espagnol « señor » ?",
+      "answer": "tilde",
+      "accept": [],
+      "choices": [
+        "tréma",
+        "accent circonflexe",
+        "cédille"
+      ],
+      "explanation": "La lettre ñ est si chère aux Espagnols qu'elle figure dans le logo de l'Institut Cervantes.",
+      "wikipedia": "Tilde"
+    },
+    {
+      "id": "langue-c085",
+      "difficulty": 2,
+      "question": "Dans l'alphabet des pilotes d'avion, quel prénom désigne la lettre R ?",
+      "answer": "Roméo",
+      "accept": [
+        "Romeo"
+      ],
+      "choices": [
+        "Roger",
+        "Robert",
+        "Raoul"
+      ],
+      "explanation": "Alpha, Bravo, Charlie… et la lettre J, elle, se dit Juliett.",
+      "wikipedia": "Alphabet radiotéléphonique international"
+    },
+    {
+      "id": "langue-c086",
+      "difficulty": 1,
+      "question": "Que signifie « gracias » en espagnol ?",
+      "answer": "merci",
+      "accept": [],
+      "choices": [
+        "bonjour",
+        "s'il vous plaît",
+        "au revoir"
+      ],
+      "explanation": "Pour répondre, on dit « de nada » : de rien.",
+      "wikipedia": "Espagnol"
+    },
+    {
+      "id": "langue-c087",
+      "difficulty": 1,
+      "question": "Quel mot italien sert à dire aussi bien bonjour qu'au revoir ?",
+      "answer": "ciao",
+      "accept": [
+        "tchao"
+      ],
+      "choices": [
+        "grazie",
+        "prego",
+        "pronto"
+      ],
+      "explanation": "Le mot vient du vénitien « schiavo », « je suis votre esclave », une ancienne formule de politesse.",
+      "wikipedia": "Ciao"
+    },
+    {
+      "id": "langue-c088",
+      "difficulty": 1,
+      "question": "Dans quelle langue dit-on « danke » pour dire merci ?",
+      "answer": "allemand",
+      "accept": [
+        "l'allemand"
+      ],
+      "choices": [
+        "néerlandais",
+        "suédois",
+        "anglais"
+      ],
+      "explanation": "Et pour dire « s'il vous plaît » ou « de rien », les Allemands disent « bitte ».",
+      "wikipedia": "Allemand"
+    },
+    {
+      "id": "langue-c089",
+      "difficulty": 1,
+      "question": "Dans quelle langue dit-on « da » pour oui et « niet » pour non ?",
+      "answer": "russe",
+      "accept": [
+        "le russe"
+      ],
+      "choices": [
+        "polonais",
+        "allemand",
+        "grec"
+      ],
+      "explanation": "Le russe est la langue maternelle la plus parlée d'Europe.",
+      "wikipedia": "Russe"
+    },
+    {
+      "id": "langue-c090",
+      "difficulty": 2,
+      "question": "Dans quelle langue dit-on « shalom » pour saluer quelqu'un ?",
+      "answer": "hébreu",
+      "accept": [
+        "l'hébreu"
+      ],
+      "choices": [
+        "arabe",
+        "turc",
+        "grec"
+      ],
+      "explanation": "« Shalom » veut dire « paix », tout comme son cousin arabe « salam ».",
+      "wikipedia": "Shalom"
+    },
+    {
+      "id": "langue-c091",
+      "difficulty": 1,
+      "question": "Dans quel archipel américain se salue-t-on en disant « aloha » ?",
+      "answer": "Hawaï",
+      "accept": [
+        "Hawaii",
+        "îles Hawaï"
+      ],
+      "choices": [
+        "Tahiti",
+        "Bahamas",
+        "Fidji"
+      ],
+      "explanation": "Hawaï est surnommé « l'État d'Aloha », et le mot figure sur ses plaques d'immatriculation.",
+      "wikipedia": "Aloha"
+    },
+    {
+      "id": "langue-c092",
+      "difficulty": 1,
+      "question": "Que signifie « amigo » en espagnol ?",
+      "answer": "ami",
+      "accept": [
+        "copain"
+      ],
+      "choices": [
+        "frère",
+        "amour",
+        "voisin"
+      ],
+      "explanation": "Au féminin, on dit « amiga ».",
+      "wikipedia": "Espagnol"
+    },
+    {
+      "id": "langue-c093",
+      "difficulty": 1,
+      "question": "Que signifie « fiesta » en espagnol ?",
+      "answer": "fête",
+      "accept": [
+        "la fête"
+      ],
+      "choices": [
+        "sieste",
+        "danse",
+        "famille"
+      ],
+      "explanation": "Le mot est entré dans le dictionnaire français : on peut « faire la fiesta » en toute correction.",
+      "wikipedia": "Fête"
+    },
+    {
+      "id": "langue-c094",
+      "difficulty": 1,
+      "question": "Que signifie « mañana » en espagnol ?",
+      "answer": "demain",
+      "accept": [
+        "matin",
+        "le matin"
+      ],
+      "choices": [
+        "hier",
+        "aujourd'hui",
+        "jamais"
+      ],
+      "explanation": "Le mot veut aussi dire « matin » : « mañana por la mañana », c'est demain matin.",
+      "wikipedia": "Espagnol"
+    },
+    {
+      "id": "langue-c095",
+      "difficulty": 1,
+      "question": "Que signifie « Feliz Navidad » en espagnol ?",
+      "answer": "Joyeux Noël",
+      "accept": [
+        "bon Noël"
+      ],
+      "choices": [
+        "Bonne année",
+        "Bon anniversaire",
+        "Bonne fête"
+      ],
+      "explanation": "C'est aussi le titre d'une chanson de Noël de José Feliciano, reprise dans le monde entier.",
+      "wikipedia": "Feliz Navidad"
+    },
+    {
+      "id": "langue-c096",
+      "difficulty": 1,
+      "question": "Que signifie « ti amo » en italien ?",
+      "answer": "je t'aime",
+      "accept": [],
+      "choices": [
+        "mon ami",
+        "à toi",
+        "tu es belle"
+      ],
+      "explanation": "C'est le titre d'un tube d'Umberto Tozzi, sorti en 1977.",
+      "wikipedia": "Ti amo"
+    },
+    {
+      "id": "langue-c097",
+      "difficulty": 1,
+      "question": "Que signifie le nom de la ville de Los Angeles en espagnol ?",
+      "answer": "les anges",
+      "accept": [
+        "anges"
+      ],
+      "choices": [
+        "les angles",
+        "les Anglais",
+        "les étoiles"
+      ],
+      "explanation": "La ville a été fondée par des Espagnols en 1781, sous un nom bien plus long dédié à la Reine des Anges.",
+      "wikipedia": "Los Angeles"
+    },
+    {
+      "id": "langue-c098",
+      "difficulty": 1,
+      "question": "Que signifie « Casablanca » en espagnol ?",
+      "answer": "maison blanche",
+      "accept": [
+        "la maison blanche"
+      ],
+      "choices": [
+        "ville blanche",
+        "château blanc",
+        "belle maison"
+      ],
+      "explanation": "En arabe, la ville s'appelle Dar el-Beïda, ce qui veut dire exactement la même chose.",
+      "wikipedia": "Casablanca"
+    },
+    {
+      "id": "langue-c099",
+      "difficulty": 1,
+      "question": "Que signifie « Costa Rica » en espagnol ?",
+      "answer": "côte riche",
+      "accept": [
+        "la côte riche"
+      ],
+      "choices": [
+        "côte sauvage",
+        "côte rouge",
+        "belle côte"
+      ],
+      "explanation": "Les Espagnols espéraient y trouver de l'or ; le pays est aujourd'hui connu pour ne plus avoir d'armée depuis 1948.",
+      "wikipedia": "Costa Rica"
+    },
+    {
+      "id": "langue-c100",
+      "difficulty": 2,
+      "question": "Que signifie le mot « Sahara » en arabe ?",
+      "answer": "désert",
+      "accept": [
+        "le désert"
+      ],
+      "choices": [
+        "sable",
+        "soleil",
+        "soif"
+      ],
+      "explanation": "Dire « le désert du Sahara » revient donc à dire « le désert du désert ».",
+      "wikipedia": "Sahara"
+    },
+    {
+      "id": "langue-c101",
+      "difficulty": 1,
+      "question": "Que signifie mot à mot « hot-dog » en anglais ?",
+      "answer": "chien chaud",
+      "accept": [],
+      "choices": [
+        "pain chaud",
+        "saucisse chaude",
+        "chien fou"
+      ],
+      "explanation": "Au Québec, on peut d'ailleurs commander un « chien-chaud ».",
+      "wikipedia": "Hot-dog"
+    },
+    {
+      "id": "langue-c102",
+      "difficulty": 1,
+      "question": "Que signifie « basket » en anglais, comme dans « basket-ball » ?",
+      "answer": "panier",
+      "accept": [],
+      "choices": [
+        "ballon",
+        "filet",
+        "cercle"
+      ],
+      "explanation": "En 1891, l'inventeur du jeu, James Naismith, avait accroché en hauteur deux paniers à pêches.",
+      "wikipedia": "Basket-ball"
+    },
+    {
+      "id": "langue-c103",
+      "difficulty": 1,
+      "question": "Que signifie « cheese », que l'on dit pour sourire sur les photos ?",
+      "answer": "fromage",
+      "accept": [],
+      "choices": [
+        "sourire",
+        "photo",
+        "merci"
+      ],
+      "explanation": "Prononcer le son « i » étire les lèvres ; les Français, eux, disent plutôt « ouistiti ».",
+      "wikipedia": "Fromage"
+    },
+    {
+      "id": "langue-c104",
+      "difficulty": 1,
+      "question": "Que signifie « Black Friday » en anglais ?",
+      "answer": "vendredi noir",
+      "accept": [],
+      "choices": [
+        "vendredi fou",
+        "samedi noir",
+        "jour noir"
+      ],
+      "explanation": "Cette journée de soldes vient des États-Unis, où elle suit la fête de Thanksgiving.",
+      "wikipedia": "Black Friday"
+    },
+    {
+      "id": "langue-c105",
+      "difficulty": 1,
+      "question": "Quel fruit les Anglais appellent-ils « pineapple » ?",
+      "answer": "ananas",
+      "accept": [],
+      "choices": [
+        "pomme",
+        "poire",
+        "pamplemousse"
+      ],
+      "explanation": "Mot à mot, « pineapple » veut dire « pomme de pin ».",
+      "wikipedia": "Ananas"
+    },
+    {
+      "id": "langue-c106",
+      "difficulty": 2,
+      "question": "Quel fruit les Anglais appellent-ils « grape » ?",
+      "answer": "raisin",
+      "accept": [],
+      "choices": [
+        "pamplemousse",
+        "grenade",
+        "groseille"
+      ],
+      "explanation": "C'est un faux ami : en anglais, « raisin » désigne seulement le raisin sec, et « grapefruit » le pamplemousse.",
+      "wikipedia": "Raisin"
+    },
+    {
+      "id": "langue-c107",
+      "difficulty": 2,
+      "question": "Que signifie le mot anglais « library » ?",
+      "answer": "bibliothèque",
+      "accept": [],
+      "choices": [
+        "librairie",
+        "liberté",
+        "livre"
+      ],
+      "explanation": "C'est un faux ami célèbre : la librairie, elle, se dit « bookshop ».",
+      "wikipedia": "Faux-ami"
+    },
+    {
+      "id": "langue-c108",
+      "difficulty": 2,
+      "question": "Que signifie « sweat » en anglais, comme dans « sweat-shirt » ?",
+      "answer": "sueur",
+      "accept": [
+        "transpiration",
+        "suer",
+        "transpirer"
+      ],
+      "choices": [
+        "doux",
+        "chaud",
+        "sport"
+      ],
+      "explanation": "C'est pourquoi il faudrait prononcer « swèt » et non « swit », qui veut dire « sucré ».",
+      "wikipedia": "Sweat-shirt"
+    },
+    {
+      "id": "langue-c109",
+      "difficulty": 1,
+      "question": "Comment dit-on « Noël » en anglais ?",
+      "answer": "Christmas",
+      "accept": [
+        "Xmas"
+      ],
+      "choices": [
+        "Easter",
+        "Halloween",
+        "Thanksgiving"
+      ],
+      "explanation": "Christmas veut dire « messe du Christ » ; le père Noël, lui, s'appelle Santa Claus.",
+      "wikipedia": "Noël"
+    },
+    {
+      "id": "langue-c110",
+      "difficulty": 2,
+      "question": "Que signifie « El Niño », le nom d'un phénomène climatique du Pacifique ?",
+      "answer": "l'enfant",
+      "accept": [
+        "enfant",
+        "le petit garçon",
+        "l'enfant Jésus",
+        "le garçon"
+      ],
+      "choices": [
+        "le vent",
+        "le feu",
+        "le diable"
+      ],
+      "explanation": "Les pêcheurs du Pérou l'ont baptisé ainsi parce qu'il apparaît vers Noël : l'Enfant, c'est Jésus.",
+      "wikipedia": "El Niño"
+    }
+  ]
+}

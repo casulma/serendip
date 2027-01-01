@@ -1,0 +1,1722 @@
+{
+  "category": "societe",
+  "questions": [
+    {
+      "id": "societe-c001",
+      "difficulty": 1,
+      "question": "Dans quel pays est née la marque de meubles Ikea ?",
+      "answer": "Suède",
+      "accept": [],
+      "choices": [
+        "Danemark",
+        "Norvège",
+        "Finlande"
+      ],
+      "explanation": "Le nom Ikea réunit les initiales du fondateur, Ingvar Kamprad, de sa ferme Elmtaryd et de son village Agunnaryd.",
+      "wikipedia": "Ikea"
+    },
+    {
+      "id": "societe-c002",
+      "difficulty": 1,
+      "question": "Quel animal cabré orne le logo de Ferrari ?",
+      "answer": "cheval",
+      "accept": [
+        "cheval cabré",
+        "étalon"
+      ],
+      "choices": [
+        "taureau",
+        "lion",
+        "cerf"
+      ],
+      "explanation": "Ce cheval cabré était peint sur l'avion de Francesco Baracca, as italien de la Première Guerre mondiale.",
+      "wikipedia": "Ferrari (entreprise)"
+    },
+    {
+      "id": "societe-c003",
+      "difficulty": 2,
+      "question": "Quel animal figure sur le logo de Lamborghini ?",
+      "answer": "taureau",
+      "accept": [],
+      "choices": [
+        "cheval",
+        "bélier",
+        "lion"
+      ],
+      "explanation": "Ferruccio Lamborghini, qui fabriquait d'abord des tracteurs, était né sous le signe du Taureau.",
+      "wikipedia": "Lamborghini"
+    },
+    {
+      "id": "societe-c004",
+      "difficulty": 1,
+      "question": "Quelle marque de sport a pour slogan « Just Do It » ?",
+      "answer": "Nike",
+      "accept": [],
+      "choices": [
+        "Adidas",
+        "Reebok",
+        "Puma"
+      ],
+      "explanation": "Nike porte le nom de la déesse grecque de la victoire, Niké.",
+      "wikipedia": "Nike"
+    },
+    {
+      "id": "societe-c005",
+      "difficulty": 3,
+      "question": "Quelle marque de sport a été fondée par le frère du créateur d'Adidas ?",
+      "answer": "Puma",
+      "accept": [],
+      "choices": [
+        "Nike",
+        "Reebok",
+        "Le Coq sportif"
+      ],
+      "explanation": "Fâchés, les frères Adolf et Rudolf Dassler ont installé leurs usines rivales dans la même petite ville allemande.",
+      "wikipedia": "Puma (entreprise)"
+    },
+    {
+      "id": "societe-c006",
+      "difficulty": 1,
+      "question": "Quel fabricant de pneus publie un célèbre guide rouge des restaurants ?",
+      "answer": "Michelin",
+      "accept": [],
+      "choices": [
+        "Goodyear",
+        "Pirelli",
+        "Dunlop"
+      ],
+      "explanation": "Le premier guide Michelin, en 1900, était offert aux automobilistes pour les inciter à rouler… et à user leurs pneus.",
+      "wikipedia": "Guide Michelin"
+    },
+    {
+      "id": "societe-c007",
+      "difficulty": 1,
+      "question": "Quelle marque de voitures a pour logo un losange ?",
+      "answer": "Renault",
+      "accept": [],
+      "choices": [
+        "Citroën",
+        "Peugeot",
+        "Dacia"
+      ],
+      "explanation": "L'entreprise a été fondée en 1899 par Louis Renault et ses frères, à Boulogne-Billancourt.",
+      "wikipedia": "Renault Group"
+    },
+    {
+      "id": "societe-c008",
+      "difficulty": 1,
+      "question": "Quel constructeur français a pour logo deux chevrons ?",
+      "answer": "Citroën",
+      "accept": [
+        "Citroen"
+      ],
+      "choices": [
+        "Renault",
+        "Peugeot",
+        "Simca"
+      ],
+      "explanation": "Les chevrons rappellent les engrenages à dents en forme de V qu'André Citroën fabriquait avant ses voitures.",
+      "wikipedia": "Citroën"
+    },
+    {
+      "id": "societe-c009",
+      "difficulty": 2,
+      "question": "Combien d'anneaux compte le logo d'Audi ?",
+      "answer": "quatre",
+      "accept": [
+        "4"
+      ],
+      "choices": [
+        "trois",
+        "cinq",
+        "six"
+      ],
+      "explanation": "Chaque anneau représente l'une des quatre marques allemandes qui se sont unies en 1932.",
+      "wikipedia": "Audi"
+    },
+    {
+      "id": "societe-c010",
+      "difficulty": 2,
+      "question": "Que signifie « Volkswagen » en allemand ?",
+      "answer": "voiture du peuple",
+      "accept": [
+        "la voiture du peuple",
+        "voiture populaire"
+      ],
+      "choices": [
+        "voiture rapide",
+        "voiture de ville",
+        "voiture du futur"
+      ],
+      "explanation": "Son modèle le plus célèbre, la Coccinelle, a été dessiné par Ferdinand Porsche.",
+      "wikipedia": "Volkswagen"
+    },
+    {
+      "id": "societe-c011",
+      "difficulty": 1,
+      "question": "Quel félin donne son nom à une marque britannique de voitures de luxe ?",
+      "answer": "jaguar",
+      "accept": [],
+      "choices": [
+        "puma",
+        "panthère",
+        "lynx"
+      ],
+      "explanation": "Un jaguar bondissant a longtemps orné le capot de ces voitures anglaises.",
+      "wikipedia": "Jaguar (entreprise)"
+    },
+    {
+      "id": "societe-c012",
+      "difficulty": 1,
+      "question": "Dans quel pays est née la marque Toyota ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "Corée du Sud",
+        "Chine",
+        "États-Unis"
+      ],
+      "explanation": "Avant de construire des voitures, la famille Toyoda fabriquait des métiers à tisser.",
+      "wikipedia": "Toyota"
+    },
+    {
+      "id": "societe-c013",
+      "difficulty": 2,
+      "question": "Dans quel pays est née la marque Samsung ?",
+      "answer": "Corée du Sud",
+      "accept": [
+        "Corée"
+      ],
+      "choices": [
+        "Japon",
+        "Chine",
+        "Taïwan"
+      ],
+      "explanation": "En coréen, Samsung signifie « trois étoiles ».",
+      "wikipedia": "Samsung"
+    },
+    {
+      "id": "societe-c014",
+      "difficulty": 1,
+      "question": "Quelle enseigne de supermarchés a pour emblème les Mousquetaires ?",
+      "answer": "Intermarché",
+      "accept": [
+        "Intermarche"
+      ],
+      "choices": [
+        "Leclerc",
+        "Carrefour",
+        "Super U"
+      ],
+      "explanation": "Le groupe a choisi les Mousquetaires pour leur devise : « Un pour tous, tous pour un ».",
+      "wikipedia": "Intermarché"
+    },
+    {
+      "id": "societe-c015",
+      "difficulty": 3,
+      "question": "Quel petit oiseau figure sur le logo des magasins Auchan ?",
+      "answer": "rouge-gorge",
+      "accept": [
+        "rouge gorge",
+        "rougegorge"
+      ],
+      "choices": [
+        "moineau",
+        "hirondelle",
+        "mésange"
+      ],
+      "explanation": "Auchan doit son nom au quartier des Hauts-Champs, à Roubaix, où a ouvert le premier magasin en 1961.",
+      "wikipedia": "Auchan"
+    },
+    {
+      "id": "societe-c016",
+      "difficulty": 3,
+      "question": "Quel animal marin orne le logo historique d'Air France ?",
+      "answer": "hippocampe",
+      "accept": [
+        "hippocampe ailé",
+        "cheval de mer"
+      ],
+      "choices": [
+        "dauphin",
+        "mouette",
+        "espadon"
+      ],
+      "explanation": "Le personnel d'Air France surnomme affectueusement cet hippocampe ailé « la crevette ».",
+      "wikipedia": "Air France"
+    },
+    {
+      "id": "societe-c017",
+      "difficulty": 1,
+      "question": "Dans quelle ville la RATP fait-elle rouler le métro ?",
+      "answer": "Paris",
+      "accept": [],
+      "choices": [
+        "Lyon",
+        "Marseille",
+        "Lille"
+      ],
+      "explanation": "La première ligne du métro parisien a ouvert en 1900, pour l'Exposition universelle.",
+      "wikipedia": "Régie autonome des transports parisiens"
+    },
+    {
+      "id": "societe-c018",
+      "difficulty": 1,
+      "question": "Que signifie le « T » de TVA ?",
+      "answer": "taxe",
+      "accept": [],
+      "choices": [
+        "taux",
+        "tarif",
+        "total"
+      ],
+      "explanation": "La TVA est une invention française de 1954, adoptée depuis par la plupart des pays du monde.",
+      "wikipedia": "Taxe sur la valeur ajoutée"
+    },
+    {
+      "id": "societe-c019",
+      "difficulty": 1,
+      "question": "Que signifie le « P » de PDG ?",
+      "answer": "président",
+      "accept": [
+        "président-directeur général"
+      ],
+      "choices": [
+        "patron",
+        "propriétaire",
+        "premier"
+      ],
+      "explanation": "Dans un PDG, la même personne préside le conseil d'administration et dirige l'entreprise au quotidien.",
+      "wikipedia": "Président-directeur général"
+    },
+    {
+      "id": "societe-c020",
+      "difficulty": 2,
+      "question": "Dans le sigle PME, que signifie le « P » ?",
+      "answer": "petites",
+      "accept": [
+        "petite",
+        "petites et moyennes entreprises"
+      ],
+      "choices": [
+        "privées",
+        "premières",
+        "publiques"
+      ],
+      "explanation": "Une PME compte moins de 250 salariés.",
+      "wikipedia": "Petite ou moyenne entreprise"
+    },
+    {
+      "id": "societe-c021",
+      "difficulty": 2,
+      "question": "Que signifie le sigle RIB ?",
+      "answer": "relevé d'identité bancaire",
+      "accept": [
+        "releve d'identite bancaire",
+        "relevé identité bancaire"
+      ],
+      "choices": [
+        "relevé d'informations bancaires",
+        "registre d'identité bancaire",
+        "reçu interbancaire"
+      ],
+      "explanation": "On y trouve l'IBAN, le numéro international du compte : en France, il commence par FR.",
+      "wikipedia": "Basic Bank Account Number"
+    },
+    {
+      "id": "societe-c022",
+      "difficulty": 2,
+      "question": "Dans le sigle ONG, que signifie le « N » ?",
+      "answer": "non",
+      "accept": [
+        "non gouvernementale"
+      ],
+      "choices": [
+        "nationale",
+        "neutre",
+        "nouvelle"
+      ],
+      "explanation": "Une ONG, organisation non gouvernementale, ne dépend d'aucun État : Médecins sans frontières en est une.",
+      "wikipedia": "Organisation non gouvernementale"
+    },
+    {
+      "id": "societe-c023",
+      "difficulty": 1,
+      "question": "Que signifie le sigle SAV ?",
+      "answer": "service après-vente",
+      "accept": [
+        "service apres vente",
+        "service après vente"
+      ],
+      "choices": [
+        "service avant-vente",
+        "suivi des achats et ventes",
+        "service d'aide aux vendeurs"
+      ],
+      "explanation": "Le service après-vente s'occupe des réparations et des retours une fois l'achat effectué.",
+      "wikipedia": "Service après-vente"
+    },
+    {
+      "id": "societe-c024",
+      "difficulty": 1,
+      "question": "Dans une entreprise, que signifient les lettres « RH » ?",
+      "answer": "ressources humaines",
+      "accept": [],
+      "choices": [
+        "relations humaines",
+        "responsable hiérarchique",
+        "recrutement et horaires"
+      ],
+      "explanation": "Le service des ressources humaines s'appelait autrefois « le service du personnel ».",
+      "wikipedia": "Gestion des ressources humaines"
+    },
+    {
+      "id": "societe-c025",
+      "difficulty": 2,
+      "question": "Que signifie le « C » de KFC ?",
+      "answer": "chicken",
+      "accept": [
+        "poulet"
+      ],
+      "choices": [
+        "cheese",
+        "cuisine",
+        "company"
+      ],
+      "explanation": "KFC signifie « Kentucky Fried Chicken » : le poulet frit du Kentucky.",
+      "wikipedia": "Kentucky Fried Chicken"
+    },
+    {
+      "id": "societe-c026",
+      "difficulty": 2,
+      "question": "Combien d'entreprises composent le CAC, l'indice phare de la Bourse de Paris ?",
+      "answer": "40",
+      "accept": [
+        "quarante"
+      ],
+      "choices": [
+        "30",
+        "50",
+        "100"
+      ],
+      "explanation": "Le CAC 40 a été créé à la fin de 1987 avec une valeur de départ de 1 000 points.",
+      "wikipedia": "CAC 40"
+    },
+    {
+      "id": "societe-c027",
+      "difficulty": 1,
+      "question": "Quelle monnaie utilisait la France avant l'euro ?",
+      "answer": "franc",
+      "accept": [
+        "franc français"
+      ],
+      "choices": [
+        "écu",
+        "livre",
+        "mark"
+      ],
+      "explanation": "Le premier franc a été frappé en 1360 pour payer la rançon du roi Jean le Bon, prisonnier des Anglais.",
+      "wikipedia": "Franc français"
+    },
+    {
+      "id": "societe-c028",
+      "difficulty": 2,
+      "question": "De quelle couleur est le billet de 20 euros ?",
+      "answer": "bleu",
+      "accept": [
+        "bleue"
+      ],
+      "choices": [
+        "rouge",
+        "vert",
+        "orange"
+      ],
+      "explanation": "Chaque billet en euros a sa couleur : gris pour 5, rouge pour 10, bleu pour 20, orange pour 50.",
+      "wikipedia": "Billets de banque en euro"
+    },
+    {
+      "id": "societe-c029",
+      "difficulty": 1,
+      "question": "Quelle est la valeur de la plus petite pièce en euros ?",
+      "answer": "1 centime",
+      "accept": [
+        "un centime",
+        "1 cent",
+        "0,01 euro"
+      ],
+      "choices": [
+        "2 centimes",
+        "5 centimes",
+        "10 centimes"
+      ],
+      "explanation": "Il existe huit pièces en euros, de 1 centime à 2 euros.",
+      "wikipedia": "Pièces en euro destinées à la circulation"
+    },
+    {
+      "id": "societe-c030",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la hausse générale des prix ?",
+      "answer": "inflation",
+      "accept": [],
+      "choices": [
+        "déflation",
+        "récession",
+        "dévaluation"
+      ],
+      "explanation": "Le contraire existe aussi : une baisse générale des prix s'appelle la déflation.",
+      "wikipedia": "Inflation"
+    },
+    {
+      "id": "societe-c031",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la situation où une seule entreprise contrôle tout un marché ?",
+      "answer": "monopole",
+      "accept": [],
+      "choices": [
+        "cartel",
+        "franchise",
+        "faillite"
+      ],
+      "explanation": "Le jeu Monopoly en tire son nom : pour gagner, il faut ruiner tous les autres joueurs.",
+      "wikipedia": "Monopole"
+    },
+    {
+      "id": "societe-c032",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on la part des bénéfices versée aux actionnaires ?",
+      "answer": "dividende",
+      "accept": [
+        "dividendes"
+      ],
+      "choices": [
+        "intérêt",
+        "commission",
+        "prime"
+      ],
+      "explanation": "Le mot vient du latin : il signifie « ce qui doit être divisé ».",
+      "wikipedia": "Dividende"
+    },
+    {
+      "id": "societe-c033",
+      "difficulty": 1,
+      "question": "Quel document un salarié reçoit-il chaque mois avec son salaire ?",
+      "answer": "fiche de paie",
+      "accept": [
+        "bulletin de paie",
+        "bulletin de salaire",
+        "fiche de paye",
+        "feuille de paie"
+      ],
+      "choices": [
+        "contrat de travail",
+        "avis d'imposition",
+        "relevé bancaire"
+      ],
+      "explanation": "Il est conseillé de conserver ses fiches de paie toute sa vie, pour faire valoir ses droits à la retraite.",
+      "wikipedia": "Bulletin de paie en France"
+    },
+    {
+      "id": "societe-c034",
+      "difficulty": 2,
+      "question": "Quel impôt est prélevé directement sur le salaire depuis 2019 ?",
+      "answer": "impôt sur le revenu",
+      "accept": [
+        "revenu",
+        "impôt sur les revenus"
+      ],
+      "choices": [
+        "TVA",
+        "taxe d'habitation",
+        "taxe foncière"
+      ],
+      "explanation": "Avant 2019, on payait l'impôt sur ses revenus de l'année précédente.",
+      "wikipedia": "Prélèvement à la source de l'impôt sur le revenu en France"
+    },
+    {
+      "id": "societe-c035",
+      "difficulty": 1,
+      "question": "Quelle banque a pour emblème un écureuil ?",
+      "answer": "Caisse d'Épargne",
+      "accept": [
+        "Caisse d'Epargne",
+        "Écureuil"
+      ],
+      "choices": [
+        "Crédit agricole",
+        "La Banque postale",
+        "Crédit mutuel"
+      ],
+      "explanation": "L'écureuil, qui fait des provisions de noisettes pour l'hiver, symbolise l'épargne.",
+      "wikipedia": "Caisse d'épargne (banque)"
+    },
+    {
+      "id": "societe-c036",
+      "difficulty": 2,
+      "question": "Quelle banque française est surnommée « la banque verte » ?",
+      "answer": "Crédit agricole",
+      "accept": [],
+      "choices": [
+        "Crédit mutuel",
+        "BNP Paribas",
+        "Société générale"
+      ],
+      "explanation": "Elle a été créée à la fin du XIXe siècle pour prêter de l'argent aux paysans.",
+      "wikipedia": "Crédit agricole"
+    },
+    {
+      "id": "societe-c037",
+      "difficulty": 2,
+      "question": "Que fabrique la Monnaie de Paris ?",
+      "answer": "pièces",
+      "accept": [
+        "pièces de monnaie",
+        "des pièces",
+        "monnaie"
+      ],
+      "choices": [
+        "billets",
+        "timbres",
+        "chéquiers"
+      ],
+      "explanation": "Fondée en 864, la Monnaie de Paris est la plus ancienne institution de France encore en activité.",
+      "wikipedia": "Monnaie de Paris"
+    },
+    {
+      "id": "societe-c038",
+      "difficulty": 1,
+      "question": "Combien de chiffres compte le code secret d'une carte bancaire ?",
+      "answer": "quatre",
+      "accept": [
+        "4"
+      ],
+      "choices": [
+        "trois",
+        "cinq",
+        "six"
+      ],
+      "explanation": "La carte à puce a été inventée en France dans les années 1970 par Roland Moreno.",
+      "wikipedia": "Carte de paiement"
+    },
+    {
+      "id": "societe-c039",
+      "difficulty": 1,
+      "question": "Quel objet, souvent en forme de cochon, sert à garder ses économies ?",
+      "answer": "tirelire",
+      "accept": [],
+      "choices": [
+        "coffre-fort",
+        "bourse",
+        "porte-monnaie"
+      ],
+      "explanation": "Le cochon est un symbole d'abondance : autrefois, en élever un assurait de la viande pour tout l'hiver.",
+      "wikipedia": "Tirelire"
+    },
+    {
+      "id": "societe-c040",
+      "difficulty": 1,
+      "question": "En quel métal sont les lingots gardés à Fort Knox ?",
+      "answer": "or",
+      "accept": [],
+      "choices": [
+        "argent",
+        "platine",
+        "bronze"
+      ],
+      "explanation": "Fort Knox, dans le Kentucky, abrite une grande partie des réserves d'or des États-Unis.",
+      "wikipedia": "Fort Knox"
+    },
+    {
+      "id": "societe-c041",
+      "difficulty": 1,
+      "question": "Dans quel pays sont fabriquées les montres Rolex ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Allemagne",
+        "France",
+        "Autriche"
+      ],
+      "explanation": "Rolex a pourtant été fondée à Londres, en 1905, avant de s'installer à Genève.",
+      "wikipedia": "Rolex"
+    },
+    {
+      "id": "societe-c042",
+      "difficulty": 2,
+      "question": "Combien de semaines de congés payés un salarié a-t-il par an en France ?",
+      "answer": "cinq",
+      "accept": [
+        "5"
+      ],
+      "choices": [
+        "quatre",
+        "six",
+        "trois"
+      ],
+      "explanation": "Les premiers congés payés, en 1936, duraient deux semaines.",
+      "wikipedia": "Congés payés en France"
+    },
+    {
+      "id": "societe-c043",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on l'arrêt collectif du travail pour protester ?",
+      "answer": "grève",
+      "accept": [],
+      "choices": [
+        "manifestation",
+        "boycott",
+        "pétition"
+      ],
+      "explanation": "Le mot vient de la place de Grève, à Paris, où les ouvriers sans travail attendaient l'embauche.",
+      "wikipedia": "Grève"
+    },
+    {
+      "id": "societe-c044",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on l'organisation qui défend les intérêts des salariés ?",
+      "answer": "syndicat",
+      "accept": [],
+      "choices": [
+        "patronat",
+        "comité",
+        "mutuelle"
+      ],
+      "explanation": "Les syndicats sont autorisés en France depuis 1884.",
+      "wikipedia": "Syndicat professionnel"
+    },
+    {
+      "id": "societe-c045",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la somme versée chaque mois au propriétaire de son logement ?",
+      "answer": "loyer",
+      "accept": [],
+      "choices": [
+        "caution",
+        "bail",
+        "charges"
+      ],
+      "explanation": "Le bail est le contrat signé entre le locataire et le propriétaire.",
+      "wikipedia": "Loyer"
+    },
+    {
+      "id": "societe-c046",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la petite somme laissée au serveur en plus de l'addition ?",
+      "answer": "pourboire",
+      "accept": [],
+      "choices": [
+        "acompte",
+        "arrhes",
+        "supplément"
+      ],
+      "explanation": "Comme son nom l'indique, cet argent était donné à l'origine « pour boire » un verre.",
+      "wikipedia": "Pourboire"
+    },
+    {
+      "id": "societe-c047",
+      "difficulty": 1,
+      "question": "En anglais, comment appelle-t-on une jeune entreprise innovante ?",
+      "answer": "start-up",
+      "accept": [
+        "startup",
+        "start up",
+        "jeune pousse"
+      ],
+      "choices": [
+        "pop-up",
+        "check-up",
+        "back-up"
+      ],
+      "explanation": "Une start-up valorisée plus d'un milliard de dollars est surnommée une « licorne ».",
+      "wikipedia": "Start-up"
+    },
+    {
+      "id": "societe-c048",
+      "difficulty": 1,
+      "question": "Quel mode de transport partagé propose BlaBlaCar ?",
+      "answer": "covoiturage",
+      "accept": [],
+      "choices": [
+        "autopartage",
+        "taxi",
+        "location de vélos"
+      ],
+      "explanation": "Sur le site, chacun indique s'il est plutôt « Bla », « BlaBla » ou « BlaBlaBla », selon son envie de discuter.",
+      "wikipedia": "BlaBlaCar"
+    },
+    {
+      "id": "societe-c049",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le médecin spécialiste des yeux ?",
+      "answer": "ophtalmologue",
+      "accept": [
+        "ophtalmologiste",
+        "ophtalmo"
+      ],
+      "choices": [
+        "opticien",
+        "orthoptiste",
+        "orthophoniste"
+      ],
+      "explanation": "L'opticien, lui, n'est pas médecin : il fabrique et vend les lunettes.",
+      "wikipedia": "Ophtalmologie"
+    },
+    {
+      "id": "societe-c050",
+      "difficulty": 1,
+      "question": "Quel métier exerce un « toubib » ?",
+      "answer": "médecin",
+      "accept": [
+        "docteur"
+      ],
+      "choices": [
+        "infirmier",
+        "pharmacien",
+        "dentiste"
+      ],
+      "explanation": "« Toubib » vient d'un mot arabe rapporté d'Algérie par les soldats français.",
+      "wikipedia": "Médecin"
+    },
+    {
+      "id": "societe-c051",
+      "difficulty": 1,
+      "question": "Quel professionnel consulte-t-on pour rééduquer un genou après une entorse ?",
+      "answer": "kinésithérapeute",
+      "accept": [
+        "kiné",
+        "masseur-kinésithérapeute",
+        "kinesitherapeute"
+      ],
+      "choices": [
+        "podologue",
+        "rhumatologue",
+        "pédicure"
+      ],
+      "explanation": "Le mot vient du grec et signifie « soigner par le mouvement ».",
+      "wikipedia": "Kinésithérapie"
+    },
+    {
+      "id": "societe-c052",
+      "difficulty": 2,
+      "question": "Quel artisan ferre les chevaux ?",
+      "answer": "maréchal-ferrant",
+      "accept": [
+        "maréchal ferrant",
+        "marechal-ferrant"
+      ],
+      "choices": [
+        "forgeron",
+        "palefrenier",
+        "sellier"
+      ],
+      "explanation": "Les sabots d'un cheval poussent comme des ongles : il faut changer ses fers toutes les six à huit semaines.",
+      "wikipedia": "Maréchal-ferrant"
+    },
+    {
+      "id": "societe-c053",
+      "difficulty": 2,
+      "question": "Au restaurant, quel professionnel conseille les clients sur le choix du vin ?",
+      "answer": "sommelier",
+      "accept": [
+        "sommelière"
+      ],
+      "choices": [
+        "œnologue",
+        "caviste",
+        "maître d'hôtel"
+      ],
+      "explanation": "Au Moyen Âge, le sommelier était chargé des bêtes de somme qui transportaient les bagages.",
+      "wikipedia": "Sommelier"
+    },
+    {
+      "id": "societe-c054",
+      "difficulty": 2,
+      "question": "Dans quel métier appelle-t-on « nez » un créateur ?",
+      "answer": "parfumeur",
+      "accept": [
+        "parfumerie",
+        "parfum"
+      ],
+      "choices": [
+        "œnologue",
+        "cuisinier",
+        "fleuriste"
+      ],
+      "explanation": "Un « nez » peut reconnaître et mémoriser plusieurs milliers d'odeurs.",
+      "wikipedia": "Parfumeur"
+    },
+    {
+      "id": "societe-c055",
+      "difficulty": 1,
+      "question": "Quel professionnel plaide au tribunal pour défendre son client ?",
+      "answer": "avocat",
+      "accept": [],
+      "choices": [
+        "juge",
+        "procureur",
+        "greffier"
+      ],
+      "explanation": "Les avocats portent une robe noire, héritée de l'époque où beaucoup étaient des hommes d'Église.",
+      "wikipedia": "Avocat (métier)"
+    },
+    {
+      "id": "societe-c056",
+      "difficulty": 2,
+      "question": "Quel artisan pose et répare les toits ?",
+      "answer": "couvreur",
+      "accept": [],
+      "choices": [
+        "charpentier",
+        "maçon",
+        "ramoneur"
+      ],
+      "explanation": "Le charpentier, lui, construit l'ossature en bois sur laquelle le couvreur pose les tuiles ou les ardoises.",
+      "wikipedia": "Couvreur"
+    },
+    {
+      "id": "societe-c057",
+      "difficulty": 1,
+      "question": "Quel couvre-chef blanc porte traditionnellement un chef cuisinier ?",
+      "answer": "toque",
+      "accept": [],
+      "choices": [
+        "béret",
+        "calot",
+        "casquette"
+      ],
+      "explanation": "La légende veut que les cent plis de la toque représentent cent façons de cuisiner un œuf.",
+      "wikipedia": "Toque"
+    },
+    {
+      "id": "societe-c058",
+      "difficulty": 2,
+      "question": "Quelle chaîne de télévision française a été privatisée en 1987 ?",
+      "answer": "TF1",
+      "accept": [],
+      "choices": [
+        "Antenne 2",
+        "France 3",
+        "M6"
+      ],
+      "explanation": "C'est le groupe de construction Bouygues qui a racheté la première chaîne.",
+      "wikipedia": "TF1"
+    },
+    {
+      "id": "societe-c059",
+      "difficulty": 2,
+      "question": "Que signifient les lettres « TF » de TF1 ?",
+      "answer": "télévision française",
+      "accept": [
+        "télévision française 1"
+      ],
+      "choices": [
+        "télé France",
+        "télédiffusion de France",
+        "télévision familiale"
+      ],
+      "explanation": "TF1 est l'héritière de la toute première chaîne de télévision française, née dans les années 1930.",
+      "wikipedia": "TF1"
+    },
+    {
+      "id": "societe-c060",
+      "difficulty": 3,
+      "question": "Que signifie le « M » de M6 ?",
+      "answer": "métropole",
+      "accept": [
+        "Métropole Télévision"
+      ],
+      "choices": [
+        "musique",
+        "média",
+        "magazine"
+      ],
+      "explanation": "À ses débuts en 1987, M6 diffusait énormément de clips musicaux.",
+      "wikipedia": "M6"
+    },
+    {
+      "id": "societe-c061",
+      "difficulty": 1,
+      "question": "Sous quel nom connaît-on aujourd'hui l'ancienne chaîne Antenne 2 ?",
+      "answer": "France 2",
+      "accept": [],
+      "choices": [
+        "France 3",
+        "France 5",
+        "TF1"
+      ],
+      "explanation": "Antenne 2 est devenue France 2 en 1992, en même temps que FR3 devenait France 3.",
+      "wikipedia": "France 2"
+    },
+    {
+      "id": "societe-c062",
+      "difficulty": 1,
+      "question": "Dans quel pays émet la BBC ?",
+      "answer": "Royaume-Uni",
+      "accept": [
+        "Angleterre",
+        "Grande-Bretagne"
+      ],
+      "choices": [
+        "États-Unis",
+        "Australie",
+        "Canada"
+      ],
+      "explanation": "Les Britanniques la surnomment affectueusement « Auntie » : tantine.",
+      "wikipedia": "BBC"
+    },
+    {
+      "id": "societe-c063",
+      "difficulty": 2,
+      "question": "Quelle chaîne américaine a été la première à diffuser de l'information 24 heures sur 24 ?",
+      "answer": "CNN",
+      "accept": [],
+      "choices": [
+        "Fox News",
+        "NBC",
+        "ABC"
+      ],
+      "explanation": "CNN a été lancée en 1980 à Atlanta, la ville du Coca-Cola.",
+      "wikipedia": "CNN"
+    },
+    {
+      "id": "societe-c064",
+      "difficulty": 1,
+      "question": "Quel est le grand quotidien sportif français ?",
+      "answer": "L'Équipe",
+      "accept": [
+        "Équipe",
+        "L'Equipe",
+        "Equipe"
+      ],
+      "choices": [
+        "France Football",
+        "Le Parisien",
+        "Midi olympique"
+      ],
+      "explanation": "Son ancêtre, le journal L'Auto, a créé le Tour de France en 1903.",
+      "wikipedia": "L'Équipe"
+    },
+    {
+      "id": "societe-c065",
+      "difficulty": 2,
+      "question": "Quel journal satirique paraît le mercredi avec un palmipède pour emblème ?",
+      "answer": "Le Canard enchaîné",
+      "accept": [
+        "Canard enchaîné",
+        "Canard enchaine",
+        "Le Canard"
+      ],
+      "choices": [
+        "Charlie Hebdo",
+        "Hara-Kiri",
+        "Le Gorafi"
+      ],
+      "explanation": "Le Canard enchaîné ne contient aucune publicité : il vit uniquement de ses ventes.",
+      "wikipedia": "Le Canard enchaîné"
+    },
+    {
+      "id": "societe-c066",
+      "difficulty": 1,
+      "question": "Quel hebdomadaire satirique a été visé par un attentat en janvier 2015 ?",
+      "answer": "Charlie Hebdo",
+      "accept": [
+        "Charlie"
+      ],
+      "choices": [
+        "Le Canard enchaîné",
+        "Le Monde",
+        "Libération"
+      ],
+      "explanation": "Son nom est un clin d'œil à Charlie Brown, le héros de la bande dessinée Peanuts.",
+      "wikipedia": "Charlie Hebdo"
+    },
+    {
+      "id": "societe-c067",
+      "difficulty": 3,
+      "question": "Quel quotidien français a été fondé en 1973 autour de Jean-Paul Sartre ?",
+      "answer": "Libération",
+      "accept": [
+        "Libé"
+      ],
+      "choices": [
+        "Le Monde",
+        "L'Humanité",
+        "Le Figaro"
+      ],
+      "explanation": "Ses lecteurs l'appellent simplement « Libé ».",
+      "wikipedia": "Libération (journal)"
+    },
+    {
+      "id": "societe-c068",
+      "difficulty": 2,
+      "question": "Quel quotidien français porte le nom d'un personnage de Beaumarchais ?",
+      "answer": "Le Figaro",
+      "accept": [
+        "Figaro"
+      ],
+      "choices": [
+        "Le Monde",
+        "Le Parisien",
+        "L'Aurore"
+      ],
+      "explanation": "Fondé en 1826, Le Figaro est le plus ancien quotidien français encore publié.",
+      "wikipedia": "Le Figaro"
+    },
+    {
+      "id": "societe-c069",
+      "difficulty": 2,
+      "question": "Quel grand quotidien français paraît l'après-midi, daté du lendemain ?",
+      "answer": "Le Monde",
+      "accept": [
+        "Monde"
+      ],
+      "choices": [
+        "Le Figaro",
+        "Libération",
+        "Les Échos"
+      ],
+      "explanation": "Le Monde a été fondé en 1944, à la Libération, par Hubert Beuve-Méry.",
+      "wikipedia": "Le Monde"
+    },
+    {
+      "id": "societe-c070",
+      "difficulty": 2,
+      "question": "Quel quotidien régional, basé à Rennes, est le plus vendu de France ?",
+      "answer": "Ouest-France",
+      "accept": [
+        "Ouest France"
+      ],
+      "choices": [
+        "Le Télégramme",
+        "Sud Ouest",
+        "La Voix du Nord"
+      ],
+      "explanation": "Ouest-France publie chaque jour plusieurs dizaines d'éditions locales différentes.",
+      "wikipedia": "Ouest-France"
+    },
+    {
+      "id": "societe-c071",
+      "difficulty": 3,
+      "question": "Quel journal américain a révélé le scandale du Watergate ?",
+      "answer": "Washington Post",
+      "accept": [
+        "The Washington Post"
+      ],
+      "choices": [
+        "New York Times",
+        "Wall Street Journal",
+        "USA Today"
+      ],
+      "explanation": "L'affaire a poussé le président Richard Nixon à démissionner en 1974.",
+      "wikipedia": "Scandale du Watergate"
+    },
+    {
+      "id": "societe-c072",
+      "difficulty": 2,
+      "question": "Quel magazine américain désigne chaque année sa « personnalité de l'année » ?",
+      "answer": "Time",
+      "accept": [
+        "Time Magazine"
+      ],
+      "choices": [
+        "Newsweek",
+        "Forbes",
+        "Life"
+      ],
+      "explanation": "En 2006, la personnalité de l'année était « You » : vous, les internautes.",
+      "wikipedia": "Time (magazine)"
+    },
+    {
+      "id": "societe-c073",
+      "difficulty": 2,
+      "question": "Quel magazine américain publie le classement des plus grandes fortunes du monde ?",
+      "answer": "Forbes",
+      "accept": [],
+      "choices": [
+        "Fortune",
+        "Time",
+        "Newsweek"
+      ],
+      "explanation": "Le magazine a été fondé en 1917 par Bertie Charles Forbes, un journaliste d'origine écossaise.",
+      "wikipedia": "Forbes"
+    },
+    {
+      "id": "societe-c074",
+      "difficulty": 2,
+      "question": "Quel magazine a eu pour devise « Le poids des mots, le choc des photos » ?",
+      "answer": "Paris Match",
+      "accept": [
+        "Match",
+        "Paris-Match"
+      ],
+      "choices": [
+        "VSD",
+        "Le Point",
+        "L'Express"
+      ],
+      "explanation": "Le magazine s'appelait à l'origine Match et ne parlait que de sport.",
+      "wikipedia": "Paris Match"
+    },
+    {
+      "id": "societe-c075",
+      "difficulty": 2,
+      "question": "Quel prix américain récompense chaque année les meilleurs journalistes ?",
+      "answer": "Pulitzer",
+      "accept": [
+        "prix Pulitzer"
+      ],
+      "choices": [
+        "Albert-Londres",
+        "Nobel",
+        "Goncourt"
+      ],
+      "explanation": "Joseph Pulitzer était un patron de presse américain né en Hongrie.",
+      "wikipedia": "Prix Pulitzer"
+    },
+    {
+      "id": "societe-c076",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la première page d'un journal ?",
+      "answer": "une",
+      "accept": [
+        "la une"
+      ],
+      "choices": [
+        "couverture",
+        "manchette",
+        "édito"
+      ],
+      "explanation": "D'où l'expression « faire la une » : être le sujet dont tout le monde parle.",
+      "wikipedia": "Une (journalisme)"
+    },
+    {
+      "id": "societe-c077",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on une information exclusive publiée avant tous les concurrents ?",
+      "answer": "scoop",
+      "accept": [
+        "exclusivité",
+        "exclu"
+      ],
+      "choices": [
+        "buzz",
+        "flash",
+        "dépêche"
+      ],
+      "explanation": "« Scoop » est un mot anglais qui désigne aussi une pelle ou une cuillère à glace.",
+      "wikipedia": "Scoop"
+    },
+    {
+      "id": "societe-c078",
+      "difficulty": 2,
+      "question": "Que signifie le « P » de l'AFP ?",
+      "answer": "presse",
+      "accept": [
+        "Agence France-Presse"
+      ],
+      "choices": [
+        "publique",
+        "Paris",
+        "publicité"
+      ],
+      "explanation": "L'Agence France-Presse fournit textes, photos et vidéos aux journaux du monde entier.",
+      "wikipedia": "Agence France-Presse"
+    },
+    {
+      "id": "societe-c079",
+      "difficulty": 2,
+      "question": "Que signifie le « L » de la radio RTL ?",
+      "answer": "Luxembourg",
+      "accept": [],
+      "choices": [
+        "Lyon",
+        "Liberté",
+        "Loisirs"
+      ],
+      "explanation": "Avant 1966, la station s'appelait tout simplement Radio Luxembourg.",
+      "wikipedia": "RTL"
+    },
+    {
+      "id": "societe-c080",
+      "difficulty": 2,
+      "question": "Quelle radio diffuse « Les Grosses Têtes » depuis 1977 ?",
+      "answer": "RTL",
+      "accept": [],
+      "choices": [
+        "Europe 1",
+        "France Inter",
+        "RMC"
+      ],
+      "explanation": "L'émission a été animée pendant près de quarante ans par Philippe Bouvard.",
+      "wikipedia": "Les Grosses Têtes"
+    },
+    {
+      "id": "societe-c081",
+      "difficulty": 1,
+      "question": "Quelle grande radio française porte le nom d'un continent ?",
+      "answer": "Europe 1",
+      "accept": [
+        "Europe n° 1",
+        "Europe"
+      ],
+      "choices": [
+        "RTL",
+        "France Inter",
+        "RMC"
+      ],
+      "explanation": "Fondée en 1955, la station émettait depuis la Sarre, en Allemagne.",
+      "wikipedia": "Europe 1"
+    },
+    {
+      "id": "societe-c082",
+      "difficulty": 1,
+      "question": "Quel mot entend-on en prononçant les trois lettres de la radio NRJ ?",
+      "answer": "énergie",
+      "accept": [
+        "energie"
+      ],
+      "choices": [
+        "synergie",
+        "orage",
+        "enjeu"
+      ],
+      "explanation": "NRJ est l'une des radios libres nées en 1981, quand la loi a autorisé les stations privées.",
+      "wikipedia": "NRJ"
+    },
+    {
+      "id": "societe-c083",
+      "difficulty": 2,
+      "question": "Quelle forme a la Maison de la Radio, à Paris ?",
+      "answer": "ronde",
+      "accept": [
+        "rond",
+        "cercle",
+        "circulaire"
+      ],
+      "choices": [
+        "carrée",
+        "triangulaire",
+        "ovale"
+      ],
+      "explanation": "On la surnomme « la Maison ronde » : son couloir circulaire fait plus de 500 mètres de tour.",
+      "wikipedia": "Maison de la Radio et de la Musique"
+    },
+    {
+      "id": "societe-c084",
+      "difficulty": 1,
+      "question": "Quelle entreprise possède YouTube, Gmail et Android ?",
+      "answer": "Google",
+      "accept": [
+        "Alphabet"
+      ],
+      "choices": [
+        "Microsoft",
+        "Apple",
+        "Amazon"
+      ],
+      "explanation": "Le nom Google vient de « gogol », un nombre qui s'écrit avec un 1 suivi de cent zéros.",
+      "wikipedia": "Google"
+    },
+    {
+      "id": "societe-c085",
+      "difficulty": 2,
+      "question": "Quelle application a pour logo un petit fantôme blanc sur fond jaune ?",
+      "answer": "Snapchat",
+      "accept": [
+        "Snap"
+      ],
+      "choices": [
+        "TikTok",
+        "WhatsApp",
+        "Telegram"
+      ],
+      "explanation": "Le fantôme rappelle que les messages disparaissent une fois regardés.",
+      "wikipedia": "Snapchat"
+    },
+    {
+      "id": "societe-c086",
+      "difficulty": 2,
+      "question": "Quel réseau social sert surtout à afficher son CV et à chercher un emploi ?",
+      "answer": "LinkedIn",
+      "accept": [
+        "Linkedin",
+        "Linked In"
+      ],
+      "choices": [
+        "Facebook",
+        "Instagram",
+        "Snapchat"
+      ],
+      "explanation": "LinkedIn appartient à Microsoft depuis 2016.",
+      "wikipedia": "LinkedIn"
+    },
+    {
+      "id": "societe-c087",
+      "difficulty": 2,
+      "question": "Quel nom portait l'opérateur Orange en France avant 2013 ?",
+      "answer": "France Télécom",
+      "accept": [
+        "France Telecom"
+      ],
+      "choices": [
+        "SFR",
+        "Wanadoo",
+        "PTT"
+      ],
+      "explanation": "La marque Orange vient du Royaume-Uni : France Télécom l'a rachetée en 2000.",
+      "wikipedia": "Orange (entreprise)"
+    },
+    {
+      "id": "societe-c088",
+      "difficulty": 1,
+      "question": "Quelle maison de luxe française a pour initiales LV ?",
+      "answer": "Louis Vuitton",
+      "accept": [
+        "Vuitton"
+      ],
+      "choices": [
+        "Lanvin",
+        "Longchamp",
+        "Lancel"
+      ],
+      "explanation": "Louis Vuitton a commencé comme fabricant de malles de voyage, à Paris, en 1854.",
+      "wikipedia": "Louis Vuitton (entreprise)"
+    },
+    {
+      "id": "societe-c089",
+      "difficulty": 1,
+      "question": "Quelle marque de cosmétiques a pour slogan « Parce que je le vaux bien » ?",
+      "answer": "L'Oréal",
+      "accept": [
+        "Oréal",
+        "L'Oreal",
+        "Loreal"
+      ],
+      "choices": [
+        "Nivea",
+        "Garnier",
+        "Dior"
+      ],
+      "explanation": "L'Oréal a été fondée en 1909 par un chimiste, Eugène Schueller, inventeur d'une teinture pour cheveux.",
+      "wikipedia": "L'Oréal"
+    },
+    {
+      "id": "societe-c090",
+      "difficulty": 1,
+      "question": "Quelle marque de café a pour slogan « What else ? » ?",
+      "answer": "Nespresso",
+      "accept": [],
+      "choices": [
+        "Carte Noire",
+        "Senseo",
+        "Lavazza"
+      ],
+      "explanation": "C'est l'acteur George Clooney qui prononce cette réplique dans les publicités depuis 2006.",
+      "wikipedia": "Nespresso"
+    },
+    {
+      "id": "societe-c091",
+      "difficulty": 1,
+      "question": "Quelle boisson « donne des ailes », selon son slogan ?",
+      "answer": "Red Bull",
+      "accept": [
+        "Redbull"
+      ],
+      "choices": [
+        "Monster",
+        "Coca-Cola",
+        "Orangina"
+      ],
+      "explanation": "Red Bull est une marque autrichienne inspirée d'une boisson thaïlandaise.",
+      "wikipedia": "Red Bull"
+    },
+    {
+      "id": "societe-c092",
+      "difficulty": 2,
+      "question": "Quelle enseigne d'électroménager promet « le contrat de confiance » ?",
+      "answer": "Darty",
+      "accept": [],
+      "choices": [
+        "Boulanger",
+        "Conforama",
+        "But"
+      ],
+      "explanation": "Darty a été fondée par trois frères, Natan, Marcel et Bernard Darty, en 1957.",
+      "wikipedia": "Darty"
+    },
+    {
+      "id": "societe-c093",
+      "difficulty": 2,
+      "question": "Quelle eau gazeuse avait pour slogan « c'est fou » ?",
+      "answer": "Perrier",
+      "accept": [],
+      "choices": [
+        "Badoit",
+        "Vichy",
+        "San Pellegrino"
+      ],
+      "explanation": "La source Perrier jaillit à Vergèze, dans le Gard.",
+      "wikipedia": "Perrier (eau minérale)"
+    },
+    {
+      "id": "societe-c094",
+      "difficulty": 1,
+      "question": "Quelle boisson à la pulpe d'orange faut-il secouer avant de boire ?",
+      "answer": "Orangina",
+      "accept": [],
+      "choices": [
+        "Fanta",
+        "Oasis",
+        "Schweppes"
+      ],
+      "explanation": "Orangina a été lancée à la foire de Marseille en 1936, et sa bouteille ronde imite la forme d'une orange.",
+      "wikipedia": "Orangina"
+    },
+    {
+      "id": "societe-c095",
+      "difficulty": 1,
+      "question": "Quelle marque complète le slogan « Des pâtes, oui, mais des… » ?",
+      "answer": "Panzani",
+      "accept": [],
+      "choices": [
+        "Barilla",
+        "Lustucru",
+        "Buitoni"
+      ],
+      "explanation": "Malgré son nom italien, Panzani est une marque française, née dans les Deux-Sèvres.",
+      "wikipedia": "Panzani"
+    },
+    {
+      "id": "societe-c096",
+      "difficulty": 1,
+      "question": "Complétez le slogan : « Haribo, c'est beau la vie, pour les grands et les… » ?",
+      "answer": "petits",
+      "accept": [],
+      "choices": [
+        "enfants",
+        "gourmands",
+        "parents"
+      ],
+      "explanation": "Haribo vient de Hans Riegel, le fondateur, et de Bonn, sa ville.",
+      "wikipedia": "Haribo"
+    },
+    {
+      "id": "societe-c097",
+      "difficulty": 1,
+      "question": "Quel personnage chauve et musclé est l'emblème d'un célèbre produit ménager ?",
+      "answer": "Monsieur Propre",
+      "accept": [
+        "M. Propre",
+        "Mr Propre",
+        "Mr. Propre"
+      ],
+      "choices": [
+        "Géant Vert",
+        "Père Dodu",
+        "Oncle Ben"
+      ],
+      "explanation": "Aux États-Unis, son pays d'origine, il s'appelle « Mr. Clean ».",
+      "wikipedia": "Monsieur Propre"
+    },
+    {
+      "id": "societe-c098",
+      "difficulty": 1,
+      "question": "Quel capitaine barbu vend des poissons panés ?",
+      "answer": "Capitaine Igloo",
+      "accept": [
+        "Igloo",
+        "Captain Iglo"
+      ],
+      "choices": [
+        "Capitaine Haddock",
+        "Capitaine Crochet",
+        "Capitaine Cook"
+      ],
+      "explanation": "Les bâtonnets de poisson pané ont été lancés au Royaume-Uni dans les années 1950.",
+      "wikipedia": "Iglo"
+    },
+    {
+      "id": "societe-c099",
+      "difficulty": 1,
+      "question": "Quelle marque suisse vend un chocolat en forme de triangles ?",
+      "answer": "Toblerone",
+      "accept": [],
+      "choices": [
+        "Lindt",
+        "Milka",
+        "Suchard"
+      ],
+      "explanation": "Toblerone mêle le nom de son créateur, Theodor Tobler, et « torrone », le nougat italien.",
+      "wikipedia": "Toblerone"
+    },
+    {
+      "id": "societe-c100",
+      "difficulty": 3,
+      "question": "Quelle marque de yaourts tient son nom du surnom du fils de son fondateur, Daniel ?",
+      "answer": "Danone",
+      "accept": [],
+      "choices": [
+        "Yoplait",
+        "Gervais",
+        "Chambourcy"
+      ],
+      "explanation": "Les premiers yaourts Danone, à Barcelone en 1919, étaient vendus en pharmacie.",
+      "wikipedia": "Danone"
+    },
+    {
+      "id": "societe-c101",
+      "difficulty": 2,
+      "question": "Quelle enseigne américaine de cafés a pour logo une sirène verte ?",
+      "answer": "Starbucks",
+      "accept": [],
+      "choices": [
+        "Subway",
+        "Nespresso",
+        "Costa"
+      ],
+      "explanation": "Starbuck est le nom d'un personnage du roman Moby Dick.",
+      "wikipedia": "Starbucks"
+    },
+    {
+      "id": "societe-c102",
+      "difficulty": 2,
+      "question": "De quel pays vient l'enseigne de vêtements Zara ?",
+      "answer": "Espagne",
+      "accept": [],
+      "choices": [
+        "Italie",
+        "Portugal",
+        "France"
+      ],
+      "explanation": "Le premier magasin Zara a ouvert en 1975 à La Corogne, en Galice.",
+      "wikipedia": "Zara (enseigne)"
+    },
+    {
+      "id": "societe-c103",
+      "difficulty": 1,
+      "question": "Quel titre de paiement, fourni par l'employeur, sert à régler son déjeuner ?",
+      "answer": "ticket-restaurant",
+      "accept": [
+        "titre-restaurant",
+        "ticket resto",
+        "ticket restaurant",
+        "titre restaurant",
+        "chèque déjeuner",
+        "ticket repas"
+      ],
+      "choices": [
+        "chèque-vacances",
+        "bon d'achat",
+        "chèque-cadeau"
+      ],
+      "explanation": "L'employeur paie en général la moitié de la valeur du ticket, et le salarié l'autre moitié.",
+      "wikipedia": "Titre-restaurant"
+    },
+    {
+      "id": "societe-c104",
+      "difficulty": 1,
+      "question": "Dans quel pays est née la marque de voitures Fiat ?",
+      "answer": "Italie",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "France",
+        "Allemagne"
+      ],
+      "explanation": "Fiat est un sigle : le « T » final désigne Turin, la ville où la marque est née en 1899.",
+      "wikipedia": "Fiat"
+    },
+    {
+      "id": "societe-c105",
+      "difficulty": 2,
+      "question": "Quelle marque de voitures roumaine appartient à Renault ?",
+      "answer": "Dacia",
+      "accept": [],
+      "choices": [
+        "Skoda",
+        "Lada",
+        "Seat"
+      ],
+      "explanation": "La Dacie est le nom que portait la région de la Roumanie dans l'Antiquité.",
+      "wikipedia": "Dacia (automobile)"
+    },
+    {
+      "id": "societe-c106",
+      "difficulty": 2,
+      "question": "Quelle enseigne française d'articles de sport est née près de Lille en 1976 ?",
+      "answer": "Decathlon",
+      "accept": [
+        "Décathlon"
+      ],
+      "choices": [
+        "Intersport",
+        "Go Sport",
+        "Sport 2000"
+      ],
+      "explanation": "Le décathlon est une épreuve d'athlétisme qui réunit dix disciplines.",
+      "wikipedia": "Decathlon (entreprise)"
+    },
+    {
+      "id": "societe-c107",
+      "difficulty": 1,
+      "question": "De quelle couleur est la tête de La vache qui rit ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "violette",
+        "noire",
+        "blanche"
+      ],
+      "explanation": "La vache qui rit porte en boucles d'oreilles des boîtes de fromage… sur lesquelles on la voit de nouveau.",
+      "wikipedia": "La vache qui rit"
+    },
+    {
+      "id": "societe-c108",
+      "difficulty": 1,
+      "question": "Quel hebdomadaire pour enfants a pour héros une célèbre souris de Disney ?",
+      "answer": "Le Journal de Mickey",
+      "accept": [
+        "Journal de Mickey",
+        "Mickey"
+      ],
+      "choices": [
+        "Picsou Magazine",
+        "Pif Gadget",
+        "Spirou"
+      ],
+      "explanation": "Le Journal de Mickey paraît en France depuis 1934.",
+      "wikipedia": "Le Journal de Mickey"
+    },
+    {
+      "id": "societe-c109",
+      "difficulty": 2,
+      "question": "Quel artisan travaille dans un fournil ?",
+      "answer": "boulanger",
+      "accept": [
+        "boulangère"
+      ],
+      "choices": [
+        "pâtissier",
+        "forgeron",
+        "potier"
+      ],
+      "explanation": "Le fournil est la pièce où se trouve le four et où l'on pétrit la pâte.",
+      "wikipedia": "Boulanger"
+    },
+    {
+      "id": "societe-c110",
+      "difficulty": 1,
+      "question": "Quel moyen de paiement en papier faut-il remplir et signer ?",
+      "answer": "chèque",
+      "accept": [
+        "cheque"
+      ],
+      "choices": [
+        "billet",
+        "virement",
+        "facture"
+      ],
+      "explanation": "En France, un chèque peut être encaissé pendant un an et huit jours.",
+      "wikipedia": "Chèque"
+    }
+  ]
+}

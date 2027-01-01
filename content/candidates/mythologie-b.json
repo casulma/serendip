@@ -1,0 +1,1764 @@
+{
+  "category": "mythologie",
+  "questions": [
+    {
+      "id": "mythologie-b001",
+      "difficulty": 1,
+      "question": "Quel fruit Adam et Ève croquent-ils, selon la tradition populaire ?",
+      "answer": "pomme",
+      "accept": [],
+      "choices": [
+        "figue",
+        "raisin",
+        "poire"
+      ],
+      "explanation": "La Bible parle seulement d'un « fruit » : la pomme s'est imposée plus tard dans les tableaux et les esprits.",
+      "wikipedia": "Fruit défendu"
+    },
+    {
+      "id": "mythologie-b002",
+      "difficulty": 1,
+      "question": "Comment s'appelle le jardin où vivaient Adam et Ève ?",
+      "answer": "Éden",
+      "accept": [
+        "jardin d'Éden",
+        "paradis",
+        "paradis terrestre"
+      ],
+      "choices": [
+        "Gethsémani",
+        "Canaan",
+        "Babylone"
+      ],
+      "explanation": "Selon la Genèse, quatre fleuves sortaient de ce jardin, dont le Tigre et l'Euphrate.",
+      "wikipedia": "Éden"
+    },
+    {
+      "id": "mythologie-b003",
+      "difficulty": 2,
+      "question": "De quelle partie du corps d'Adam Ève est-elle tirée, selon la Bible ?",
+      "answer": "côte",
+      "accept": [
+        "une côte",
+        "côtes"
+      ],
+      "choices": [
+        "cœur",
+        "main",
+        "épaule"
+      ],
+      "explanation": "Dieu plonge Adam dans un profond sommeil avant de lui prendre une côte.",
+      "wikipedia": "Ève"
+    },
+    {
+      "id": "mythologie-b004",
+      "difficulty": 2,
+      "question": "Qui tue son frère Abel dans la Bible ?",
+      "answer": "Caïn",
+      "accept": [],
+      "choices": [
+        "Ésaü",
+        "Jacob",
+        "Seth"
+      ],
+      "explanation": "Caïn était cultivateur et Abel berger : c'est la jalousie qui pousse l'aîné au tout premier meurtre de la Bible.",
+      "wikipedia": "Caïn"
+    },
+    {
+      "id": "mythologie-b005",
+      "difficulty": 1,
+      "question": "Quel personnage de la Bible construit une arche pour échapper au Déluge ?",
+      "answer": "Noé",
+      "accept": [],
+      "choices": [
+        "Moïse",
+        "Abraham",
+        "Jonas"
+      ],
+      "explanation": "Dans la Bible, Noé est aussi le premier homme à planter une vigne… et à s'enivrer.",
+      "wikipedia": "Noé (patriarche)"
+    },
+    {
+      "id": "mythologie-b006",
+      "difficulty": 1,
+      "question": "Combien d'animaux de chaque espèce Noé embarque-t-il dans son arche ?",
+      "answer": "deux",
+      "accept": [
+        "2",
+        "un couple",
+        "couple",
+        "une paire"
+      ],
+      "choices": [
+        "trois",
+        "quatre",
+        "dix"
+      ],
+      "explanation": "Un mâle et une femelle de chaque espèce, pour repeupler la Terre après le Déluge.",
+      "wikipedia": "Arche de Noé"
+    },
+    {
+      "id": "mythologie-b007",
+      "difficulty": 2,
+      "question": "Quel phénomène du ciel apparaît après le Déluge en signe d'alliance ?",
+      "answer": "arc-en-ciel",
+      "accept": [
+        "arc en ciel"
+      ],
+      "choices": [
+        "éclipse",
+        "comète",
+        "étoile filante"
+      ],
+      "explanation": "Dans la Genèse, l'arc-en-ciel est la promesse de Dieu de ne plus jamais noyer la Terre.",
+      "wikipedia": "Arc-en-ciel"
+    },
+    {
+      "id": "mythologie-b008",
+      "difficulty": 2,
+      "question": "Quelle tour les hommes voulaient-ils élever jusqu'au ciel dans la Bible ?",
+      "answer": "Babel",
+      "accept": [
+        "tour de Babel"
+      ],
+      "choices": [
+        "Jéricho",
+        "Sodome",
+        "Ninive"
+      ],
+      "explanation": "Pour les arrêter, Dieu brouille leur langue : c'est l'origine légendaire de la diversité des langues.",
+      "wikipedia": "Tour de Babel"
+    },
+    {
+      "id": "mythologie-b009",
+      "difficulty": 3,
+      "question": "Quel patriarche accepte de sacrifier son fils Isaac ?",
+      "answer": "Abraham",
+      "accept": [],
+      "choices": [
+        "Moïse",
+        "Jacob",
+        "Noé"
+      ],
+      "explanation": "Un ange arrête son bras au dernier moment, et un bélier est sacrifié à la place de l'enfant.",
+      "wikipedia": "Abraham"
+    },
+    {
+      "id": "mythologie-b010",
+      "difficulty": 1,
+      "question": "Quel prophète ouvre la mer Rouge en deux pour faire passer son peuple ?",
+      "answer": "Moïse",
+      "accept": [],
+      "choices": [
+        "Abraham",
+        "Noé",
+        "Élie"
+      ],
+      "explanation": "Son nom signifierait « tiré des eaux » : bébé, il avait été recueilli par la fille de Pharaon.",
+      "wikipedia": "Moïse"
+    },
+    {
+      "id": "mythologie-b011",
+      "difficulty": 1,
+      "question": "Combien de commandements Moïse reçoit-il sur le mont Sinaï ?",
+      "answer": "10",
+      "accept": [
+        "dix"
+      ],
+      "choices": [
+        "12",
+        "7",
+        "40"
+      ],
+      "explanation": "Ils étaient gravés sur deux tables de pierre, que l'on appelle les Tables de la Loi.",
+      "wikipedia": "Décalogue"
+    },
+    {
+      "id": "mythologie-b012",
+      "difficulty": 2,
+      "question": "Sur quel fleuve le bébé Moïse est-il déposé dans un panier ?",
+      "answer": "Nil",
+      "accept": [],
+      "choices": [
+        "Jourdain",
+        "Euphrate",
+        "Tigre"
+      ],
+      "explanation": "C'est la fille de Pharaon elle-même qui trouve le panier et adopte l'enfant.",
+      "wikipedia": "Moïse"
+    },
+    {
+      "id": "mythologie-b013",
+      "difficulty": 2,
+      "question": "En quel métal est le veau que les Hébreux adorent dans le désert ?",
+      "answer": "or",
+      "accept": [],
+      "choices": [
+        "argent",
+        "bronze",
+        "fer"
+      ],
+      "explanation": "En le découvrant, Moïse, furieux, brise les Tables de la Loi.",
+      "wikipedia": "Veau d'or"
+    },
+    {
+      "id": "mythologie-b014",
+      "difficulty": 3,
+      "question": "Quelle ville voit ses murailles s'écrouler au son des trompettes dans la Bible ?",
+      "answer": "Jéricho",
+      "accept": [],
+      "choices": [
+        "Babylone",
+        "Jérusalem",
+        "Troie"
+      ],
+      "explanation": "Jéricho est considérée comme l'une des plus anciennes villes du monde.",
+      "wikipedia": "Jéricho"
+    },
+    {
+      "id": "mythologie-b015",
+      "difficulty": 1,
+      "question": "Quel jeune berger terrasse le géant Goliath avec une fronde ?",
+      "answer": "David",
+      "accept": [],
+      "choices": [
+        "Samson",
+        "Salomon",
+        "Josué"
+      ],
+      "explanation": "Le petit berger deviendra roi d'Israël.",
+      "wikipedia": "David (roi d'Israël)"
+    },
+    {
+      "id": "mythologie-b016",
+      "difficulty": 2,
+      "question": "Quel héros de la Bible perd sa force quand on lui coupe les cheveux ?",
+      "answer": "Samson",
+      "accept": [],
+      "choices": [
+        "Goliath",
+        "David",
+        "Salomon"
+      ],
+      "explanation": "C'est Dalila qui découvre son secret et le livre à ses ennemis, les Philistins.",
+      "wikipedia": "Samson"
+    },
+    {
+      "id": "mythologie-b017",
+      "difficulty": 2,
+      "question": "Quel roi de la Bible est resté célèbre pour sa sagesse ?",
+      "answer": "Salomon",
+      "accept": [],
+      "choices": [
+        "David",
+        "Hérode",
+        "Saül"
+      ],
+      "explanation": "Pour départager deux femmes qui se disputaient un bébé, il proposa de le couper en deux : la vraie mère se trahit en refusant.",
+      "wikipedia": "Salomon (roi d'Israël)"
+    },
+    {
+      "id": "mythologie-b018",
+      "difficulty": 2,
+      "question": "Quel prophète passe trois jours dans le ventre d'un gros poisson ?",
+      "answer": "Jonas",
+      "accept": [],
+      "choices": [
+        "Noé",
+        "Daniel",
+        "Job"
+      ],
+      "explanation": "La Bible parle d'un « grand poisson » : la tradition en a fait une baleine.",
+      "wikipedia": "Jonas"
+    },
+    {
+      "id": "mythologie-b019",
+      "difficulty": 3,
+      "question": "Dans la fosse de quels animaux le prophète Daniel est-il jeté ?",
+      "answer": "lions",
+      "accept": [
+        "lion",
+        "aux lions"
+      ],
+      "choices": [
+        "serpents",
+        "ours",
+        "loups"
+      ],
+      "explanation": "Le roi le retrouve sain et sauf : un ange aurait fermé la gueule des lions.",
+      "wikipedia": "Daniel (prophète)"
+    },
+    {
+      "id": "mythologie-b020",
+      "difficulty": 3,
+      "question": "Complétez l'expression tirée de la Bible : « pauvre comme… » ?",
+      "answer": "Job",
+      "accept": [],
+      "choices": [
+        "Lazare",
+        "Jonas",
+        "Jérémie"
+      ],
+      "explanation": "Riche et heureux, Job perd tout, biens, enfants et santé, sans jamais renier sa foi.",
+      "wikipedia": "Job (Bible)"
+    },
+    {
+      "id": "mythologie-b021",
+      "difficulty": 2,
+      "question": "Quel est le premier livre de la Bible ?",
+      "answer": "Genèse",
+      "accept": [
+        "la Genèse"
+      ],
+      "choices": [
+        "Exode",
+        "Apocalypse",
+        "Psaumes"
+      ],
+      "explanation": "Il s'ouvre sur les mots « Au commencement ».",
+      "wikipedia": "Livre de la Genèse"
+    },
+    {
+      "id": "mythologie-b022",
+      "difficulty": 2,
+      "question": "Quel est le dernier livre de la Bible ?",
+      "answer": "Apocalypse",
+      "accept": [
+        "l'Apocalypse"
+      ],
+      "choices": [
+        "Genèse",
+        "Exode",
+        "Actes des Apôtres"
+      ],
+      "explanation": "Le mot grec « apocalypse » ne veut pas dire catastrophe, mais « révélation ».",
+      "wikipedia": "Apocalypse"
+    },
+    {
+      "id": "mythologie-b023",
+      "difficulty": 1,
+      "question": "Dans quelle ville Jésus est-il né ?",
+      "answer": "Bethléem",
+      "accept": [
+        "Bethléhem"
+      ],
+      "choices": [
+        "Nazareth",
+        "Jérusalem",
+        "Jéricho"
+      ],
+      "explanation": "Le nom de Bethléem signifie « maison du pain » en hébreu.",
+      "wikipedia": "Bethléem"
+    },
+    {
+      "id": "mythologie-b024",
+      "difficulty": 2,
+      "question": "Dans quelle ville de Galilée Jésus a-t-il grandi ?",
+      "answer": "Nazareth",
+      "accept": [],
+      "choices": [
+        "Bethléem",
+        "Jérusalem",
+        "Jéricho"
+      ],
+      "explanation": "C'est pourquoi on appelle Jésus « le Nazaréen ».",
+      "wikipedia": "Nazareth"
+    },
+    {
+      "id": "mythologie-b025",
+      "difficulty": 1,
+      "question": "Comment s'appelle la mère de Jésus ?",
+      "answer": "Marie",
+      "accept": [
+        "la Vierge Marie",
+        "Vierge Marie"
+      ],
+      "choices": [
+        "Anne",
+        "Élisabeth",
+        "Marthe"
+      ],
+      "explanation": "Marie est aussi très respectée dans l'islam : une sourate entière du Coran porte son nom.",
+      "wikipedia": "Marie (mère de Jésus)"
+    },
+    {
+      "id": "mythologie-b026",
+      "difficulty": 1,
+      "question": "Quel métier exerce Joseph, l'époux de Marie ?",
+      "answer": "charpentier",
+      "accept": [
+        "menuisier"
+      ],
+      "choices": [
+        "berger",
+        "pêcheur",
+        "forgeron"
+      ],
+      "explanation": "Joseph est devenu tout naturellement le saint patron des charpentiers et des travailleurs.",
+      "wikipedia": "Joseph (Nouveau Testament)"
+    },
+    {
+      "id": "mythologie-b027",
+      "difficulty": 2,
+      "question": "Quel ange annonce à Marie qu'elle attend un enfant ?",
+      "answer": "Gabriel",
+      "accept": [
+        "archange Gabriel"
+      ],
+      "choices": [
+        "Michel",
+        "Raphaël",
+        "Daniel"
+      ],
+      "explanation": "Cette scène, l'Annonciation, est l'une des plus peintes de toute l'histoire de l'art.",
+      "wikipedia": "Gabriel (archange)"
+    },
+    {
+      "id": "mythologie-b028",
+      "difficulty": 1,
+      "question": "Quel animal réchauffe l'enfant Jésus dans la crèche, aux côtés du bœuf ?",
+      "answer": "âne",
+      "accept": [
+        "ane"
+      ],
+      "choices": [
+        "mouton",
+        "chameau",
+        "cheval"
+      ],
+      "explanation": "Ni l'âne ni le bœuf ne figurent dans les Évangiles : la tradition les a ajoutés plus tard.",
+      "wikipedia": "Crèche de Noël"
+    },
+    {
+      "id": "mythologie-b029",
+      "difficulty": 1,
+      "question": "Combien de Rois mages viennent adorer l'enfant Jésus, selon la tradition ?",
+      "answer": "3",
+      "accept": [
+        "trois"
+      ],
+      "choices": [
+        "4",
+        "2",
+        "12"
+      ],
+      "explanation": "Ils apportent trois cadeaux : de l'or, de l'encens et de la myrrhe.",
+      "wikipedia": "Rois mages"
+    },
+    {
+      "id": "mythologie-b030",
+      "difficulty": 2,
+      "question": "Quel Roi mage complète le trio formé par Gaspard et Melchior ?",
+      "answer": "Balthazar",
+      "accept": [
+        "Balthasar"
+      ],
+      "choices": [
+        "Barnabé",
+        "Barthélemy",
+        "Salomon"
+      ],
+      "explanation": "Son nom désigne aussi une très grosse bouteille de champagne, de 12 litres.",
+      "wikipedia": "Rois mages"
+    },
+    {
+      "id": "mythologie-b031",
+      "difficulty": 3,
+      "question": "Quel roi ordonne le massacre des nouveau-nés de Bethléem ?",
+      "answer": "Hérode",
+      "accept": [],
+      "choices": [
+        "Ponce Pilate",
+        "Néron",
+        "Nabuchodonosor"
+      ],
+      "explanation": "Cet épisode s'appelle le massacre des Innocents.",
+      "wikipedia": "Massacre des Innocents"
+    },
+    {
+      "id": "mythologie-b032",
+      "difficulty": 2,
+      "question": "Dans quel fleuve Jésus est-il baptisé ?",
+      "answer": "Jourdain",
+      "accept": [
+        "le Jourdain"
+      ],
+      "choices": [
+        "Nil",
+        "Euphrate",
+        "Tibre"
+      ],
+      "explanation": "Le Jourdain se jette dans la mer Morte.",
+      "wikipedia": "Jourdain"
+    },
+    {
+      "id": "mythologie-b033",
+      "difficulty": 2,
+      "question": "Qui baptise Jésus dans les Évangiles ?",
+      "answer": "Jean-Baptiste",
+      "accept": [
+        "Jean le Baptiste",
+        "saint Jean-Baptiste",
+        "Jean Baptiste",
+        "Jean"
+      ],
+      "choices": [
+        "Pierre",
+        "Paul",
+        "Moïse"
+      ],
+      "explanation": "Les feux de la Saint-Jean, le 24 juin, fêtent sa naissance.",
+      "wikipedia": "Jean le Baptiste"
+    },
+    {
+      "id": "mythologie-b034",
+      "difficulty": 1,
+      "question": "Combien d'apôtres entourent Jésus ?",
+      "answer": "12",
+      "accept": [
+        "douze"
+      ],
+      "choices": [
+        "10",
+        "7",
+        "13"
+      ],
+      "explanation": "Après la trahison de Judas, un nouvel apôtre, Matthias, est choisi pour revenir à douze.",
+      "wikipedia": "Apôtre"
+    },
+    {
+      "id": "mythologie-b035",
+      "difficulty": 1,
+      "question": "En quoi Jésus change-t-il l'eau aux noces de Cana ?",
+      "answer": "vin",
+      "accept": [
+        "en vin",
+        "du vin"
+      ],
+      "choices": [
+        "lait",
+        "huile",
+        "miel"
+      ],
+      "explanation": "C'est le tout premier miracle de Jésus dans l'Évangile de Jean.",
+      "wikipedia": "Noces de Cana"
+    },
+    {
+      "id": "mythologie-b036",
+      "difficulty": 1,
+      "question": "Quel aliment Jésus multiplie-t-il avec les poissons pour nourrir la foule ?",
+      "answer": "pain",
+      "accept": [
+        "pains",
+        "du pain",
+        "les pains"
+      ],
+      "choices": [
+        "figues",
+        "olives",
+        "œufs"
+      ],
+      "explanation": "Avec cinq pains et deux poissons, il aurait nourri cinq mille hommes.",
+      "wikipedia": "Multiplication des pains"
+    },
+    {
+      "id": "mythologie-b037",
+      "difficulty": 1,
+      "question": "Sur quoi Jésus marche-t-il pour rejoindre ses disciples en barque ?",
+      "answer": "eau",
+      "accept": [
+        "l'eau",
+        "les eaux",
+        "sur l'eau",
+        "mer",
+        "lac"
+      ],
+      "choices": [
+        "braises",
+        "nuages",
+        "sable"
+      ],
+      "explanation": "Pierre essaie de le rejoindre, mais prend peur et commence à couler.",
+      "wikipedia": "Marche sur les eaux"
+    },
+    {
+      "id": "mythologie-b038",
+      "difficulty": 3,
+      "question": "Quel ami Jésus ramène-t-il à la vie dans les Évangiles ?",
+      "answer": "Lazare",
+      "accept": [],
+      "choices": [
+        "Barabbas",
+        "Zachée",
+        "Matthieu"
+      ],
+      "explanation": "Lazare était mort depuis quatre jours.",
+      "wikipedia": "Lazare de Béthanie"
+    },
+    {
+      "id": "mythologie-b039",
+      "difficulty": 2,
+      "question": "Quel apôtre renie Jésus trois fois avant le chant du coq ?",
+      "answer": "Pierre",
+      "accept": [
+        "saint Pierre",
+        "Simon-Pierre"
+      ],
+      "choices": [
+        "Judas",
+        "Thomas",
+        "Jean"
+      ],
+      "explanation": "Pierre avait pourtant juré qu'il ne l'abandonnerait jamais.",
+      "wikipedia": "Reniement de Pierre"
+    },
+    {
+      "id": "mythologie-b040",
+      "difficulty": 1,
+      "question": "Quel saint tient les clés du paradis ?",
+      "answer": "Pierre",
+      "accept": [
+        "saint Pierre"
+      ],
+      "choices": [
+        "Paul",
+        "Michel",
+        "Jean"
+      ],
+      "explanation": "Les deux clés de saint Pierre figurent sur les armoiries du Vatican.",
+      "wikipedia": "Pierre (apôtre)"
+    },
+    {
+      "id": "mythologie-b041",
+      "difficulty": 2,
+      "question": "Quel apôtre ne croit que ce qu'il voit ?",
+      "answer": "Thomas",
+      "accept": [
+        "saint Thomas"
+      ],
+      "choices": [
+        "Pierre",
+        "Judas",
+        "Matthieu"
+      ],
+      "explanation": "Il refusait de croire à la résurrection de Jésus avant d'avoir touché ses plaies.",
+      "wikipedia": "Thomas (apôtre)"
+    },
+    {
+      "id": "mythologie-b042",
+      "difficulty": 3,
+      "question": "Combien de pièces d'argent Judas reçoit-il pour trahir Jésus ?",
+      "answer": "30",
+      "accept": [
+        "trente"
+      ],
+      "choices": [
+        "12",
+        "40",
+        "100"
+      ],
+      "explanation": "On parle encore des « trente deniers » de Judas pour désigner le prix d'une trahison.",
+      "wikipedia": "Judas Iscariote"
+    },
+    {
+      "id": "mythologie-b043",
+      "difficulty": 1,
+      "question": "De quoi est faite la couronne posée sur la tête de Jésus avant sa mort ?",
+      "answer": "épines",
+      "accept": [
+        "d'épines",
+        "épine"
+      ],
+      "choices": [
+        "laurier",
+        "or",
+        "olivier"
+      ],
+      "explanation": "La relique de la couronne d'épines, achetée par Saint Louis, est conservée à Notre-Dame de Paris.",
+      "wikipedia": "Sainte Couronne"
+    },
+    {
+      "id": "mythologie-b044",
+      "difficulty": 1,
+      "question": "Quel instrument de supplice est devenu le symbole des chrétiens ?",
+      "answer": "croix",
+      "accept": [
+        "la croix",
+        "crucifix"
+      ],
+      "choices": [
+        "bûcher",
+        "roue",
+        "potence"
+      ],
+      "explanation": "Les premiers chrétiens utilisaient aussi un autre signe de reconnaissance : le poisson.",
+      "wikipedia": "Croix (christianisme)"
+    },
+    {
+      "id": "mythologie-b045",
+      "difficulty": 3,
+      "question": "Quelle inscription de quatre lettres surmonte la croix de Jésus ?",
+      "answer": "INRI",
+      "accept": [
+        "I.N.R.I."
+      ],
+      "choices": [
+        "SPQR",
+        "AMEN",
+        "IHS"
+      ],
+      "explanation": "Ce sont les initiales latines de « Jésus de Nazareth, roi des Juifs ».",
+      "wikipedia": "Titulus Crucis"
+    },
+    {
+      "id": "mythologie-b046",
+      "difficulty": 2,
+      "question": "À quel âge Jésus meurt-il, selon la tradition ?",
+      "answer": "33 ans",
+      "accept": [
+        "33",
+        "trente-trois",
+        "trente-trois ans"
+      ],
+      "choices": [
+        "30 ans",
+        "40 ans",
+        "27 ans"
+      ],
+      "explanation": "Selon les Évangiles, il aurait commencé à prêcher vers l'âge de trente ans.",
+      "wikipedia": "Jésus de Nazareth"
+    },
+    {
+      "id": "mythologie-b047",
+      "difficulty": 2,
+      "question": "Quel évangéliste complète le quatuor formé par Matthieu, Marc et Luc ?",
+      "answer": "Jean",
+      "accept": [
+        "saint Jean"
+      ],
+      "choices": [
+        "Pierre",
+        "Paul",
+        "Thomas"
+      ],
+      "explanation": "Chaque évangéliste a son symbole : celui de Jean est l'aigle.",
+      "wikipedia": "Jean (apôtre)"
+    },
+    {
+      "id": "mythologie-b048",
+      "difficulty": 3,
+      "question": "Sur le chemin de quelle ville saint Paul se convertit-il ?",
+      "answer": "Damas",
+      "accept": [],
+      "choices": [
+        "Jérusalem",
+        "Rome",
+        "Athènes"
+      ],
+      "explanation": "« Trouver son chemin de Damas », c'est changer brusquement de convictions.",
+      "wikipedia": "Conversion de Paul"
+    },
+    {
+      "id": "mythologie-b049",
+      "difficulty": 1,
+      "question": "Quelle fête chrétienne célèbre la naissance de Jésus ?",
+      "answer": "Noël",
+      "accept": [],
+      "choices": [
+        "Pâques",
+        "Épiphanie",
+        "Toussaint"
+      ],
+      "explanation": "La date du 25 décembre n'est pas dans la Bible : elle a été fixée à Rome au IVe siècle.",
+      "wikipedia": "Noël"
+    },
+    {
+      "id": "mythologie-b050",
+      "difficulty": 1,
+      "question": "Quelle fête chrétienne célèbre la résurrection de Jésus ?",
+      "answer": "Pâques",
+      "accept": [],
+      "choices": [
+        "Ascension",
+        "Pentecôte",
+        "Noël"
+      ],
+      "explanation": "Sa date change chaque année, car elle dépend de la pleine lune de printemps.",
+      "wikipedia": "Pâques"
+    },
+    {
+      "id": "mythologie-b051",
+      "difficulty": 1,
+      "question": "Que cherchent les enfants dans le jardin le matin de Pâques ?",
+      "answer": "œufs",
+      "accept": [
+        "oeufs",
+        "œufs en chocolat",
+        "œufs de Pâques",
+        "chocolats",
+        "œuf"
+      ],
+      "choices": [
+        "cadeaux",
+        "fèves",
+        "bonbons"
+      ],
+      "explanation": "En France, ce sont les cloches qui les apportent ; en Alsace et en Allemagne, c'est un lièvre.",
+      "wikipedia": "Œuf de Pâques"
+    },
+    {
+      "id": "mythologie-b052",
+      "difficulty": 2,
+      "question": "De quelle ville les cloches de Pâques reviennent-elles, selon la tradition ?",
+      "answer": "Rome",
+      "accept": [],
+      "choices": [
+        "Jérusalem",
+        "Bethléem",
+        "Lourdes"
+      ],
+      "explanation": "Les cloches des églises se taisent du Jeudi saint au dimanche de Pâques : on raconte aux enfants qu'elles sont parties.",
+      "wikipedia": "Pâques"
+    },
+    {
+      "id": "mythologie-b053",
+      "difficulty": 2,
+      "question": "Combien de jours dure le carême ?",
+      "answer": "40",
+      "accept": [
+        "quarante",
+        "40 jours",
+        "quarante jours"
+      ],
+      "choices": [
+        "30",
+        "7",
+        "50"
+      ],
+      "explanation": "Le mot « carême » vient d'ailleurs du latin « quadragesima », qui veut dire quarantième.",
+      "wikipedia": "Carême"
+    },
+    {
+      "id": "mythologie-b054",
+      "difficulty": 2,
+      "question": "Quel jour de fête précède le mercredi des Cendres ?",
+      "answer": "Mardi gras",
+      "accept": [],
+      "choices": [
+        "Vendredi saint",
+        "Jeudi saint",
+        "lundi de Pâques"
+      ],
+      "explanation": "C'est le dernier jour où l'on mange « gras » avant les privations du carême.",
+      "wikipedia": "Mardi gras"
+    },
+    {
+      "id": "mythologie-b055",
+      "difficulty": 2,
+      "question": "Quelle fête chrétienne a lieu cinquante jours après Pâques ?",
+      "answer": "Pentecôte",
+      "accept": [],
+      "choices": [
+        "Ascension",
+        "Assomption",
+        "Toussaint"
+      ],
+      "explanation": "Son nom vient d'un mot grec qui veut dire « cinquantième ».",
+      "wikipedia": "Pentecôte"
+    },
+    {
+      "id": "mythologie-b056",
+      "difficulty": 2,
+      "question": "Quelle fête catholique célèbre-t-on le 15 août ?",
+      "answer": "Assomption",
+      "accept": [
+        "l'Assomption"
+      ],
+      "choices": [
+        "Ascension",
+        "Pentecôte",
+        "Toussaint"
+      ],
+      "explanation": "Elle célèbre la montée au ciel de la Vierge Marie, à ne pas confondre avec l'Ascension de Jésus.",
+      "wikipedia": "Assomption"
+    },
+    {
+      "id": "mythologie-b057",
+      "difficulty": 1,
+      "question": "Quelle fête catholique est célébrée le 1er novembre ?",
+      "answer": "Toussaint",
+      "accept": [
+        "la Toussaint"
+      ],
+      "choices": [
+        "fête des Morts",
+        "Halloween",
+        "Chandeleur"
+      ],
+      "explanation": "Comme son nom l'indique, on y fête tous les saints ; le jour des morts, c'est le lendemain.",
+      "wikipedia": "Toussaint"
+    },
+    {
+      "id": "mythologie-b058",
+      "difficulty": 2,
+      "question": "Quelle fête célèbre-t-on en mangeant la galette des rois ?",
+      "answer": "Épiphanie",
+      "accept": [
+        "l'Épiphanie",
+        "fête des Rois"
+      ],
+      "choices": [
+        "Chandeleur",
+        "Mardi gras",
+        "Pâques"
+      ],
+      "explanation": "Elle rappelle la visite des Rois mages à l'enfant Jésus.",
+      "wikipedia": "Épiphanie"
+    },
+    {
+      "id": "mythologie-b059",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on les petits personnages des crèches de Provence ?",
+      "answer": "santons",
+      "accept": [
+        "santon"
+      ],
+      "choices": [
+        "lutins",
+        "korrigans",
+        "marmousets"
+      ],
+      "explanation": "Leur nom vient du provençal « santoun », qui veut dire « petit saint ».",
+      "wikipedia": "Santon de Provence"
+    },
+    {
+      "id": "mythologie-b060",
+      "difficulty": 1,
+      "question": "Quel saint fête-t-on le 14 février, jour des amoureux ?",
+      "answer": "Valentin",
+      "accept": [
+        "saint Valentin"
+      ],
+      "choices": [
+        "Nicolas",
+        "Sylvestre",
+        "Patrick"
+      ],
+      "explanation": "Au Moyen Âge, on croyait que les oiseaux choisissaient leur partenaire le 14 février.",
+      "wikipedia": "Saint-Valentin"
+    },
+    {
+      "id": "mythologie-b061",
+      "difficulty": 2,
+      "question": "De qui saint Christophe est-il le saint patron ?",
+      "answer": "voyageurs",
+      "accept": [
+        "voyageur",
+        "automobilistes",
+        "des voyageurs"
+      ],
+      "choices": [
+        "marins",
+        "pompiers",
+        "chasseurs"
+      ],
+      "explanation": "Selon la légende, ce géant aurait porté l'enfant Jésus sur ses épaules pour traverser une rivière.",
+      "wikipedia": "Christophe de Lycie"
+    },
+    {
+      "id": "mythologie-b062",
+      "difficulty": 2,
+      "question": "De quelle ville italienne saint François, l'ami des animaux, porte-t-il le nom ?",
+      "answer": "Assise",
+      "accept": [],
+      "choices": [
+        "Padoue",
+        "Sienne",
+        "Florence"
+      ],
+      "explanation": "On raconte qu'il prêchait aux oiseaux et qu'il apprivoisa un loup.",
+      "wikipedia": "François d'Assise"
+    },
+    {
+      "id": "mythologie-b063",
+      "difficulty": 3,
+      "question": "Quel saint invoque-t-on pour retrouver un objet perdu ?",
+      "answer": "Antoine",
+      "accept": [
+        "saint Antoine",
+        "Antoine de Padoue",
+        "saint Antoine de Padoue"
+      ],
+      "choices": [
+        "Christophe",
+        "Joseph",
+        "Nicolas"
+      ],
+      "explanation": "Saint Antoine de Padoue était en réalité portugais : il est né à Lisbonne.",
+      "wikipedia": "Antoine de Padoue"
+    },
+    {
+      "id": "mythologie-b064",
+      "difficulty": 2,
+      "question": "Quel vêtement saint Martin partage-t-il en deux avec un mendiant ?",
+      "answer": "manteau",
+      "accept": [
+        "cape",
+        "son manteau"
+      ],
+      "choices": [
+        "tunique",
+        "chemise",
+        "écharpe"
+      ],
+      "explanation": "Martin était alors soldat romain ; il devint plus tard évêque de Tours.",
+      "wikipedia": "Martin de Tours"
+    },
+    {
+      "id": "mythologie-b065",
+      "difficulty": 2,
+      "question": "Quelle créature saint Georges terrasse-t-il ?",
+      "answer": "dragon",
+      "accept": [
+        "un dragon"
+      ],
+      "choices": [
+        "lion",
+        "ours",
+        "loup"
+      ],
+      "explanation": "Saint Georges est le patron de l'Angleterre : sa croix rouge sur fond blanc en est le drapeau.",
+      "wikipedia": "Georges de Lydda"
+    },
+    {
+      "id": "mythologie-b066",
+      "difficulty": 2,
+      "question": "De quelle ville normande sainte Thérèse porte-t-elle le nom ?",
+      "answer": "Lisieux",
+      "accept": [],
+      "choices": [
+        "Bayeux",
+        "Rouen",
+        "Caen"
+      ],
+      "explanation": "Entrée au carmel à 15 ans, elle y est morte à seulement 24 ans.",
+      "wikipedia": "Thérèse de Lisieux"
+    },
+    {
+      "id": "mythologie-b067",
+      "difficulty": 2,
+      "question": "Vers quelle ville d'Espagne marchent les pèlerins qui portent une coquille ?",
+      "answer": "Saint-Jacques-de-Compostelle",
+      "accept": [
+        "Compostelle",
+        "Saint-Jacques",
+        "Santiago",
+        "Saint Jacques de Compostelle"
+      ],
+      "choices": [
+        "Séville",
+        "Saragosse",
+        "Tolède"
+      ],
+      "explanation": "Le pèlerinage est si célèbre que le coquillage en a pris le nom : la coquille Saint-Jacques.",
+      "wikipedia": "Pèlerinage de Saint-Jacques-de-Compostelle"
+    },
+    {
+      "id": "mythologie-b068",
+      "difficulty": 3,
+      "question": "Dans quel pays se trouve le sanctuaire de Fatima ?",
+      "answer": "Portugal",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Italie",
+        "Mexique"
+      ],
+      "explanation": "Trois petits bergers ont affirmé y avoir vu la Vierge en 1917.",
+      "wikipedia": "Fátima"
+    },
+    {
+      "id": "mythologie-b069",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un voyage vers un lieu saint ?",
+      "answer": "pèlerinage",
+      "accept": [
+        "pélerinage"
+      ],
+      "choices": [
+        "croisade",
+        "procession",
+        "exode"
+      ],
+      "explanation": "Au Moyen Âge, les trois grands pèlerinages chrétiens menaient à Jérusalem, à Rome et à Saint-Jacques-de-Compostelle.",
+      "wikipedia": "Pèlerinage"
+    },
+    {
+      "id": "mythologie-b070",
+      "difficulty": 2,
+      "question": "Dans quelle ville italienne est conservé le célèbre saint suaire ?",
+      "answer": "Turin",
+      "accept": [],
+      "choices": [
+        "Rome",
+        "Milan",
+        "Assise"
+      ],
+      "explanation": "Ce drap de lin porte l'image d'un homme ; une datation au carbone 14 l'a situé au Moyen Âge.",
+      "wikipedia": "Suaire de Turin"
+    },
+    {
+      "id": "mythologie-b071",
+      "difficulty": 1,
+      "question": "Quelle ville est protégée par Notre-Dame de la Garde, la « Bonne Mère » ?",
+      "answer": "Marseille",
+      "accept": [],
+      "choices": [
+        "Nice",
+        "Lyon",
+        "Toulon"
+      ],
+      "explanation": "La basilique est surmontée d'une statue dorée de la Vierge haute de plus de onze mètres.",
+      "wikipedia": "Basilique Notre-Dame-de-la-Garde"
+    },
+    {
+      "id": "mythologie-b072",
+      "difficulty": 1,
+      "question": "De quelle couleur est la fumée qui annonce l'élection d'un nouveau pape ?",
+      "answer": "blanche",
+      "accept": [
+        "blanc"
+      ],
+      "choices": [
+        "noire",
+        "grise",
+        "jaune"
+      ],
+      "explanation": "Tant que les cardinaux ne sont pas d'accord, la fumée qui sort de la cheminée est noire.",
+      "wikipedia": "Conclave"
+    },
+    {
+      "id": "mythologie-b073",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la réunion des cardinaux qui élit le pape ?",
+      "answer": "conclave",
+      "accept": [],
+      "choices": [
+        "concile",
+        "synode",
+        "consistoire"
+      ],
+      "explanation": "Le mot vient du latin « cum clave », « avec clé » : les cardinaux sont enfermés jusqu'au vote final.",
+      "wikipedia": "Conclave"
+    },
+    {
+      "id": "mythologie-b074",
+      "difficulty": 1,
+      "question": "Comment surnomme-t-on la voiture du pape ?",
+      "answer": "papamobile",
+      "accept": [],
+      "choices": [
+        "pontimobile",
+        "vaticar",
+        "saintemobile"
+      ],
+      "explanation": "Elle a été blindée après l'attentat contre Jean-Paul II en 1981.",
+      "wikipedia": "Papamobile"
+    },
+    {
+      "id": "mythologie-b075",
+      "difficulty": 2,
+      "question": "De quel pays venait le pape François ?",
+      "answer": "Argentine",
+      "accept": [],
+      "choices": [
+        "Brésil",
+        "Italie",
+        "Espagne"
+      ],
+      "explanation": "Il a été le premier pape venu du continent américain.",
+      "wikipedia": "François (pape)"
+    },
+    {
+      "id": "mythologie-b076",
+      "difficulty": 3,
+      "question": "Quel pape allemand a renoncé à sa charge en 2013 ?",
+      "answer": "Benoît XVI",
+      "accept": [
+        "Benoit XVI",
+        "Benoît 16",
+        "Ratzinger"
+      ],
+      "choices": [
+        "Jean-Paul II",
+        "Jean XXIII",
+        "Pie XII"
+      ],
+      "explanation": "Il a ensuite porté le titre de « pape émérite » jusqu'à sa mort, en 2022.",
+      "wikipedia": "Benoît XVI"
+    },
+    {
+      "id": "mythologie-b077",
+      "difficulty": 2,
+      "question": "Quelle couleur portent les cardinaux ?",
+      "answer": "rouge",
+      "accept": [
+        "pourpre",
+        "écarlate"
+      ],
+      "choices": [
+        "violet",
+        "blanc",
+        "noir"
+      ],
+      "explanation": "Un petit oiseau d'Amérique au plumage rouge vif s'appelle d'ailleurs le cardinal.",
+      "wikipedia": "Cardinal (religion)"
+    },
+    {
+      "id": "mythologie-b078",
+      "difficulty": 1,
+      "question": "En quelle langue ancienne la messe catholique a-t-elle longtemps été dite ?",
+      "answer": "latin",
+      "accept": [
+        "en latin"
+      ],
+      "choices": [
+        "grec",
+        "hébreu",
+        "araméen"
+      ],
+      "explanation": "Le latin est toujours la langue officielle du Vatican.",
+      "wikipedia": "Latin ecclésiastique"
+    },
+    {
+      "id": "mythologie-b079",
+      "difficulty": 1,
+      "question": "Quel mot conclut les prières chrétiennes ?",
+      "answer": "amen",
+      "accept": [
+        "ainsi soit-il"
+      ],
+      "choices": [
+        "alléluia",
+        "hosanna",
+        "credo"
+      ],
+      "explanation": "C'est un mot hébreu, utilisé aussi par les juifs et les musulmans.",
+      "wikipedia": "Amen"
+    },
+    {
+      "id": "mythologie-b080",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le collier de grains qui sert à compter les prières ?",
+      "answer": "chapelet",
+      "accept": [
+        "rosaire"
+      ],
+      "choices": [
+        "scapulaire",
+        "goupillon",
+        "missel"
+      ],
+      "explanation": "Le mot vient de « chapel », le petit chapeau ou la couronne de fleurs dont on ornait les statues de la Vierge.",
+      "wikipedia": "Chapelet"
+    },
+    {
+      "id": "mythologie-b081",
+      "difficulty": 1,
+      "question": "Quel sacrement fait entrer un bébé dans l'Église ?",
+      "answer": "baptême",
+      "accept": [
+        "le baptême"
+      ],
+      "choices": [
+        "communion",
+        "confirmation",
+        "bénédiction"
+      ],
+      "explanation": "Le mot vient d'un verbe grec qui signifie « plonger », « immerger ».",
+      "wikipedia": "Baptême"
+    },
+    {
+      "id": "mythologie-b082",
+      "difficulty": 1,
+      "question": "Combien de péchés capitaux compte-t-on ?",
+      "answer": "7",
+      "accept": [
+        "sept"
+      ],
+      "choices": [
+        "10",
+        "12",
+        "5"
+      ],
+      "explanation": "« Capital » ne veut pas dire « très grave » : ce sont les péchés dont découlent tous les autres.",
+      "wikipedia": "Péché capital"
+    },
+    {
+      "id": "mythologie-b083",
+      "difficulty": 1,
+      "question": "Quel péché capital est celui des gros mangeurs ?",
+      "answer": "gourmandise",
+      "accept": [
+        "la gourmandise"
+      ],
+      "choices": [
+        "avarice",
+        "paresse",
+        "luxure"
+      ],
+      "explanation": "Les six autres sont l'orgueil, l'avarice, l'envie, la colère, la luxure et la paresse.",
+      "wikipedia": "Péché capital"
+    },
+    {
+      "id": "mythologie-b084",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la cabine où l'on avoue ses péchés au prêtre ?",
+      "answer": "confessionnal",
+      "accept": [
+        "confessional"
+      ],
+      "choices": [
+        "isoloir",
+        "sacristie",
+        "parloir"
+      ],
+      "explanation": "Le prêtre n'a pas le droit de répéter ce qu'il y entend : c'est le secret de la confession.",
+      "wikipedia": "Confessionnal"
+    },
+    {
+      "id": "mythologie-b085",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on l'enfant qui aide le prêtre pendant la messe ?",
+      "answer": "enfant de chœur",
+      "accept": [
+        "enfant de choeur",
+        "servant d'autel",
+        "servant de messe"
+      ],
+      "choices": [
+        "sacristain",
+        "bedeau",
+        "petit chanteur"
+      ],
+      "explanation": "D'un dur à cuire, on dit que « ce n'est pas un enfant de chœur ».",
+      "wikipedia": "Servant d'autel"
+    },
+    {
+      "id": "mythologie-b086",
+      "difficulty": 2,
+      "question": "Quel ange déchu est devenu le diable ?",
+      "answer": "Lucifer",
+      "accept": [
+        "Satan"
+      ],
+      "choices": [
+        "Gabriel",
+        "Michel",
+        "Raphaël"
+      ],
+      "explanation": "Son nom latin signifie pourtant « porteur de lumière ».",
+      "wikipedia": "Lucifer"
+    },
+    {
+      "id": "mythologie-b087",
+      "difficulty": 1,
+      "question": "Quel nombre à trois chiffres est associé au diable ?",
+      "answer": "666",
+      "accept": [
+        "six cent soixante-six"
+      ],
+      "choices": [
+        "999",
+        "777",
+        "333"
+      ],
+      "explanation": "Il vient de l'Apocalypse, où il est appelé le « nombre de la Bête ».",
+      "wikipedia": "Nombre de la Bête"
+    },
+    {
+      "id": "mythologie-b088",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le cercle de lumière autour de la tête des saints ?",
+      "answer": "auréole",
+      "accept": [
+        "nimbe"
+      ],
+      "choices": [
+        "couronne",
+        "diadème",
+        "tiare"
+      ],
+      "explanation": "On l'appelle aussi un nimbe ; d'une personne irréprochable, on dit qu'elle a son auréole.",
+      "wikipedia": "Auréole (religion)"
+    },
+    {
+      "id": "mythologie-b089",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le ministre du culte chez les protestants ?",
+      "answer": "pasteur",
+      "accept": [],
+      "choices": [
+        "pope",
+        "curé",
+        "rabbin"
+      ],
+      "explanation": "Contrairement aux prêtres catholiques, les pasteurs peuvent se marier et fonder une famille.",
+      "wikipedia": "Pasteur (christianisme)"
+    },
+    {
+      "id": "mythologie-b090",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on une personne qui ne croit en aucun dieu ?",
+      "answer": "athée",
+      "accept": [
+        "athée",
+        "athéiste"
+      ],
+      "choices": [
+        "agnostique",
+        "païen",
+        "laïc"
+      ],
+      "explanation": "Le mot vient du grec « a », sans, et « theos », dieu.",
+      "wikipedia": "Athéisme"
+    },
+    {
+      "id": "mythologie-b091",
+      "difficulty": 1,
+      "question": "Quel est le livre saint des musulmans ?",
+      "answer": "Coran",
+      "accept": [
+        "le Coran"
+      ],
+      "choices": [
+        "Torah",
+        "Bible",
+        "Talmud"
+      ],
+      "explanation": "Il est divisé en 114 chapitres appelés sourates.",
+      "wikipedia": "Coran"
+    },
+    {
+      "id": "mythologie-b092",
+      "difficulty": 1,
+      "question": "Qui est le prophète de l'islam ?",
+      "answer": "Mahomet",
+      "accept": [
+        "Muhammad",
+        "Mohammed",
+        "Mohamed",
+        "Mohammad"
+      ],
+      "choices": [
+        "Abraham",
+        "Ali",
+        "Moïse"
+      ],
+      "explanation": "Il est né à La Mecque vers 570 et mort à Médine en 632.",
+      "wikipedia": "Mahomet"
+    },
+    {
+      "id": "mythologie-b093",
+      "difficulty": 2,
+      "question": "Combien de fois par jour un musulman pratiquant doit-il prier ?",
+      "answer": "5",
+      "accept": [
+        "cinq"
+      ],
+      "choices": [
+        "3",
+        "7",
+        "2"
+      ],
+      "explanation": "La première prière se fait à l'aube, la dernière à la nuit tombée, toujours tourné vers La Mecque.",
+      "wikipedia": "Salat (islam)"
+    },
+    {
+      "id": "mythologie-b094",
+      "difficulty": 1,
+      "question": "Quelle viande le Coran interdit-il de manger ?",
+      "answer": "porc",
+      "accept": [
+        "cochon",
+        "le porc"
+      ],
+      "choices": [
+        "bœuf",
+        "cheval",
+        "lapin"
+      ],
+      "explanation": "Le judaïsme interdit lui aussi la viande de porc.",
+      "wikipedia": "Halal"
+    },
+    {
+      "id": "mythologie-b095",
+      "difficulty": 1,
+      "question": "Comment qualifie-t-on un aliment conforme aux règles de l'islam ?",
+      "answer": "halal",
+      "accept": [
+        "hallal"
+      ],
+      "choices": [
+        "casher",
+        "haram",
+        "hadj"
+      ],
+      "explanation": "Son contraire est « haram », qui veut dire interdit.",
+      "wikipedia": "Halal"
+    },
+    {
+      "id": "mythologie-b096",
+      "difficulty": 2,
+      "question": "Qui dirige la prière à la mosquée ?",
+      "answer": "imam",
+      "accept": [
+        "l'imam"
+      ],
+      "choices": [
+        "muezzin",
+        "rabbin",
+        "mufti"
+      ],
+      "explanation": "Le mot arabe « imam » désigne celui qui se tient devant.",
+      "wikipedia": "Imam"
+    },
+    {
+      "id": "mythologie-b097",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le lieu de culte des juifs ?",
+      "answer": "synagogue",
+      "accept": [
+        "la synagogue"
+      ],
+      "choices": [
+        "mosquée",
+        "temple",
+        "pagode"
+      ],
+      "explanation": "Le mot vient du grec et veut simplement dire « assemblée ».",
+      "wikipedia": "Synagogue"
+    },
+    {
+      "id": "mythologie-b098",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le chef religieux d'une communauté juive ?",
+      "answer": "rabbin",
+      "accept": [
+        "le rabbin"
+      ],
+      "choices": [
+        "imam",
+        "pasteur",
+        "pope"
+      ],
+      "explanation": "Le mot vient de l'hébreu « rabbi », qui signifie « mon maître ».",
+      "wikipedia": "Rabbin"
+    },
+    {
+      "id": "mythologie-b099",
+      "difficulty": 2,
+      "question": "Comment s'appelle la petite calotte portée par les juifs pratiquants ?",
+      "answer": "kippa",
+      "accept": [
+        "kippah",
+        "kipa"
+      ],
+      "choices": [
+        "chéchia",
+        "fez",
+        "béret"
+      ],
+      "explanation": "Son nom hébreu signifie tout simplement « coupole ».",
+      "wikipedia": "Kippa"
+    },
+    {
+      "id": "mythologie-b100",
+      "difficulty": 2,
+      "question": "Comment s'appelle le jour de repos hebdomadaire des juifs ?",
+      "answer": "shabbat",
+      "accept": [
+        "chabbat",
+        "sabbat",
+        "shabbath",
+        "chabat",
+        "shabat"
+      ],
+      "choices": [
+        "Yom Kippour",
+        "Hanoukka",
+        "Pourim"
+      ],
+      "explanation": "Il commence le vendredi au coucher du soleil et se termine le samedi soir.",
+      "wikipedia": "Shabbat"
+    },
+    {
+      "id": "mythologie-b101",
+      "difficulty": 2,
+      "question": "Quelle fête juive est appelée le jour du Grand Pardon ?",
+      "answer": "Yom Kippour",
+      "accept": [
+        "Kippour",
+        "Yom Kippur"
+      ],
+      "choices": [
+        "Hanoukka",
+        "Roch Hachana",
+        "Pourim"
+      ],
+      "explanation": "Ce jour-là, les fidèles jeûnent pendant environ vingt-cinq heures.",
+      "wikipedia": "Yom Kippour"
+    },
+    {
+      "id": "mythologie-b102",
+      "difficulty": 2,
+      "question": "De quel roi l'étoile à six branches, symbole du judaïsme, porte-t-elle le nom ?",
+      "answer": "David",
+      "accept": [
+        "roi David"
+      ],
+      "choices": [
+        "Salomon",
+        "Hérode",
+        "Saül"
+      ],
+      "explanation": "En hébreu, on l'appelle « Magen David », c'est-à-dire le bouclier de David.",
+      "wikipedia": "Étoile de David"
+    },
+    {
+      "id": "mythologie-b103",
+      "difficulty": 2,
+      "question": "Comment qualifie-t-on un aliment conforme aux règles du judaïsme ?",
+      "answer": "casher",
+      "accept": [
+        "kasher",
+        "cacher",
+        "kosher",
+        "cachère"
+      ],
+      "choices": [
+        "halal",
+        "azyme",
+        "kippour"
+      ],
+      "explanation": "Ces règles interdisent par exemple de mélanger la viande et le lait dans un même repas.",
+      "wikipedia": "Cacherout"
+    },
+    {
+      "id": "mythologie-b104",
+      "difficulty": 1,
+      "question": "Quel titre porte le chef spirituel des bouddhistes tibétains ?",
+      "answer": "dalaï-lama",
+      "accept": [
+        "dalai-lama",
+        "dalaï lama",
+        "dalai lama"
+      ],
+      "choices": [
+        "gourou",
+        "bonze",
+        "maharadjah"
+      ],
+      "explanation": "Le quatorzième dalaï-lama a reçu le prix Nobel de la paix en 1989.",
+      "wikipedia": "Dalaï-lama"
+    },
+    {
+      "id": "mythologie-b105",
+      "difficulty": 2,
+      "question": "Quel état de paix suprême les bouddhistes cherchent-ils à atteindre ?",
+      "answer": "nirvana",
+      "accept": [
+        "le nirvana"
+      ],
+      "choices": [
+        "karma",
+        "mantra",
+        "dharma"
+      ],
+      "explanation": "En sanskrit, le mot signifie « extinction », comme celle d'une flamme que l'on souffle.",
+      "wikipedia": "Nirvana (monde indien)"
+    },
+    {
+      "id": "mythologie-b106",
+      "difficulty": 2,
+      "question": "Quel mot désigne le retour de l'âme dans un nouveau corps après la mort ?",
+      "answer": "réincarnation",
+      "accept": [
+        "la réincarnation"
+      ],
+      "choices": [
+        "résurrection",
+        "rédemption",
+        "transfiguration"
+      ],
+      "explanation": "C'est une croyance partagée par l'hindouisme et le bouddhisme.",
+      "wikipedia": "Réincarnation"
+    },
+    {
+      "id": "mythologie-b107",
+      "difficulty": 2,
+      "question": "Quel mot indien désigne la loi selon laquelle nos actes nous reviennent ?",
+      "answer": "karma",
+      "accept": [
+        "le karma"
+      ],
+      "choices": [
+        "nirvana",
+        "mantra",
+        "yoga"
+      ],
+      "explanation": "En sanskrit, le mot veut simplement dire « acte ».",
+      "wikipedia": "Karma"
+    },
+    {
+      "id": "mythologie-b108",
+      "difficulty": 2,
+      "question": "De quelle fleur la position assise en tailleur des bouddhistes porte-t-elle le nom ?",
+      "answer": "lotus",
+      "accept": [
+        "le lotus"
+      ],
+      "choices": [
+        "nénuphar",
+        "orchidée",
+        "jasmin"
+      ],
+      "explanation": "On représente très souvent le Bouddha assis dans cette position.",
+      "wikipedia": "Position du lotus"
+    },
+    {
+      "id": "mythologie-b109",
+      "difficulty": 1,
+      "question": "Quel animal, sacré pour les hindous, se promène librement dans les rues en Inde ?",
+      "answer": "vache",
+      "accept": [
+        "la vache",
+        "vaches"
+      ],
+      "choices": [
+        "éléphant",
+        "singe",
+        "tigre"
+      ],
+      "explanation": "Dans la plupart des États de l'Inde, il est interdit d'abattre une vache.",
+      "wikipedia": "Vache sacrée"
+    },
+    {
+      "id": "mythologie-b110",
+      "difficulty": 3,
+      "question": "Quel dieu hindou a une tête d'éléphant ?",
+      "answer": "Ganesh",
+      "accept": [
+        "Ganesha",
+        "Ganesa"
+      ],
+      "choices": [
+        "Shiva",
+        "Vishnou",
+        "Krishna"
+      ],
+      "explanation": "Ce dieu qui écarte les obstacles a pour monture… un rat.",
+      "wikipedia": "Ganesh"
+    }
+  ]
+}

@@ -1,0 +1,1794 @@
+{
+  "category": "societe",
+  "questions": [
+    {
+      "id": "societe-a001",
+      "difficulty": 1,
+      "question": "À quelle date célèbre-t-on la fête nationale française ?",
+      "answer": "14 juillet",
+      "accept": [
+        "quatorze juillet",
+        "14/07"
+      ],
+      "choices": [
+        "8 mai",
+        "11 novembre",
+        "1er mai"
+      ],
+      "explanation": "Fête nationale depuis 1880, elle rappelle la prise de la Bastille, mais aussi la fête de la Fédération de 1790.",
+      "wikipedia": "Fête nationale française"
+    },
+    {
+      "id": "societe-a002",
+      "difficulty": 1,
+      "question": "Sur quelle avenue parisienne a lieu le défilé militaire du 14 Juillet ?",
+      "answer": "Champs-Élysées",
+      "accept": [
+        "avenue des Champs-Élysées",
+        "Champs Elysées"
+      ],
+      "choices": [
+        "avenue Foch",
+        "avenue de l'Opéra",
+        "boulevard Saint-Germain"
+      ],
+      "explanation": "Le défilé descend l'avenue depuis l'Arc de triomphe jusqu'à la place de la Concorde, où l'attend le président.",
+      "wikipedia": "Défilé militaire du 14 Juillet"
+    },
+    {
+      "id": "societe-a003",
+      "difficulty": 1,
+      "question": "Dans quel monument parisien reposent les « grands hommes » de la nation ?",
+      "answer": "Panthéon",
+      "accept": [],
+      "choices": [
+        "Invalides",
+        "Arc de triomphe",
+        "Sacré-Cœur"
+      ],
+      "explanation": "Son fronton porte l'inscription « Aux grands hommes la patrie reconnaissante ».",
+      "wikipedia": "Panthéon (Paris)"
+    },
+    {
+      "id": "societe-a004",
+      "difficulty": 1,
+      "question": "Dans quel palais parisien vit le président de la République ?",
+      "answer": "Élysée",
+      "accept": [
+        "palais de l'Élysée",
+        "Elysée"
+      ],
+      "choices": [
+        "Matignon",
+        "Versailles",
+        "Luxembourg"
+      ],
+      "explanation": "Avant les présidents, le palais a appartenu à la marquise de Pompadour, favorite de Louis XV.",
+      "wikipedia": "Palais de l'Élysée"
+    },
+    {
+      "id": "societe-a005",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le mandat de cinq ans du président de la République ?",
+      "answer": "quinquennat",
+      "accept": [],
+      "choices": [
+        "septennat",
+        "triennat",
+        "décennat"
+      ],
+      "explanation": "Il a remplacé le septennat après le référendum de 2000.",
+      "wikipedia": "Quinquennat présidentiel en France"
+    },
+    {
+      "id": "societe-a006",
+      "difficulty": 2,
+      "question": "Qui fut le premier président de la Ve République ?",
+      "answer": "de Gaulle",
+      "accept": [
+        "Charles de Gaulle",
+        "général de Gaulle"
+      ],
+      "choices": [
+        "Georges Pompidou",
+        "René Coty",
+        "François Mitterrand"
+      ],
+      "explanation": "Élu en 1958 par de grands électeurs, il fera adopter en 1962 l'élection du président au suffrage universel direct.",
+      "wikipedia": "Charles de Gaulle"
+    },
+    {
+      "id": "societe-a007",
+      "difficulty": 2,
+      "question": "Quel président français est resté quatorze ans à l'Élysée ?",
+      "answer": "Mitterrand",
+      "accept": [
+        "François Mitterrand"
+      ],
+      "choices": [
+        "Jacques Chirac",
+        "Charles de Gaulle",
+        "Valéry Giscard d'Estaing"
+      ],
+      "explanation": "Élu en 1981 puis réélu en 1988, il a accompli deux septennats complets.",
+      "wikipedia": "François Mitterrand"
+    },
+    {
+      "id": "societe-a008",
+      "difficulty": 2,
+      "question": "Qui est le chef des armées en France ?",
+      "answer": "président de la République",
+      "accept": [
+        "président",
+        "le président",
+        "chef de l'État"
+      ],
+      "choices": [
+        "Premier ministre",
+        "ministre des Armées",
+        "chef d'état-major"
+      ],
+      "explanation": "C'est la Constitution qui lui donne ce titre, et lui seul peut décider d'employer l'arme nucléaire.",
+      "wikipedia": "Président de la République française"
+    },
+    {
+      "id": "societe-a009",
+      "difficulty": 1,
+      "question": "Dans quel hôtel parisien travaille le Premier ministre ?",
+      "answer": "Matignon",
+      "accept": [
+        "hôtel Matignon",
+        "hôtel de Matignon"
+      ],
+      "choices": [
+        "Élysée",
+        "Bercy",
+        "Beauvau"
+      ],
+      "explanation": "Son parc est réputé être le plus grand jardin privé de Paris.",
+      "wikipedia": "Hôtel de Matignon"
+    },
+    {
+      "id": "societe-a010",
+      "difficulty": 2,
+      "question": "Quel ministère surnomme-t-on « Bercy » ?",
+      "answer": "Économie",
+      "accept": [
+        "Finances",
+        "Économie et Finances",
+        "ministère de l'Économie",
+        "ministère des Finances"
+      ],
+      "choices": [
+        "Intérieur",
+        "Éducation nationale",
+        "Justice"
+      ],
+      "explanation": "Avant de s'installer dans le quartier de Bercy, le ministère occupait une aile du palais du Louvre.",
+      "wikipedia": "Ministère de l'Économie et des Finances (France)"
+    },
+    {
+      "id": "societe-a011",
+      "difficulty": 3,
+      "question": "Quel ministère est installé place Beauvau, à Paris ?",
+      "answer": "Intérieur",
+      "accept": [
+        "ministère de l'Intérieur"
+      ],
+      "choices": [
+        "Défense",
+        "Justice",
+        "Affaires étrangères"
+      ],
+      "explanation": "Le ministère se trouve à deux pas du palais de l'Élysée.",
+      "wikipedia": "Ministère de l'Intérieur (France)"
+    },
+    {
+      "id": "societe-a012",
+      "difficulty": 2,
+      "question": "Quel quai parisien donne son surnom au ministère des Affaires étrangères ?",
+      "answer": "Quai d'Orsay",
+      "accept": [
+        "Orsay"
+      ],
+      "choices": [
+        "Quai des Orfèvres",
+        "Quai de Conti",
+        "Quai Branly"
+      ],
+      "explanation": "Ce surnom a servi de titre à une bande dessinée puis à un film sur les coulisses du ministère.",
+      "wikipedia": "Ministère de l'Europe et des Affaires étrangères"
+    },
+    {
+      "id": "societe-a013",
+      "difficulty": 2,
+      "question": "De quel ministère le garde des Sceaux est-il le ministre ?",
+      "answer": "Justice",
+      "accept": [
+        "ministère de la Justice"
+      ],
+      "choices": [
+        "Intérieur",
+        "Finances",
+        "Culture"
+      ],
+      "explanation": "Le titre vient de l'Ancien Régime : ce ministre garde réellement les sceaux de l'État.",
+      "wikipedia": "Ministre de la Justice (France)"
+    },
+    {
+      "id": "societe-a014",
+      "difficulty": 2,
+      "question": "Quel jour de la semaine se tient habituellement le Conseil des ministres ?",
+      "answer": "mercredi",
+      "accept": [],
+      "choices": [
+        "mardi",
+        "lundi",
+        "jeudi"
+      ],
+      "explanation": "Il se réunit au palais de l'Élysée, autour du président de la République.",
+      "wikipedia": "Conseil des ministres (France)"
+    },
+    {
+      "id": "societe-a015",
+      "difficulty": 1,
+      "question": "Quel président français a donné son nom à l'aéroport de Roissy ?",
+      "answer": "de Gaulle",
+      "accept": [
+        "Charles de Gaulle",
+        "général de Gaulle"
+      ],
+      "choices": [
+        "Georges Pompidou",
+        "François Mitterrand",
+        "Jacques Chirac"
+      ],
+      "explanation": "L'aéroport a été inauguré en 1974, quatre ans après la mort du Général.",
+      "wikipedia": "Aéroport de Paris-Charles-de-Gaulle"
+    },
+    {
+      "id": "societe-a016",
+      "difficulty": 2,
+      "question": "Quel président a donné son nom au centre d'art parisien surnommé « Beaubourg » ?",
+      "answer": "Pompidou",
+      "accept": [
+        "Georges Pompidou"
+      ],
+      "choices": [
+        "François Mitterrand",
+        "Valéry Giscard d'Estaing",
+        "Jacques Chirac"
+      ],
+      "explanation": "Passionné d'art moderne, il a voulu ce centre mais ne l'a jamais vu : il a ouvert en 1977, après sa mort.",
+      "wikipedia": "Centre national d'art et de culture Georges-Pompidou"
+    },
+    {
+      "id": "societe-a017",
+      "difficulty": 1,
+      "question": "Combien de tours compte l'élection présidentielle française ?",
+      "answer": "deux",
+      "accept": [
+        "2",
+        "2 tours",
+        "deux tours"
+      ],
+      "choices": [
+        "un",
+        "trois",
+        "quatre"
+      ],
+      "explanation": "Seuls les deux candidats arrivés en tête au premier tour peuvent se présenter au second.",
+      "wikipedia": "Élection présidentielle en France"
+    },
+    {
+      "id": "societe-a018",
+      "difficulty": 3,
+      "question": "Dans quel palais parisien siègent les députés ?",
+      "answer": "Palais Bourbon",
+      "accept": [
+        "Bourbon",
+        "Palais-Bourbon"
+      ],
+      "choices": [
+        "palais du Luxembourg",
+        "Palais-Royal",
+        "palais de l'Élysée"
+      ],
+      "explanation": "Il a été construit pour une fille de Louis XIV, la duchesse de Bourbon.",
+      "wikipedia": "Palais Bourbon"
+    },
+    {
+      "id": "societe-a019",
+      "difficulty": 2,
+      "question": "Dans quel palais parisien siège le Sénat ?",
+      "answer": "palais du Luxembourg",
+      "accept": [
+        "Luxembourg"
+      ],
+      "choices": [
+        "Palais Bourbon",
+        "Palais-Royal",
+        "hôtel Matignon"
+      ],
+      "explanation": "Il a été bâti pour la reine Marie de Médicis, et son jardin est ouvert aux promeneurs.",
+      "wikipedia": "Palais du Luxembourg"
+    },
+    {
+      "id": "societe-a020",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les élus qui siègent à l'Assemblée nationale ?",
+      "answer": "députés",
+      "accept": [
+        "député"
+      ],
+      "choices": [
+        "sénateurs",
+        "conseillers",
+        "ministres"
+      ],
+      "explanation": "Ils sont 577, et chacun est élu dans une circonscription.",
+      "wikipedia": "Assemblée nationale (France)"
+    },
+    {
+      "id": "societe-a021",
+      "difficulty": 1,
+      "question": "Quelle assemblée forme le Parlement avec l'Assemblée nationale ?",
+      "answer": "Sénat",
+      "accept": [],
+      "choices": [
+        "Conseil d'État",
+        "Conseil constitutionnel",
+        "Cour des comptes"
+      ],
+      "explanation": "Les sénateurs ne sont pas élus par les citoyens, mais par de grands électeurs, surtout des élus locaux.",
+      "wikipedia": "Sénat (France)"
+    },
+    {
+      "id": "societe-a022",
+      "difficulty": 2,
+      "question": "Quel article de la Constitution permet d'adopter une loi sans vote des députés ?",
+      "answer": "49.3",
+      "accept": [
+        "49-3",
+        "49 3",
+        "49 alinéa 3",
+        "493",
+        "article 49.3"
+      ],
+      "choices": [
+        "16",
+        "44.3",
+        "38"
+      ],
+      "explanation": "Le texte est adopté sans vote, sauf si les députés renversent le gouvernement par une motion de censure.",
+      "wikipedia": "Article 49 de la Constitution de la Cinquième République française"
+    },
+    {
+      "id": "societe-a023",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on la salle en demi-cercle où siègent les députés ?",
+      "answer": "hémicycle",
+      "accept": [],
+      "choices": [
+        "amphithéâtre",
+        "rotonde",
+        "tribune"
+      ],
+      "explanation": "Vus depuis la tribune, les élus de gauche y siègent à gauche et ceux de droite à droite.",
+      "wikipedia": "Hémicycle"
+    },
+    {
+      "id": "societe-a024",
+      "difficulty": 3,
+      "question": "Quel surnom donne-t-on au fauteuil du président de l'Assemblée nationale ?",
+      "answer": "perchoir",
+      "accept": [],
+      "choices": [
+        "trône",
+        "tribune",
+        "pupitre"
+      ],
+      "explanation": "Le mot désigne aussi la fonction : « briguer le perchoir », c'est vouloir présider l'Assemblée.",
+      "wikipedia": "Président de l'Assemblée nationale (France)"
+    },
+    {
+      "id": "societe-a025",
+      "difficulty": 3,
+      "question": "En quelle année la Ve République est-elle née ?",
+      "answer": "1958",
+      "accept": [],
+      "choices": [
+        "1946",
+        "1962",
+        "1968"
+      ],
+      "explanation": "Sa Constitution a été approuvée par référendum, à une très large majorité.",
+      "wikipedia": "Cinquième République (France)"
+    },
+    {
+      "id": "societe-a026",
+      "difficulty": 2,
+      "question": "Complétez : « Les hommes naissent et demeurent libres et égaux en … » ?",
+      "answer": "droits",
+      "accept": [
+        "droit"
+      ],
+      "choices": [
+        "devoirs",
+        "liberté",
+        "naissance"
+      ],
+      "explanation": "C'est le début de l'article premier de la Déclaration des droits de l'homme et du citoyen de 1789.",
+      "wikipedia": "Déclaration des droits de l'homme et du citoyen de 1789"
+    },
+    {
+      "id": "societe-a027",
+      "difficulty": 2,
+      "question": "Quel principe, fixé par une loi de 1905, sépare les Églises et l'État ?",
+      "answer": "laïcité",
+      "accept": [],
+      "choices": [
+        "fraternité",
+        "parité",
+        "égalité"
+      ],
+      "explanation": "Cette loi ne s'applique pas en Alsace-Moselle, qui était allemande en 1905.",
+      "wikipedia": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État"
+    },
+    {
+      "id": "societe-a028",
+      "difficulty": 1,
+      "question": "Dans quelle cabine fermée par un rideau l'électeur prépare-t-il son bulletin ?",
+      "answer": "isoloir",
+      "accept": [],
+      "choices": [
+        "urne",
+        "confessionnal",
+        "guichet"
+      ],
+      "explanation": "Il est obligatoire en France depuis 1913, pour garantir le secret du vote.",
+      "wikipedia": "Isoloir"
+    },
+    {
+      "id": "societe-a029",
+      "difficulty": 1,
+      "question": "Dans quelle boîte transparente glisse-t-on son bulletin de vote ?",
+      "answer": "urne",
+      "accept": [
+        "urne électorale"
+      ],
+      "choices": [
+        "isoloir",
+        "tirelire",
+        "boîte aux lettres"
+      ],
+      "explanation": "En France, les urnes doivent être transparentes depuis 1988.",
+      "wikipedia": "Urne de vote"
+    },
+    {
+      "id": "societe-a030",
+      "difficulty": 1,
+      "question": "Quel jour de la semaine vote-t-on en France métropolitaine ?",
+      "answer": "dimanche",
+      "accept": [],
+      "choices": [
+        "samedi",
+        "lundi",
+        "mercredi"
+      ],
+      "explanation": "Dans certains territoires d'outre-mer, on vote dès le samedi à cause du décalage horaire.",
+      "wikipedia": "Scrutins en France"
+    },
+    {
+      "id": "societe-a031",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le fait de ne pas aller voter ?",
+      "answer": "abstention",
+      "accept": [],
+      "choices": [
+        "vote blanc",
+        "vote nul",
+        "procuration"
+      ],
+      "explanation": "En Belgique, elle est interdite : le vote y est obligatoire.",
+      "wikipedia": "Abstention"
+    },
+    {
+      "id": "societe-a032",
+      "difficulty": 1,
+      "question": "Quel document permet de faire voter quelqu'un à sa place ?",
+      "answer": "procuration",
+      "accept": [],
+      "choices": [
+        "délégation",
+        "dérogation",
+        "attestation"
+      ],
+      "explanation": "Il faut la faire établir avant le jour du scrutin.",
+      "wikipedia": "Vote par procuration"
+    },
+    {
+      "id": "societe-a033",
+      "difficulty": 1,
+      "question": "Quelles élections désignent les conseillers municipaux ?",
+      "answer": "municipales",
+      "accept": [
+        "élections municipales"
+      ],
+      "choices": [
+        "cantonales",
+        "régionales",
+        "législatives"
+      ],
+      "explanation": "Dans chaque commune, le nombre de conseillers à élire dépend du nombre d'habitants.",
+      "wikipedia": "Élections municipales en France"
+    },
+    {
+      "id": "societe-a034",
+      "difficulty": 2,
+      "question": "Quelles élections permettent de choisir les députés ?",
+      "answer": "législatives",
+      "accept": [
+        "élections législatives"
+      ],
+      "choices": [
+        "sénatoriales",
+        "cantonales",
+        "régionales"
+      ],
+      "explanation": "Elles ont lieu tous les cinq ans, sauf si le président dissout l'Assemblée nationale.",
+      "wikipedia": "Élections législatives en France"
+    },
+    {
+      "id": "societe-a035",
+      "difficulty": 1,
+      "question": "Quel accessoire tricolore le maire porte-t-il pour célébrer un mariage ?",
+      "answer": "écharpe",
+      "accept": [
+        "écharpe tricolore"
+      ],
+      "choices": [
+        "cravate",
+        "ceinture",
+        "cocarde"
+      ],
+      "explanation": "Le maire porte le bleu près du col ; les députés et les sénateurs, eux, portent le rouge.",
+      "wikipedia": "Écharpe (symbole de fonction)"
+    },
+    {
+      "id": "societe-a036",
+      "difficulty": 1,
+      "question": "Qui célèbre les mariages civils en France ?",
+      "answer": "maire",
+      "accept": [
+        "le maire",
+        "adjoint au maire"
+      ],
+      "choices": [
+        "préfet",
+        "notaire",
+        "juge"
+      ],
+      "explanation": "En France, le mariage à la mairie doit obligatoirement précéder toute cérémonie religieuse.",
+      "wikipedia": "Mariage en France"
+    },
+    {
+      "id": "societe-a037",
+      "difficulty": 2,
+      "question": "Quel livret les mariés reçoivent-ils à la mairie ?",
+      "answer": "livret de famille",
+      "accept": [],
+      "choices": [
+        "carnet de santé",
+        "livret A",
+        "livret scolaire"
+      ],
+      "explanation": "Il a été créé en 1877, après la destruction de l'état civil de Paris dans les incendies de la Commune.",
+      "wikipedia": "Livret de famille"
+    },
+    {
+      "id": "societe-a038",
+      "difficulty": 2,
+      "question": "Que signifie le sigle PACS ?",
+      "answer": "pacte civil de solidarité",
+      "accept": [],
+      "choices": [
+        "pacte commun de solidarité",
+        "partenariat civil de solidarité",
+        "pacte civil de séparation"
+      ],
+      "explanation": "Créé en 1999, il se conclut à la mairie ou chez un notaire.",
+      "wikipedia": "Pacte civil de solidarité"
+    },
+    {
+      "id": "societe-a039",
+      "difficulty": 2,
+      "question": "Quel représentant de l'État dirige un département ?",
+      "answer": "préfet",
+      "accept": [],
+      "choices": [
+        "maire",
+        "sénateur",
+        "gouverneur"
+      ],
+      "explanation": "La fonction a été créée par Napoléon Bonaparte en 1800.",
+      "wikipedia": "Préfet (France)"
+    },
+    {
+      "id": "societe-a040",
+      "difficulty": 1,
+      "question": "Quel numéro porte le département de Paris ?",
+      "answer": "75",
+      "accept": [],
+      "choices": [
+        "69",
+        "13",
+        "92"
+      ],
+      "explanation": "Les numéros suivent l'ordre alphabétique : Paris a gardé le 75 de l'ancien département de la Seine.",
+      "wikipedia": "Paris"
+    },
+    {
+      "id": "societe-a041",
+      "difficulty": 2,
+      "question": "À partir de quel âge l'instruction est-elle obligatoire en France ?",
+      "answer": "3 ans",
+      "accept": [
+        "3",
+        "trois ans",
+        "trois"
+      ],
+      "choices": [
+        "6 ans",
+        "5 ans",
+        "4 ans"
+      ],
+      "explanation": "L'âge était fixé à 6 ans depuis Jules Ferry ; il est passé à 3 ans à la rentrée 2019.",
+      "wikipedia": "Instruction obligatoire"
+    },
+    {
+      "id": "societe-a042",
+      "difficulty": 1,
+      "question": "Quel examen passe-t-on à la fin du lycée ?",
+      "answer": "baccalauréat",
+      "accept": [
+        "bac"
+      ],
+      "choices": [
+        "brevet",
+        "licence",
+        "certificat d'études"
+      ],
+      "explanation": "Son nom vient du latin et évoque les baies de laurier qui couronnaient les vainqueurs.",
+      "wikipedia": "Baccalauréat en France"
+    },
+    {
+      "id": "societe-a043",
+      "difficulty": 1,
+      "question": "Quel diplôme passe-t-on à la fin de la classe de troisième ?",
+      "answer": "brevet",
+      "accept": [
+        "brevet des collèges",
+        "diplôme national du brevet",
+        "DNB"
+      ],
+      "choices": [
+        "baccalauréat",
+        "CAP",
+        "certificat d'études"
+      ],
+      "explanation": "On peut entrer au lycée sans l'avoir obtenu.",
+      "wikipedia": "Diplôme national du brevet"
+    },
+    {
+      "id": "societe-a044",
+      "difficulty": 1,
+      "question": "Quelle classe vient juste après le CP à l'école primaire ?",
+      "answer": "CE1",
+      "accept": [
+        "cours élémentaire 1"
+      ],
+      "choices": [
+        "CE2",
+        "CM1",
+        "grande section"
+      ],
+      "explanation": "CE signifie « cours élémentaire », et CM « cours moyen ».",
+      "wikipedia": "École élémentaire en France"
+    },
+    {
+      "id": "societe-a045",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la première année du collège ?",
+      "answer": "sixième",
+      "accept": [
+        "6e",
+        "6ème"
+      ],
+      "choices": [
+        "première",
+        "cinquième",
+        "septième"
+      ],
+      "explanation": "En France, on compte à rebours : de la sixième à la troisième, puis seconde, première et terminale.",
+      "wikipedia": "Collège en France"
+    },
+    {
+      "id": "societe-a046",
+      "difficulty": 1,
+      "question": "Quelle mention obtient-on au bac avec au moins 16 de moyenne ?",
+      "answer": "très bien",
+      "accept": [
+        "mention très bien"
+      ],
+      "choices": [
+        "bien",
+        "assez bien",
+        "excellent"
+      ],
+      "explanation": "Il faut 12 pour la mention « assez bien » et 14 pour la mention « bien ».",
+      "wikipedia": "Baccalauréat en France"
+    },
+    {
+      "id": "societe-a047",
+      "difficulty": 3,
+      "question": "Quelle grande école militaire est surnommée « l'X » ?",
+      "answer": "Polytechnique",
+      "accept": [
+        "École polytechnique"
+      ],
+      "choices": [
+        "Saint-Cyr",
+        "École navale",
+        "ENA"
+      ],
+      "explanation": "Ses élèves portent le bicorne et l'épée, et défilent en tête le 14 Juillet.",
+      "wikipedia": "École polytechnique (France)"
+    },
+    {
+      "id": "societe-a048",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le chef d'établissement d'un collège ?",
+      "answer": "principal",
+      "accept": [
+        "principale"
+      ],
+      "choices": [
+        "proviseur",
+        "recteur",
+        "doyen"
+      ],
+      "explanation": "Au lycée, le chef d'établissement porte un autre titre : proviseur.",
+      "wikipedia": "Collège en France"
+    },
+    {
+      "id": "societe-a049",
+      "difficulty": 1,
+      "question": "Combien de zones de vacances scolaires compte la France métropolitaine ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "deux",
+        "quatre",
+        "cinq"
+      ],
+      "explanation": "Les zones A, B et C permettent d'étaler les départs en vacances d'hiver et de printemps.",
+      "wikipedia": "Vacances scolaires"
+    },
+    {
+      "id": "societe-a050",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on l'élève élu pour représenter ses camarades de classe ?",
+      "answer": "délégué",
+      "accept": [
+        "délégué de classe",
+        "déléguée"
+      ],
+      "choices": [
+        "préfet",
+        "rapporteur",
+        "capitaine"
+      ],
+      "explanation": "Les délégués assistent au conseil de classe, où l'on discute des résultats de chaque élève.",
+      "wikipedia": "Délégué de classe"
+    },
+    {
+      "id": "societe-a051",
+      "difficulty": 1,
+      "question": "Quel objet symbolise la justice, avec le glaive ?",
+      "answer": "balance",
+      "accept": [],
+      "choices": [
+        "marteau",
+        "sablier",
+        "couronne"
+      ],
+      "explanation": "La Justice est souvent représentée les yeux bandés, pour montrer qu'elle juge sans regarder à qui elle a affaire.",
+      "wikipedia": "Symbolique de la justice"
+    },
+    {
+      "id": "societe-a052",
+      "difficulty": 1,
+      "question": "De quelle couleur est la robe des avocats ?",
+      "answer": "noire",
+      "accept": [
+        "noir"
+      ],
+      "choices": [
+        "rouge",
+        "bleue",
+        "blanche"
+      ],
+      "explanation": "Les avocats la portent avec un rabat blanc.",
+      "wikipedia": "Robe d'avocat"
+    },
+    {
+      "id": "societe-a053",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on les citoyens tirés au sort pour juger un accusé aux assises ?",
+      "answer": "jurés",
+      "accept": [
+        "juré",
+        "jury"
+      ],
+      "choices": [
+        "assesseurs",
+        "témoins",
+        "greffiers"
+      ],
+      "explanation": "Ils sont tirés au sort sur les listes électorales.",
+      "wikipedia": "Juré d'assises en France"
+    },
+    {
+      "id": "societe-a054",
+      "difficulty": 2,
+      "question": "Quelle cour juge les crimes les plus graves, comme les meurtres ?",
+      "answer": "cour d'assises",
+      "accept": [
+        "assises"
+      ],
+      "choices": [
+        "tribunal correctionnel",
+        "Cour de cassation",
+        "tribunal de police"
+      ],
+      "explanation": "Le tribunal correctionnel, lui, juge les délits, et le tribunal de police les contraventions.",
+      "wikipedia": "Cour d'assises (France)"
+    },
+    {
+      "id": "societe-a055",
+      "difficulty": 2,
+      "question": "Quel conseil règle les conflits entre salariés et employeurs ?",
+      "answer": "prud'hommes",
+      "accept": [
+        "conseil de prud'hommes",
+        "prudhommes",
+        "conseil des prud'hommes"
+      ],
+      "choices": [
+        "tribunal de commerce",
+        "tribunal administratif",
+        "tribunal de police"
+      ],
+      "explanation": "Le mot vient de l'ancien français « prud'homme », qui désignait un homme sage et de bon conseil.",
+      "wikipedia": "Conseil de prud'hommes (France)"
+    },
+    {
+      "id": "societe-a056",
+      "difficulty": 2,
+      "question": "Quel magistrat réclame une peine contre l'accusé lors d'un procès ?",
+      "answer": "procureur",
+      "accept": [
+        "procureur de la République",
+        "avocat général"
+      ],
+      "choices": [
+        "juge d'instruction",
+        "greffier",
+        "bâtonnier"
+      ],
+      "explanation": "Il ne juge pas : il défend les intérêts de la société.",
+      "wikipedia": "Procureur de la République"
+    },
+    {
+      "id": "societe-a057",
+      "difficulty": 2,
+      "question": "Quel recueil de lois Napoléon a-t-il fait rédiger en 1804 ?",
+      "answer": "Code civil",
+      "accept": [
+        "Code Napoléon"
+      ],
+      "choices": [
+        "Code pénal",
+        "Code du travail",
+        "Constitution"
+      ],
+      "explanation": "On l'appelle aussi le « Code Napoléon », et il a inspiré les lois de nombreux pays.",
+      "wikipedia": "Code civil (France)"
+    },
+    {
+      "id": "societe-a058",
+      "difficulty": 3,
+      "question": "Combien d'heures dure une garde à vue, avant une éventuelle prolongation ?",
+      "answer": "24 heures",
+      "accept": [
+        "24",
+        "vingt-quatre heures",
+        "24h"
+      ],
+      "choices": [
+        "48 heures",
+        "12 heures",
+        "72 heures"
+      ],
+      "explanation": "Elle peut être prolongée de 24 heures avec l'accord du procureur.",
+      "wikipedia": "Garde à vue en droit français"
+    },
+    {
+      "id": "societe-a059",
+      "difficulty": 3,
+      "question": "Quel numéro du quai des Orfèvres a longtemps abrité la police judiciaire parisienne ?",
+      "answer": "36",
+      "accept": [
+        "trente-six"
+      ],
+      "choices": [
+        "22",
+        "18",
+        "51"
+      ],
+      "explanation": "La PJ a déménagé en 2017 dans le quartier des Batignolles, où son adresse porte encore le numéro 36.",
+      "wikipedia": "36, quai des Orfèvres"
+    },
+    {
+      "id": "societe-a060",
+      "difficulty": 1,
+      "question": "Quelle est la vitesse maximale autorisée sur autoroute par temps sec ?",
+      "answer": "130 km/h",
+      "accept": [
+        "130"
+      ],
+      "choices": [
+        "110 km/h",
+        "120 km/h",
+        "150 km/h"
+      ],
+      "explanation": "En Allemagne, certaines portions d'autoroute n'ont aucune limitation de vitesse.",
+      "wikipedia": "Limitation de vitesse en France"
+    },
+    {
+      "id": "societe-a061",
+      "difficulty": 1,
+      "question": "Quelle est la vitesse maximale autorisée en ville, sauf indication contraire ?",
+      "answer": "50 km/h",
+      "accept": [
+        "50"
+      ],
+      "choices": [
+        "30 km/h",
+        "70 km/h",
+        "60 km/h"
+      ],
+      "explanation": "Jusqu'en 1990, on pouvait rouler à 60 km/h en agglomération.",
+      "wikipedia": "Limitation de vitesse en France"
+    },
+    {
+      "id": "societe-a062",
+      "difficulty": 2,
+      "question": "Quelle est la vitesse maximale sur autoroute par temps de pluie ?",
+      "answer": "110 km/h",
+      "accept": [
+        "110"
+      ],
+      "choices": [
+        "100 km/h",
+        "120 km/h",
+        "90 km/h"
+      ],
+      "explanation": "C'est aussi la limite imposée toute l'année aux jeunes conducteurs sur autoroute.",
+      "wikipedia": "Limitation de vitesse en France"
+    },
+    {
+      "id": "societe-a063",
+      "difficulty": 1,
+      "question": "Combien de points compte un permis de conduire complet ?",
+      "answer": "12",
+      "accept": [
+        "douze",
+        "12 points"
+      ],
+      "choices": [
+        "10",
+        "6",
+        "20"
+      ],
+      "explanation": "Le permis à points existe en France depuis 1992.",
+      "wikipedia": "Permis de conduire en France"
+    },
+    {
+      "id": "societe-a064",
+      "difficulty": 3,
+      "question": "Avec combien de points un jeune conducteur commence-t-il son permis probatoire ?",
+      "answer": "6",
+      "accept": [
+        "six",
+        "6 points"
+      ],
+      "choices": [
+        "8",
+        "10",
+        "3"
+      ],
+      "explanation": "Il atteint les douze points au bout de trois ans sans infraction.",
+      "wikipedia": "Permis de conduire en France"
+    },
+    {
+      "id": "societe-a065",
+      "difficulty": 1,
+      "question": "Quelle lettre figure sur le disque que les jeunes conducteurs collent sur leur voiture ?",
+      "answer": "A",
+      "accept": [],
+      "choices": [
+        "J",
+        "N",
+        "L"
+      ],
+      "explanation": "A comme « apprenti » : on le garde pendant toute la période probatoire.",
+      "wikipedia": "Permis de conduire en France"
+    },
+    {
+      "id": "societe-a066",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les panneaux de direction des autoroutes françaises ?",
+      "answer": "bleu",
+      "accept": [
+        "bleue",
+        "bleus"
+      ],
+      "choices": [
+        "vert",
+        "rouge",
+        "blanc"
+      ],
+      "explanation": "Le vert signale les grands itinéraires entre villes importantes, et le blanc les directions locales.",
+      "wikipedia": "Signalisation routière de direction en France"
+    },
+    {
+      "id": "societe-a067",
+      "difficulty": 1,
+      "question": "Complétez le nom de ce ralentisseur : le « dos-d'… » ?",
+      "answer": "âne",
+      "accept": [
+        "ane"
+      ],
+      "choices": [
+        "chameau",
+        "dromadaire",
+        "tortue"
+      ],
+      "explanation": "Sa cousine la chicane, elle, oblige à zigzaguer pour ralentir.",
+      "wikipedia": "Ralentisseur"
+    },
+    {
+      "id": "societe-a068",
+      "difficulty": 1,
+      "question": "Quel animal « futé » informe les automobilistes sur les bouchons ?",
+      "answer": "bison",
+      "accept": [
+        "Bison Futé"
+      ],
+      "choices": [
+        "renard",
+        "castor",
+        "hibou"
+      ],
+      "explanation": "Bison Futé est né en 1976, après les embouteillages monstres de l'été précédent.",
+      "wikipedia": "Centre national d'information routière"
+    },
+    {
+      "id": "societe-a069",
+      "difficulty": 1,
+      "question": "Quelle forme ont les panneaux routiers qui annoncent un danger ?",
+      "answer": "triangle",
+      "accept": [
+        "triangulaire"
+      ],
+      "choices": [
+        "cercle",
+        "carré",
+        "losange"
+      ],
+      "explanation": "Les panneaux ronds, eux, donnent des ordres : interdictions ou obligations.",
+      "wikipedia": "Panneau de signalisation routière de danger en France"
+    },
+    {
+      "id": "societe-a070",
+      "difficulty": 1,
+      "question": "Quel nom courant donne-t-on au certificat d'immatriculation d'une voiture ?",
+      "answer": "carte grise",
+      "accept": [],
+      "choices": [
+        "carte verte",
+        "vignette",
+        "carte bleue"
+      ],
+      "explanation": "Son nom officiel est « certificat d'immatriculation », mais tout le monde garde l'ancien.",
+      "wikipedia": "Certificat d'immatriculation"
+    },
+    {
+      "id": "societe-a071",
+      "difficulty": 1,
+      "question": "Quel examen du véhicule est obligatoire tous les deux ans pour les voitures ?",
+      "answer": "contrôle technique",
+      "accept": [],
+      "choices": [
+        "révision",
+        "vidange",
+        "expertise"
+      ],
+      "explanation": "Il est obligatoire en France depuis 1992.",
+      "wikipedia": "Contrôle technique des véhicules automobiles en France"
+    },
+    {
+      "id": "societe-a072",
+      "difficulty": 1,
+      "question": "Quel document deux automobilistes remplissent-ils après un accrochage ?",
+      "answer": "constat amiable",
+      "accept": [
+        "constat",
+        "constat à l'amiable"
+      ],
+      "choices": [
+        "procès-verbal",
+        "carte grise",
+        "devis"
+      ],
+      "explanation": "Le modèle est le même dans toute l'Europe, ce qui permet de le remplir avec un conducteur étranger.",
+      "wikipedia": "Constat amiable"
+    },
+    {
+      "id": "societe-a073",
+      "difficulty": 1,
+      "question": "Dans quel appareil souffle-t-on pour mesurer son taux d'alcool ?",
+      "answer": "éthylotest",
+      "accept": [
+        "alcootest",
+        "éthylomètre",
+        "ethylotest"
+      ],
+      "choices": [
+        "tensiomètre",
+        "radar",
+        "thermomètre"
+      ],
+      "explanation": "« Alcootest » est au départ une marque, devenue un nom courant.",
+      "wikipedia": "Éthylotest"
+    },
+    {
+      "id": "societe-a074",
+      "difficulty": 2,
+      "question": "Quel numéro d'urgence fonctionne dans toute l'Union européenne ?",
+      "answer": "112",
+      "accept": [
+        "cent douze"
+      ],
+      "choices": [
+        "911",
+        "115",
+        "999"
+      ],
+      "explanation": "Il est gratuit et fonctionne même depuis un téléphone portable verrouillé.",
+      "wikipedia": "112 (numéro d'appel d'urgence)"
+    },
+    {
+      "id": "societe-a075",
+      "difficulty": 1,
+      "question": "Dans les casernes de quelle profession danse-t-on pour le 14 Juillet ?",
+      "answer": "pompiers",
+      "accept": [
+        "sapeurs-pompiers",
+        "pompier"
+      ],
+      "choices": [
+        "gendarmes",
+        "militaires",
+        "policiers"
+      ],
+      "explanation": "La tradition des bals de pompiers serait née à Paris, à Montmartre, en 1937.",
+      "wikipedia": "Bal des pompiers"
+    },
+    {
+      "id": "societe-a076",
+      "difficulty": 1,
+      "question": "Quelle force militaire assure la sécurité dans les campagnes françaises ?",
+      "answer": "gendarmerie",
+      "accept": [
+        "gendarmes",
+        "gendarmerie nationale"
+      ],
+      "choices": [
+        "police nationale",
+        "Légion étrangère",
+        "CRS"
+      ],
+      "explanation": "Contrairement aux policiers, les gendarmes sont des militaires.",
+      "wikipedia": "Gendarmerie nationale (France)"
+    },
+    {
+      "id": "societe-a077",
+      "difficulty": 3,
+      "question": "Que signifie le C du sigle CRS ?",
+      "answer": "compagnies",
+      "accept": [
+        "compagnie"
+      ],
+      "choices": [
+        "corps",
+        "commandos",
+        "casernes"
+      ],
+      "explanation": "Les compagnies républicaines de sécurité ont été créées en 1944.",
+      "wikipedia": "Compagnies républicaines de sécurité"
+    },
+    {
+      "id": "societe-a078",
+      "difficulty": 2,
+      "question": "Quelle unité d'élite de la gendarmerie intervient lors des prises d'otages ?",
+      "answer": "GIGN",
+      "accept": [],
+      "choices": [
+        "RAID",
+        "BRI",
+        "GIPN"
+      ],
+      "explanation": "Le RAID, lui, dépend de la police nationale.",
+      "wikipedia": "Groupe d'intervention de la Gendarmerie nationale"
+    },
+    {
+      "id": "societe-a079",
+      "difficulty": 2,
+      "question": "Quel couvre-chef blanc est l'emblème des légionnaires ?",
+      "answer": "képi",
+      "accept": [
+        "képi blanc"
+      ],
+      "choices": [
+        "béret",
+        "calot",
+        "casque"
+      ],
+      "explanation": "Les légionnaires défilent plus lentement que les autres troupes : 88 pas par minute.",
+      "wikipedia": "Légion étrangère"
+    },
+    {
+      "id": "societe-a080",
+      "difficulty": 1,
+      "question": "Quel jour férié célèbre la fête du Travail ?",
+      "answer": "1er mai",
+      "accept": [
+        "1 mai",
+        "premier mai"
+      ],
+      "choices": [
+        "8 mai",
+        "1er novembre",
+        "14 juillet"
+      ],
+      "explanation": "C'est le seul jour férié obligatoirement chômé et payé pour tous les salariés.",
+      "wikipedia": "Fête du Travail"
+    },
+    {
+      "id": "societe-a081",
+      "difficulty": 1,
+      "question": "Quelle guerre s'est terminée par l'armistice du 11 novembre ?",
+      "answer": "Première Guerre mondiale",
+      "accept": [
+        "14-18",
+        "Grande Guerre",
+        "guerre de 14",
+        "1914-1918",
+        "guerre de 14-18"
+      ],
+      "choices": [
+        "Seconde Guerre mondiale",
+        "guerre de 1870",
+        "guerre d'Algérie"
+      ],
+      "explanation": "L'armistice a été signé dans un wagon, en forêt de Compiègne.",
+      "wikipedia": "Armistice du 11 novembre 1918"
+    },
+    {
+      "id": "societe-a082",
+      "difficulty": 3,
+      "question": "Combien de jours fériés compte le calendrier français ?",
+      "answer": "11",
+      "accept": [
+        "onze"
+      ],
+      "choices": [
+        "10",
+        "12",
+        "9"
+      ],
+      "explanation": "L'Alsace et la Moselle en ont deux de plus : le Vendredi saint et la Saint-Étienne, le 26 décembre.",
+      "wikipedia": "Fêtes et jours fériés en France"
+    },
+    {
+      "id": "societe-a083",
+      "difficulty": 2,
+      "question": "Quel jour de la semaine tombe toujours l'Ascension ?",
+      "answer": "jeudi",
+      "accept": [],
+      "choices": [
+        "lundi",
+        "dimanche",
+        "vendredi"
+      ],
+      "explanation": "Elle est fêtée quarante jours après Pâques.",
+      "wikipedia": "Ascension (fête)"
+    },
+    {
+      "id": "societe-a084",
+      "difficulty": 1,
+      "question": "Quel organisme rembourse les soins médicaux en France ?",
+      "answer": "Sécurité sociale",
+      "accept": [
+        "Sécu",
+        "Assurance maladie",
+        "CPAM"
+      ],
+      "choices": [
+        "Pôle emploi",
+        "CAF",
+        "Trésor public"
+      ],
+      "explanation": "Elle a été créée en 1945, juste après la Libération.",
+      "wikipedia": "Sécurité sociale (France)"
+    },
+    {
+      "id": "societe-a085",
+      "difficulty": 1,
+      "question": "De quelle couleur est la carte Vitale ?",
+      "answer": "verte",
+      "accept": [
+        "vert"
+      ],
+      "choices": [
+        "bleue",
+        "jaune",
+        "rouge"
+      ],
+      "explanation": "Elle a été lancée en 1998 et contient une puce électronique.",
+      "wikipedia": "Carte Vitale"
+    },
+    {
+      "id": "societe-a086",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le salaire minimum en France ?",
+      "answer": "SMIC",
+      "accept": [
+        "smic"
+      ],
+      "choices": [
+        "RSA",
+        "RMI",
+        "minimum vieillesse"
+      ],
+      "explanation": "Il a remplacé en 1970 le SMIG, créé vingt ans plus tôt.",
+      "wikipedia": "Salaire minimum interprofessionnel de croissance"
+    },
+    {
+      "id": "societe-a087",
+      "difficulty": 1,
+      "question": "Quelle est la durée légale du travail par semaine en France ?",
+      "answer": "35 heures",
+      "accept": [
+        "35",
+        "trente-cinq heures",
+        "35h"
+      ],
+      "choices": [
+        "39 heures",
+        "40 heures",
+        "32 heures"
+      ],
+      "explanation": "Elle était de 39 heures avant les lois Aubry.",
+      "wikipedia": "Réduction du temps de travail en France"
+    },
+    {
+      "id": "societe-a088",
+      "difficulty": 1,
+      "question": "Quelle taxe s'ajoute au prix de presque tout ce qu'on achète ?",
+      "answer": "TVA",
+      "accept": [
+        "taxe sur la valeur ajoutée"
+      ],
+      "choices": [
+        "CSG",
+        "taxe foncière",
+        "ISF"
+      ],
+      "explanation": "C'est une invention française de 1954, copiée depuis par la plupart des pays du monde.",
+      "wikipedia": "Taxe sur la valeur ajoutée"
+    },
+    {
+      "id": "societe-a089",
+      "difficulty": 2,
+      "question": "Quel est l'indicatif téléphonique international de la France ?",
+      "answer": "33",
+      "accept": [
+        "+33",
+        "trente-trois"
+      ],
+      "choices": [
+        "32",
+        "34",
+        "44"
+      ],
+      "explanation": "Depuis l'étranger, on compose le +33 et on retire le zéro du début du numéro.",
+      "wikipedia": "Plan de numérotation en France"
+    },
+    {
+      "id": "societe-a090",
+      "difficulty": 1,
+      "question": "Combien de chiffres compte un numéro de téléphone français ?",
+      "answer": "dix",
+      "accept": [
+        "10"
+      ],
+      "choices": [
+        "huit",
+        "neuf",
+        "douze"
+      ],
+      "explanation": "On est passé de huit à dix chiffres en 1996.",
+      "wikipedia": "Plan de numérotation en France"
+    },
+    {
+      "id": "societe-a091",
+      "difficulty": 1,
+      "question": "Combien de chiffres compte un code postal français ?",
+      "answer": "cinq",
+      "accept": [
+        "5"
+      ],
+      "choices": [
+        "quatre",
+        "six",
+        "trois"
+      ],
+      "explanation": "Les deux premiers chiffres indiquent le plus souvent le département.",
+      "wikipedia": "Code postal en France"
+    },
+    {
+      "id": "societe-a092",
+      "difficulty": 2,
+      "question": "Par quel chiffre commence le numéro de sécurité sociale d'une femme ?",
+      "answer": "2",
+      "accept": [
+        "deux"
+      ],
+      "choices": [
+        "1",
+        "0",
+        "7"
+      ],
+      "explanation": "Celui des hommes commence par 1 ; viennent ensuite l'année et le mois de naissance.",
+      "wikipedia": "Numéro de sécurité sociale en France"
+    },
+    {
+      "id": "societe-a093",
+      "difficulty": 3,
+      "question": "Quel institut réalise le recensement de la population française ?",
+      "answer": "INSEE",
+      "accept": [
+        "Insee"
+      ],
+      "choices": [
+        "INA",
+        "IFOP",
+        "INRA"
+      ],
+      "explanation": "C'est aussi lui qui attribue le numéro de sécurité sociale à chaque naissance.",
+      "wikipedia": "Institut national de la statistique et des études économiques"
+    },
+    {
+      "id": "societe-a094",
+      "difficulty": 2,
+      "question": "Dans quel journal les lois françaises sont-elles publiées ?",
+      "answer": "Journal officiel",
+      "accept": [
+        "JO",
+        "Journal officiel de la République française"
+      ],
+      "choices": [
+        "Le Moniteur",
+        "Le Monde",
+        "La Gazette"
+      ],
+      "explanation": "Il n'existe plus sur papier : depuis 2016, il paraît uniquement sur Internet.",
+      "wikipedia": "Journal officiel de la République française"
+    },
+    {
+      "id": "societe-a095",
+      "difficulty": 2,
+      "question": "Quel pouvoir permet au président de renvoyer les députés devant les électeurs ?",
+      "answer": "dissolution",
+      "accept": [
+        "dissoudre",
+        "dissolution de l'Assemblée"
+      ],
+      "choices": [
+        "destitution",
+        "révocation",
+        "motion de censure"
+      ],
+      "explanation": "Le président ne peut pas y recourir deux fois en moins d'un an.",
+      "wikipedia": "Dissolution de l'Assemblée nationale (France)"
+    },
+    {
+      "id": "societe-a096",
+      "difficulty": 2,
+      "question": "Quel vote des députés peut renverser le gouvernement ?",
+      "answer": "motion de censure",
+      "accept": [
+        "censure"
+      ],
+      "choices": [
+        "motion de rejet",
+        "référendum",
+        "pétition"
+      ],
+      "explanation": "Sous la Ve République, la première à aboutir a renversé le gouvernement Pompidou en 1962.",
+      "wikipedia": "Motion de censure (France)"
+    },
+    {
+      "id": "societe-a097",
+      "difficulty": 2,
+      "question": "Quelle institution vérifie que les lois respectent la Constitution ?",
+      "answer": "Conseil constitutionnel",
+      "accept": [],
+      "choices": [
+        "Conseil d'État",
+        "Cour de cassation",
+        "Cour des comptes"
+      ],
+      "explanation": "Les anciens présidents de la République en sont membres de droit.",
+      "wikipedia": "Conseil constitutionnel (France)"
+    },
+    {
+      "id": "societe-a098",
+      "difficulty": 3,
+      "question": "Quel surnom donne-t-on aux neuf membres du Conseil constitutionnel ?",
+      "answer": "Sages",
+      "accept": [
+        "les Sages",
+        "sage"
+      ],
+      "choices": [
+        "Immortels",
+        "Anciens",
+        "Gardiens"
+      ],
+      "explanation": "Ils sont nommés pour neuf ans, et leur mandat n'est pas renouvelable.",
+      "wikipedia": "Conseil constitutionnel (France)"
+    },
+    {
+      "id": "societe-a099",
+      "difficulty": 1,
+      "question": "Que signifient les lettres « RF » sur les bâtiments publics ?",
+      "answer": "République française",
+      "accept": [],
+      "choices": [
+        "Royaume de France",
+        "Région française",
+        "Révolution française"
+      ],
+      "explanation": "On retrouve ces deux lettres sur les pièces françaises de un et deux euros.",
+      "wikipedia": "France"
+    },
+    {
+      "id": "societe-a100",
+      "difficulty": 1,
+      "question": "Quelle carte présente-t-on au bureau de vote, avec une pièce d'identité ?",
+      "answer": "carte électorale",
+      "accept": [
+        "carte d'électeur"
+      ],
+      "choices": [
+        "carte Vitale",
+        "carte grise",
+        "carte de séjour"
+      ],
+      "explanation": "On peut voter sans elle, à condition d'être inscrit et de présenter une pièce d'identité.",
+      "wikipedia": "Carte électorale"
+    },
+    {
+      "id": "societe-a101",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le vote d'un électeur qui glisse une enveloppe vide dans l'urne ?",
+      "answer": "vote blanc",
+      "accept": [
+        "blanc"
+      ],
+      "choices": [
+        "vote nul",
+        "vote neutre",
+        "vote vide"
+      ],
+      "explanation": "Depuis 2014, les votes blancs sont comptés à part des votes nuls.",
+      "wikipedia": "Vote blanc"
+    },
+    {
+      "id": "societe-a102",
+      "difficulty": 2,
+      "question": "Quel président a mis fin au service militaire obligatoire ?",
+      "answer": "Chirac",
+      "accept": [
+        "Jacques Chirac"
+      ],
+      "choices": [
+        "François Mitterrand",
+        "Nicolas Sarkozy",
+        "Valéry Giscard d'Estaing"
+      ],
+      "explanation": "Il l'a annoncé en 1996 ; les derniers appelés ont quitté leur caserne en 2001.",
+      "wikipedia": "Service militaire en France"
+    },
+    {
+      "id": "societe-a103",
+      "difficulty": 2,
+      "question": "Dans quel château les députés et les sénateurs se réunissent-ils en Congrès ?",
+      "answer": "Versailles",
+      "accept": [
+        "château de Versailles"
+      ],
+      "choices": [
+        "Fontainebleau",
+        "Rambouillet",
+        "Chambord"
+      ],
+      "explanation": "Le château possède une salle assez vaste pour accueillir ensemble tous les parlementaires.",
+      "wikipedia": "Congrès du Parlement français"
+    },
+    {
+      "id": "societe-a104",
+      "difficulty": 3,
+      "question": "Qui remplace provisoirement le président de la République s'il meurt ou démissionne ?",
+      "answer": "président du Sénat",
+      "accept": [
+        "le président du Sénat"
+      ],
+      "choices": [
+        "Premier ministre",
+        "président de l'Assemblée nationale",
+        "ministre de l'Intérieur"
+      ],
+      "explanation": "Alain Poher a ainsi assuré l'intérim à deux reprises, en 1969 et en 1974.",
+      "wikipedia": "Président du Sénat (France)"
+    },
+    {
+      "id": "societe-a105",
+      "difficulty": 2,
+      "question": "Comment s'appelle le plan gouvernemental de vigilance contre les attentats ?",
+      "answer": "Vigipirate",
+      "accept": [
+        "plan Vigipirate"
+      ],
+      "choices": [
+        "Orsec",
+        "Épervier",
+        "Plan blanc"
+      ],
+      "explanation": "Créé en 1978, il se reconnaît à son triangle rouge affiché dans les lieux publics.",
+      "wikipedia": "Plan Vigipirate"
+    },
+    {
+      "id": "societe-a106",
+      "difficulty": 3,
+      "question": "Quel jour du mois teste-t-on les sirènes d'alerte, à midi ?",
+      "answer": "premier mercredi",
+      "accept": [
+        "1er mercredi",
+        "premier mercredi du mois"
+      ],
+      "choices": [
+        "premier lundi",
+        "dernier vendredi",
+        "premier dimanche"
+      ],
+      "explanation": "En cas de véritable alerte, le signal dure bien plus longtemps que lors de l'essai.",
+      "wikipedia": "Système d'alerte et d'information des populations"
+    },
+    {
+      "id": "societe-a107",
+      "difficulty": 2,
+      "question": "Que signifie le sigle HLM ?",
+      "answer": "habitation à loyer modéré",
+      "accept": [
+        "habitations à loyer modéré"
+      ],
+      "choices": [
+        "habitat à loyer minimum",
+        "hébergement à loyer modique",
+        "habitation locative municipale"
+      ],
+      "explanation": "Avant 1950, on parlait de HBM : « habitations à bon marché ».",
+      "wikipedia": "Habitation à loyer modéré (France)"
+    },
+    {
+      "id": "societe-a108",
+      "difficulty": 1,
+      "question": "Que signifie le sigle CDI ?",
+      "answer": "contrat à durée indéterminée",
+      "accept": [],
+      "choices": [
+        "contrat à durée illimitée",
+        "contrat de durée initiale",
+        "contrat d'insertion"
+      ],
+      "explanation": "À l'école, le même sigle désigne la bibliothèque : le centre de documentation et d'information.",
+      "wikipedia": "Contrat de travail à durée indéterminée"
+    },
+    {
+      "id": "societe-a109",
+      "difficulty": 1,
+      "question": "Que signifie le sigle SDF ?",
+      "answer": "sans domicile fixe",
+      "accept": [],
+      "choices": [
+        "sans demeure fixe",
+        "sans domicile familial",
+        "sans droit fixe"
+      ],
+      "explanation": "Les Bleus ont été champions du monde en 1998 dans un stade qui porte le même sigle.",
+      "wikipedia": "Sans-abri"
+    },
+    {
+      "id": "societe-a110",
+      "difficulty": 2,
+      "question": "En quelle saison est-il interdit d'expulser un locataire ?",
+      "answer": "hiver",
+      "accept": [],
+      "choices": [
+        "été",
+        "automne",
+        "printemps"
+      ],
+      "explanation": "La trêve hivernale dure du 1er novembre au 31 mars.",
+      "wikipedia": "Expulsion d'un immeuble en droit civil français"
+    },
+    {
+      "id": "societe-a111",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on l'heure que l'on adopte le dernier dimanche de mars ?",
+      "answer": "heure d'été",
+      "accept": [],
+      "choices": [
+        "heure d'hiver",
+        "heure solaire",
+        "heure universelle"
+      ],
+      "explanation": "Elle a été rétablie en France en 1976, pour économiser l'énergie après le choc pétrolier.",
+      "wikipedia": "Heure d'été"
+    },
+    {
+      "id": "societe-a112",
+      "difficulty": 2,
+      "question": "Quelle scientifique fut la première femme admise au Panthéon pour ses propres mérites ?",
+      "answer": "Marie Curie",
+      "accept": [
+        "Curie"
+      ],
+      "choices": [
+        "Simone Veil",
+        "George Sand",
+        "Louise Michel"
+      ],
+      "explanation": "Elle est aussi la seule femme à avoir reçu deux prix Nobel.",
+      "wikipedia": "Marie Curie"
+    }
+  ]
+}

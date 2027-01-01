@@ -1,0 +1,34 @@
+{
+  "drop": {},
+  "keep": [
+    "sport-c065",
+    "sport-c068",
+    "sport-c072",
+    "sport-c075",
+    "sport-c024",
+    "sport-c069"
+  ],
+  "patch": {
+    "sport-c065": {
+      "explanation": "On lance un palet, puis on saute de case en case sans marcher sur les traits, de la « terre » jusqu'au « ciel »."
+    },
+    "sport-c068": {
+      "explanation": "Le meneur compte face au mur, puis se retourne d'un coup : celui qu'il voit bouger repart de la ligne de départ."
+    },
+    "sport-c072": {
+      "explanation": "Le sauteur prend appui des deux mains sur le dos de son camarade, puis se penche à son tour pour le suivant."
+    },
+    "sport-c075": {
+      "explanation": "Il y a toujours une chaise de moins que de joueurs : celui qui reste debout est éliminé, et on retire une chaise."
+    },
+    "sport-c024": {
+      "explanation": "Dans l'édition française, la rue de la Paix est la case la plus chère du plateau, juste avant la case Départ."
+    },
+    "sport-c069": {
+      "explanation": "Celui qui obéit à un ordre donné sans la formule « Jacques a dit » est éliminé. Les anglophones disent « Simon says »."
+    },
+    "sport-c056": {
+      "explanation": "Le jeu est sorti au Japon en 1980. Ses quatre fantômes s'appellent Blinky, Pinky, Inky et Clyde."
+    }
+  }
+}

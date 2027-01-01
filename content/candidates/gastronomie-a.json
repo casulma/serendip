@@ -1,0 +1,1926 @@
+{
+  "category": "gastronomie",
+  "questions": [
+    {
+      "id": "gastronomie-a001",
+      "difficulty": 1,
+      "question": "Avec quel fruit fabrique-t-on le cidre ?",
+      "answer": "pomme",
+      "accept": [
+        "pommes"
+      ],
+      "choices": [
+        "poire",
+        "raisin",
+        "prune"
+      ],
+      "explanation": "Il faut des pommes à cidre, plus amères que celles qu'on croque ; avec des poires, on obtient du poiré.",
+      "wikipedia": "Cidre"
+    },
+    {
+      "id": "gastronomie-a002",
+      "difficulty": 1,
+      "question": "Quel légume est l'ingrédient principal du gratin dauphinois ?",
+      "answer": "pomme de terre",
+      "accept": [
+        "pommes de terre",
+        "patate",
+        "patates"
+      ],
+      "choices": [
+        "courgette",
+        "chou-fleur",
+        "poireau"
+      ],
+      "explanation": "Le gratin dauphinois traditionnel se passe de fromage : des pommes de terre, du lait ou de la crème, et un peu d'ail.",
+      "wikipedia": "Gratin dauphinois"
+    },
+    {
+      "id": "gastronomie-a003",
+      "difficulty": 1,
+      "question": "De quelle ville la bouillabaisse est-elle la spécialité ?",
+      "answer": "Marseille",
+      "accept": [],
+      "choices": [
+        "Nice",
+        "Toulon",
+        "Montpellier"
+      ],
+      "explanation": "C'était à l'origine un plat de pêcheurs, préparé avec les poissons de roche qu'ils n'avaient pas vendus.",
+      "wikipedia": "Bouillabaisse"
+    },
+    {
+      "id": "gastronomie-a004",
+      "difficulty": 1,
+      "question": "Dans quel alcool fait-on mijoter le bœuf bourguignon ?",
+      "answer": "vin rouge",
+      "accept": [
+        "vin"
+      ],
+      "choices": [
+        "bière",
+        "cidre",
+        "cognac"
+      ],
+      "explanation": "Plat du dimanche par excellence, il mijote des heures avec des lardons, des champignons et des petits oignons.",
+      "wikipedia": "Bœuf bourguignon"
+    },
+    {
+      "id": "gastronomie-a005",
+      "difficulty": 2,
+      "question": "Avec quelle farine prépare-t-on les galettes bretonnes ?",
+      "answer": "sarrasin",
+      "accept": [
+        "blé noir"
+      ],
+      "choices": [
+        "seigle",
+        "châtaigne",
+        "maïs"
+      ],
+      "explanation": "Malgré son surnom de « blé noir », le sarrasin n'est pas une céréale et ne contient pas de gluten.",
+      "wikipedia": "Galette de sarrasin"
+    },
+    {
+      "id": "gastronomie-a006",
+      "difficulty": 1,
+      "question": "Quel fromage fondu donne son nom à un plat d'hiver servi avec pommes de terre et charcuterie ?",
+      "answer": "raclette",
+      "accept": [],
+      "choices": [
+        "reblochon",
+        "comté",
+        "cantal"
+      ],
+      "explanation": "Le mot vient de « racler » : on raclait le fromage fondu devant le feu, directement sur la demi-meule.",
+      "wikipedia": "Raclette"
+    },
+    {
+      "id": "gastronomie-a007",
+      "difficulty": 2,
+      "question": "Quel fromage savoyard fait-on fondre sur la tartiflette ?",
+      "answer": "reblochon",
+      "accept": [],
+      "choices": [
+        "raclette",
+        "comté",
+        "tomme"
+      ],
+      "explanation": "La tartiflette n'a rien d'ancestral : elle a été lancée dans les années 1980 pour relancer les ventes de reblochon.",
+      "wikipedia": "Tartiflette"
+    },
+    {
+      "id": "gastronomie-a008",
+      "difficulty": 1,
+      "question": "Quel pain long et croustillant est devenu le symbole de la France ?",
+      "answer": "baguette",
+      "accept": [],
+      "choices": [
+        "ficelle",
+        "miche",
+        "brioche"
+      ],
+      "explanation": "Les savoir-faire de la baguette sont inscrits au patrimoine immatériel de l'Unesco depuis 2022.",
+      "wikipedia": "Baguette (pain)"
+    },
+    {
+      "id": "gastronomie-a009",
+      "difficulty": 1,
+      "question": "Quelle viennoiserie doit son nom à sa forme de lune ?",
+      "answer": "croissant",
+      "accept": [],
+      "choices": [
+        "chausson",
+        "palmier",
+        "brioche"
+      ],
+      "explanation": "Malgré sa réputation très française, le croissant descend d'une viennoiserie autrichienne, le kipferl.",
+      "wikipedia": "Croissant (viennoiserie)"
+    },
+    {
+      "id": "gastronomie-a010",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le pain au chocolat dans le Sud-Ouest ?",
+      "answer": "chocolatine",
+      "accept": [],
+      "choices": [
+        "couque",
+        "chocolette",
+        "cacaotine"
+      ],
+      "explanation": "Le mot s'emploie aussi au Québec, et la querelle avec le « pain au chocolat » ressurgit chaque année.",
+      "wikipedia": "Pain au chocolat"
+    },
+    {
+      "id": "gastronomie-a011",
+      "difficulty": 2,
+      "question": "Quel moine est considéré comme le père du champagne ?",
+      "answer": "Dom Pérignon",
+      "accept": [
+        "Pérignon"
+      ],
+      "choices": [
+        "Dom Ruinart",
+        "saint Vincent",
+        "saint Émilion"
+      ],
+      "explanation": "Ce moine bénédictin de l'abbaye d'Hautvillers n'a sans doute pas inventé les bulles, mais il maîtrisait l'art d'assembler les raisins.",
+      "wikipedia": "Dom Pérignon"
+    },
+    {
+      "id": "gastronomie-a012",
+      "difficulty": 1,
+      "question": "Quel vin nouveau arrive chaque année le troisième jeudi de novembre ?",
+      "answer": "beaujolais",
+      "accept": [
+        "beaujolais nouveau"
+      ],
+      "choices": [
+        "bourgogne",
+        "côtes-du-rhône",
+        "muscadet"
+      ],
+      "explanation": "Le beaujolais nouveau est fait avec un seul cépage, le gamay, et se boit quelques semaines après les vendanges.",
+      "wikipedia": "Beaujolais nouveau"
+    },
+    {
+      "id": "gastronomie-a013",
+      "difficulty": 2,
+      "question": "Quelle eau-de-vie de pomme est la spécialité de la Normandie ?",
+      "answer": "calvados",
+      "accept": [
+        "calva"
+      ],
+      "choices": [
+        "cognac",
+        "armagnac",
+        "kirsch"
+      ],
+      "explanation": "Le calvados porte le nom d'un département normand et vieillit au moins deux ans en fût de chêne.",
+      "wikipedia": "Calvados (eau-de-vie)"
+    },
+    {
+      "id": "gastronomie-a014",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la récolte du raisin ?",
+      "answer": "vendanges",
+      "accept": [
+        "vendange"
+      ],
+      "choices": [
+        "moisson",
+        "cueillette",
+        "fenaison"
+      ],
+      "explanation": "Le premier mois du calendrier révolutionnaire portait leur nom : vendémiaire.",
+      "wikipedia": "Vendange"
+    },
+    {
+      "id": "gastronomie-a015",
+      "difficulty": 1,
+      "question": "Quel plat provençal de légumes mijotés a donné son titre à un film Pixar ?",
+      "answer": "ratatouille",
+      "accept": [],
+      "choices": [
+        "tian",
+        "piperade",
+        "bouillabaisse"
+      ],
+      "explanation": "Dans le film, c'est une ratatouille qui bouleverse le terrible critique Anton Ego en lui rappelant son enfance.",
+      "wikipedia": "Ratatouille (film)"
+    },
+    {
+      "id": "gastronomie-a016",
+      "difficulty": 1,
+      "question": "Quelle ville de la Côte d'Azur a donné son nom à une salade au thon ?",
+      "answer": "Nice",
+      "accept": [],
+      "choices": [
+        "Cannes",
+        "Antibes",
+        "Menton"
+      ],
+      "explanation": "Les puristes sont formels : ni pommes de terre ni haricots verts cuits dans la vraie salade niçoise.",
+      "wikipedia": "Salade niçoise"
+    },
+    {
+      "id": "gastronomie-a017",
+      "difficulty": 1,
+      "question": "Quel légume sec est la base du cassoulet ?",
+      "answer": "haricot blanc",
+      "accept": [
+        "haricot",
+        "haricots",
+        "haricots blancs"
+      ],
+      "choices": [
+        "lentille",
+        "pois chiche",
+        "fève"
+      ],
+      "explanation": "Le cassoulet doit son nom à la cassole, le plat en terre cuite dans lequel il mijote.",
+      "wikipedia": "Cassoulet"
+    },
+    {
+      "id": "gastronomie-a018",
+      "difficulty": 3,
+      "question": "Quelle ville dispute à Toulouse et Carcassonne le titre de capitale du cassoulet ?",
+      "answer": "Castelnaudary",
+      "accept": [],
+      "choices": [
+        "Montauban",
+        "Albi",
+        "Agen"
+      ],
+      "explanation": "Un dicton en fait une Trinité : Castelnaudary serait le Père, Carcassonne le Fils et Toulouse le Saint-Esprit.",
+      "wikipedia": "Cassoulet"
+    },
+    {
+      "id": "gastronomie-a019",
+      "difficulty": 1,
+      "question": "Quelle viande est la base du pot-au-feu ?",
+      "answer": "bœuf",
+      "accept": [
+        "boeuf"
+      ],
+      "choices": [
+        "veau",
+        "porc",
+        "agneau"
+      ],
+      "explanation": "Le bouillon se sert souvent en entrée, avant la viande et ses légumes : deux plats en un.",
+      "wikipedia": "Pot-au-feu"
+    },
+    {
+      "id": "gastronomie-a020",
+      "difficulty": 1,
+      "question": "Quelle viande cuisine-t-on traditionnellement en blanquette ?",
+      "answer": "veau",
+      "accept": [],
+      "choices": [
+        "bœuf",
+        "agneau",
+        "porc"
+      ],
+      "explanation": "Son nom vient de sa couleur : la viande n'est pas dorée et la sauce doit rester bien blanche.",
+      "wikipedia": "Blanquette de veau"
+    },
+    {
+      "id": "gastronomie-a021",
+      "difficulty": 1,
+      "question": "De quel animal provient le magret ?",
+      "answer": "canard",
+      "accept": [],
+      "choices": [
+        "oie",
+        "poulet",
+        "dinde"
+      ],
+      "explanation": "Le magret est le filet d'un canard engraissé ; il a été popularisé par le chef gersois André Daguin.",
+      "wikipedia": "Magret"
+    },
+    {
+      "id": "gastronomie-a022",
+      "difficulty": 2,
+      "question": "Quelle région a donné son nom aux escargots servis au beurre persillé ?",
+      "answer": "Bourgogne",
+      "accept": [],
+      "choices": [
+        "Alsace",
+        "Périgord",
+        "Auvergne"
+      ],
+      "explanation": "On les sert brûlants, par six ou par douze, avec une pince et une petite fourchette à deux dents.",
+      "wikipedia": "Escargot de Bourgogne"
+    },
+    {
+      "id": "gastronomie-a023",
+      "difficulty": 2,
+      "question": "Quelle ville d'Alsace donne son nom à une fine saucisse fumée ?",
+      "answer": "Strasbourg",
+      "accept": [],
+      "choices": [
+        "Colmar",
+        "Mulhouse",
+        "Sélestat"
+      ],
+      "explanation": "On l'appelle aussi « knack », d'après le bruit que fait la peau quand on croque dedans.",
+      "wikipedia": "knack (saucisse)"
+    },
+    {
+      "id": "gastronomie-a024",
+      "difficulty": 2,
+      "question": "Quelle ville de la Sarthe est réputée pour ses rillettes ?",
+      "answer": "Le Mans",
+      "accept": [
+        "Mans"
+      ],
+      "choices": [
+        "Tours",
+        "Angers",
+        "Laval"
+      ],
+      "explanation": "Les rillettes sont de la viande de porc cuite très longuement dans sa graisse, puis effilochée.",
+      "wikipedia": "Rillettes"
+    },
+    {
+      "id": "gastronomie-a025",
+      "difficulty": 2,
+      "question": "Quel grand chef lyonnais était surnommé « le pape de la gastronomie » ?",
+      "answer": "Bocuse",
+      "accept": [
+        "Paul Bocuse"
+      ],
+      "choices": [
+        "Ducasse",
+        "Robuchon",
+        "Troisgros"
+      ],
+      "explanation": "Son restaurant de Collonges-au-Mont-d'Or a gardé ses trois étoiles Michelin pendant plus de cinquante ans.",
+      "wikipedia": "Paul Bocuse"
+    },
+    {
+      "id": "gastronomie-a026",
+      "difficulty": 2,
+      "question": "Combien d'étoiles le guide Michelin attribue-t-il au maximum à un restaurant ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "cinq",
+        "quatre",
+        "sept"
+      ],
+      "explanation": "Trois étoiles signifient, selon le guide, que la table « vaut le voyage » ; deux, qu'elle « mérite un détour ».",
+      "wikipedia": "Guide Michelin"
+    },
+    {
+      "id": "gastronomie-a027",
+      "difficulty": 1,
+      "question": "Quel nom porte la tarte aux pommes caramélisées cuite à l'envers ?",
+      "answer": "Tatin",
+      "accept": [
+        "tarte Tatin"
+      ],
+      "choices": [
+        "normande",
+        "bourdaloue",
+        "alsacienne"
+      ],
+      "explanation": "La légende veut qu'une des sœurs Tatin, aubergistes en Sologne, ait enfourné sa tarte à l'envers par étourderie.",
+      "wikipedia": "Tarte Tatin"
+    },
+    {
+      "id": "gastronomie-a028",
+      "difficulty": 1,
+      "question": "Quel dessert est recouvert d'une fine couche de sucre caramélisé qui craque sous la cuillère ?",
+      "answer": "crème brûlée",
+      "accept": [],
+      "choices": [
+        "crème caramel",
+        "flan",
+        "île flottante"
+      ],
+      "explanation": "Dans « Le Fabuleux Destin d'Amélie Poulain », l'héroïne adore en briser la croûte avec sa petite cuillère.",
+      "wikipedia": "Crème brûlée"
+    },
+    {
+      "id": "gastronomie-a029",
+      "difficulty": 1,
+      "question": "Quelle sauce chaude verse-t-on sur les profiteroles ?",
+      "answer": "chocolat",
+      "accept": [
+        "sauce chocolat",
+        "chocolat chaud"
+      ],
+      "choices": [
+        "caramel",
+        "café",
+        "fruits rouges"
+      ],
+      "explanation": "Tout est dans le contraste : un chou garni de glace bien froide sous un chocolat versé brûlant.",
+      "wikipedia": "Profiterole"
+    },
+    {
+      "id": "gastronomie-a030",
+      "difficulty": 2,
+      "question": "Sur quelle crème flottent les blancs en neige de l'île flottante ?",
+      "answer": "crème anglaise",
+      "accept": [
+        "anglaise"
+      ],
+      "choices": [
+        "crème pâtissière",
+        "chantilly",
+        "crème fraîche"
+      ],
+      "explanation": "Malgré son nom, la crème anglaise est un classique français, à base de lait, de jaunes d'œufs et de sucre.",
+      "wikipedia": "Île flottante"
+    },
+    {
+      "id": "gastronomie-a031",
+      "difficulty": 2,
+      "question": "Quel gâteau en forme de roue porte le nom d'une course cycliste ?",
+      "answer": "Paris-Brest",
+      "accept": [
+        "Paris Brest"
+      ],
+      "choices": [
+        "Paris-Roubaix",
+        "saint-honoré",
+        "opéra"
+      ],
+      "explanation": "Un pâtissier de Maisons-Laffitte l'a créé en 1910 : sa forme de couronne évoque une roue de vélo.",
+      "wikipedia": "Paris-brest"
+    },
+    {
+      "id": "gastronomie-a032",
+      "difficulty": 1,
+      "question": "Quelle pâtisserie allongée, au chocolat ou au café, porte le nom d'un phénomène d'orage ?",
+      "answer": "éclair",
+      "accept": [],
+      "choices": [
+        "religieuse",
+        "mille-feuille",
+        "financier"
+      ],
+      "explanation": "On raconte qu'il s'appelle ainsi parce qu'il est si bon qu'on le mange en un éclair.",
+      "wikipedia": "Éclair (pâtisserie)"
+    },
+    {
+      "id": "gastronomie-a033",
+      "difficulty": 2,
+      "question": "Quelle pâtisserie faite de deux choux superposés porte le nom d'une femme d'Église ?",
+      "answer": "religieuse",
+      "accept": [],
+      "choices": [
+        "saint-honoré",
+        "jésuite",
+        "sacristain"
+      ],
+      "explanation": "Sa forme et la couleur de son glaçage rappelleraient la robe des religieuses.",
+      "wikipedia": "Religieuse (pâtisserie)"
+    },
+    {
+      "id": "gastronomie-a034",
+      "difficulty": 1,
+      "question": "Quel petit gâteau rond et coloré a fait la renommée de la maison Ladurée ?",
+      "answer": "macaron",
+      "accept": [],
+      "choices": [
+        "meringue",
+        "calisson",
+        "chou"
+      ],
+      "explanation": "Le macaron parisien, fait de deux coques collées par une garniture, ne date que du XXe siècle.",
+      "wikipedia": "Macaron"
+    },
+    {
+      "id": "gastronomie-a035",
+      "difficulty": 1,
+      "question": "Dans quel alcool trempe-t-on traditionnellement le baba ?",
+      "answer": "rhum",
+      "accept": [],
+      "choices": [
+        "cognac",
+        "kirsch",
+        "calvados"
+      ],
+      "explanation": "Le baba aurait été imaginé pour Stanislas Leszczynski, roi de Pologne devenu duc de Lorraine.",
+      "wikipedia": "Baba au rhum"
+    },
+    {
+      "id": "gastronomie-a036",
+      "difficulty": 1,
+      "question": "Quel verbe désigne le fait d'arroser un plat d'alcool et d'y mettre le feu ?",
+      "answer": "flamber",
+      "accept": [],
+      "choices": [
+        "braiser",
+        "griller",
+        "déglacer"
+      ],
+      "explanation": "L'alcool brûle en quelques secondes, mais son parfum reste dans le plat.",
+      "wikipedia": "Flambage (cuisine)"
+    },
+    {
+      "id": "gastronomie-a037",
+      "difficulty": 1,
+      "question": "Quel fruit met-on traditionnellement dans le clafoutis ?",
+      "answer": "cerise",
+      "accept": [
+        "cerises"
+      ],
+      "choices": [
+        "prune",
+        "abricot",
+        "poire"
+      ],
+      "explanation": "Dans le Limousin, sa région d'origine, on laisse les noyaux : ils donneraient plus de goût à la cuisson.",
+      "wikipedia": "Clafoutis"
+    },
+    {
+      "id": "gastronomie-a038",
+      "difficulty": 2,
+      "question": "Quel fruit sec garnit traditionnellement le far breton ?",
+      "answer": "pruneau",
+      "accept": [
+        "pruneaux"
+      ],
+      "choices": [
+        "raisin sec",
+        "abricot sec",
+        "figue"
+      ],
+      "explanation": "Sa pâte ressemble à une pâte à crêpes très épaisse, cuite longuement au four.",
+      "wikipedia": "Far breton"
+    },
+    {
+      "id": "gastronomie-a039",
+      "difficulty": 1,
+      "question": "Quel produit de la ruche donne son goût au pain d'épices ?",
+      "answer": "miel",
+      "accept": [],
+      "choices": [
+        "gelée royale",
+        "pollen",
+        "cire"
+      ],
+      "explanation": "Dijon et Reims se sont longtemps disputé le titre de capitale du pain d'épices.",
+      "wikipedia": "Pain d'épices"
+    },
+    {
+      "id": "gastronomie-a040",
+      "difficulty": 2,
+      "question": "Quelle région produit le riesling et le gewurztraminer ?",
+      "answer": "Alsace",
+      "accept": [],
+      "choices": [
+        "Bourgogne",
+        "Savoie",
+        "Champagne"
+      ],
+      "explanation": "Les vins d'Alsace portent le nom de leur cépage et se vendent dans une bouteille haute et fine, la « flûte ».",
+      "wikipedia": "Vignoble d'Alsace"
+    },
+    {
+      "id": "gastronomie-a041",
+      "difficulty": 2,
+      "question": "Dans quel liquide fait-on fondre le fromage de la fondue savoyarde ?",
+      "answer": "vin blanc",
+      "accept": [
+        "vin"
+      ],
+      "choices": [
+        "lait",
+        "bière",
+        "bouillon"
+      ],
+      "explanation": "La tradition veut que celui qui perd son morceau de pain dans le caquelon reçoive un gage.",
+      "wikipedia": "Fondue savoyarde"
+    },
+    {
+      "id": "gastronomie-a042",
+      "difficulty": 2,
+      "question": "Dans quoi plonge-t-on la viande pour la cuire dans une fondue bourguignonne ?",
+      "answer": "huile",
+      "accept": [
+        "huile bouillante",
+        "huile chaude"
+      ],
+      "choices": [
+        "vin rouge",
+        "bouillon",
+        "beurre"
+      ],
+      "explanation": "Malgré son nom, cette fondue serait née en Suisse : « bourguignonne » rappelle seulement la viande de bœuf.",
+      "wikipedia": "Fondue bourguignonne"
+    },
+    {
+      "id": "gastronomie-a043",
+      "difficulty": 2,
+      "question": "Quel plat filant de l'Aubrac mélange purée de pommes de terre et tomme fraîche ?",
+      "answer": "aligot",
+      "accept": [],
+      "choices": [
+        "truffade",
+        "tartiflette",
+        "gratin"
+      ],
+      "explanation": "Plus on l'étire, plus il file : on le sert en levant la cuillère le plus haut possible.",
+      "wikipedia": "Aligot"
+    },
+    {
+      "id": "gastronomie-a044",
+      "difficulty": 2,
+      "question": "Avec le lait de quel animal fabrique-t-on le crottin de Chavignol ?",
+      "answer": "chèvre",
+      "accept": [],
+      "choices": [
+        "brebis",
+        "vache",
+        "ânesse"
+      ],
+      "explanation": "Ce petit fromage vient du Berry, tout près de Sancerre, dont le vin blanc l'accompagne à merveille.",
+      "wikipedia": "Crottin de Chavignol"
+    },
+    {
+      "id": "gastronomie-a045",
+      "difficulty": 3,
+      "question": "Quelle épice sert-on traditionnellement avec le munster ?",
+      "answer": "cumin",
+      "accept": [
+        "carvi"
+      ],
+      "choices": [
+        "paprika",
+        "curry",
+        "muscade"
+      ],
+      "explanation": "Le munster est né dans les Vosges, où des moines le fabriquaient dès le Moyen Âge.",
+      "wikipedia": "Munster (fromage)"
+    },
+    {
+      "id": "gastronomie-a046",
+      "difficulty": 1,
+      "question": "De quelle couleur est la pâte de la mimolette ?",
+      "answer": "orange",
+      "accept": [
+        "orangée",
+        "orangé"
+      ],
+      "choices": [
+        "jaune",
+        "blanche",
+        "rouge"
+      ],
+      "explanation": "Sa couleur vient d'un colorant naturel, le rocou, et sa croûte est creusée par de minuscules acariens.",
+      "wikipedia": "Mimolette"
+    },
+    {
+      "id": "gastronomie-a047",
+      "difficulty": 1,
+      "question": "Quel fromage à pâte dure est célèbre pour ses gros trous ?",
+      "answer": "emmental",
+      "accept": [
+        "emmenthal"
+      ],
+      "choices": [
+        "comté",
+        "cantal",
+        "mimolette"
+      ],
+      "explanation": "Les trous se forment pendant l'affinage : du gaz carbonique reste prisonnier de la pâte.",
+      "wikipedia": "Emmental"
+    },
+    {
+      "id": "gastronomie-a048",
+      "difficulty": 1,
+      "question": "De quelle couleur est la vache du fromage La vache qui rit ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "blanche",
+        "marron",
+        "noire"
+      ],
+      "explanation": "Elle porte des boîtes de fromage en boucles d'oreilles, et fut dessinée par l'illustrateur Benjamin Rabier.",
+      "wikipedia": "La vache qui rit"
+    },
+    {
+      "id": "gastronomie-a049",
+      "difficulty": 2,
+      "question": "Quel président se demandait comment gouverner un pays qui compte 246 variétés de fromage ?",
+      "answer": "de Gaulle",
+      "accept": [
+        "Charles de Gaulle",
+        "Gaulle"
+      ],
+      "choices": [
+        "Mitterrand",
+        "Chirac",
+        "Pompidou"
+      ],
+      "explanation": "Le nombre varie selon les versions de la citation : on trouve aussi 258, voire 365 fromages.",
+      "wikipedia": "Liste de fromages français"
+    },
+    {
+      "id": "gastronomie-a050",
+      "difficulty": 1,
+      "question": "Quel ustensile sert à monter les blancs en neige ?",
+      "answer": "fouet",
+      "accept": [
+        "batteur"
+      ],
+      "choices": [
+        "spatule",
+        "louche",
+        "écumoire"
+      ],
+      "explanation": "Les blancs sont réussis quand on peut retourner le saladier sans qu'ils tombent.",
+      "wikipedia": "Fouet (cuisine)"
+    },
+    {
+      "id": "gastronomie-a051",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la grande cuillère qui sert à servir la soupe ?",
+      "answer": "louche",
+      "accept": [],
+      "choices": [
+        "écumoire",
+        "spatule",
+        "cuillère à pot"
+      ],
+      "explanation": "L'expression « à la louche » signifie « à peu près », sans mesurer précisément.",
+      "wikipedia": "Louche (ustensile)"
+    },
+    {
+      "id": "gastronomie-a052",
+      "difficulty": 3,
+      "question": "Quel nom d'habitant d'un pays d'Asie désigne aussi une passoire conique ?",
+      "answer": "chinois",
+      "accept": [],
+      "choices": [
+        "japonais",
+        "indien",
+        "mongol"
+      ],
+      "explanation": "Cette passoire devrait son nom à sa forme, qui rappelle un chapeau pointu.",
+      "wikipedia": "Chinois (cuisine)"
+    },
+    {
+      "id": "gastronomie-a053",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la cuisson d'un récipient posé dans de l'eau chaude ?",
+      "answer": "bain-marie",
+      "accept": [
+        "bain marie"
+      ],
+      "choices": [
+        "vapeur",
+        "papillote",
+        "étouffée"
+      ],
+      "explanation": "La légende attribue cette technique à Marie la Juive, une alchimiste de l'Antiquité.",
+      "wikipedia": "Bain-marie"
+    },
+    {
+      "id": "gastronomie-a054",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la cuisson d'un aliment enfermé dans du papier ?",
+      "answer": "papillote",
+      "accept": [
+        "en papillote"
+      ],
+      "choices": [
+        "bain-marie",
+        "braisage",
+        "pochage"
+      ],
+      "explanation": "Le papier enferme la vapeur : l'aliment cuit dans son propre jus.",
+      "wikipedia": "Papillote (cuisine)"
+    },
+    {
+      "id": "gastronomie-a055",
+      "difficulty": 1,
+      "question": "Quel ingrédient, avec l'huile, est indispensable à la mayonnaise ?",
+      "answer": "jaune d'œuf",
+      "accept": [
+        "œuf",
+        "oeuf",
+        "jaune d'oeuf",
+        "jaune"
+      ],
+      "choices": [
+        "crème",
+        "lait",
+        "beurre"
+      ],
+      "explanation": "Son nom viendrait de Mahón, port des Baléares pris par les Français en 1756.",
+      "wikipedia": "Mayonnaise"
+    },
+    {
+      "id": "gastronomie-a056",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un croque-monsieur surmonté d'un œuf au plat ?",
+      "answer": "croque-madame",
+      "accept": [
+        "croque madame"
+      ],
+      "choices": [
+        "croque-mademoiselle",
+        "croque-cheval",
+        "croque-mitaine"
+      ],
+      "explanation": "L'œuf posé sur le dessus rappellerait un chapeau de dame.",
+      "wikipedia": "Croque-madame"
+    },
+    {
+      "id": "gastronomie-a057",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le steak haché servi cru, avec un jaune d'œuf ?",
+      "answer": "tartare",
+      "accept": [
+        "steak tartare"
+      ],
+      "choices": [
+        "carpaccio",
+        "tournedos",
+        "pavé"
+      ],
+      "explanation": "On l'assaisonne de câpres, d'oignons, de cornichons et d'une pointe de sauce piquante.",
+      "wikipedia": "Steak tartare"
+    },
+    {
+      "id": "gastronomie-a058",
+      "difficulty": 1,
+      "question": "Quelle cuisson de la viande se situe entre « saignant » et « bien cuit » ?",
+      "answer": "à point",
+      "accept": [
+        "point"
+      ],
+      "choices": [
+        "bleu",
+        "mi-cuit",
+        "grillé"
+      ],
+      "explanation": "Du moins cuit au plus cuit, on commande : bleu, saignant, à point, bien cuit.",
+      "wikipedia": "Cuisson des aliments"
+    },
+    {
+      "id": "gastronomie-a059",
+      "difficulty": 1,
+      "question": "Quel dessert fait-on avec du pain rassis trempé dans du lait et des œufs ?",
+      "answer": "pain perdu",
+      "accept": [],
+      "choices": [
+        "brioche",
+        "clafoutis",
+        "far breton"
+      ],
+      "explanation": "C'est une recette anti-gaspillage avant l'heure : le pain « perdu » est celui qu'on allait jeter.",
+      "wikipedia": "Pain perdu"
+    },
+    {
+      "id": "gastronomie-a060",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un œuf cuit sans sa coquille dans de l'eau frémissante ?",
+      "answer": "poché",
+      "accept": [
+        "œuf poché",
+        "oeuf poché"
+      ],
+      "choices": [
+        "mollet",
+        "cocotte",
+        "brouillé"
+      ],
+      "explanation": "Un filet de vinaigre dans l'eau aide le blanc à se resserrer autour du jaune.",
+      "wikipedia": "Œuf poché"
+    },
+    {
+      "id": "gastronomie-a061",
+      "difficulty": 2,
+      "question": "Quel gâteau est fait de farine, de beurre, de sucre et d'œufs en quantités égales ?",
+      "answer": "quatre-quarts",
+      "accept": [
+        "quatre quarts"
+      ],
+      "choices": [
+        "génoise",
+        "marbré",
+        "financier"
+      ],
+      "explanation": "La recette est dans le nom : chacun des quatre ingrédients pèse un quart du total.",
+      "wikipedia": "Quatre-quarts"
+    },
+    {
+      "id": "gastronomie-a062",
+      "difficulty": 2,
+      "question": "Quel petit gâteau aux amandes a la forme d'un lingot d'or ?",
+      "answer": "financier",
+      "accept": [],
+      "choices": [
+        "madeleine",
+        "sablé",
+        "palet"
+      ],
+      "explanation": "Il aurait été créé près de la Bourse de Paris, pour des clients pressés qui ne voulaient pas se salir les doigts.",
+      "wikipedia": "Financier (pâtisserie)"
+    },
+    {
+      "id": "gastronomie-a063",
+      "difficulty": 3,
+      "question": "De quel métier saint Honoré est-il le patron ?",
+      "answer": "boulanger",
+      "accept": [
+        "boulangers",
+        "pâtissier",
+        "pâtissiers"
+      ],
+      "choices": [
+        "cuisinier",
+        "boucher",
+        "vigneron"
+      ],
+      "explanation": "Un gâteau garni de petits choux et de crème porte son nom.",
+      "wikipedia": "Honoré d'Amiens"
+    },
+    {
+      "id": "gastronomie-a064",
+      "difficulty": 1,
+      "question": "Quelle plante donne son goût au pastis ?",
+      "answer": "anis",
+      "accept": [
+        "anis étoilé",
+        "badiane"
+      ],
+      "choices": [
+        "menthe",
+        "thym",
+        "verveine"
+      ],
+      "explanation": "Le mot « pastis » signifie « mélange » en provençal ; la boisson se trouble dès qu'on y verse de l'eau.",
+      "wikipedia": "Pastis"
+    },
+    {
+      "id": "gastronomie-a065",
+      "difficulty": 2,
+      "question": "Quelle liqueur ajoute-t-on au vin blanc pour faire un kir ?",
+      "answer": "crème de cassis",
+      "accept": [
+        "cassis"
+      ],
+      "choices": [
+        "grenadine",
+        "crème de menthe",
+        "liqueur de framboise"
+      ],
+      "explanation": "Il porte le nom du chanoine Félix Kir, maire de Dijon, qui le servait à toutes ses réceptions.",
+      "wikipedia": "Kir"
+    },
+    {
+      "id": "gastronomie-a066",
+      "difficulty": 2,
+      "question": "Quelle ville de Charente donne son nom à une eau-de-vie connue dans le monde entier ?",
+      "answer": "Cognac",
+      "accept": [],
+      "choices": [
+        "Angoulême",
+        "Jarnac",
+        "Saintes"
+      ],
+      "explanation": "L'alcool qui s'évapore des fûts pendant le vieillissement est joliment appelé « la part des anges ».",
+      "wikipedia": "Cognac (eau-de-vie)"
+    },
+    {
+      "id": "gastronomie-a067",
+      "difficulty": 2,
+      "question": "Dans quelle région de volcans puise-t-on l'eau de Volvic ?",
+      "answer": "Auvergne",
+      "accept": [],
+      "choices": [
+        "Savoie",
+        "Vosges",
+        "Jura"
+      ],
+      "explanation": "L'eau y est filtrée par d'anciennes coulées de lave de la chaîne des Puys.",
+      "wikipedia": "Volvic (eau en bouteille)"
+    },
+    {
+      "id": "gastronomie-a068",
+      "difficulty": 2,
+      "question": "Près de quelle grande ville produit-on les vins du Médoc et de Saint-Émilion ?",
+      "answer": "Bordeaux",
+      "accept": [],
+      "choices": [
+        "Toulouse",
+        "Lyon",
+        "Dijon"
+      ],
+      "explanation": "Dans le Bordelais, le mot « château » désigne un domaine viticole, même sans tourelles ni donjon.",
+      "wikipedia": "Vignoble de Bordeaux"
+    },
+    {
+      "id": "gastronomie-a069",
+      "difficulty": 2,
+      "question": "Combien de centilitres contient une bouteille de vin classique ?",
+      "answer": "75",
+      "accept": [
+        "soixante-quinze",
+        "75 cl"
+      ],
+      "choices": [
+        "100",
+        "70",
+        "50"
+      ],
+      "explanation": "Cette contenance permet de servir environ six verres.",
+      "wikipedia": "Bouteille de vin"
+    },
+    {
+      "id": "gastronomie-a070",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on une bouteille de champagne qui contient l'équivalent de deux bouteilles ?",
+      "answer": "magnum",
+      "accept": [],
+      "choices": [
+        "jéroboam",
+        "mathusalem",
+        "double"
+      ],
+      "explanation": "Plus grandes encore, les bouteilles portent des noms bibliques : jéroboam, mathusalem, nabuchodonosor.",
+      "wikipedia": "Bouteille de champagne"
+    },
+    {
+      "id": "gastronomie-a071",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le petit fagot d'herbes qui parfume les plats mijotés ?",
+      "answer": "bouquet garni",
+      "accept": [],
+      "choices": [
+        "fines herbes",
+        "herbes de Provence",
+        "botte"
+      ],
+      "explanation": "Le trio classique : thym, laurier et persil, ficelés ensemble pour être retirés en fin de cuisson.",
+      "wikipedia": "Bouquet garni"
+    },
+    {
+      "id": "gastronomie-a072",
+      "difficulty": 1,
+      "question": "Quel animal de la ferme aide traditionnellement à dénicher les truffes ?",
+      "answer": "cochon",
+      "accept": [
+        "porc",
+        "truie"
+      ],
+      "choices": [
+        "chèvre",
+        "mouton",
+        "âne"
+      ],
+      "explanation": "Son défaut : il adore les truffes et tente de les avaler, d'où la préférence actuelle pour le chien.",
+      "wikipedia": "Truffe (champignon)"
+    },
+    {
+      "id": "gastronomie-a073",
+      "difficulty": 2,
+      "question": "Quel bassin de Gironde est réputé pour ses huîtres ?",
+      "answer": "Arcachon",
+      "accept": [
+        "bassin d'Arcachon"
+      ],
+      "choices": [
+        "Marennes",
+        "Cancale",
+        "Thau"
+      ],
+      "explanation": "Les parcs à huîtres entourent l'île aux Oiseaux, non loin de la dune du Pilat.",
+      "wikipedia": "Bassin d'Arcachon"
+    },
+    {
+      "id": "gastronomie-a074",
+      "difficulty": 1,
+      "question": "Avec quel accompagnement sert-on traditionnellement les moules dans le Nord ?",
+      "answer": "frites",
+      "accept": [
+        "frite"
+      ],
+      "choices": [
+        "riz",
+        "purée",
+        "pâtes"
+      ],
+      "explanation": "C'est le plat roi de la braderie de Lille, où les coquilles vides s'entassent devant les restaurants.",
+      "wikipedia": "Moules-frites"
+    },
+    {
+      "id": "gastronomie-a075",
+      "difficulty": 2,
+      "question": "Quelle volaille Henri IV voulait-il voir chaque dimanche dans la marmite des paysans ?",
+      "answer": "poule",
+      "accept": [
+        "poule au pot"
+      ],
+      "choices": [
+        "dinde",
+        "oie",
+        "canard"
+      ],
+      "explanation": "La poule au pot est farcie puis cuite dans un bouillon de légumes.",
+      "wikipedia": "Poule au pot"
+    },
+    {
+      "id": "gastronomie-a076",
+      "difficulty": 3,
+      "question": "Quelle région de l'Ain donne son nom à la plus réputée des volailles françaises ?",
+      "answer": "Bresse",
+      "accept": [],
+      "choices": [
+        "Landes",
+        "Gers",
+        "Périgord"
+      ],
+      "explanation": "Pattes bleues, plumes blanches et crête rouge : la volaille de Bresse porte les couleurs du drapeau français.",
+      "wikipedia": "Volaille de Bresse"
+    },
+    {
+      "id": "gastronomie-a077",
+      "difficulty": 1,
+      "question": "Avec quels fruits d'automne farcit-on traditionnellement la dinde de Noël ?",
+      "answer": "marrons",
+      "accept": [
+        "marron",
+        "châtaignes",
+        "châtaigne"
+      ],
+      "choices": [
+        "noix",
+        "figues",
+        "noisettes"
+      ],
+      "explanation": "Le marron qu'on mange est en réalité une châtaigne ; le marron d'Inde, lui, est toxique.",
+      "wikipedia": "Châtaigne"
+    },
+    {
+      "id": "gastronomie-a078",
+      "difficulty": 2,
+      "question": "Quel poisson salé est l'ingrédient principal de la brandade ?",
+      "answer": "morue",
+      "accept": [
+        "cabillaud"
+      ],
+      "choices": [
+        "sardine",
+        "thon",
+        "hareng"
+      ],
+      "explanation": "La brandade est une spécialité de Nîmes : la morue est émiettée et montée à l'huile d'olive.",
+      "wikipedia": "Brandade de morue"
+    },
+    {
+      "id": "gastronomie-a079",
+      "difficulty": 2,
+      "question": "Quel fruit est la base de la tapenade ?",
+      "answer": "olive",
+      "accept": [
+        "olives",
+        "olive noire"
+      ],
+      "choices": [
+        "tomate",
+        "aubergine",
+        "poivron"
+      ],
+      "explanation": "Son nom vient pourtant de « tapeno », le mot provençal pour les câpres, l'autre ingrédient de la recette.",
+      "wikipedia": "Tapenade"
+    },
+    {
+      "id": "gastronomie-a080",
+      "difficulty": 2,
+      "question": "Quel est l'ingrédient principal du boudin noir ?",
+      "answer": "sang",
+      "accept": [
+        "sang de porc"
+      ],
+      "choices": [
+        "foie",
+        "abats",
+        "encre"
+      ],
+      "explanation": "C'est l'une des plus anciennes charcuteries connues : on en mangeait déjà dans l'Antiquité.",
+      "wikipedia": "Boudin noir"
+    },
+    {
+      "id": "gastronomie-a081",
+      "difficulty": 2,
+      "question": "Quelle ville normande a donné son nom à une célèbre recette de tripes ?",
+      "answer": "Caen",
+      "accept": [],
+      "choices": [
+        "Rouen",
+        "Le Havre",
+        "Cherbourg"
+      ],
+      "explanation": "Les tripes à la mode de Caen mijotent de très longues heures avec des carottes et du cidre.",
+      "wikipedia": "Tripes à la mode de Caen"
+    },
+    {
+      "id": "gastronomie-a082",
+      "difficulty": 2,
+      "question": "Quel plat aux œufs a rendu célèbre la Mère Poulard, au Mont-Saint-Michel ?",
+      "answer": "omelette",
+      "accept": [],
+      "choices": [
+        "soufflé",
+        "quiche",
+        "œufs cocotte"
+      ],
+      "explanation": "Annette Poulard la servait aux pèlerins et aux voyageurs, cuite au feu de bois.",
+      "wikipedia": "Mère Poulard"
+    },
+    {
+      "id": "gastronomie-a083",
+      "difficulty": 2,
+      "question": "Quelle ville thermale a donné son nom à des pastilles et à une recette de carottes ?",
+      "answer": "Vichy",
+      "accept": [],
+      "choices": [
+        "Évian",
+        "Vittel",
+        "Dax"
+      ],
+      "explanation": "Les carottes Vichy se cuisaient à l'origine dans l'eau minérale de la ville.",
+      "wikipedia": "Carottes Vichy"
+    },
+    {
+      "id": "gastronomie-a084",
+      "difficulty": 1,
+      "question": "Quel ingrédient fait gonfler la pâte à pain ?",
+      "answer": "levure",
+      "accept": [
+        "levain",
+        "levure de boulanger"
+      ],
+      "choices": [
+        "farine",
+        "sel",
+        "sucre"
+      ],
+      "explanation": "La levure est un champignon microscopique : elle dégage du gaz qui fait lever la pâte.",
+      "wikipedia": "Levure de boulanger"
+    },
+    {
+      "id": "gastronomie-a085",
+      "difficulty": 2,
+      "question": "À quelle reine attribue-t-on la phrase « Qu'ils mangent de la brioche ! » ?",
+      "answer": "Marie-Antoinette",
+      "accept": [
+        "Marie Antoinette"
+      ],
+      "choices": [
+        "Catherine de Médicis",
+        "Anne d'Autriche",
+        "Joséphine"
+      ],
+      "explanation": "Rien ne prouve qu'elle l'ait dit : Rousseau racontait déjà l'anecdote quand elle n'était qu'une enfant.",
+      "wikipedia": "Qu'ils mangent de la brioche !"
+    },
+    {
+      "id": "gastronomie-a086",
+      "difficulty": 3,
+      "question": "Quelle actrice a donné son nom à la tarte tropézienne pendant un tournage ?",
+      "answer": "Bardot",
+      "accept": [
+        "Brigitte Bardot"
+      ],
+      "choices": [
+        "Deneuve",
+        "Romy Schneider",
+        "Jeanne Moreau"
+      ],
+      "explanation": "En 1955, elle tournait « Et Dieu… créa la femme » à Saint-Tropez, où un pâtissier régalait toute l'équipe.",
+      "wikipedia": "Tarte tropézienne"
+    },
+    {
+      "id": "gastronomie-a087",
+      "difficulty": 2,
+      "question": "Quel fruit sert-on « Belle-Hélène », nappé de chocolat chaud ?",
+      "answer": "poire",
+      "accept": [],
+      "choices": [
+        "pêche",
+        "banane",
+        "fraise"
+      ],
+      "explanation": "Le dessert doit son nom à une opérette d'Offenbach, « La Belle Hélène ».",
+      "wikipedia": "Poire Belle-Hélène"
+    },
+    {
+      "id": "gastronomie-a088",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le verre de calvados bu au milieu d'un repas ?",
+      "answer": "trou normand",
+      "accept": [],
+      "choices": [
+        "coup de l'étrier",
+        "pousse-café",
+        "digestif"
+      ],
+      "explanation": "Il est censé « faire de la place » pour la suite ; on le sert aujourd'hui souvent avec un sorbet.",
+      "wikipedia": "Trou normand"
+    },
+    {
+      "id": "gastronomie-a089",
+      "difficulty": 1,
+      "question": "Quel petit légume au vinaigre accompagne le pâté et la raclette ?",
+      "answer": "cornichon",
+      "accept": [
+        "cornichons"
+      ],
+      "choices": [
+        "câpre",
+        "olive",
+        "radis"
+      ],
+      "explanation": "C'est un tout petit concombre, cueilli avant maturité.",
+      "wikipedia": "Cornichon"
+    },
+    {
+      "id": "gastronomie-a090",
+      "difficulty": 2,
+      "question": "Quel légume râpé sert-on en rémoulade ?",
+      "answer": "céleri",
+      "accept": [
+        "céleri-rave",
+        "céleri rave"
+      ],
+      "choices": [
+        "carotte",
+        "chou",
+        "betterave"
+      ],
+      "explanation": "La rémoulade est une mayonnaise relevée de moutarde.",
+      "wikipedia": "Céleri rémoulade"
+    },
+    {
+      "id": "gastronomie-a091",
+      "difficulty": 2,
+      "question": "Quelle petite prune jaune est l'emblème de la Lorraine ?",
+      "answer": "mirabelle",
+      "accept": [],
+      "choices": [
+        "reine-claude",
+        "quetsche",
+        "abricot"
+      ],
+      "explanation": "La Lorraine fournit l'essentiel de la production mondiale de mirabelles.",
+      "wikipedia": "Mirabelle"
+    },
+    {
+      "id": "gastronomie-a092",
+      "difficulty": 3,
+      "question": "Quelle ville du Vaucluse est la capitale du melon ?",
+      "answer": "Cavaillon",
+      "accept": [],
+      "choices": [
+        "Carpentras",
+        "Avignon",
+        "Apt"
+      ],
+      "explanation": "Alexandre Dumas offrit ses livres à la ville en échange d'une rente de douze melons par an.",
+      "wikipedia": "Melon de Cavaillon"
+    },
+    {
+      "id": "gastronomie-a093",
+      "difficulty": 2,
+      "question": "De quelle couleur sont les célèbres lentilles du Puy ?",
+      "answer": "verte",
+      "accept": [
+        "vert",
+        "vertes"
+      ],
+      "choices": [
+        "corail",
+        "blonde",
+        "noire"
+      ],
+      "explanation": "La lentille verte du Puy fut le premier légume sec à obtenir une appellation d'origine contrôlée.",
+      "wikipedia": "Lentille verte du Puy"
+    },
+    {
+      "id": "gastronomie-a094",
+      "difficulty": 2,
+      "question": "Quelle ville des Alpes donne son nom à une noix réputée ?",
+      "answer": "Grenoble",
+      "accept": [],
+      "choices": [
+        "Chambéry",
+        "Annecy",
+        "Gap"
+      ],
+      "explanation": "La noix de Grenoble fut l'un des tout premiers fruits protégés par une appellation d'origine, dès 1938.",
+      "wikipedia": "Noix de Grenoble"
+    },
+    {
+      "id": "gastronomie-a095",
+      "difficulty": 2,
+      "question": "Dans quelle région marécageuse du Sud cultive-t-on le riz français ?",
+      "answer": "Camargue",
+      "accept": [],
+      "choices": [
+        "Sologne",
+        "Landes",
+        "Roussillon"
+      ],
+      "explanation": "Le riz y pousse dans le delta du Rhône, entre les flamants roses et les taureaux.",
+      "wikipedia": "Riz de Camargue"
+    },
+    {
+      "id": "gastronomie-a096",
+      "difficulty": 1,
+      "question": "Quelle capitale donne son nom au champignon le plus cultivé en France ?",
+      "answer": "Paris",
+      "accept": [],
+      "choices": [
+        "Londres",
+        "Bruxelles",
+        "Rome"
+      ],
+      "explanation": "On le cultivait dans les anciennes carrières souterraines de la capitale, à l'abri de la lumière.",
+      "wikipedia": "Agaricus bisporus"
+    },
+    {
+      "id": "gastronomie-a097",
+      "difficulty": 3,
+      "question": "Quelle herbe aromatique parfume la sauce béarnaise ?",
+      "answer": "estragon",
+      "accept": [],
+      "choices": [
+        "persil",
+        "ciboulette",
+        "basilic"
+      ],
+      "explanation": "Malgré son nom, la béarnaise ne vient pas du Béarn : elle serait née à Saint-Germain-en-Laye.",
+      "wikipedia": "Sauce béarnaise"
+    },
+    {
+      "id": "gastronomie-a098",
+      "difficulty": 1,
+      "question": "Quel fruit à coque donne son goût à la frangipane de la galette des rois ?",
+      "answer": "amande",
+      "accept": [
+        "amandes"
+      ],
+      "choices": [
+        "noisette",
+        "noix",
+        "pistache"
+      ],
+      "explanation": "La frangipane mêle une crème d'amande à de la crème pâtissière.",
+      "wikipedia": "Frangipane"
+    },
+    {
+      "id": "gastronomie-a099",
+      "difficulty": 2,
+      "question": "Quelle pâte, faite de nombreuses couches de beurre, compose le mille-feuille ?",
+      "answer": "feuilletée",
+      "accept": [
+        "pâte feuilletée"
+      ],
+      "choices": [
+        "brisée",
+        "sablée",
+        "à choux"
+      ],
+      "explanation": "On replie plusieurs fois la pâte sur le beurre : c'est ce « tourage » qui crée les centaines de feuillets.",
+      "wikipedia": "Pâte feuilletée"
+    },
+    {
+      "id": "gastronomie-a100",
+      "difficulty": 2,
+      "question": "Avec quelle pâte prépare-t-on les éclairs et les profiteroles ?",
+      "answer": "pâte à choux",
+      "accept": [
+        "choux",
+        "à choux"
+      ],
+      "choices": [
+        "pâte feuilletée",
+        "pâte brisée",
+        "pâte sablée"
+      ],
+      "explanation": "La pâte est d'abord desséchée dans une casserole ; au four, la vapeur la fait gonfler.",
+      "wikipedia": "Pâte à choux"
+    },
+    {
+      "id": "gastronomie-a101",
+      "difficulty": 2,
+      "question": "Quelle ville est, avec Épernay, la capitale du champagne ?",
+      "answer": "Reims",
+      "accept": [],
+      "choices": [
+        "Troyes",
+        "Dijon",
+        "Metz"
+      ],
+      "explanation": "Sous la ville, des kilomètres de caves creusées dans la craie abritent des millions de bouteilles.",
+      "wikipedia": "Vignoble de Champagne"
+    },
+    {
+      "id": "gastronomie-a102",
+      "difficulty": 3,
+      "question": "Quelle ville de Bourgogne vend chaque année ses vins aux enchères dans ses hospices ?",
+      "answer": "Beaune",
+      "accept": [],
+      "choices": [
+        "Dijon",
+        "Mâcon",
+        "Chablis"
+      ],
+      "explanation": "La vente a lieu en novembre, et l'argent récolté sert depuis toujours à financer l'hôpital.",
+      "wikipedia": "Vente des hospices de Beaune"
+    },
+    {
+      "id": "gastronomie-a103",
+      "difficulty": 1,
+      "question": "Quelle boisson obtient-on en mélangeant de la bière et de la limonade ?",
+      "answer": "panaché",
+      "accept": [],
+      "choices": [
+        "monaco",
+        "demi",
+        "diabolo"
+      ],
+      "explanation": "Avec un trait de grenadine en plus, le panaché devient un « monaco ».",
+      "wikipedia": "Panaché (boisson)"
+    },
+    {
+      "id": "gastronomie-a104",
+      "difficulty": 3,
+      "question": "Quel sirop ajoute-t-on au pastis pour obtenir un « perroquet » ?",
+      "answer": "menthe",
+      "accept": [
+        "sirop de menthe"
+      ],
+      "choices": [
+        "grenadine",
+        "orgeat",
+        "citron"
+      ],
+      "explanation": "Même principe avec la grenadine pour la « tomate », et avec l'orgeat pour la « mauresque ».",
+      "wikipedia": "Pastis"
+    },
+    {
+      "id": "gastronomie-a105",
+      "difficulty": 2,
+      "question": "Quel fromage porte le nom d'un département d'Auvergne ?",
+      "answer": "cantal",
+      "accept": [],
+      "choices": [
+        "saint-nectaire",
+        "beaufort",
+        "reblochon"
+      ],
+      "explanation": "C'est l'un des plus vieux fromages de France : Pline l'Ancien en parlait déjà.",
+      "wikipedia": "Cantal (fromage)"
+    },
+    {
+      "id": "gastronomie-a106",
+      "difficulty": 2,
+      "question": "Quel légume coloré est indispensable au poulet basquaise ?",
+      "answer": "poivron",
+      "accept": [
+        "poivrons"
+      ],
+      "choices": [
+        "aubergine",
+        "courgette",
+        "carotte"
+      ],
+      "explanation": "La sauce du poulet basquaise s'appelle la piperade : poivrons, tomates et oignons.",
+      "wikipedia": "Poulet basquaise"
+    },
+    {
+      "id": "gastronomie-a107",
+      "difficulty": 2,
+      "question": "Quel plat de viande était le préféré de Jacques Chirac ?",
+      "answer": "tête de veau",
+      "accept": [],
+      "choices": [
+        "pot-au-feu",
+        "choucroute",
+        "blanquette"
+      ],
+      "explanation": "On la sert bien chaude, avec une sauce gribiche ou ravigote.",
+      "wikipedia": "Tête de veau"
+    },
+    {
+      "id": "gastronomie-a108",
+      "difficulty": 1,
+      "question": "Quel animal vaut aux Français leur surnom anglais de « froggies » ?",
+      "answer": "grenouille",
+      "accept": [
+        "grenouilles"
+      ],
+      "choices": [
+        "escargot",
+        "crapaud",
+        "coq"
+      ],
+      "explanation": "On n'en mange que les cuisses, poêlées avec de l'ail et du persil.",
+      "wikipedia": "Cuisses de grenouille"
+    },
+    {
+      "id": "gastronomie-a109",
+      "difficulty": 3,
+      "question": "De quelle couleur est le célèbre biscuit de Reims ?",
+      "answer": "rose",
+      "accept": [],
+      "choices": [
+        "jaune",
+        "blanc",
+        "brun"
+      ],
+      "explanation": "On le trempe dans le champagne : il est cuit deux fois pour ne pas s'y défaire.",
+      "wikipedia": "Biscuit rose de Reims"
+    },
+    {
+      "id": "gastronomie-a110",
+      "difficulty": 2,
+      "question": "Dans quelle ville de l'Ouest est né le Petit Beurre LU ?",
+      "answer": "Nantes",
+      "accept": [],
+      "choices": [
+        "Rennes",
+        "Brest",
+        "Angers"
+      ],
+      "explanation": "Ses 52 dents évoqueraient les semaines de l'année, et ses quatre coins, les saisons.",
+      "wikipedia": "Petit Beurre"
+    },
+    {
+      "id": "gastronomie-a111",
+      "difficulty": 2,
+      "question": "Quel biscuit allongé et sucré sert à monter une charlotte ?",
+      "answer": "boudoir",
+      "accept": [
+        "boudoirs",
+        "biscuit à la cuillère"
+      ],
+      "choices": [
+        "langue de chat",
+        "cigarette russe",
+        "petit-beurre"
+      ],
+      "explanation": "Trempé rapidement dans un sirop, il tapisse le moule avant qu'on y verse la crème ou la mousse.",
+      "wikipedia": "Charlotte (dessert)"
+    },
+    {
+      "id": "gastronomie-a112",
+      "difficulty": 2,
+      "question": "Quel agrume fait la renommée de la ville de Menton ?",
+      "answer": "citron",
+      "accept": [
+        "citrons"
+      ],
+      "choices": [
+        "orange",
+        "mandarine",
+        "pamplemousse"
+      ],
+      "explanation": "Chaque hiver, la fête du Citron y expose des sculptures géantes faites de tonnes d'agrumes.",
+      "wikipedia": "Citron de Menton"
+    },
+    {
+      "id": "gastronomie-a113",
+      "difficulty": 1,
+      "question": "Quelle viande sert-on traditionnellement au repas de Pâques ?",
+      "answer": "agneau",
+      "accept": [
+        "gigot",
+        "gigot d'agneau"
+      ],
+      "choices": [
+        "veau",
+        "dinde",
+        "lapin"
+      ],
+      "explanation": "L'agneau pascal est un symbole commun aux traditions juive et chrétienne.",
+      "wikipedia": "Agneau pascal"
+    },
+    {
+      "id": "gastronomie-a114",
+      "difficulty": 1,
+      "question": "Que trouve-t-on imprimé à l'intérieur des emballages de Carambar ?",
+      "answer": "blagues",
+      "accept": [
+        "blague",
+        "devinettes",
+        "des blagues"
+      ],
+      "choices": [
+        "recettes",
+        "proverbes",
+        "horoscopes"
+      ],
+      "explanation": "Les blagues sont apparues en 1969 ; la marque a fait croire à leur suppression en 2013, pour rire.",
+      "wikipedia": "Carambar"
+    },
+    {
+      "id": "gastronomie-a115",
+      "difficulty": 3,
+      "question": "Quel vin blanc sucré du Bordelais sert-on traditionnellement avec le foie gras ?",
+      "answer": "sauternes",
+      "accept": [],
+      "choices": [
+        "chablis",
+        "muscadet",
+        "sancerre"
+      ],
+      "explanation": "Il doit son sucre à un champignon, la « pourriture noble », qui concentre le jus des raisins.",
+      "wikipedia": "Sauternes (AOC)"
+    },
+    {
+      "id": "gastronomie-a116",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le verre haut et étroit dans lequel on sert le champagne ?",
+      "answer": "flûte",
+      "accept": [
+        "flute"
+      ],
+      "choices": [
+        "coupe",
+        "ballon",
+        "chope"
+      ],
+      "explanation": "Sa forme étroite garde les bulles plus longtemps que la coupe.",
+      "wikipedia": "Flûte (verre)"
+    },
+    {
+      "id": "gastronomie-a117",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le petit couteau qui sert à éplucher les légumes ?",
+      "answer": "économe",
+      "accept": [
+        "éplucheur",
+        "épluche-légumes"
+      ],
+      "choices": [
+        "canif",
+        "hachoir",
+        "zesteur"
+      ],
+      "explanation": "L'Économe est une marque, née en 1929 à Thiers, la capitale française du couteau.",
+      "wikipedia": "Économe (cuisine)"
+    },
+    {
+      "id": "gastronomie-a118",
+      "difficulty": 3,
+      "question": "Quel instrument de musique désigne aussi le grand fourneau d'un chef ?",
+      "answer": "piano",
+      "accept": [],
+      "choices": [
+        "orgue",
+        "harpe",
+        "tambour"
+      ],
+      "explanation": "Les cuisiniers disent aussi « être au piano » pour « être aux fourneaux ».",
+      "wikipedia": "Fourneau (cuisine)"
+    },
+    {
+      "id": "gastronomie-a119",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on l'équipe des cuisiniers d'un restaurant ?",
+      "answer": "brigade",
+      "accept": [],
+      "choices": [
+        "troupe",
+        "escouade",
+        "régiment"
+      ],
+      "explanation": "Cette organisation a été mise au point par le chef Auguste Escoffier.",
+      "wikipedia": "Brigade de cuisine"
+    },
+    {
+      "id": "gastronomie-a120",
+      "difficulty": 1,
+      "question": "De quelle couleur est le « cordon » qui désigne un excellent cuisinier ?",
+      "answer": "bleu",
+      "accept": [
+        "bleue"
+      ],
+      "choices": [
+        "rouge",
+        "blanc",
+        "or"
+      ],
+      "explanation": "Le cordon bleu était le ruban de l'ordre du Saint-Esprit, la plus haute distinction de l'Ancien Régime.",
+      "wikipedia": "Cordon-bleu (cuisinier)"
+    },
+    {
+      "id": "gastronomie-a121",
+      "difficulty": 2,
+      "question": "Quelle herbe hachée parfume le beurre des escargots ?",
+      "answer": "persil",
+      "accept": [],
+      "choices": [
+        "ciboulette",
+        "basilic",
+        "menthe"
+      ],
+      "explanation": "Beurre, ail et persil : c'est ce mélange qu'on appelle le « beurre d'escargot ».",
+      "wikipedia": "Beurre d'escargot"
+    },
+    {
+      "id": "gastronomie-a122",
+      "difficulty": 2,
+      "question": "Complétez : des pommes de terre cuites avec leur peau sont dites « en robe… » ?",
+      "answer": "des champs",
+      "accept": [
+        "robe des champs",
+        "de chambre",
+        "champs",
+        "chambre"
+      ],
+      "choices": [
+        "de bure",
+        "de terre",
+        "du soir"
+      ],
+      "explanation": "On dit aussi « en robe de chambre » : les deux expressions sont admises.",
+      "wikipedia": "Pomme de terre en robe des champs"
+    },
+    {
+      "id": "gastronomie-a123",
+      "difficulty": 2,
+      "question": "Combien de desserts compte la tradition provençale du repas de Noël ?",
+      "answer": "treize",
+      "accept": [
+        "13"
+      ],
+      "choices": [
+        "douze",
+        "sept",
+        "neuf"
+      ],
+      "explanation": "Ils représentent le Christ et les douze apôtres ; on y trouve nougats et fruits secs.",
+      "wikipedia": "Treize desserts"
+    },
+    {
+      "id": "gastronomie-a124",
+      "difficulty": 2,
+      "question": "Quel gaz fait pétiller le champagne ?",
+      "answer": "gaz carbonique",
+      "accept": [
+        "CO2",
+        "dioxyde de carbone"
+      ],
+      "choices": [
+        "oxygène",
+        "azote",
+        "hélium"
+      ],
+      "explanation": "Il se forme dans la bouteille, lors d'une seconde fermentation.",
+      "wikipedia": "Champagne (vin effervescent)"
+    },
+    {
+      "id": "gastronomie-a125",
+      "difficulty": 1,
+      "question": "Quelle tranche de pain grillée et sèche, vendue en paquet, mange-t-on au petit-déjeuner ?",
+      "answer": "biscotte",
+      "accept": [
+        "biscottes"
+      ],
+      "choices": [
+        "toast",
+        "brioche",
+        "crêpe"
+      ],
+      "explanation": "Son nom vient de l'italien « biscotto », « cuit deux fois ».",
+      "wikipedia": "Biscotte"
+    }
+  ]
+}

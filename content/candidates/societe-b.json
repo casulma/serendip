@@ -1,0 +1,1656 @@
+{
+  "category": "societe",
+  "questions": [
+    {
+      "id": "societe-b001",
+      "difficulty": 1,
+      "question": "Dans quelle ville siège la Commission européenne ?",
+      "answer": "Bruxelles",
+      "accept": [],
+      "choices": [
+        "Strasbourg",
+        "Luxembourg",
+        "Genève"
+      ],
+      "explanation": "Elle occupe le Berlaymont, un immeuble en forme de croix bâti à l'emplacement d'un ancien couvent.",
+      "wikipedia": "Commission européenne"
+    },
+    {
+      "id": "societe-b002",
+      "difficulty": 2,
+      "question": "Dans quelle ville allemande siège la Banque centrale européenne ?",
+      "answer": "Francfort",
+      "accept": [
+        "Francfort-sur-le-Main",
+        "Frankfurt"
+      ],
+      "choices": [
+        "Berlin",
+        "Munich",
+        "Bonn"
+      ],
+      "explanation": "C'est elle qui fixe les taux d'intérêt de la zone euro et autorise l'émission des billets.",
+      "wikipedia": "Banque centrale européenne"
+    },
+    {
+      "id": "societe-b003",
+      "difficulty": 2,
+      "question": "Quel nom porte l'espace européen où l'on voyage sans contrôle aux frontières ?",
+      "answer": "Schengen",
+      "accept": [
+        "espace Schengen"
+      ],
+      "choices": [
+        "Maastricht",
+        "Erasmus",
+        "Benelux"
+      ],
+      "explanation": "Schengen est un village viticole du Luxembourg, au bord de la Moselle, où l'accord a été signé en 1985.",
+      "wikipedia": "Espace Schengen"
+    },
+    {
+      "id": "societe-b004",
+      "difficulty": 1,
+      "question": "Quel programme européen permet aux étudiants de partir étudier à l'étranger ?",
+      "answer": "Erasmus",
+      "accept": [
+        "Erasmus+"
+      ],
+      "choices": [
+        "Schengen",
+        "Eurostar",
+        "Europass"
+      ],
+      "explanation": "Il porte le nom d'Érasme, un savant de la Renaissance qui a voyagé à travers toute l'Europe.",
+      "wikipedia": "Erasmus"
+    },
+    {
+      "id": "societe-b005",
+      "difficulty": 1,
+      "question": "Quel pays forme le Benelux avec la Belgique et le Luxembourg ?",
+      "answer": "Pays-Bas",
+      "accept": [
+        "Hollande"
+      ],
+      "choices": [
+        "Allemagne",
+        "Danemark",
+        "Suisse"
+      ],
+      "explanation": "Le mot Benelux est fabriqué avec les premières lettres des trois pays : BElgique, NEderland, LUXembourg.",
+      "wikipedia": "Benelux"
+    },
+    {
+      "id": "societe-b006",
+      "difficulty": 3,
+      "question": "Quel jour de l'année célèbre-t-on la Journée de l'Europe ?",
+      "answer": "9 mai",
+      "accept": [
+        "neuf mai"
+      ],
+      "choices": [
+        "8 mai",
+        "1er mai",
+        "25 mars"
+      ],
+      "explanation": "Cette date rappelle la déclaration de Robert Schuman, le 9 mai 1950, qui a lancé la construction européenne.",
+      "wikipedia": "Journée de l'Europe (Union européenne)"
+    },
+    {
+      "id": "societe-b007",
+      "difficulty": 2,
+      "question": "En quelle année les pièces et les billets en euros sont-ils entrés dans nos porte-monnaie ?",
+      "answer": "2002",
+      "accept": [],
+      "choices": [
+        "2000",
+        "1999",
+        "2005"
+      ],
+      "explanation": "L'euro existait depuis 1999, mais seulement pour les banques et les marchés financiers.",
+      "wikipedia": "Euro"
+    },
+    {
+      "id": "societe-b008",
+      "difficulty": 3,
+      "question": "Combien de pays ont fondé la Communauté européenne en 1957 ?",
+      "answer": "6",
+      "accept": [
+        "six"
+      ],
+      "choices": [
+        "5",
+        "9",
+        "12"
+      ],
+      "explanation": "On parlait alors de « l'Europe des Six », bien avant les élargissements successifs.",
+      "wikipedia": "Communauté économique européenne"
+    },
+    {
+      "id": "societe-b009",
+      "difficulty": 1,
+      "question": "Dans quelle ville se trouve le siège de l'ONU ?",
+      "answer": "New York",
+      "accept": [
+        "New-York"
+      ],
+      "choices": [
+        "Genève",
+        "Washington",
+        "Bruxelles"
+      ],
+      "explanation": "Le terrain, au bord de l'East River, a été offert par le milliardaire John D. Rockefeller Jr.",
+      "wikipedia": "Siège des Nations unies"
+    },
+    {
+      "id": "societe-b010",
+      "difficulty": 2,
+      "question": "Quelle organisation a remplacé la Société des Nations en 1945 ?",
+      "answer": "ONU",
+      "accept": [
+        "Organisation des Nations unies",
+        "Nations unies"
+      ],
+      "choices": [
+        "OTAN",
+        "UNESCO",
+        "Union européenne"
+      ],
+      "explanation": "Elle comptait 51 membres à sa création, contre près de 200 aujourd'hui.",
+      "wikipedia": "Organisation des Nations unies"
+    },
+    {
+      "id": "societe-b011",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les casques des soldats de la paix de l'ONU ?",
+      "answer": "bleu",
+      "accept": [
+        "bleue",
+        "bleus"
+      ],
+      "choices": [
+        "blanc",
+        "vert",
+        "rouge"
+      ],
+      "explanation": "Les Casques bleus ont reçu collectivement le prix Nobel de la paix en 1988.",
+      "wikipedia": "Force de maintien de la paix des Nations unies"
+    },
+    {
+      "id": "societe-b012",
+      "difficulty": 2,
+      "question": "Combien de pays sont membres permanents du Conseil de sécurité de l'ONU ?",
+      "answer": "5",
+      "accept": [
+        "cinq"
+      ],
+      "choices": [
+        "7",
+        "10",
+        "15"
+      ],
+      "explanation": "Ce sont les États-Unis, la Russie, la Chine, la France et le Royaume-Uni.",
+      "wikipedia": "Conseil de sécurité des Nations unies"
+    },
+    {
+      "id": "societe-b013",
+      "difficulty": 2,
+      "question": "Quel droit permet à un membre permanent du Conseil de sécurité de bloquer une décision ?",
+      "answer": "veto",
+      "accept": [
+        "droit de veto"
+      ],
+      "choices": [
+        "embargo",
+        "ultimatum",
+        "recours"
+      ],
+      "explanation": "Le mot vient du latin et signifie tout simplement « je m'oppose ».",
+      "wikipedia": "veto"
+    },
+    {
+      "id": "societe-b014",
+      "difficulty": 1,
+      "question": "Quelle organisation de l'ONU classe des sites au patrimoine mondial ?",
+      "answer": "UNESCO",
+      "accept": [
+        "Unesco"
+      ],
+      "choices": [
+        "UNICEF",
+        "OMS",
+        "FAO"
+      ],
+      "explanation": "Son siège se trouve à Paris, place de Fontenoy, tout près de la tour Eiffel.",
+      "wikipedia": "Organisation des Nations unies pour l'éducation, la science et la culture"
+    },
+    {
+      "id": "societe-b015",
+      "difficulty": 1,
+      "question": "Quelle agence de l'ONU se consacre à la protection des enfants ?",
+      "answer": "UNICEF",
+      "accept": [
+        "Unicef"
+      ],
+      "choices": [
+        "UNESCO",
+        "OMS",
+        "HCR"
+      ],
+      "explanation": "Elle a été créée en 1946 pour secourir les enfants d'une Europe ravagée par la guerre.",
+      "wikipedia": "Fonds des Nations unies pour l'enfance"
+    },
+    {
+      "id": "societe-b016",
+      "difficulty": 1,
+      "question": "Quelle organisation mondiale, installée à Genève, s'occupe de la santé ?",
+      "answer": "OMS",
+      "accept": [
+        "Organisation mondiale de la santé"
+      ],
+      "choices": [
+        "OMC",
+        "UNICEF",
+        "FMI"
+      ],
+      "explanation": "Elle a déclaré la variole éradiquée en 1980, grâce à une campagne mondiale de vaccination.",
+      "wikipedia": "Organisation mondiale de la santé"
+    },
+    {
+      "id": "societe-b017",
+      "difficulty": 2,
+      "question": "Dans quelle ville suisse la Croix-Rouge a-t-elle été fondée ?",
+      "answer": "Genève",
+      "accept": [],
+      "choices": [
+        "Zurich",
+        "Berne",
+        "Lausanne"
+      ],
+      "explanation": "Son emblème reprend le drapeau suisse en inversant les couleurs, en hommage au pays de son fondateur.",
+      "wikipedia": "Comité international de la Croix-Rouge"
+    },
+    {
+      "id": "societe-b018",
+      "difficulty": 2,
+      "question": "Quel emblème remplace la croix de la Croix-Rouge dans les pays musulmans ?",
+      "answer": "croissant rouge",
+      "accept": [
+        "croissant",
+        "Croissant-Rouge"
+      ],
+      "choices": [
+        "étoile rouge",
+        "main rouge",
+        "cœur rouge"
+      ],
+      "explanation": "Il existe aussi un troisième emblème, sans signification religieuse : le cristal rouge.",
+      "wikipedia": "Mouvement international de la Croix-Rouge et du Croissant-Rouge"
+    },
+    {
+      "id": "societe-b019",
+      "difficulty": 2,
+      "question": "Dans quelle ville des Pays-Bas siège la Cour internationale de justice ?",
+      "answer": "La Haye",
+      "accept": [
+        "Haye"
+      ],
+      "choices": [
+        "Amsterdam",
+        "Rotterdam",
+        "Maastricht"
+      ],
+      "explanation": "Elle est installée dans le palais de la Paix, financé par le milliardaire américain Andrew Carnegie.",
+      "wikipedia": "Cour internationale de justice"
+    },
+    {
+      "id": "societe-b020",
+      "difficulty": 2,
+      "question": "Quelle organisation policière internationale a son siège à Lyon ?",
+      "answer": "Interpol",
+      "accept": [],
+      "choices": [
+        "Europol",
+        "FBI",
+        "Scotland Yard"
+      ],
+      "explanation": "Interpol n'arrête personne : elle aide les polices du monde entier à échanger leurs informations.",
+      "wikipedia": "Interpol"
+    },
+    {
+      "id": "societe-b021",
+      "difficulty": 2,
+      "question": "Quel sigle désigne le groupe des sept grandes puissances économiques ?",
+      "answer": "G7",
+      "accept": [
+        "G 7"
+      ],
+      "choices": [
+        "G20",
+        "G8",
+        "OCDE"
+      ],
+      "explanation": "On a parlé de G8 tant que la Russie y participait, jusqu'en 2014.",
+      "wikipedia": "Groupe des sept (économie)"
+    },
+    {
+      "id": "societe-b022",
+      "difficulty": 1,
+      "question": "Quelle matière première les pays de l'OPEP exportent-ils ?",
+      "answer": "pétrole",
+      "accept": [],
+      "choices": [
+        "charbon",
+        "or",
+        "uranium"
+      ],
+      "explanation": "L'organisation a été fondée en 1960 à Bagdad par cinq pays, dont l'Arabie saoudite et le Venezuela.",
+      "wikipedia": "Organisation des pays exportateurs de pétrole"
+    },
+    {
+      "id": "societe-b023",
+      "difficulty": 2,
+      "question": "Que signifie la lettre M dans le sigle FMI ?",
+      "answer": "monétaire",
+      "accept": [
+        "monetaire"
+      ],
+      "choices": [
+        "mondial",
+        "mutuel",
+        "militaire"
+      ],
+      "explanation": "Le Fonds monétaire international, installé à Washington, prête de l'argent aux pays en difficulté financière.",
+      "wikipedia": "Fonds monétaire international"
+    },
+    {
+      "id": "societe-b024",
+      "difficulty": 2,
+      "question": "Quelle organisation réunit le Royaume-Uni et la plupart de ses anciennes colonies ?",
+      "answer": "Commonwealth",
+      "accept": [],
+      "choices": [
+        "Francophonie",
+        "OTAN",
+        "G7"
+      ],
+      "explanation": "Ses membres s'affrontent tous les quatre ans lors des Jeux du Commonwealth.",
+      "wikipedia": "Commonwealth"
+    },
+    {
+      "id": "societe-b025",
+      "difficulty": 1,
+      "question": "Quelle organisation réunit les pays qui ont le français en partage ?",
+      "answer": "Francophonie",
+      "accept": [
+        "OIF",
+        "Organisation internationale de la Francophonie"
+      ],
+      "choices": [
+        "Commonwealth",
+        "Alliance française",
+        "UNESCO"
+      ],
+      "explanation": "Le mot « francophonie » a été inventé vers 1880 par le géographe Onésime Reclus.",
+      "wikipedia": "Organisation internationale de la francophonie"
+    },
+    {
+      "id": "societe-b026",
+      "difficulty": 2,
+      "question": "Dans quel pays se tient chaque hiver le Forum économique de Davos ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Autriche",
+        "Allemagne",
+        "Luxembourg"
+      ],
+      "explanation": "Davos est une station de ski des Grisons, perchée à plus de 1 500 mètres d'altitude.",
+      "wikipedia": "Forum économique mondial"
+    },
+    {
+      "id": "societe-b027",
+      "difficulty": 2,
+      "question": "Quelle organisation de défense des droits humains a pour logo une bougie entourée de barbelés ?",
+      "answer": "Amnesty International",
+      "accept": [
+        "Amnesty"
+      ],
+      "choices": [
+        "Croix-Rouge",
+        "Reporters sans frontières",
+        "Greenpeace"
+      ],
+      "explanation": "Elle a été fondée à Londres en 1961 par l'avocat britannique Peter Benenson.",
+      "wikipedia": "Amnesty International"
+    },
+    {
+      "id": "societe-b028",
+      "difficulty": 1,
+      "question": "Quelle organisation écologiste est célèbre pour son bateau, le Rainbow Warrior ?",
+      "answer": "Greenpeace",
+      "accept": [],
+      "choices": [
+        "WWF",
+        "Sea Shepherd",
+        "Les Amis de la Terre"
+      ],
+      "explanation": "Le premier Rainbow Warrior a été coulé en 1985 par les services secrets français, en Nouvelle-Zélande.",
+      "wikipedia": "Rainbow Warrior I"
+    },
+    {
+      "id": "societe-b029",
+      "difficulty": 1,
+      "question": "Quelle association l'abbé Pierre a-t-il fondée ?",
+      "answer": "Emmaüs",
+      "accept": [
+        "Emmaus"
+      ],
+      "choices": [
+        "Secours catholique",
+        "Armée du salut",
+        "Secours populaire"
+      ],
+      "explanation": "Les compagnons d'Emmaüs vivent de la récupération et de la revente d'objets.",
+      "wikipedia": "Mouvement Emmaüs"
+    },
+    {
+      "id": "societe-b030",
+      "difficulty": 1,
+      "question": "De quelle couleur est le ruban symbole de la lutte contre le sida ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "rose",
+        "jaune",
+        "bleu"
+      ],
+      "explanation": "Il a été créé en 1991 à New York par un collectif d'artistes.",
+      "wikipedia": "Ruban rouge"
+    },
+    {
+      "id": "societe-b031",
+      "difficulty": 1,
+      "question": "Contre quel cancer se mobilise-t-on chaque année pendant Octobre rose ?",
+      "answer": "cancer du sein",
+      "accept": [
+        "sein"
+      ],
+      "choices": [
+        "cancer de la peau",
+        "cancer du poumon",
+        "cancer de la prostate"
+      ],
+      "explanation": "Pour l'occasion, de nombreux monuments s'illuminent en rose, comme la tour Eiffel.",
+      "wikipedia": "Octobre rose"
+    },
+    {
+      "id": "societe-b032",
+      "difficulty": 2,
+      "question": "Que se laissent pousser les hommes en novembre pour l'opération Movember ?",
+      "answer": "moustache",
+      "accept": [
+        "la moustache",
+        "moustaches"
+      ],
+      "choices": [
+        "barbe",
+        "cheveux",
+        "favoris"
+      ],
+      "explanation": "Le mot mélange « mo », la moustache en argot australien, et « november ».",
+      "wikipedia": "Movember"
+    },
+    {
+      "id": "societe-b033",
+      "difficulty": 1,
+      "question": "Dans quel pays mère Teresa a-t-elle consacré sa vie aux plus pauvres ?",
+      "answer": "Inde",
+      "accept": [],
+      "choices": [
+        "Albanie",
+        "Bangladesh",
+        "Népal"
+      ],
+      "explanation": "Née à Skopje dans une famille albanaise, elle a vécu à Calcutta et reçu le prix Nobel de la paix en 1979.",
+      "wikipedia": "Mère Teresa"
+    },
+    {
+      "id": "societe-b034",
+      "difficulty": 2,
+      "question": "Dans quelle ville d'Égypte sœur Emmanuelle a-t-elle vécu parmi les chiffonniers ?",
+      "answer": "Le Caire",
+      "accept": [
+        "Caire"
+      ],
+      "choices": [
+        "Alexandrie",
+        "Louxor",
+        "Assouan"
+      ],
+      "explanation": "Elle s'y est installée à plus de 60 ans, à l'âge où d'autres prennent leur retraite.",
+      "wikipedia": "Sœur Emmanuelle"
+    },
+    {
+      "id": "societe-b035",
+      "difficulty": 1,
+      "question": "Quel jour célèbre-t-on la Journée internationale des droits des femmes ?",
+      "answer": "8 mars",
+      "accept": [
+        "huit mars"
+      ],
+      "choices": [
+        "1er mai",
+        "25 novembre",
+        "8 mai"
+      ],
+      "explanation": "L'ONU a officialisé cette journée en 1977.",
+      "wikipedia": "Journée internationale des femmes"
+    },
+    {
+      "id": "societe-b036",
+      "difficulty": 1,
+      "question": "Quelle fête célèbre-t-on le 1er mai dans de nombreux pays du monde ?",
+      "answer": "fête du Travail",
+      "accept": [
+        "Travail",
+        "fête des travailleurs"
+      ],
+      "choices": [
+        "fête de la Victoire",
+        "fête de la Musique",
+        "fête de l'Europe"
+      ],
+      "explanation": "Les Américains et les Canadiens, eux, fêtent le travail le premier lundi de septembre.",
+      "wikipedia": "Fête du Travail"
+    },
+    {
+      "id": "societe-b037",
+      "difficulty": 1,
+      "question": "Quelle princesse britannique s'est engagée contre les mines antipersonnel ?",
+      "answer": "Diana",
+      "accept": [
+        "Lady Di",
+        "Lady Diana",
+        "Diana Spencer"
+      ],
+      "choices": [
+        "Anne",
+        "Margaret",
+        "Kate"
+      ],
+      "explanation": "En 1997, elle a traversé devant les caméras un champ de mines en cours de déminage, en Angola.",
+      "wikipedia": "Diana Spencer"
+    },
+    {
+      "id": "societe-b038",
+      "difficulty": 1,
+      "question": "Quelle ancienne actrice française a créé une fondation pour la défense des animaux ?",
+      "answer": "Brigitte Bardot",
+      "accept": [
+        "Bardot",
+        "BB"
+      ],
+      "choices": [
+        "Catherine Deneuve",
+        "Jane Birkin",
+        "Sophie Marceau"
+      ],
+      "explanation": "Pour financer sa fondation, elle a vendu aux enchères ses bijoux et ses souvenirs de cinéma.",
+      "wikipedia": "Fondation Brigitte-Bardot"
+    },
+    {
+      "id": "societe-b039",
+      "difficulty": 2,
+      "question": "Dans quelle ville japonaise a été signé en 1997 un célèbre protocole sur le climat ?",
+      "answer": "Kyoto",
+      "accept": [
+        "Kyōto"
+      ],
+      "choices": [
+        "Tokyo",
+        "Osaka",
+        "Hiroshima"
+      ],
+      "explanation": "Kyoto fut la capitale impériale du Japon pendant plus de mille ans.",
+      "wikipedia": "Protocole de Kyoto"
+    },
+    {
+      "id": "societe-b040",
+      "difficulty": 2,
+      "question": "Les branches de quel arbre entourent le globe sur le drapeau de l'ONU ?",
+      "answer": "olivier",
+      "accept": [],
+      "choices": [
+        "laurier",
+        "chêne",
+        "palmier"
+      ],
+      "explanation": "La carte du monde y est vue depuis le pôle Nord.",
+      "wikipedia": "Drapeau des Nations unies"
+    },
+    {
+      "id": "societe-b041",
+      "difficulty": 2,
+      "question": "Comment appelait-on les militantes britanniques qui réclamaient le droit de vote des femmes ?",
+      "answer": "suffragettes",
+      "accept": [
+        "suffragette"
+      ],
+      "choices": [
+        "amazones",
+        "pétroleuses",
+        "garçonnes"
+      ],
+      "explanation": "Le mot était au départ une moquerie lancée par un journal, avant d'être adopté par les militantes.",
+      "wikipedia": "Suffragette"
+    },
+    {
+      "id": "societe-b042",
+      "difficulty": 3,
+      "question": "Quel pays fut le premier à accorder le droit de vote aux femmes, en 1893 ?",
+      "answer": "Nouvelle-Zélande",
+      "accept": [
+        "Nouvelle Zélande"
+      ],
+      "choices": [
+        "Suède",
+        "États-Unis",
+        "Royaume-Uni"
+      ],
+      "explanation": "Les Françaises, elles, n'ont voté pour la première fois qu'en 1945.",
+      "wikipedia": "Droit de vote des femmes"
+    },
+    {
+      "id": "societe-b043",
+      "difficulty": 2,
+      "question": "Quel explosif a fait la fortune d'Alfred Nobel ?",
+      "answer": "dynamite",
+      "accept": [],
+      "choices": [
+        "TNT",
+        "poudre à canon",
+        "plastic"
+      ],
+      "explanation": "Par testament, il a consacré sa fortune à la création des prix qui portent son nom.",
+      "wikipedia": "Alfred Nobel"
+    },
+    {
+      "id": "societe-b044",
+      "difficulty": 3,
+      "question": "Dans quelle capitale scandinave remet-on le prix Nobel de la paix ?",
+      "answer": "Oslo",
+      "accept": [],
+      "choices": [
+        "Stockholm",
+        "Copenhague",
+        "Helsinki"
+      ],
+      "explanation": "Tous les autres prix Nobel sont remis à Stockholm, le 10 décembre, jour de la mort d'Alfred Nobel.",
+      "wikipedia": "Prix Nobel de la paix"
+    },
+    {
+      "id": "societe-b045",
+      "difficulty": 2,
+      "question": "Quel écrivain français a refusé le prix Nobel de littérature en 1964 ?",
+      "answer": "Sartre",
+      "accept": [
+        "Jean-Paul Sartre"
+      ],
+      "choices": [
+        "Camus",
+        "Malraux",
+        "Gide"
+      ],
+      "explanation": "Il expliquait qu'un écrivain ne devait pas se laisser transformer en institution.",
+      "wikipedia": "Jean-Paul Sartre"
+    },
+    {
+      "id": "societe-b046",
+      "difficulty": 2,
+      "question": "Quelle jeune Pakistanaise a reçu le prix Nobel de la paix à 17 ans ?",
+      "answer": "Malala",
+      "accept": [
+        "Malala Yousafzai",
+        "Yousafzai"
+      ],
+      "choices": [
+        "Greta Thunberg",
+        "Benazir Bhutto",
+        "Aung San Suu Kyi"
+      ],
+      "explanation": "Elle reste la plus jeune lauréate de l'histoire des prix Nobel.",
+      "wikipedia": "Malala Yousafzai"
+    },
+    {
+      "id": "societe-b047",
+      "difficulty": 2,
+      "question": "Quelle science, privée de prix Nobel, se console avec la médaille Fields ?",
+      "answer": "mathématiques",
+      "accept": [
+        "maths",
+        "mathématique"
+      ],
+      "choices": [
+        "astronomie",
+        "géologie",
+        "informatique"
+      ],
+      "explanation": "La médaille Fields n'est décernée que tous les quatre ans, à des mathématiciens de moins de 40 ans.",
+      "wikipedia": "Médaille Fields"
+    },
+    {
+      "id": "societe-b048",
+      "difficulty": 1,
+      "question": "Quel pays est dirigé par la famille Kim depuis 1948 ?",
+      "answer": "Corée du Nord",
+      "accept": [],
+      "choices": [
+        "Chine",
+        "Vietnam",
+        "Corée du Sud"
+      ],
+      "explanation": "Trois générations s'y sont succédé : le grand-père, le fils et le petit-fils.",
+      "wikipedia": "Corée du Nord"
+    },
+    {
+      "id": "societe-b049",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un régime dont le chef de l'État est un roi ou une reine ?",
+      "answer": "monarchie",
+      "accept": [
+        "royauté"
+      ],
+      "choices": [
+        "république",
+        "dictature",
+        "oligarchie"
+      ],
+      "explanation": "Le mot vient du grec et signifie « le pouvoir d'un seul ».",
+      "wikipedia": "Monarchie"
+    },
+    {
+      "id": "societe-b050",
+      "difficulty": 1,
+      "question": "En grec, le mot « démocratie » désigne le pouvoir de qui ?",
+      "answer": "peuple",
+      "accept": [
+        "le peuple"
+      ],
+      "choices": [
+        "dieux",
+        "sages",
+        "riches"
+      ],
+      "explanation": "Le mot associe « dêmos », le peuple, et « kratos », le pouvoir.",
+      "wikipedia": "Démocratie"
+    },
+    {
+      "id": "societe-b051",
+      "difficulty": 1,
+      "question": "Quel titre porte le souverain du Japon ?",
+      "answer": "empereur",
+      "accept": [],
+      "choices": [
+        "shogun",
+        "roi",
+        "samouraï"
+      ],
+      "explanation": "Sa dynastie est considérée comme la plus ancienne du monde encore sur le trône.",
+      "wikipedia": "Empereur du Japon"
+    },
+    {
+      "id": "societe-b052",
+      "difficulty": 1,
+      "question": "Quel titre porte le chef du gouvernement en Allemagne ?",
+      "answer": "chancelier",
+      "accept": [
+        "chancelière",
+        "chancelier fédéral"
+      ],
+      "choices": [
+        "président",
+        "Premier ministre",
+        "kaiser"
+      ],
+      "explanation": "L'Allemagne a aussi un président, mais son rôle est surtout honorifique.",
+      "wikipedia": "Chancelier fédéral d'Allemagne"
+    },
+    {
+      "id": "societe-b053",
+      "difficulty": 2,
+      "question": "Quel titre porte le souverain du Luxembourg ?",
+      "answer": "grand-duc",
+      "accept": [
+        "grand duc"
+      ],
+      "choices": [
+        "prince",
+        "roi",
+        "comte"
+      ],
+      "explanation": "Le Luxembourg est le dernier grand-duché du monde.",
+      "wikipedia": "Grand-duc de Luxembourg"
+    },
+    {
+      "id": "societe-b054",
+      "difficulty": 1,
+      "question": "Quelle principauté européenne est dirigée par la famille Grimaldi ?",
+      "answer": "Monaco",
+      "accept": [],
+      "choices": [
+        "Andorre",
+        "Liechtenstein",
+        "Luxembourg"
+      ],
+      "explanation": "Selon la légende, le premier Grimaldi s'est emparé du Rocher en 1297 déguisé en moine.",
+      "wikipedia": "Maison Grimaldi"
+    },
+    {
+      "id": "societe-b055",
+      "difficulty": 2,
+      "question": "Quel petit pays des Pyrénées a pour coprince le président français ?",
+      "answer": "Andorre",
+      "accept": [],
+      "choices": [
+        "Monaco",
+        "Liechtenstein",
+        "Saint-Marin"
+      ],
+      "explanation": "L'autre coprince est un évêque espagnol, celui de la Seu d'Urgell.",
+      "wikipedia": "Andorre"
+    },
+    {
+      "id": "societe-b056",
+      "difficulty": 1,
+      "question": "Dans quel bâtiment de Washington vit le président des États-Unis ?",
+      "answer": "Maison-Blanche",
+      "accept": [
+        "Maison Blanche",
+        "White House"
+      ],
+      "choices": [
+        "Capitole",
+        "Pentagone",
+        "Fort Knox"
+      ],
+      "explanation": "Les Britanniques l'ont incendiée en 1814, et il a fallu la reconstruire.",
+      "wikipedia": "Maison-Blanche"
+    },
+    {
+      "id": "societe-b057",
+      "difficulty": 1,
+      "question": "Quelle forme a donné son nom au bureau du président américain ?",
+      "answer": "ovale",
+      "accept": [
+        "oval"
+      ],
+      "choices": [
+        "ronde",
+        "carrée",
+        "octogonale"
+      ],
+      "explanation": "Chaque nouveau président choisit la décoration du Bureau ovale : tapis, rideaux, tableaux.",
+      "wikipedia": "Bureau ovale"
+    },
+    {
+      "id": "societe-b058",
+      "difficulty": 1,
+      "question": "Quel bâtiment à cinq côtés abrite le ministère américain de la Défense ?",
+      "answer": "Pentagone",
+      "accept": [
+        "le Pentagone"
+      ],
+      "choices": [
+        "Capitole",
+        "Fort Knox",
+        "Maison-Blanche"
+      ],
+      "explanation": "C'est l'un des plus grands immeubles de bureaux du monde.",
+      "wikipedia": "Pentagone (États-Unis)"
+    },
+    {
+      "id": "societe-b059",
+      "difficulty": 2,
+      "question": "Quel animal est le symbole du Parti républicain américain ?",
+      "answer": "éléphant",
+      "accept": [
+        "elephant"
+      ],
+      "choices": [
+        "âne",
+        "aigle",
+        "bison"
+      ],
+      "explanation": "L'âne, lui, est le symbole du camp d'en face : le Parti démocrate.",
+      "wikipedia": "Parti républicain (États-Unis)"
+    },
+    {
+      "id": "societe-b060",
+      "difficulty": 2,
+      "question": "Dans quelle rue de Londres réside le Premier ministre britannique ?",
+      "answer": "Downing Street",
+      "accept": [
+        "10 Downing Street"
+      ],
+      "choices": [
+        "Baker Street",
+        "Abbey Road",
+        "Oxford Street"
+      ],
+      "explanation": "La maison héberge aussi un chat, chargé officiellement de chasser les souris.",
+      "wikipedia": "10 Downing Street"
+    },
+    {
+      "id": "societe-b061",
+      "difficulty": 1,
+      "question": "Quelle célèbre horloge domine le Parlement de Londres ?",
+      "answer": "Big Ben",
+      "accept": [],
+      "choices": [
+        "Tower Bridge",
+        "London Eye",
+        "Greenwich"
+      ],
+      "explanation": "Big Ben est en réalité le surnom de la grosse cloche, pas celui de la tour.",
+      "wikipedia": "Big Ben"
+    },
+    {
+      "id": "societe-b062",
+      "difficulty": 2,
+      "question": "Quelle agence de renseignement américaine a son siège à Langley ?",
+      "answer": "CIA",
+      "accept": [],
+      "choices": [
+        "FBI",
+        "NSA",
+        "NASA"
+      ],
+      "explanation": "Elle a été créée en 1947, au début de la guerre froide.",
+      "wikipedia": "Central Intelligence Agency"
+    },
+    {
+      "id": "societe-b063",
+      "difficulty": 1,
+      "question": "Quel pays est surnommé l'Empire du Milieu ?",
+      "answer": "Chine",
+      "accept": [],
+      "choices": [
+        "Japon",
+        "Inde",
+        "Mongolie"
+      ],
+      "explanation": "En chinois, le pays s'appelle Zhongguo, c'est-à-dire « le pays du milieu ».",
+      "wikipedia": "Chine"
+    },
+    {
+      "id": "societe-b064",
+      "difficulty": 1,
+      "question": "Dans quel pays les talibans ont-ils pris le pouvoir ?",
+      "answer": "Afghanistan",
+      "accept": [],
+      "choices": [
+        "Pakistan",
+        "Iran",
+        "Irak"
+      ],
+      "explanation": "Le mot « taliban » signifie « étudiants » en religion.",
+      "wikipedia": "Talibans"
+    },
+    {
+      "id": "societe-b065",
+      "difficulty": 2,
+      "question": "Quel territoire le Royaume-Uni a-t-il rendu à la Chine en 1997 ?",
+      "answer": "Hong Kong",
+      "accept": [
+        "Hongkong",
+        "Hong-Kong"
+      ],
+      "choices": [
+        "Macao",
+        "Taïwan",
+        "Singapour"
+      ],
+      "explanation": "Le territoire a gardé sa propre monnaie, le dollar de Hong Kong, et l'on y roule toujours à gauche.",
+      "wikipedia": "Hong Kong"
+    },
+    {
+      "id": "societe-b066",
+      "difficulty": 1,
+      "question": "Quel pays d'Europe a été réunifié en 1990 ?",
+      "answer": "Allemagne",
+      "accept": [],
+      "choices": [
+        "Yougoslavie",
+        "Pologne",
+        "Tchécoslovaquie"
+      ],
+      "explanation": "La réunification est fêtée chaque 3 octobre : c'est la fête nationale allemande.",
+      "wikipedia": "Réunification allemande"
+    },
+    {
+      "id": "societe-b067",
+      "difficulty": 2,
+      "question": "Quel pays s'appelait autrefois la Perse ?",
+      "answer": "Iran",
+      "accept": [],
+      "choices": [
+        "Irak",
+        "Turquie",
+        "Syrie"
+      ],
+      "explanation": "Le pays a demandé en 1935 à être appelé Iran par le reste du monde.",
+      "wikipedia": "Iran"
+    },
+    {
+      "id": "societe-b068",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on, d'un mot allemand, un coup d'État mené par des militaires ?",
+      "answer": "putsch",
+      "accept": [],
+      "choices": [
+        "blitz",
+        "diktat",
+        "krach"
+      ],
+      "explanation": "Le mot vient du suisse allemand, où il signifiait « coup » ou « choc ».",
+      "wikipedia": "Coup d'État"
+    },
+    {
+      "id": "societe-b069",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un vote où les citoyens répondent par oui ou par non ?",
+      "answer": "référendum",
+      "accept": [
+        "referendum"
+      ],
+      "choices": [
+        "suffrage",
+        "sondage",
+        "scrutin"
+      ],
+      "explanation": "Les Suisses en sont les champions : ils votent ainsi plusieurs fois par an.",
+      "wikipedia": "Référendum"
+    },
+    {
+      "id": "societe-b070",
+      "difficulty": 1,
+      "question": "Dans quelle capitale se trouve le quartier d'affaires appelé la City ?",
+      "answer": "Londres",
+      "accept": [],
+      "choices": [
+        "New York",
+        "Dublin",
+        "Sydney"
+      ],
+      "explanation": "La City a son propre maire, le lord-maire, distinct du maire de Londres.",
+      "wikipedia": "Cité de Londres"
+    },
+    {
+      "id": "societe-b071",
+      "difficulty": 1,
+      "question": "Comment surnomme-t-on le drapeau du Royaume-Uni ?",
+      "answer": "Union Jack",
+      "accept": [],
+      "choices": [
+        "Stars and Stripes",
+        "Old Glory",
+        "Jolly Roger"
+      ],
+      "explanation": "Il superpose les croix de l'Angleterre, de l'Écosse et de l'Irlande.",
+      "wikipedia": "Drapeau du Royaume-Uni"
+    },
+    {
+      "id": "societe-b072",
+      "difficulty": 3,
+      "question": "Quel pays de l'Himalaya possède le seul drapeau national qui n'a pas quatre côtés ?",
+      "answer": "Népal",
+      "accept": [
+        "Nepal"
+      ],
+      "choices": [
+        "Bhoutan",
+        "Tibet",
+        "Inde"
+      ],
+      "explanation": "Il est formé de deux triangles superposés, ornés d'une lune et d'un soleil.",
+      "wikipedia": "Drapeau du Népal"
+    },
+    {
+      "id": "societe-b073",
+      "difficulty": 2,
+      "question": "Quelle couleur occupe la bande du haut sur le drapeau allemand ?",
+      "answer": "noir",
+      "accept": [
+        "noire"
+      ],
+      "choices": [
+        "rouge",
+        "jaune",
+        "bleu"
+      ],
+      "explanation": "De haut en bas : noir, rouge et or.",
+      "wikipedia": "Drapeau de l'Allemagne"
+    },
+    {
+      "id": "societe-b074",
+      "difficulty": 1,
+      "question": "Quelle étoile figure au centre du drapeau d'Israël ?",
+      "answer": "étoile de David",
+      "accept": [
+        "David"
+      ],
+      "choices": [
+        "étoile du Berger",
+        "étoile polaire",
+        "étoile de Salomon"
+      ],
+      "explanation": "Les deux bandes bleues évoquent le châle de prière juif.",
+      "wikipedia": "Drapeau d'Israël"
+    },
+    {
+      "id": "societe-b075",
+      "difficulty": 2,
+      "question": "Quel animal fabuleux, tout rouge, orne le drapeau du pays de Galles ?",
+      "answer": "dragon",
+      "accept": [],
+      "choices": [
+        "licorne",
+        "griffon",
+        "phénix"
+      ],
+      "explanation": "Le pays de Galles est la seule nation du Royaume-Uni absente de l'Union Jack.",
+      "wikipedia": "Drapeau du pays de Galles"
+    },
+    {
+      "id": "societe-b076",
+      "difficulty": 1,
+      "question": "Quel outil croisait le marteau sur le drapeau de l'URSS ?",
+      "answer": "faucille",
+      "accept": [],
+      "choices": [
+        "enclume",
+        "fourche",
+        "pioche"
+      ],
+      "explanation": "Le marteau représentait les ouvriers et la faucille les paysans.",
+      "wikipedia": "Drapeau de l'Union des républiques socialistes soviétiques"
+    },
+    {
+      "id": "societe-b077",
+      "difficulty": 1,
+      "question": "De quelle couleur est le drapeau que l'on agite pour se rendre ?",
+      "answer": "blanc",
+      "accept": [
+        "blanche"
+      ],
+      "choices": [
+        "rouge",
+        "noir",
+        "jaune"
+      ],
+      "explanation": "Tirer sur celui qui le porte est interdit par les conventions internationales.",
+      "wikipedia": "Drapeau blanc"
+    },
+    {
+      "id": "societe-b078",
+      "difficulty": 2,
+      "question": "Sur le drapeau de quel pays lit-on la devise « Ordem e Progresso » ?",
+      "answer": "Brésil",
+      "accept": [
+        "Bresil"
+      ],
+      "choices": [
+        "Portugal",
+        "Angola",
+        "Argentine"
+      ],
+      "explanation": "Les étoiles du globe bleu représentent le ciel de Rio de Janeiro.",
+      "wikipedia": "Drapeau du Brésil"
+    },
+    {
+      "id": "societe-b079",
+      "difficulty": 1,
+      "question": "Quel animal est l'emblème de la Russie ?",
+      "answer": "ours",
+      "accept": [],
+      "choices": [
+        "loup",
+        "tigre",
+        "renne"
+      ],
+      "explanation": "La mascotte des Jeux olympiques de Moscou, en 1980, était l'ourson Micha.",
+      "wikipedia": "Ours russe"
+    },
+    {
+      "id": "societe-b080",
+      "difficulty": 2,
+      "question": "Quel pays a pour hymne national La Brabançonne ?",
+      "answer": "Belgique",
+      "accept": [],
+      "choices": [
+        "Pays-Bas",
+        "Luxembourg",
+        "Suisse"
+      ],
+      "explanation": "Son nom vient du Brabant, la région de Bruxelles.",
+      "wikipedia": "La Brabançonne"
+    },
+    {
+      "id": "societe-b081",
+      "difficulty": 3,
+      "question": "Quel grand pays d'Europe a un hymne national sans paroles ?",
+      "answer": "Espagne",
+      "accept": [],
+      "choices": [
+        "Italie",
+        "Portugal",
+        "Allemagne"
+      ],
+      "explanation": "C'est pourquoi les footballeurs espagnols restent muets pendant la Marcha Real.",
+      "wikipedia": "Marcha Real"
+    },
+    {
+      "id": "societe-b082",
+      "difficulty": 2,
+      "question": "Quelle monnaie l'Espagne utilisait-elle avant l'euro ?",
+      "answer": "peseta",
+      "accept": [
+        "pesetas"
+      ],
+      "choices": [
+        "peso",
+        "lire",
+        "escudo"
+      ],
+      "explanation": "Son nom signifie « petite pièce » en catalan.",
+      "wikipedia": "Peseta espagnole"
+    },
+    {
+      "id": "societe-b083",
+      "difficulty": 2,
+      "question": "Quelle monnaie, née dans l'Antiquité, la Grèce a-t-elle abandonnée pour l'euro ?",
+      "answer": "drachme",
+      "accept": [
+        "drachmes"
+      ],
+      "choices": [
+        "sesterce",
+        "denier",
+        "lire"
+      ],
+      "explanation": "Son nom signifie « poignée » : à l'origine, une drachme valait une poignée de six broches de métal.",
+      "wikipedia": "Drachme (Grèce antique)"
+    },
+    {
+      "id": "societe-b084",
+      "difficulty": 1,
+      "question": "Quelle est la monnaie de la Russie ?",
+      "answer": "rouble",
+      "accept": [],
+      "choices": [
+        "zloty",
+        "couronne",
+        "mark"
+      ],
+      "explanation": "Un rouble est divisé en cent kopecks.",
+      "wikipedia": "Rouble russe"
+    },
+    {
+      "id": "societe-b085",
+      "difficulty": 2,
+      "question": "Quelle est la monnaie de la Chine ?",
+      "answer": "yuan",
+      "accept": [
+        "renminbi"
+      ],
+      "choices": [
+        "yen",
+        "won",
+        "dong"
+      ],
+      "explanation": "Son nom officiel, renminbi, signifie « monnaie du peuple ».",
+      "wikipedia": "Yuan"
+    },
+    {
+      "id": "societe-b086",
+      "difficulty": 2,
+      "question": "Quelle est la monnaie de l'Inde ?",
+      "answer": "roupie",
+      "accept": [
+        "roupie indienne"
+      ],
+      "choices": [
+        "dinar",
+        "rial",
+        "baht"
+      ],
+      "explanation": "Le mot vient du sanskrit et désigne l'argent, le métal.",
+      "wikipedia": "Roupie indienne"
+    },
+    {
+      "id": "societe-b087",
+      "difficulty": 2,
+      "question": "Quelle monnaie utilise-t-on au Maroc ?",
+      "answer": "dirham",
+      "accept": [],
+      "choices": [
+        "dinar",
+        "livre",
+        "franc"
+      ],
+      "explanation": "Son nom vient de la drachme, la monnaie des Grecs de l'Antiquité.",
+      "wikipedia": "Dirham marocain"
+    },
+    {
+      "id": "societe-b088",
+      "difficulty": 2,
+      "question": "Quelle monnaie porte le même nom en Suède, en Norvège et au Danemark ?",
+      "answer": "couronne",
+      "accept": [],
+      "choices": [
+        "mark",
+        "florin",
+        "thaler"
+      ],
+      "explanation": "Les trois pays ont même partagé une union monétaire, de 1873 à la Première Guerre mondiale.",
+      "wikipedia": "Union monétaire scandinave"
+    },
+    {
+      "id": "societe-b089",
+      "difficulty": 1,
+      "question": "Quelle monnaie virtuelle, créée en 2009, est la plus connue au monde ?",
+      "answer": "bitcoin",
+      "accept": [],
+      "choices": [
+        "ethereum",
+        "dogecoin",
+        "PayPal"
+      ],
+      "explanation": "Son créateur se cache derrière le pseudonyme de Satoshi Nakamoto, et personne ne connaît sa véritable identité.",
+      "wikipedia": "Bitcoin"
+    },
+    {
+      "id": "societe-b090",
+      "difficulty": 2,
+      "question": "Quel sigle de trois lettres suit le mot « franc » dans quatorze pays d'Afrique ?",
+      "answer": "CFA",
+      "accept": [
+        "franc CFA"
+      ],
+      "choices": [
+        "CFP",
+        "AOF",
+        "FCA"
+      ],
+      "explanation": "À sa création en 1945, CFA signifiait « colonies françaises d'Afrique ».",
+      "wikipedia": "Franc CFA"
+    },
+    {
+      "id": "societe-b091",
+      "difficulty": 1,
+      "question": "Sur les billets de quel pays lit-on « In God We Trust » ?",
+      "answer": "États-Unis",
+      "accept": [
+        "USA",
+        "Etats-Unis",
+        "Amérique"
+      ],
+      "choices": [
+        "Royaume-Uni",
+        "Canada",
+        "Australie"
+      ],
+      "explanation": "Cette phrase est la devise officielle du pays depuis 1956.",
+      "wikipedia": "In God We Trust"
+    },
+    {
+      "id": "societe-b092",
+      "difficulty": 1,
+      "question": "Quel président américain a été assassiné à Dallas en 1963 ?",
+      "answer": "Kennedy",
+      "accept": [
+        "John Kennedy",
+        "John Fitzgerald Kennedy",
+        "JFK"
+      ],
+      "choices": [
+        "Lincoln",
+        "Nixon",
+        "Roosevelt"
+      ],
+      "explanation": "Élu à 43 ans, il reste le plus jeune président jamais élu aux États-Unis.",
+      "wikipedia": "John Fitzgerald Kennedy"
+    },
+    {
+      "id": "societe-b093",
+      "difficulty": 1,
+      "question": "Qui a été le premier président noir des États-Unis ?",
+      "answer": "Obama",
+      "accept": [
+        "Barack Obama"
+      ],
+      "choices": [
+        "Martin Luther King",
+        "Colin Powell",
+        "Jesse Jackson"
+      ],
+      "explanation": "Né à Hawaï, il a reçu le prix Nobel de la paix dès 2009.",
+      "wikipedia": "Barack Obama"
+    },
+    {
+      "id": "societe-b094",
+      "difficulty": 1,
+      "question": "Quel dirigeant sud-africain a passé 27 ans en prison avant de devenir président ?",
+      "answer": "Mandela",
+      "accept": [
+        "Nelson Mandela"
+      ],
+      "choices": [
+        "Desmond Tutu",
+        "Gandhi",
+        "Kofi Annan"
+      ],
+      "explanation": "Les Sud-Africains le surnomment affectueusement Madiba, le nom de son clan.",
+      "wikipedia": "Nelson Mandela"
+    },
+    {
+      "id": "societe-b095",
+      "difficulty": 1,
+      "question": "Quelle chancelière a dirigé l'Allemagne de 2005 à 2021 ?",
+      "answer": "Merkel",
+      "accept": [
+        "Angela Merkel"
+      ],
+      "choices": [
+        "Ursula von der Leyen",
+        "Margaret Thatcher",
+        "Christine Lagarde"
+      ],
+      "explanation": "Avant la politique, elle était physicienne en Allemagne de l'Est.",
+      "wikipedia": "Angela Merkel"
+    },
+    {
+      "id": "societe-b096",
+      "difficulty": 3,
+      "question": "De quel pays Che Guevara était-il originaire ?",
+      "answer": "Argentine",
+      "accept": [],
+      "choices": [
+        "Cuba",
+        "Bolivie",
+        "Mexique"
+      ],
+      "explanation": "Avant de devenir révolutionnaire, il avait fait des études de médecine.",
+      "wikipedia": "Che Guevara"
+    },
+    {
+      "id": "societe-b097",
+      "difficulty": 1,
+      "question": "Quelle reine a régné 70 ans sur le Royaume-Uni ?",
+      "answer": "Élisabeth II",
+      "accept": [
+        "Elizabeth II",
+        "Elisabeth 2",
+        "Élisabeth 2",
+        "Elizabeth 2",
+        "Elisabeth II"
+      ],
+      "choices": [
+        "Victoria",
+        "Élisabeth Ire",
+        "Marie Stuart"
+      ],
+      "explanation": "Elle a vu se succéder quinze Premiers ministres, de Churchill à Liz Truss.",
+      "wikipedia": "Élisabeth II"
+    },
+    {
+      "id": "societe-b098",
+      "difficulty": 2,
+      "question": "De quel pays Lech Walesa, fondateur du syndicat Solidarnosc, a-t-il été président ?",
+      "answer": "Pologne",
+      "accept": [],
+      "choices": [
+        "Hongrie",
+        "Tchécoslovaquie",
+        "Roumanie"
+      ],
+      "explanation": "Il était électricien aux chantiers navals de Gdansk.",
+      "wikipedia": "Lech Wałęsa"
+    },
+    {
+      "id": "societe-b099",
+      "difficulty": 2,
+      "question": "Quel pays nordique a un drapeau rouge frappé d'une croix blanche ?",
+      "answer": "Danemark",
+      "accept": [],
+      "choices": [
+        "Norvège",
+        "Suède",
+        "Finlande"
+      ],
+      "explanation": "Selon la légende, ce drapeau serait tombé du ciel pendant une bataille, en 1219.",
+      "wikipedia": "Drapeau du Danemark"
+    },
+    {
+      "id": "societe-b100",
+      "difficulty": 2,
+      "question": "Quel président américain figure sur le billet d'un dollar ?",
+      "answer": "George Washington",
+      "accept": [
+        "Washington"
+      ],
+      "choices": [
+        "Abraham Lincoln",
+        "Benjamin Franklin",
+        "Thomas Jefferson"
+      ],
+      "explanation": "Benjamin Franklin, qui orne le billet de 100 dollars, n'a pourtant jamais été président.",
+      "wikipedia": "Billet de 1 dollar américain"
+    },
+    {
+      "id": "societe-b101",
+      "difficulty": 3,
+      "question": "Quelle ville était la capitale de l'Allemagne de l'Ouest ?",
+      "answer": "Bonn",
+      "accept": [],
+      "choices": [
+        "Francfort",
+        "Munich",
+        "Hambourg"
+      ],
+      "explanation": "Bonn est aussi la ville natale de Beethoven.",
+      "wikipedia": "Bonn"
+    },
+    {
+      "id": "societe-b102",
+      "difficulty": 3,
+      "question": "Quel pays d'Amérique centrale n'a plus d'armée depuis 1948 ?",
+      "answer": "Costa Rica",
+      "accept": [],
+      "choices": [
+        "Panama",
+        "Cuba",
+        "Nicaragua"
+      ],
+      "explanation": "L'abolition de l'armée est inscrite dans la Constitution du pays.",
+      "wikipedia": "Costa Rica"
+    },
+    {
+      "id": "societe-b103",
+      "difficulty": 3,
+      "question": "Quel est le plus petit pays de l'Union européenne ?",
+      "answer": "Malte",
+      "accept": [],
+      "choices": [
+        "Luxembourg",
+        "Chypre",
+        "Slovénie"
+      ],
+      "explanation": "Malte a deux langues officielles : le maltais et l'anglais.",
+      "wikipedia": "Malte"
+    },
+    {
+      "id": "societe-b104",
+      "difficulty": 2,
+      "question": "Quel dirigeant russe, embaumé, repose dans un mausolée sur la place Rouge ?",
+      "answer": "Lénine",
+      "accept": [
+        "Lenine"
+      ],
+      "choices": [
+        "Staline",
+        "Trotski",
+        "Gorbatchev"
+      ],
+      "explanation": "Son corps y est exposé au public depuis sa mort, en 1924.",
+      "wikipedia": "Mausolée de Lénine"
+    },
+    {
+      "id": "societe-b105",
+      "difficulty": 2,
+      "question": "Quel nom porte l'avion du président des États-Unis ?",
+      "answer": "Air Force One",
+      "accept": [],
+      "choices": [
+        "Marine One",
+        "Eagle One",
+        "America One"
+      ],
+      "explanation": "C'est en réalité un indicatif radio : il désigne n'importe quel avion de l'armée de l'air où le président se trouve.",
+      "wikipedia": "Air Force One"
+    },
+    {
+      "id": "societe-b106",
+      "difficulty": 1,
+      "question": "Combien d'années dure le mandat du président des États-Unis ?",
+      "answer": "4",
+      "accept": [
+        "quatre",
+        "4 ans",
+        "quatre ans"
+      ],
+      "choices": [
+        "5",
+        "6",
+        "7"
+      ],
+      "explanation": "Depuis 1951, la Constitution interdit d'être élu plus de deux fois.",
+      "wikipedia": "Président des États-Unis"
+    },
+    {
+      "id": "societe-b107",
+      "difficulty": 3,
+      "question": "Quel jour de la semaine les Américains élisent-ils leur président ?",
+      "answer": "mardi",
+      "accept": [],
+      "choices": [
+        "dimanche",
+        "lundi",
+        "samedi"
+      ],
+      "explanation": "Au XIXe siècle, ce jour laissait aux fermiers le temps de rejoindre le bureau de vote sans voyager le dimanche.",
+      "wikipedia": "Élection présidentielle américaine"
+    }
+  ]
+}

@@ -1,0 +1,1701 @@
+{
+  "category": "gastronomie",
+  "questions": [
+    {
+      "id": "gastronomie-c001",
+      "difficulty": 1,
+      "question": "Qu'accroche-t-on dans le dos des gens le 1er avril ?",
+      "answer": "poisson",
+      "accept": [
+        "poisson d'avril",
+        "poisson en papier"
+      ],
+      "choices": [
+        "grelot",
+        "ruban",
+        "plume"
+      ],
+      "explanation": "Les Anglo-Saxons font aussi des farces ce jour-là, mais sans poisson : c'est le « jour des fous ».",
+      "wikipedia": "Poisson d'avril"
+    },
+    {
+      "id": "gastronomie-c002",
+      "difficulty": 1,
+      "question": "Quel jour de la semaine tombe toujours Pâques ?",
+      "answer": "dimanche",
+      "accept": [],
+      "choices": [
+        "lundi",
+        "vendredi",
+        "samedi"
+      ],
+      "explanation": "La date, elle, change chaque année : elle dépend de la Lune.",
+      "wikipedia": "Pâques"
+    },
+    {
+      "id": "gastronomie-c003",
+      "difficulty": 2,
+      "question": "Quelle fête chrétienne a lieu quarante jours après Pâques ?",
+      "answer": "Ascension",
+      "accept": [
+        "l'Ascension"
+      ],
+      "choices": [
+        "Pentecôte",
+        "Assomption",
+        "Toussaint"
+      ],
+      "explanation": "Elle tombe toujours un jeudi, ce qui offre souvent un pont aux salariés.",
+      "wikipedia": "Ascension (fête)"
+    },
+    {
+      "id": "gastronomie-c004",
+      "difficulty": 1,
+      "question": "Quel saint fête-t-on le 31 décembre ?",
+      "answer": "Sylvestre",
+      "accept": [
+        "saint Sylvestre",
+        "Saint-Sylvestre"
+      ],
+      "choices": [
+        "Nicolas",
+        "Étienne",
+        "Valentin"
+      ],
+      "explanation": "Sylvestre était un pape, mort un 31 décembre.",
+      "wikipedia": "Saint-Sylvestre"
+    },
+    {
+      "id": "gastronomie-c005",
+      "difficulty": 1,
+      "question": "Quel dessert de Noël a la forme d'un morceau de bois ?",
+      "answer": "bûche",
+      "accept": [
+        "bûche de Noël"
+      ],
+      "choices": [
+        "galette",
+        "pain d'épices",
+        "kouglof"
+      ],
+      "explanation": "Avant d'être un gâteau, c'était une vraie bûche qu'on faisait brûler dans la cheminée.",
+      "wikipedia": "Bûche de Noël"
+    },
+    {
+      "id": "gastronomie-c006",
+      "difficulty": 2,
+      "question": "Quelle couleur porte-t-on pour la Saint-Patrick ?",
+      "answer": "vert",
+      "accept": [
+        "verte"
+      ],
+      "choices": [
+        "orange",
+        "bleu",
+        "rouge"
+      ],
+      "explanation": "À Chicago, on va jusqu'à teindre la rivière en vert pour l'occasion.",
+      "wikipedia": "Fête de la Saint-Patrick"
+    },
+    {
+      "id": "gastronomie-c007",
+      "difficulty": 2,
+      "question": "Combien d'animaux compte le zodiaque chinois ?",
+      "answer": "12",
+      "accept": [
+        "douze"
+      ],
+      "choices": [
+        "10",
+        "8",
+        "7"
+      ],
+      "explanation": "Le Rat ouvre la marche et le Cochon la ferme.",
+      "wikipedia": "Astrologie chinoise"
+    },
+    {
+      "id": "gastronomie-c008",
+      "difficulty": 2,
+      "question": "Quelle nuit de juin allume-t-on traditionnellement de grands feux ?",
+      "answer": "Saint-Jean",
+      "accept": [
+        "la Saint-Jean",
+        "nuit de la Saint-Jean",
+        "saint Jean"
+      ],
+      "choices": [
+        "Saint-Pierre",
+        "Saint-Michel",
+        "Saint-Médard"
+      ],
+      "explanation": "La fête tombe tout près du solstice d'été, quand les nuits sont les plus courtes.",
+      "wikipedia": "Fête de la Saint-Jean"
+    },
+    {
+      "id": "gastronomie-c009",
+      "difficulty": 2,
+      "question": "De quelle région française vient la tradition du sapin de Noël ?",
+      "answer": "Alsace",
+      "accept": [],
+      "choices": [
+        "Lorraine",
+        "Savoie",
+        "Bretagne"
+      ],
+      "explanation": "On y décorait autrefois le sapin avec des pommes rouges, ancêtres de nos boules de Noël.",
+      "wikipedia": "Sapin de Noël"
+    },
+    {
+      "id": "gastronomie-c010",
+      "difficulty": 2,
+      "question": "Dans quelle ville alsacienne se tient le plus ancien marché de Noël de France ?",
+      "answer": "Strasbourg",
+      "accept": [],
+      "choices": [
+        "Colmar",
+        "Mulhouse",
+        "Metz"
+      ],
+      "explanation": "Il existe depuis 1570 et s'appelle le Christkindelsmärik, le « marché de l'Enfant Jésus ».",
+      "wikipedia": "Marché de Noël de Strasbourg"
+    },
+    {
+      "id": "gastronomie-c011",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le repas de fête de la nuit de Noël ?",
+      "answer": "réveillon",
+      "accept": [
+        "réveillon de Noël"
+      ],
+      "choices": [
+        "souper",
+        "banquet",
+        "festin"
+      ],
+      "explanation": "Le mot vient de « réveiller » : c'est un repas que l'on prend en pleine nuit.",
+      "wikipedia": "Réveillon"
+    },
+    {
+      "id": "gastronomie-c012",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on les cadeaux ou l'argent offerts au Nouvel An ?",
+      "answer": "étrennes",
+      "accept": [
+        "étrenne"
+      ],
+      "choices": [
+        "pourboire",
+        "dot",
+        "obole"
+      ],
+      "explanation": "C'est la période où les facteurs et les pompiers passent vendre leurs calendriers.",
+      "wikipedia": "Étrennes"
+    },
+    {
+      "id": "gastronomie-c013",
+      "difficulty": 1,
+      "question": "Dans quelle ville se déroule le plus célèbre carnaval du Brésil ?",
+      "answer": "Rio",
+      "accept": [
+        "Rio de Janeiro"
+      ],
+      "choices": [
+        "São Paulo",
+        "Brasilia",
+        "Salvador"
+      ],
+      "explanation": "Les écoles de samba y défilent dans un stade construit exprès : le Sambodrome.",
+      "wikipedia": "Carnaval de Rio"
+    },
+    {
+      "id": "gastronomie-c014",
+      "difficulty": 1,
+      "question": "Quelle ville italienne est célèbre pour son carnaval masqué ?",
+      "answer": "Venise",
+      "accept": [],
+      "choices": [
+        "Rome",
+        "Florence",
+        "Naples"
+      ],
+      "explanation": "Au Moyen Âge, le masque permettait aux riches et aux pauvres de faire la fête incognito.",
+      "wikipedia": "Carnaval de Venise"
+    },
+    {
+      "id": "gastronomie-c015",
+      "difficulty": 2,
+      "question": "Quelle ville de la Côte d'Azur organise un grand carnaval et ses batailles de fleurs ?",
+      "answer": "Nice",
+      "accept": [],
+      "choices": [
+        "Cannes",
+        "Menton",
+        "Monaco"
+      ],
+      "explanation": "Le carnaval s'achève quand on brûle Sa Majesté Carnaval, le roi de la fête.",
+      "wikipedia": "Carnaval de Nice"
+    },
+    {
+      "id": "gastronomie-c016",
+      "difficulty": 3,
+      "question": "Dans quelle ville espagnole lâche-t-on des taureaux dans les rues pour la San Fermín ?",
+      "answer": "Pampelune",
+      "accept": [
+        "Pamplona"
+      ],
+      "choices": [
+        "Séville",
+        "Madrid",
+        "Valence"
+      ],
+      "explanation": "Les participants courent devant les taureaux vêtus de blanc, avec un foulard rouge.",
+      "wikipedia": "Fêtes de San Fermín"
+    },
+    {
+      "id": "gastronomie-c017",
+      "difficulty": 1,
+      "question": "Quel fruit rouge se lance-t-on par tonnes lors d'une célèbre fête espagnole ?",
+      "answer": "tomate",
+      "accept": [
+        "tomates"
+      ],
+      "choices": [
+        "fraise",
+        "cerise",
+        "poivron"
+      ],
+      "explanation": "La bataille ne dure qu'une heure, mais on y écrase des dizaines de tonnes de tomates.",
+      "wikipedia": "Tomatina"
+    },
+    {
+      "id": "gastronomie-c018",
+      "difficulty": 2,
+      "question": "Dans quel pays fête-t-on le Jour des morts avec des crânes en sucre colorés ?",
+      "answer": "Mexique",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Brésil",
+        "Pérou"
+      ],
+      "explanation": "Loin d'être triste, la fête est joyeuse : on pique-nique parfois sur les tombes.",
+      "wikipedia": "Jour des morts (Mexique)"
+    },
+    {
+      "id": "gastronomie-c019",
+      "difficulty": 2,
+      "question": "Dans quel pays célèbre-t-on Holi, la fête des couleurs ?",
+      "answer": "Inde",
+      "accept": [],
+      "choices": [
+        "Thaïlande",
+        "Chine",
+        "Japon"
+      ],
+      "explanation": "On s'y asperge de poudres colorées pour fêter l'arrivée du printemps.",
+      "wikipedia": "Holi"
+    },
+    {
+      "id": "gastronomie-c020",
+      "difficulty": 1,
+      "question": "Qui endort les enfants en leur jetant du sable dans les yeux ?",
+      "answer": "marchand de sable",
+      "accept": [
+        "le marchand de sable"
+      ],
+      "choices": [
+        "petite souris",
+        "Pierrot",
+        "père Fouettard"
+      ],
+      "explanation": "Il a aussi fait carrière à la télévision française, dans « Bonne nuit les petits ».",
+      "wikipedia": "Marchand de sable"
+    },
+    {
+      "id": "gastronomie-c021",
+      "difficulty": 1,
+      "question": "Quelle céréale lance-t-on traditionnellement sur les mariés ?",
+      "answer": "riz",
+      "accept": [],
+      "choices": [
+        "blé",
+        "maïs",
+        "avoine"
+      ],
+      "explanation": "Le riz est un symbole de prospérité et de fécondité pour le jeune couple.",
+      "wikipedia": "Mariage"
+    },
+    {
+      "id": "gastronomie-c022",
+      "difficulty": 2,
+      "question": "Combien d'années de mariage fête-t-on aux noces d'or ?",
+      "answer": "50",
+      "accept": [
+        "cinquante",
+        "50 ans"
+      ],
+      "choices": [
+        "25",
+        "40",
+        "60"
+      ],
+      "explanation": "Encore dix ans, et ce seront les noces de diamant.",
+      "wikipedia": "Anniversaire de mariage"
+    },
+    {
+      "id": "gastronomie-c023",
+      "difficulty": 2,
+      "question": "Combien d'années de mariage fête-t-on aux noces d'argent ?",
+      "answer": "25",
+      "accept": [
+        "vingt-cinq",
+        "25 ans"
+      ],
+      "choices": [
+        "20",
+        "30",
+        "10"
+      ],
+      "explanation": "C'est un quart de siècle de vie commune.",
+      "wikipedia": "Anniversaire de mariage"
+    },
+    {
+      "id": "gastronomie-c024",
+      "difficulty": 3,
+      "question": "En France, quelles noces fête-t-on après un an de mariage ?",
+      "answer": "coton",
+      "accept": [
+        "noces de coton"
+      ],
+      "choices": [
+        "papier",
+        "bois",
+        "cuir"
+      ],
+      "explanation": "Plus on avance, plus la matière est solide et précieuse : le cuir, l'étain, puis l'argent et l'or.",
+      "wikipedia": "Anniversaire de mariage"
+    },
+    {
+      "id": "gastronomie-c025",
+      "difficulty": 1,
+      "question": "De quelle couleur est traditionnellement la robe de la mariée ?",
+      "answer": "blanc",
+      "accept": [
+        "blanche"
+      ],
+      "choices": [
+        "rose",
+        "bleu",
+        "rouge"
+      ],
+      "explanation": "La mode date du mariage de la reine Victoria, en 1840 ; avant, on se mariait dans sa plus belle robe.",
+      "wikipedia": "Robe de mariée"
+    },
+    {
+      "id": "gastronomie-c026",
+      "difficulty": 1,
+      "question": "Quelle pierre précieuse orne traditionnellement une bague de fiançailles ?",
+      "answer": "diamant",
+      "accept": [],
+      "choices": [
+        "saphir",
+        "rubis",
+        "émeraude"
+      ],
+      "explanation": "Le slogan « Un diamant est éternel » a été inventé en 1947 pour la société De Beers.",
+      "wikipedia": "Bague de fiançailles"
+    },
+    {
+      "id": "gastronomie-c027",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le voyage des jeunes mariés ?",
+      "answer": "lune de miel",
+      "accept": [
+        "voyage de noces"
+      ],
+      "choices": [
+        "nuit de noces",
+        "fiançailles",
+        "tour d'honneur"
+      ],
+      "explanation": "Les Anglais disent exactement la même chose : « honeymoon ».",
+      "wikipedia": "Lune de miel"
+    },
+    {
+      "id": "gastronomie-c028",
+      "difficulty": 1,
+      "question": "Quelle confiserie à l'amande offre-t-on aux baptêmes et aux mariages ?",
+      "answer": "dragée",
+      "accept": [
+        "dragées"
+      ],
+      "choices": [
+        "calisson",
+        "praline",
+        "nougat"
+      ],
+      "explanation": "Verdun est la capitale française de la dragée.",
+      "wikipedia": "Dragée"
+    },
+    {
+      "id": "gastronomie-c029",
+      "difficulty": 1,
+      "question": "Que lance la mariée aux invitées célibataires ?",
+      "answer": "bouquet",
+      "accept": [
+        "son bouquet",
+        "bouquet de fleurs"
+      ],
+      "choices": [
+        "voile",
+        "gant",
+        "chaussure"
+      ],
+      "explanation": "Celle qui l'attrape sera, dit-on, la prochaine à se marier.",
+      "wikipedia": "Bouquet de mariée"
+    },
+    {
+      "id": "gastronomie-c030",
+      "difficulty": 1,
+      "question": "Combien de jours compte une année bissextile ?",
+      "answer": "366",
+      "accept": [],
+      "choices": [
+        "365",
+        "364",
+        "367"
+      ],
+      "explanation": "Le jour en plus est le 29 février.",
+      "wikipedia": "Année bissextile"
+    },
+    {
+      "id": "gastronomie-c031",
+      "difficulty": 1,
+      "question": "Quel est le mois le plus court de l'année ?",
+      "answer": "février",
+      "accept": [],
+      "choices": [
+        "janvier",
+        "avril",
+        "novembre"
+      ],
+      "explanation": "Chez les Romains, février était le dernier mois de l'année.",
+      "wikipedia": "Février"
+    },
+    {
+      "id": "gastronomie-c032",
+      "difficulty": 3,
+      "question": "Combien de mois de l'année comptent 31 jours ?",
+      "answer": "7",
+      "accept": [
+        "sept"
+      ],
+      "choices": [
+        "6",
+        "5",
+        "8"
+      ],
+      "explanation": "Pour les retrouver, on peut compter sur les bosses de ses poings.",
+      "wikipedia": "Mois"
+    },
+    {
+      "id": "gastronomie-c033",
+      "difficulty": 1,
+      "question": "Quelle saison commence autour du 21 décembre ?",
+      "answer": "hiver",
+      "accept": [
+        "l'hiver"
+      ],
+      "choices": [
+        "automne",
+        "printemps",
+        "été"
+      ],
+      "explanation": "Ce jour-là, la nuit est la plus longue de l'année dans l'hémisphère nord.",
+      "wikipedia": "Hiver"
+    },
+    {
+      "id": "gastronomie-c034",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on le moment de l'année où le jour et la nuit ont la même durée ?",
+      "answer": "équinoxe",
+      "accept": [
+        "l'équinoxe"
+      ],
+      "choices": [
+        "solstice",
+        "éclipse",
+        "crépuscule"
+      ],
+      "explanation": "Il y en a deux par an : au printemps et à l'automne.",
+      "wikipedia": "Équinoxe"
+    },
+    {
+      "id": "gastronomie-c035",
+      "difficulty": 2,
+      "question": "Quel empereur romain a donné son nom au mois d'août ?",
+      "answer": "Auguste",
+      "accept": [],
+      "choices": [
+        "César",
+        "Néron",
+        "Hadrien"
+      ],
+      "explanation": "C'est pour cela que le mois se dit « August » en anglais et en allemand.",
+      "wikipedia": "Août"
+    },
+    {
+      "id": "gastronomie-c036",
+      "difficulty": 2,
+      "question": "Quel mois tire son nom du chiffre sept, alors qu'il est le neuvième de l'année ?",
+      "answer": "septembre",
+      "accept": [],
+      "choices": [
+        "juillet",
+        "octobre",
+        "novembre"
+      ],
+      "explanation": "Il était bien le septième mois de l'ancien calendrier romain, qui commençait en mars.",
+      "wikipedia": "Septembre"
+    },
+    {
+      "id": "gastronomie-c037",
+      "difficulty": 1,
+      "question": "Combien de semaines compte une année ?",
+      "answer": "52",
+      "accept": [
+        "cinquante-deux"
+      ],
+      "choices": [
+        "48",
+        "50",
+        "54"
+      ],
+      "explanation": "52 semaines ne font que 364 jours : il reste toujours un jour ou deux en plus.",
+      "wikipedia": "Semaine"
+    },
+    {
+      "id": "gastronomie-c038",
+      "difficulty": 2,
+      "question": "Quel mois recule-t-on les pendules pour passer à l'heure d'hiver ?",
+      "answer": "octobre",
+      "accept": [],
+      "choices": [
+        "novembre",
+        "septembre",
+        "mars"
+      ],
+      "explanation": "Cette nuit-là, on gagne une heure de sommeil.",
+      "wikipedia": "Heure d'été"
+    },
+    {
+      "id": "gastronomie-c039",
+      "difficulty": 3,
+      "question": "Quel calendrier, nommé d'après un pape, utilisons-nous aujourd'hui ?",
+      "answer": "grégorien",
+      "accept": [
+        "calendrier grégorien"
+      ],
+      "choices": [
+        "julien",
+        "romain",
+        "républicain"
+      ],
+      "explanation": "Lors de son adoption en 1582, on est passé directement du 4 au 15 octobre.",
+      "wikipedia": "Calendrier grégorien"
+    },
+    {
+      "id": "gastronomie-c040",
+      "difficulty": 1,
+      "question": "Quel objet mesure le temps avec du sable ?",
+      "answer": "sablier",
+      "accept": [],
+      "choices": [
+        "cadran solaire",
+        "clepsydre",
+        "pendule"
+      ],
+      "explanation": "Sa cousine, la clepsydre, fait la même chose avec de l'eau.",
+      "wikipedia": "Sablier"
+    },
+    {
+      "id": "gastronomie-c041",
+      "difficulty": 2,
+      "question": "Quel inventeur américain a mis au point l'ampoule électrique ?",
+      "answer": "Edison",
+      "accept": [
+        "Thomas Edison"
+      ],
+      "choices": [
+        "Tesla",
+        "Bell",
+        "Franklin"
+      ],
+      "explanation": "On lui doit aussi le phonographe, premier appareil capable d'enregistrer la voix.",
+      "wikipedia": "Thomas Edison"
+    },
+    {
+      "id": "gastronomie-c042",
+      "difficulty": 1,
+      "question": "Quelle marque de mouchoirs en papier est devenue un nom commun ?",
+      "answer": "Kleenex",
+      "accept": [],
+      "choices": [
+        "Sopalin",
+        "Scotch",
+        "Tempo"
+      ],
+      "explanation": "À l'origine, le Kleenex servait à se démaquiller, pas à se moucher.",
+      "wikipedia": "Kleenex"
+    },
+    {
+      "id": "gastronomie-c043",
+      "difficulty": 1,
+      "question": "Quel jeu de briques en plastique vient du Danemark ?",
+      "answer": "Lego",
+      "accept": [],
+      "choices": [
+        "Playmobil",
+        "Meccano",
+        "Kapla"
+      ],
+      "explanation": "Son nom vient du danois « leg godt », qui veut dire « joue bien ».",
+      "wikipedia": "Lego"
+    },
+    {
+      "id": "gastronomie-c044",
+      "difficulty": 2,
+      "question": "Quelle marque britannique est célèbre pour ses aspirateurs sans sac ?",
+      "answer": "Dyson",
+      "accept": [],
+      "choices": [
+        "Hoover",
+        "Rowenta",
+        "Miele"
+      ],
+      "explanation": "James Dyson a fabriqué plus de 5 000 prototypes avant d'obtenir un aspirateur qui marche.",
+      "wikipedia": "Dyson (entreprise)"
+    },
+    {
+      "id": "gastronomie-c045",
+      "difficulty": 1,
+      "question": "Quel pays a donné son nom à un célèbre couteau de poche multifonction ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Autriche",
+        "Allemagne",
+        "Suède"
+      ],
+      "explanation": "Il a d'abord été fabriqué pour équiper les soldats de l'armée suisse.",
+      "wikipedia": "Couteau suisse"
+    },
+    {
+      "id": "gastronomie-c046",
+      "difficulty": 3,
+      "question": "Combien de carats compte l'or pur ?",
+      "answer": "24",
+      "accept": [
+        "vingt-quatre",
+        "24 carats"
+      ],
+      "choices": [
+        "18",
+        "22",
+        "100"
+      ],
+      "explanation": "La plupart des bijoux vendus en France sont en or 18 carats, soit 75 % d'or.",
+      "wikipedia": "Carat (pureté)"
+    },
+    {
+      "id": "gastronomie-c047",
+      "difficulty": 1,
+      "question": "Que signifie la lettre L sur une étiquette de vêtement ?",
+      "answer": "large",
+      "accept": [
+        "grand"
+      ],
+      "choices": [
+        "long",
+        "léger",
+        "luxe"
+      ],
+      "explanation": "S veut dire « small », petit, et M « medium », moyen.",
+      "wikipedia": "Taille (vêtement)"
+    },
+    {
+      "id": "gastronomie-c048",
+      "difficulty": 1,
+      "question": "Quelle chaussure taillée dans le bois portaient autrefois les paysans ?",
+      "answer": "sabot",
+      "accept": [
+        "sabots"
+      ],
+      "choices": [
+        "galoche",
+        "espadrille",
+        "charentaise"
+      ],
+      "explanation": "Le mot « sabotage » appartient à la même famille.",
+      "wikipedia": "Sabot (chaussure)"
+    },
+    {
+      "id": "gastronomie-c049",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on le tissu écossais à carreaux ?",
+      "answer": "tartan",
+      "accept": [],
+      "choices": [
+        "tweed",
+        "vichy",
+        "madras"
+      ],
+      "explanation": "Chaque clan écossais possède son propre tartan, avec ses couleurs.",
+      "wikipedia": "Tartan"
+    },
+    {
+      "id": "gastronomie-c050",
+      "difficulty": 2,
+      "question": "Quel vêtement traditionnel drapé portent les femmes en Inde ?",
+      "answer": "sari",
+      "accept": [],
+      "choices": [
+        "kimono",
+        "boubou",
+        "poncho"
+      ],
+      "explanation": "C'est une seule bande de tissu, longue de plusieurs mètres, sans aucune couture.",
+      "wikipedia": "Sari"
+    },
+    {
+      "id": "gastronomie-c051",
+      "difficulty": 1,
+      "question": "Quelle marque de sport a pour logo une virgule ?",
+      "answer": "Nike",
+      "accept": [],
+      "choices": [
+        "Adidas",
+        "Puma",
+        "Reebok"
+      ],
+      "explanation": "Le logo a été payé 35 dollars à une étudiante en graphisme.",
+      "wikipedia": "Nike (entreprise)"
+    },
+    {
+      "id": "gastronomie-c052",
+      "difficulty": 1,
+      "question": "Quel tissu précieux fabrique-t-on à partir du cocon d'une chenille ?",
+      "answer": "soie",
+      "accept": [
+        "la soie"
+      ],
+      "choices": [
+        "laine",
+        "lin",
+        "coton"
+      ],
+      "explanation": "Les Chinois ont gardé le secret de sa fabrication pendant des siècles.",
+      "wikipedia": "Soie"
+    },
+    {
+      "id": "gastronomie-c053",
+      "difficulty": 2,
+      "question": "Quelle plante à fleurs bleues donne un tissu léger qui porte son nom ?",
+      "answer": "lin",
+      "accept": [],
+      "choices": [
+        "coton",
+        "chanvre",
+        "jute"
+      ],
+      "explanation": "La France est le premier producteur mondial de lin, surtout en Normandie.",
+      "wikipedia": "Lin cultivé"
+    },
+    {
+      "id": "gastronomie-c054",
+      "difficulty": 3,
+      "question": "Quel couturier français a lancé le « New Look » en 1947 ?",
+      "answer": "Dior",
+      "accept": [
+        "Christian Dior"
+      ],
+      "choices": [
+        "Chanel",
+        "Saint Laurent",
+        "Givenchy"
+      ],
+      "explanation": "Ses jupes très amples ont fait scandale : on sortait à peine des privations de la guerre.",
+      "wikipedia": "Christian Dior"
+    },
+    {
+      "id": "gastronomie-c055",
+      "difficulty": 2,
+      "question": "Quelle chaussure de toile à semelle de corde vient du Pays basque et de Catalogne ?",
+      "answer": "espadrille",
+      "accept": [
+        "espadrilles"
+      ],
+      "choices": [
+        "tong",
+        "mocassin",
+        "charentaise"
+      ],
+      "explanation": "Sa semelle est en corde tressée, de chanvre ou de jute.",
+      "wikipedia": "Espadrille"
+    },
+    {
+      "id": "gastronomie-c056",
+      "difficulty": 1,
+      "question": "Quelle sandale de plage tient au pied par une lanière glissée entre deux orteils ?",
+      "answer": "tong",
+      "accept": [
+        "tongs"
+      ],
+      "choices": [
+        "espadrille",
+        "méduse",
+        "sabot"
+      ],
+      "explanation": "Au Québec, on l'appelle la « gougoune ».",
+      "wikipedia": "Tong (chaussure)"
+    },
+    {
+      "id": "gastronomie-c057",
+      "difficulty": 2,
+      "question": "Quel imperméable jaune est le vêtement typique des marins bretons ?",
+      "answer": "ciré",
+      "accept": [
+        "ciré jaune"
+      ],
+      "choices": [
+        "caban",
+        "vareuse",
+        "anorak"
+      ],
+      "explanation": "Il doit son nom à la toile enduite de cire ou d'huile dont on le faisait autrefois.",
+      "wikipedia": "Ciré"
+    },
+    {
+      "id": "gastronomie-c058",
+      "difficulty": 2,
+      "question": "Quel coupe-vent qui se replie dans sa poche a été inventé en France en 1965 ?",
+      "answer": "K-Way",
+      "accept": [
+        "Kway",
+        "K Way"
+      ],
+      "choices": [
+        "Damart",
+        "Barbour",
+        "Gore-Tex"
+      ],
+      "explanation": "Il est né à Paris, un jour de pluie, à la terrasse du Café de la Paix.",
+      "wikipedia": "K-Way"
+    },
+    {
+      "id": "gastronomie-c059",
+      "difficulty": 2,
+      "question": "De quel chapeau le magicien sort-il un lapin ?",
+      "answer": "haut-de-forme",
+      "accept": [
+        "haut de forme",
+        "chapeau haut-de-forme"
+      ],
+      "choices": [
+        "chapeau melon",
+        "canotier",
+        "béret"
+      ],
+      "explanation": "C'était le chapeau des messieurs élégants au XIXe siècle.",
+      "wikipedia": "Haut-de-forme"
+    },
+    {
+      "id": "gastronomie-c060",
+      "difficulty": 2,
+      "question": "Quel chapeau rond et noir porte Charlot ?",
+      "answer": "melon",
+      "accept": [
+        "chapeau melon"
+      ],
+      "choices": [
+        "haut-de-forme",
+        "canotier",
+        "borsalino"
+      ],
+      "explanation": "Il coiffe aussi les deux policiers Dupond et Dupont dans Tintin.",
+      "wikipedia": "Chapeau melon"
+    },
+    {
+      "id": "gastronomie-c061",
+      "difficulty": 1,
+      "question": "Quelle couleur obtient-on en mélangeant du rouge et du bleu ?",
+      "answer": "violet",
+      "accept": [
+        "mauve"
+      ],
+      "choices": [
+        "vert",
+        "orange",
+        "marron"
+      ],
+      "explanation": "Le mot vient de la violette, la fleur.",
+      "wikipedia": "Violet"
+    },
+    {
+      "id": "gastronomie-c062",
+      "difficulty": 3,
+      "question": "Quelle est la couleur du deuil en Chine ?",
+      "answer": "blanc",
+      "accept": [
+        "blanche"
+      ],
+      "choices": [
+        "noir",
+        "rouge",
+        "jaune"
+      ],
+      "explanation": "Le rouge, lui, y est la couleur du bonheur et des mariages.",
+      "wikipedia": "Deuil"
+    },
+    {
+      "id": "gastronomie-c063",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les célèbres taxis de New York ?",
+      "answer": "jaune",
+      "accept": [
+        "jaunes"
+      ],
+      "choices": [
+        "noir",
+        "vert",
+        "blanc"
+      ],
+      "explanation": "On les appelle les « yellow cabs ».",
+      "wikipedia": "Taxis de New York"
+    },
+    {
+      "id": "gastronomie-c064",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les boîtes aux lettres de La Poste en France ?",
+      "answer": "jaune",
+      "accept": [
+        "jaunes"
+      ],
+      "choices": [
+        "rouge",
+        "bleu",
+        "vert"
+      ],
+      "explanation": "Au Royaume-Uni, elles sont rouges.",
+      "wikipedia": "Boîte aux lettres"
+    },
+    {
+      "id": "gastronomie-c065",
+      "difficulty": 1,
+      "question": "Quelle couleur rose orangé porte le nom d'un poisson ?",
+      "answer": "saumon",
+      "accept": [],
+      "choices": [
+        "truite",
+        "thon",
+        "sardine"
+      ],
+      "explanation": "La chair du saumon doit sa couleur aux petits crustacés dont il se nourrit.",
+      "wikipedia": "Saumon (couleur)"
+    },
+    {
+      "id": "gastronomie-c066",
+      "difficulty": 1,
+      "question": "De quel côté de l'assiette place-t-on la fourchette ?",
+      "answer": "gauche",
+      "accept": [
+        "à gauche"
+      ],
+      "choices": [
+        "droite",
+        "au-dessus",
+        "en dessous"
+      ],
+      "explanation": "Le couteau se place à droite, la lame tournée vers l'assiette.",
+      "wikipedia": "Couvert (table)"
+    },
+    {
+      "id": "gastronomie-c067",
+      "difficulty": 1,
+      "question": "Que dit-on à quelqu'un qui éternue ?",
+      "answer": "à vos souhaits",
+      "accept": [
+        "à tes souhaits",
+        "souhaits"
+      ],
+      "choices": [
+        "à votre santé",
+        "à la vôtre",
+        "bon courage"
+      ],
+      "explanation": "Les Anglais répondent « Bless you », et les Allemands « Gesundheit », c'est-à-dire « santé ».",
+      "wikipedia": "Éternuement"
+    },
+    {
+      "id": "gastronomie-c068",
+      "difficulty": 1,
+      "question": "Quel pronom utilise-t-on pour s'adresser poliment à quelqu'un ?",
+      "answer": "vous",
+      "accept": [],
+      "choices": [
+        "tu",
+        "on",
+        "nous"
+      ],
+      "explanation": "L'anglais moderne, lui, n'a plus qu'un seul mot pour tu et vous : « you ».",
+      "wikipedia": "Tutoiement et vouvoiement"
+    },
+    {
+      "id": "gastronomie-c069",
+      "difficulty": 1,
+      "question": "Que ne doit-on pas poser sur la table, selon les bonnes manières ?",
+      "answer": "coudes",
+      "accept": [
+        "les coudes",
+        "coude"
+      ],
+      "choices": [
+        "mains",
+        "poignets",
+        "serviette"
+      ],
+      "explanation": "En France, on garde au contraire les mains sur la table, et non sur les genoux.",
+      "wikipedia": "Savoir-vivre"
+    },
+    {
+      "id": "gastronomie-c070",
+      "difficulty": 1,
+      "question": "Quelle fleur rouge offre-t-on pour déclarer son amour ?",
+      "answer": "rose",
+      "accept": [
+        "roses",
+        "rose rouge"
+      ],
+      "choices": [
+        "tulipe",
+        "œillet",
+        "pivoine"
+      ],
+      "explanation": "Dans le langage des fleurs, la rose jaune évoque plutôt l'infidélité.",
+      "wikipedia": "Langage des fleurs"
+    },
+    {
+      "id": "gastronomie-c071",
+      "difficulty": 1,
+      "question": "Quel jour ouvre-t-on la première fenêtre d'un calendrier de l'avent ?",
+      "answer": "1er décembre",
+      "accept": [
+        "1 décembre",
+        "premier décembre"
+      ],
+      "choices": [
+        "25 novembre",
+        "6 décembre",
+        "24 décembre"
+      ],
+      "explanation": "Il reste alors vingt-quatre fenêtres à ouvrir, une par jour jusqu'à la veille de Noël.",
+      "wikipedia": "Calendrier de l'Avent"
+    },
+    {
+      "id": "gastronomie-c072",
+      "difficulty": 2,
+      "question": "Quelle ville française organise chaque 8 décembre la Fête des lumières ?",
+      "answer": "Lyon",
+      "accept": [],
+      "choices": [
+        "Strasbourg",
+        "Lille",
+        "Marseille"
+      ],
+      "explanation": "Ce soir-là, les Lyonnais posent des lumignons sur le rebord de leurs fenêtres.",
+      "wikipedia": "Fête des Lumières (Lyon)"
+    },
+    {
+      "id": "gastronomie-c073",
+      "difficulty": 3,
+      "question": "Quel jour de la semaine était autrefois le jour sans école, avant le mercredi ?",
+      "answer": "jeudi",
+      "accept": [],
+      "choices": [
+        "samedi",
+        "mardi",
+        "lundi"
+      ],
+      "explanation": "D'où l'expression « la semaine des quatre jeudis », pour parler d'un jour qui n'arrivera jamais.",
+      "wikipedia": "Jeudi"
+    },
+    {
+      "id": "gastronomie-c074",
+      "difficulty": 1,
+      "question": "Que souffle-t-on sur son gâteau d'anniversaire ?",
+      "answer": "bougies",
+      "accept": [
+        "bougie",
+        "les bougies"
+      ],
+      "choices": [
+        "allumettes",
+        "pétards",
+        "cierges"
+      ],
+      "explanation": "La tradition veut qu'on fasse un vœu en secret avant de les éteindre d'un seul souffle.",
+      "wikipedia": "Gâteau d'anniversaire"
+    },
+    {
+      "id": "gastronomie-c075",
+      "difficulty": 2,
+      "question": "Quelle fête de famille célèbre-t-on en France le dernier dimanche de mai ?",
+      "answer": "fête des Mères",
+      "accept": [
+        "fête des mères",
+        "mères",
+        "la fête des Mères"
+      ],
+      "choices": [
+        "fête des Pères",
+        "fête des Grands-Mères",
+        "fête des Voisins"
+      ],
+      "explanation": "Si la Pentecôte tombe ce jour-là, la fête est repoussée au premier dimanche de juin.",
+      "wikipedia": "Fête des Mères"
+    },
+    {
+      "id": "gastronomie-c076",
+      "difficulty": 1,
+      "question": "Quels petits ronds de papier coloré lance-t-on pendant le carnaval ?",
+      "answer": "confettis",
+      "accept": [
+        "confetti"
+      ],
+      "choices": [
+        "serpentins",
+        "cotillons",
+        "paillettes"
+      ],
+      "explanation": "En italien, « confetti » désigne des dragées : on lançait autrefois de vraies friandises.",
+      "wikipedia": "Confetti"
+    },
+    {
+      "id": "gastronomie-c077",
+      "difficulty": 3,
+      "question": "Quel fruit les Espagnols avalent-ils aux douze coups de minuit du Nouvel An ?",
+      "answer": "raisin",
+      "accept": [
+        "raisins",
+        "grain de raisin",
+        "grains de raisin"
+      ],
+      "choices": [
+        "olive",
+        "cerise",
+        "datte"
+      ],
+      "explanation": "Un grain à chaque coup de cloche : il faut avaler les douze pour avoir de la chance toute l'année.",
+      "wikipedia": "Douze grains de raisin"
+    },
+    {
+      "id": "gastronomie-c078",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les proches qui signent le registre aux côtés des mariés ?",
+      "answer": "témoins",
+      "accept": [
+        "témoin",
+        "les témoins"
+      ],
+      "choices": [
+        "parrains",
+        "garçons d'honneur",
+        "notaires"
+      ],
+      "explanation": "En France, chaque marié doit en avoir au moins un, et deux au plus.",
+      "wikipedia": "Mariage en France"
+    },
+    {
+      "id": "gastronomie-c079",
+      "difficulty": 1,
+      "question": "Quel jour de la semaine mange-t-on traditionnellement du poisson ?",
+      "answer": "vendredi",
+      "accept": [],
+      "choices": [
+        "mardi",
+        "mercredi",
+        "dimanche"
+      ],
+      "explanation": "La tradition est catholique : le vendredi, jour de la mort du Christ, on ne mangeait pas de viande.",
+      "wikipedia": "Vendredi"
+    },
+    {
+      "id": "gastronomie-c080",
+      "difficulty": 1,
+      "question": "En quelle saison les arbres perdent-ils leurs feuilles ?",
+      "answer": "automne",
+      "accept": [
+        "l'automne"
+      ],
+      "choices": [
+        "hiver",
+        "printemps",
+        "été"
+      ],
+      "explanation": "C'est aussi la saison des vendanges et des champignons.",
+      "wikipedia": "Automne"
+    },
+    {
+      "id": "gastronomie-c081",
+      "difficulty": 1,
+      "question": "Quel est le seul mois de l'année dont le nom s'écrit en trois lettres ?",
+      "answer": "mai",
+      "accept": [],
+      "choices": [
+        "juin",
+        "août",
+        "mars"
+      ],
+      "explanation": "« En mai, fais ce qu'il te plaît », dit le proverbe.",
+      "wikipedia": "Mai"
+    },
+    {
+      "id": "gastronomie-c082",
+      "difficulty": 1,
+      "question": "Combien de trimestres compte une année ?",
+      "answer": "4",
+      "accept": [
+        "quatre"
+      ],
+      "choices": [
+        "3",
+        "2",
+        "6"
+      ],
+      "explanation": "Un trimestre dure trois mois ; un semestre, six.",
+      "wikipedia": "Trimestre"
+    },
+    {
+      "id": "gastronomie-c083",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on une période de dix ans ?",
+      "answer": "décennie",
+      "accept": [
+        "une décennie"
+      ],
+      "choices": [
+        "siècle",
+        "lustre",
+        "millénaire"
+      ],
+      "explanation": "À ne pas confondre avec la décade qui, en français, ne dure que dix jours.",
+      "wikipedia": "Décennie"
+    },
+    {
+      "id": "gastronomie-c084",
+      "difficulty": 3,
+      "question": "De quelle région d'Allemagne vient la pendule à coucou ?",
+      "answer": "Forêt-Noire",
+      "accept": [
+        "Forêt Noire",
+        "la Forêt-Noire"
+      ],
+      "choices": [
+        "Bavière",
+        "Saxe",
+        "Rhénanie"
+      ],
+      "explanation": "On la croit souvent suisse, à tort : elle est née dans les fermes de la Forêt-Noire.",
+      "wikipedia": "Pendule à coucou"
+    },
+    {
+      "id": "gastronomie-c085",
+      "difficulty": 1,
+      "question": "Quelle marque de boîtes en plastique se vend lors de réunions à domicile ?",
+      "answer": "Tupperware",
+      "accept": [],
+      "choices": [
+        "Pyrex",
+        "Thermos",
+        "Tefal"
+      ],
+      "explanation": "Le nom vient de son inventeur, l'Américain Earl Tupper.",
+      "wikipedia": "Tupperware"
+    },
+    {
+      "id": "gastronomie-c086",
+      "difficulty": 2,
+      "question": "Quel nom de marque désigne couramment un nettoyeur à haute pression ?",
+      "answer": "Kärcher",
+      "accept": [
+        "Karcher"
+      ],
+      "choices": [
+        "Bosch",
+        "Black & Decker",
+        "Moulinex"
+      ],
+      "explanation": "C'est le nom de son fondateur, l'ingénieur allemand Alfred Kärcher.",
+      "wikipedia": "Kärcher"
+    },
+    {
+      "id": "gastronomie-c087",
+      "difficulty": 2,
+      "question": "Quelle marque de correcteur blanc est devenue un nom commun ?",
+      "answer": "Tipp-Ex",
+      "accept": [
+        "Tippex",
+        "Tipp Ex"
+      ],
+      "choices": [
+        "Stabilo",
+        "Scotch",
+        "Blanco"
+      ],
+      "explanation": "Le nom vient de l'allemand « tippen », taper à la machine.",
+      "wikipedia": "Tipp-Ex"
+    },
+    {
+      "id": "gastronomie-c088",
+      "difficulty": 2,
+      "question": "Quel Américain a inventé le rasoir à lames jetables et lui a donné son nom ?",
+      "answer": "Gillette",
+      "accept": [
+        "King Camp Gillette"
+      ],
+      "choices": [
+        "Wilkinson",
+        "Philips",
+        "Braun"
+      ],
+      "explanation": "Son prénom était King : King Camp Gillette.",
+      "wikipedia": "King Camp Gillette"
+    },
+    {
+      "id": "gastronomie-c089",
+      "difficulty": 2,
+      "question": "Quelle marque américaine fabrique un célèbre briquet à essence à couvercle ?",
+      "answer": "Zippo",
+      "accept": [],
+      "choices": [
+        "Dupont",
+        "Ronson",
+        "Bic"
+      ],
+      "explanation": "Chaque Zippo est garanti à vie par son fabricant.",
+      "wikipedia": "Zippo"
+    },
+    {
+      "id": "gastronomie-c090",
+      "difficulty": 2,
+      "question": "Quel matelas japonais se pose à même le sol ?",
+      "answer": "futon",
+      "accept": [],
+      "choices": [
+        "tatami",
+        "hamac",
+        "sofa"
+      ],
+      "explanation": "Au Japon, on le replie chaque matin pour le ranger dans un placard.",
+      "wikipedia": "Futon"
+    },
+    {
+      "id": "gastronomie-c091",
+      "difficulty": 1,
+      "question": "Quel lit de toile suspendu entre deux arbres sert à faire la sieste ?",
+      "answer": "hamac",
+      "accept": [],
+      "choices": [
+        "transat",
+        "futon",
+        "balancelle"
+      ],
+      "explanation": "Christophe Colomb l'a découvert chez les Indiens des Caraïbes.",
+      "wikipedia": "Hamac"
+    },
+    {
+      "id": "gastronomie-c092",
+      "difficulty": 1,
+      "question": "Quelle ville française a donné son nom à un célèbre savon à l'huile d'olive ?",
+      "answer": "Marseille",
+      "accept": [],
+      "choices": [
+        "Nice",
+        "Toulon",
+        "Grasse"
+      ],
+      "explanation": "Le vrai savon de Marseille est un gros cube marqué « 72 % d'huile ».",
+      "wikipedia": "Savon de Marseille"
+    },
+    {
+      "id": "gastronomie-c093",
+      "difficulty": 1,
+      "question": "Quel vêtement sud-américain est une couverture percée d'un trou pour la tête ?",
+      "answer": "poncho",
+      "accept": [],
+      "choices": [
+        "sombrero",
+        "sari",
+        "kilt"
+      ],
+      "explanation": "Il est typique des pays de la cordillère des Andes.",
+      "wikipedia": "Poncho"
+    },
+    {
+      "id": "gastronomie-c094",
+      "difficulty": 1,
+      "question": "Quel chapeau à très large bord est typique du Mexique ?",
+      "answer": "sombrero",
+      "accept": [],
+      "choices": [
+        "panama",
+        "stetson",
+        "canotier"
+      ],
+      "explanation": "Son nom vient de l'espagnol « sombra », l'ombre.",
+      "wikipedia": "Sombrero"
+    },
+    {
+      "id": "gastronomie-c095",
+      "difficulty": 2,
+      "question": "De quelle couleur est le pompon du bonnet des marins français ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "bleu",
+        "blanc",
+        "noir"
+      ],
+      "explanation": "Toucher le pompon d'un marin porterait bonheur.",
+      "wikipedia": "Bachi"
+    },
+    {
+      "id": "gastronomie-c096",
+      "difficulty": 2,
+      "question": "Quelle marque de baskets en toile porte une étoile à la cheville ?",
+      "answer": "Converse",
+      "accept": [
+        "All Star",
+        "Converse All Star"
+      ],
+      "choices": [
+        "Vans",
+        "Bensimon",
+        "Superga"
+      ],
+      "explanation": "Ses célèbres All Star étaient au départ des chaussures de basket-ball.",
+      "wikipedia": "Converse (entreprise)"
+    },
+    {
+      "id": "gastronomie-c097",
+      "difficulty": 2,
+      "question": "Quelle marque française de bottes en caoutchouc porte le nom d'un rapace ?",
+      "answer": "Aigle",
+      "accept": [],
+      "choices": [
+        "Faucon",
+        "Condor",
+        "Vautour"
+      ],
+      "explanation": "Fondée par un Américain, elle a choisi l'aigle en hommage à l'emblème des États-Unis.",
+      "wikipedia": "Aigle (entreprise)"
+    },
+    {
+      "id": "gastronomie-c098",
+      "difficulty": 3,
+      "question": "Quelle maison de couture italienne a pour emblème une tête de Méduse ?",
+      "answer": "Versace",
+      "accept": [],
+      "choices": [
+        "Gucci",
+        "Prada",
+        "Armani"
+      ],
+      "explanation": "Son fondateur, Gianni Versace, a été assassiné à Miami en 1997.",
+      "wikipedia": "Versace"
+    },
+    {
+      "id": "gastronomie-c099",
+      "difficulty": 1,
+      "question": "Quelle lettre, doublée et entrelacée, forme le logo de Chanel ?",
+      "answer": "C",
+      "accept": [
+        "deux C",
+        "CC"
+      ],
+      "choices": [
+        "G",
+        "L",
+        "O"
+      ],
+      "explanation": "Ce sont les initiales de Coco Chanel.",
+      "wikipedia": "Chanel"
+    },
+    {
+      "id": "gastronomie-c100",
+      "difficulty": 1,
+      "question": "Quel artisan répare les chaussures ?",
+      "answer": "cordonnier",
+      "accept": [],
+      "choices": [
+        "bottier",
+        "sellier",
+        "tailleur"
+      ],
+      "explanation": "Le proverbe dit que les cordonniers sont toujours les plus mal chaussés.",
+      "wikipedia": "Cordonnier"
+    },
+    {
+      "id": "gastronomie-c101",
+      "difficulty": 1,
+      "question": "Quelle couleur rouge foncé porte le nom d'une grande ville française ?",
+      "answer": "bordeaux",
+      "accept": [],
+      "choices": [
+        "grenat",
+        "carmin",
+        "pourpre"
+      ],
+      "explanation": "La couleur rappelle évidemment celle des vins rouges de la région.",
+      "wikipedia": "Bordeaux (couleur)"
+    },
+    {
+      "id": "gastronomie-c102",
+      "difficulty": 1,
+      "question": "De quelle couleur est une nuit passée sans dormir ?",
+      "answer": "blanche",
+      "accept": [
+        "blanc"
+      ],
+      "choices": [
+        "noire",
+        "grise",
+        "bleue"
+      ],
+      "explanation": "À Paris, la Nuit blanche est aussi une fête : les musées restent ouverts jusqu'au matin.",
+      "wikipedia": "Nuit blanche (manifestation)"
+    },
+    {
+      "id": "gastronomie-c103",
+      "difficulty": 2,
+      "question": "Quelle couleur se trouve tout en haut d'un feu tricolore ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "vert",
+        "orange",
+        "blanc"
+      ],
+      "explanation": "Le tout premier feu de circulation a été installé à Londres en 1868.",
+      "wikipedia": "Feu de circulation"
+    },
+    {
+      "id": "gastronomie-c104",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le geste galant qui consiste à embrasser la main d'une dame ?",
+      "answer": "baisemain",
+      "accept": [
+        "baise-main"
+      ],
+      "choices": [
+        "révérence",
+        "accolade",
+        "courbette"
+      ],
+      "explanation": "Selon l'usage, les lèvres ne doivent pas toucher la main : on l'effleure à peine.",
+      "wikipedia": "Baisemain"
+    },
+    {
+      "id": "gastronomie-c105",
+      "difficulty": 2,
+      "question": "Quel salut fait-on en pliant les genoux devant un roi ou une reine ?",
+      "answer": "révérence",
+      "accept": [
+        "la révérence"
+      ],
+      "choices": [
+        "courbette",
+        "baisemain",
+        "accolade"
+      ],
+      "explanation": "« Tirer sa révérence », c'est aussi s'en aller.",
+      "wikipedia": "Révérence (salut)"
+    },
+    {
+      "id": "gastronomie-c106",
+      "difficulty": 2,
+      "question": "Quel titre de civilité a disparu des formulaires administratifs français en 2012 ?",
+      "answer": "mademoiselle",
+      "accept": [],
+      "choices": [
+        "madame",
+        "monsieur",
+        "maître"
+      ],
+      "explanation": "Il n'avait pas d'équivalent masculin : aucun formulaire n'a jamais proposé « damoiseau ».",
+      "wikipedia": "Mademoiselle (titre)"
+    },
+    {
+      "id": "gastronomie-c107",
+      "difficulty": 2,
+      "question": "Combien de bougies porte une couronne de l'avent ?",
+      "answer": "4",
+      "accept": [
+        "quatre"
+      ],
+      "choices": [
+        "3",
+        "12",
+        "24"
+      ],
+      "explanation": "On en allume une de plus chaque dimanche jusqu'à Noël.",
+      "wikipedia": "Couronne de l'Avent"
+    },
+    {
+      "id": "gastronomie-c108",
+      "difficulty": 1,
+      "question": "Quel vêtement sans manches porte-t-on sous la veste d'un costume trois-pièces ?",
+      "answer": "gilet",
+      "accept": [],
+      "choices": [
+        "plastron",
+        "débardeur",
+        "cardigan"
+      ],
+      "explanation": "Avec la veste et le pantalon, c'est la troisième pièce du costume.",
+      "wikipedia": "Gilet"
+    },
+    {
+      "id": "gastronomie-c109",
+      "difficulty": 1,
+      "question": "Quel nœud porte-t-on au col avec un smoking ?",
+      "answer": "nœud papillon",
+      "accept": [
+        "noeud papillon",
+        "papillon",
+        "nœud pap"
+      ],
+      "choices": [
+        "cravate",
+        "lavallière",
+        "foulard"
+      ],
+      "explanation": "Les Anglais l'appellent « bow tie ».",
+      "wikipedia": "Nœud papillon"
+    },
+    {
+      "id": "gastronomie-c110",
+      "difficulty": 1,
+      "question": "Quelle couleur obtient-on en mélangeant du rouge et du jaune ?",
+      "answer": "orange",
+      "accept": [],
+      "choices": [
+        "violet",
+        "vert",
+        "marron"
+      ],
+      "explanation": "La couleur doit son nom au fruit, et non l'inverse.",
+      "wikipedia": "Orange (couleur)"
+    }
+  ]
+}
