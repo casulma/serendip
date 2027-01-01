@@ -1,0 +1,1898 @@
+{
+  "category": "musique",
+  "questions": [
+    {
+      "id": "musique-b001",
+      "difficulty": 1,
+      "question": "De quelle ville anglaise les Beatles sont-ils originaires ?",
+      "answer": "Liverpool",
+      "accept": [],
+      "choices": [
+        "Londres",
+        "Manchester",
+        "Birmingham"
+      ],
+      "explanation": "L'aéroport de Liverpool porte aujourd'hui le nom de John Lennon, le plus célèbre enfant de la ville.",
+      "wikipedia": "Liverpool"
+    },
+    {
+      "id": "musique-b002",
+      "difficulty": 1,
+      "question": "De quelle couleur est le sous-marin chanté par les Beatles ?",
+      "answer": "jaune",
+      "accept": [],
+      "choices": [
+        "bleu",
+        "rouge",
+        "vert"
+      ],
+      "explanation": "C'est Ringo Starr, le batteur, qui chante cette comptine devenue un dessin animé en 1968.",
+      "wikipedia": "Yellow Submarine (chanson)"
+    },
+    {
+      "id": "musique-b003",
+      "difficulty": 2,
+      "question": "Quel ancien Beatle a composé « Imagine » en 1971 ?",
+      "answer": "John Lennon",
+      "accept": [],
+      "choices": [
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "explanation": "À Central Park, une mosaïque portant le seul mot « Imagine » rend hommage à John Lennon, assassiné à New York en 1980.",
+      "wikipedia": "Imagine (chanson)"
+    },
+    {
+      "id": "musique-b004",
+      "difficulty": 1,
+      "question": "Qui est le chanteur des Rolling Stones ?",
+      "answer": "Mick Jagger",
+      "accept": [],
+      "choices": [
+        "Keith Richards",
+        "Paul McCartney",
+        "David Bowie"
+      ],
+      "explanation": "Anobli par la reine, le rockeur peut se faire appeler Sir Mick.",
+      "wikipedia": "Mick Jagger"
+    },
+    {
+      "id": "musique-b005",
+      "difficulty": 2,
+      "question": "Quelle partie du corps figure sur le logo des Rolling Stones ?",
+      "answer": "langue",
+      "accept": [
+        "bouche",
+        "lèvres",
+        "langue tirée"
+      ],
+      "choices": [
+        "œil",
+        "main",
+        "oreille"
+      ],
+      "explanation": "Cette langue tirée est apparue en 1971 avec l'album « Sticky Fingers ».",
+      "wikipedia": "The Rolling Stones"
+    },
+    {
+      "id": "musique-b006",
+      "difficulty": 2,
+      "question": "Complétez ce titre des Rolling Stones : « (I Can't Get No)… » ?",
+      "answer": "Satisfaction",
+      "accept": [],
+      "choices": [
+        "Perfection",
+        "Attention",
+        "Protection"
+      ],
+      "explanation": "Keith Richards a raconté avoir trouvé le célèbre riff de guitare en pleine nuit, avant de se rendormir.",
+      "wikipedia": "(I Can't Get No) Satisfaction"
+    },
+    {
+      "id": "musique-b007",
+      "difficulty": 1,
+      "question": "Quel chanteur américain était surnommé « le King » ?",
+      "answer": "Elvis Presley",
+      "accept": [
+        "Elvis"
+      ],
+      "choices": [
+        "Michael Jackson",
+        "Frank Sinatra",
+        "Chuck Berry"
+      ],
+      "explanation": "Elvis n'a jamais donné un seul concert en Europe.",
+      "wikipedia": "Elvis Presley"
+    },
+    {
+      "id": "musique-b008",
+      "difficulty": 3,
+      "question": "Comment s'appelle la célèbre propriété d'Elvis Presley à Memphis ?",
+      "answer": "Graceland",
+      "accept": [],
+      "choices": [
+        "Neverland",
+        "Disneyland",
+        "Sunset Boulevard"
+      ],
+      "explanation": "Elvis y est enterré, et la maison, devenue musée, attire des centaines de milliers de visiteurs chaque année.",
+      "wikipedia": "Graceland"
+    },
+    {
+      "id": "musique-b009",
+      "difficulty": 2,
+      "question": "De quelle couleur sont les chaussures en daim chantées par Elvis Presley ?",
+      "answer": "bleu",
+      "accept": [
+        "bleues",
+        "bleue"
+      ],
+      "choices": [
+        "noir",
+        "rouge",
+        "blanc"
+      ],
+      "explanation": "« Blue Suede Shoes » a d'abord été écrite et enregistrée par Carl Perkins, avant qu'Elvis ne la reprenne.",
+      "wikipedia": "Blue Suede Shoes"
+    },
+    {
+      "id": "musique-b010",
+      "difficulty": 1,
+      "question": "Quel chanteur était surnommé « le roi de la pop » ?",
+      "answer": "Michael Jackson",
+      "accept": [],
+      "choices": [
+        "Prince",
+        "Elvis Presley",
+        "Stevie Wonder"
+      ],
+      "explanation": "Il a commencé à chanter dès l'enfance avec ses frères, au sein des Jackson Five.",
+      "wikipedia": "Michael Jackson"
+    },
+    {
+      "id": "musique-b011",
+      "difficulty": 1,
+      "question": "Quel pas de danse de Michael Jackson donne l'impression de marcher en reculant ?",
+      "answer": "moonwalk",
+      "accept": [
+        "moon walk"
+      ],
+      "choices": [
+        "breakdance",
+        "twist",
+        "charleston"
+      ],
+      "explanation": "Il l'a dévoilé à la télévision en 1983, en chantant « Billie Jean ».",
+      "wikipedia": "Moonwalk (danse)"
+    },
+    {
+      "id": "musique-b012",
+      "difficulty": 2,
+      "question": "Quel album de Michael Jackson est le plus vendu de tous les temps ?",
+      "answer": "Thriller",
+      "accept": [],
+      "choices": [
+        "Bad",
+        "Dangerous",
+        "Off the Wall"
+      ],
+      "explanation": "Son clip de près de quatorze minutes, peuplé de morts-vivants, a été réalisé par John Landis.",
+      "wikipedia": "Thriller (album)"
+    },
+    {
+      "id": "musique-b013",
+      "difficulty": 1,
+      "question": "Quelle chanteuse américaine est surnommée « la reine de la pop » ?",
+      "answer": "Madonna",
+      "accept": [],
+      "choices": [
+        "Britney Spears",
+        "Whitney Houston",
+        "Cher"
+      ],
+      "explanation": "Madonna est son vrai prénom : elle s'appelle Madonna Louise Ciccone.",
+      "wikipedia": "Madonna"
+    },
+    {
+      "id": "musique-b014",
+      "difficulty": 3,
+      "question": "Dans quel film musical Madonna incarne-t-elle Eva Perón ?",
+      "answer": "Evita",
+      "accept": [],
+      "choices": [
+        "Chicago",
+        "Cabaret",
+        "Moulin Rouge"
+      ],
+      "explanation": "Elle y chante « Don't Cry for Me Argentina ».",
+      "wikipedia": "Evita (film)"
+    },
+    {
+      "id": "musique-b015",
+      "difficulty": 1,
+      "question": "Qui était le chanteur du groupe Queen ?",
+      "answer": "Freddie Mercury",
+      "accept": [],
+      "choices": [
+        "David Bowie",
+        "Elton John",
+        "Mick Jagger"
+      ],
+      "explanation": "De son vrai nom Farrokh Bulsara, il est né sur l'île de Zanzibar.",
+      "wikipedia": "Freddie Mercury"
+    },
+    {
+      "id": "musique-b016",
+      "difficulty": 1,
+      "question": "Complétez ce titre de Queen : « We Are the… » ?",
+      "answer": "Champions",
+      "accept": [],
+      "choices": [
+        "Winners",
+        "Heroes",
+        "Kings"
+      ],
+      "explanation": "Elle est sortie en 1977 sur le même disque que « We Will Rock You », et résonne depuis dans tous les stades.",
+      "wikipedia": "We Are the Champions"
+    },
+    {
+      "id": "musique-b017",
+      "difficulty": 2,
+      "question": "Quel film de 2018 raconte l'histoire du groupe Queen ?",
+      "answer": "Bohemian Rhapsody",
+      "accept": [],
+      "choices": [
+        "Rocketman",
+        "A Star Is Born",
+        "Yesterday"
+      ],
+      "explanation": "Rami Malek a reçu l'Oscar du meilleur acteur pour son interprétation de Freddie Mercury.",
+      "wikipedia": "Bohemian Rhapsody (film)"
+    },
+    {
+      "id": "musique-b018",
+      "difficulty": 1,
+      "question": "De quel pays vient le groupe ABBA ?",
+      "answer": "Suède",
+      "accept": [],
+      "choices": [
+        "Norvège",
+        "Danemark",
+        "Pays-Bas"
+      ],
+      "explanation": "Le nom ABBA est formé des initiales des prénoms des quatre membres : Agnetha, Björn, Benny et Anni-Frid.",
+      "wikipedia": "ABBA"
+    },
+    {
+      "id": "musique-b019",
+      "difficulty": 2,
+      "question": "Quelle comédie musicale est construite autour des chansons d'ABBA ?",
+      "answer": "Mamma Mia !",
+      "accept": [
+        "Mamma Mia",
+        "Mamma Mia!"
+      ],
+      "choices": [
+        "Grease",
+        "Hair",
+        "Cats"
+      ],
+      "explanation": "L'histoire se passe sur une île grecque et a été adaptée au cinéma avec Meryl Streep.",
+      "wikipedia": "Mamma Mia ! (comédie musicale)"
+    },
+    {
+      "id": "musique-b020",
+      "difficulty": 2,
+      "question": "Avec quelle chanson ABBA a-t-il gagné l'Eurovision en 1974 ?",
+      "answer": "Waterloo",
+      "accept": [],
+      "choices": [
+        "Dancing Queen",
+        "Fernando",
+        "Money, Money, Money"
+      ],
+      "explanation": "Le groupe a triomphé en chantant le nom de la plus célèbre défaite de Napoléon.",
+      "wikipedia": "Waterloo (chanson d'ABBA)"
+    },
+    {
+      "id": "musique-b021",
+      "difficulty": 1,
+      "question": "De quelle île Bob Marley était-il originaire ?",
+      "answer": "Jamaïque",
+      "accept": [],
+      "choices": [
+        "Cuba",
+        "Haïti",
+        "Martinique"
+      ],
+      "explanation": "Bob Marley est mort en 1981, à seulement 36 ans.",
+      "wikipedia": "Bob Marley"
+    },
+    {
+      "id": "musique-b022",
+      "difficulty": 1,
+      "question": "Quel genre musical Bob Marley a-t-il rendu célèbre dans le monde entier ?",
+      "answer": "reggae",
+      "accept": [],
+      "choices": [
+        "salsa",
+        "blues",
+        "zouk"
+      ],
+      "explanation": "Le reggae de Jamaïque est inscrit depuis 2018 au patrimoine culturel immatériel de l'humanité.",
+      "wikipedia": "Reggae"
+    },
+    {
+      "id": "musique-b023",
+      "difficulty": 1,
+      "question": "Complétez ce titre de Bob Marley : « No Woman, No… » ?",
+      "answer": "Cry",
+      "accept": [],
+      "choices": [
+        "Love",
+        "Fight",
+        "Life"
+      ],
+      "explanation": "Le titre veut dire « Non, femme, ne pleure pas », et non « Pas de femme, pas de larmes ».",
+      "wikipedia": "No Woman, No Cry"
+    },
+    {
+      "id": "musique-b024",
+      "difficulty": 1,
+      "question": "De quel instrument Elton John joue-t-il sur scène ?",
+      "answer": "piano",
+      "accept": [],
+      "choices": [
+        "guitare",
+        "saxophone",
+        "violon"
+      ],
+      "explanation": "Elton John est aussi célèbre pour ses costumes extravagants et ses innombrables paires de lunettes.",
+      "wikipedia": "Elton John"
+    },
+    {
+      "id": "musique-b025",
+      "difficulty": 2,
+      "question": "Aux funérailles de quelle princesse Elton John a-t-il chanté « Candle in the Wind » ?",
+      "answer": "Diana",
+      "accept": [
+        "Lady Di",
+        "Lady Diana",
+        "Diana Spencer",
+        "princesse Diana"
+      ],
+      "choices": [
+        "Grace de Monaco",
+        "Margaret",
+        "Sissi"
+      ],
+      "explanation": "La chanson avait d'abord été écrite en 1973 en hommage à Marilyn Monroe.",
+      "wikipedia": "Candle in the Wind 1997"
+    },
+    {
+      "id": "musique-b026",
+      "difficulty": 1,
+      "question": "Quel film de James Cameron a pour chanson « My Heart Will Go On » ?",
+      "answer": "Titanic",
+      "accept": [],
+      "choices": [
+        "Avatar",
+        "Abyss",
+        "Terminator"
+      ],
+      "explanation": "Interprétée par Céline Dion, elle a remporté l'Oscar de la meilleure chanson originale.",
+      "wikipedia": "My Heart Will Go On"
+    },
+    {
+      "id": "musique-b027",
+      "difficulty": 2,
+      "question": "Qui chante « I Will Always Love You » dans le film Bodyguard ?",
+      "answer": "Whitney Houston",
+      "accept": [],
+      "choices": [
+        "Mariah Carey",
+        "Céline Dion",
+        "Tina Turner"
+      ],
+      "explanation": "La chanson a été écrite et d'abord chantée par la star de la country Dolly Parton.",
+      "wikipedia": "I Will Always Love You"
+    },
+    {
+      "id": "musique-b028",
+      "difficulty": 2,
+      "question": "Quel chanteur britannique a créé le personnage de Ziggy Stardust ?",
+      "answer": "David Bowie",
+      "accept": [],
+      "choices": [
+        "Elton John",
+        "Freddie Mercury",
+        "Mick Jagger"
+      ],
+      "explanation": "Ziggy Stardust est une rock star venue de l'espace, que Bowie a incarnée sur scène au début des années 1970.",
+      "wikipedia": "David Bowie"
+    },
+    {
+      "id": "musique-b029",
+      "difficulty": 2,
+      "question": "De quelle couleur est la pluie chantée par Prince dans son plus grand tube ?",
+      "answer": "violet",
+      "accept": [
+        "violette",
+        "pourpre",
+        "mauve",
+        "purple"
+      ],
+      "choices": [
+        "rouge",
+        "bleu",
+        "noir"
+      ],
+      "explanation": "« Purple Rain » est aussi un film de 1984, dans lequel Prince tient le premier rôle.",
+      "wikipedia": "Purple Rain (chanson)"
+    },
+    {
+      "id": "musique-b030",
+      "difficulty": 2,
+      "question": "De quel pays vient le groupe U2 ?",
+      "answer": "Irlande",
+      "accept": [],
+      "choices": [
+        "Angleterre",
+        "Écosse",
+        "États-Unis"
+      ],
+      "explanation": "Le groupe s'est formé à Dublin en 1976, quand ses membres étaient encore lycéens.",
+      "wikipedia": "U2"
+    },
+    {
+      "id": "musique-b031",
+      "difficulty": 2,
+      "question": "Qui est le chanteur du groupe U2 ?",
+      "answer": "Bono",
+      "accept": [],
+      "choices": [
+        "Sting",
+        "Bob Geldof",
+        "The Edge"
+      ],
+      "explanation": "Bono est aussi connu pour ses engagements humanitaires et ses éternelles lunettes teintées.",
+      "wikipedia": "Bono"
+    },
+    {
+      "id": "musique-b032",
+      "difficulty": 2,
+      "question": "Quel chanteur anglais était le leader du groupe The Police ?",
+      "answer": "Sting",
+      "accept": [],
+      "choices": [
+        "Bono",
+        "Phil Collins",
+        "Peter Gabriel"
+      ],
+      "explanation": "Son surnom, « dard » en anglais, lui vient d'un pull rayé jaune et noir qui le faisait ressembler à une guêpe.",
+      "wikipedia": "Sting"
+    },
+    {
+      "id": "musique-b033",
+      "difficulty": 2,
+      "question": "De quel instrument Phil Collins jouait-il dans le groupe Genesis ?",
+      "answer": "batterie",
+      "accept": [],
+      "choices": [
+        "guitare",
+        "basse",
+        "saxophone"
+      ],
+      "explanation": "Il est devenu le chanteur de Genesis après le départ de Peter Gabriel.",
+      "wikipedia": "Phil Collins"
+    },
+    {
+      "id": "musique-b034",
+      "difficulty": 2,
+      "question": "Qui était le chanteur du groupe Nirvana ?",
+      "answer": "Kurt Cobain",
+      "accept": [],
+      "choices": [
+        "Axl Rose",
+        "Jim Morrison",
+        "Dave Grohl"
+      ],
+      "explanation": "Avec l'album « Nevermind », Nirvana a fait connaître au monde le grunge, le rock de Seattle.",
+      "wikipedia": "Kurt Cobain"
+    },
+    {
+      "id": "musique-b035",
+      "difficulty": 2,
+      "question": "Quel chanteur des Doors est enterré au cimetière du Père-Lachaise, à Paris ?",
+      "answer": "Jim Morrison",
+      "accept": [],
+      "choices": [
+        "Jimi Hendrix",
+        "Kurt Cobain",
+        "John Lennon"
+      ],
+      "explanation": "Mort à Paris en 1971, il repose dans l'une des tombes les plus visitées du cimetière.",
+      "wikipedia": "Jim Morrison"
+    },
+    {
+      "id": "musique-b036",
+      "difficulty": 1,
+      "question": "De quel instrument Jimi Hendrix était-il un virtuose ?",
+      "answer": "guitare",
+      "accept": [
+        "guitare électrique"
+      ],
+      "choices": [
+        "batterie",
+        "saxophone",
+        "piano"
+      ],
+      "explanation": "Gaucher, Jimi Hendrix jouait sur des guitares de droitier retournées.",
+      "wikipedia": "Jimi Hendrix"
+    },
+    {
+      "id": "musique-b037",
+      "difficulty": 2,
+      "question": "Quel festival de 1969 est devenu le symbole du mouvement hippie ?",
+      "answer": "Woodstock",
+      "accept": [],
+      "choices": [
+        "Glastonbury",
+        "Monterey",
+        "île de Wight"
+      ],
+      "explanation": "Le festival a réuni près d'un demi-million de spectateurs dans les champs d'un fermier.",
+      "wikipedia": "Festival de Woodstock"
+    },
+    {
+      "id": "musique-b038",
+      "difficulty": 2,
+      "question": "Quel chanteur américain a reçu le prix Nobel de littérature en 2016 ?",
+      "answer": "Bob Dylan",
+      "accept": [],
+      "choices": [
+        "Leonard Cohen",
+        "Bruce Springsteen",
+        "Paul Simon"
+      ],
+      "explanation": "Il est le premier musicien à recevoir ce prix, et il n'est pas venu le chercher à la cérémonie.",
+      "wikipedia": "Bob Dylan"
+    },
+    {
+      "id": "musique-b039",
+      "difficulty": 2,
+      "question": "Quel rockeur américain est surnommé « le Boss » ?",
+      "answer": "Bruce Springsteen",
+      "accept": [],
+      "choices": [
+        "Bob Dylan",
+        "Bon Jovi",
+        "Billy Joel"
+      ],
+      "explanation": "Son plus grand succès, « Born in the U.S.A. », date de 1984.",
+      "wikipedia": "Bruce Springsteen"
+    },
+    {
+      "id": "musique-b040",
+      "difficulty": 2,
+      "question": "Quel groupe britannique a sorti l'album « The Wall » ?",
+      "answer": "Pink Floyd",
+      "accept": [],
+      "choices": [
+        "Led Zeppelin",
+        "Genesis",
+        "Supertramp"
+      ],
+      "explanation": "On y entend « Another Brick in the Wall », où un chœur d'enfants s'en prend à l'école.",
+      "wikipedia": "The Wall"
+    },
+    {
+      "id": "musique-b041",
+      "difficulty": 3,
+      "question": "De quel pays vient le groupe de hard rock AC/DC ?",
+      "answer": "Australie",
+      "accept": [],
+      "choices": [
+        "États-Unis",
+        "Angleterre",
+        "Allemagne"
+      ],
+      "explanation": "Son guitariste Angus Young joue sur scène déguisé en écolier.",
+      "wikipedia": "AC/DC"
+    },
+    {
+      "id": "musique-b042",
+      "difficulty": 2,
+      "question": "Dans quel État américain se trouve l'hôtel chanté par les Eagles ?",
+      "answer": "Californie",
+      "accept": [],
+      "choices": [
+        "Floride",
+        "Texas",
+        "Nevada"
+      ],
+      "explanation": "« Hotel California » se termine par l'un des plus célèbres solos de guitare du rock.",
+      "wikipedia": "Hotel California (chanson)"
+    },
+    {
+      "id": "musique-b043",
+      "difficulty": 2,
+      "question": "Quel acteur enflamme la piste de danse dans La Fièvre du samedi soir ?",
+      "answer": "John Travolta",
+      "accept": [],
+      "choices": [
+        "Patrick Swayze",
+        "Richard Gere",
+        "Kevin Bacon"
+      ],
+      "explanation": "La bande originale, portée par les Bee Gees, est l'une des plus vendues de l'histoire.",
+      "wikipedia": "La Fièvre du samedi soir"
+    },
+    {
+      "id": "musique-b044",
+      "difficulty": 1,
+      "question": "Quelle comédie musicale réunit John Travolta et Olivia Newton-John ?",
+      "answer": "Grease",
+      "accept": [],
+      "choices": [
+        "Dirty Dancing",
+        "Footloose",
+        "Flashdance"
+      ],
+      "explanation": "L'histoire se passe dans un lycée américain des années 1950.",
+      "wikipedia": "Grease (film)"
+    },
+    {
+      "id": "musique-b045",
+      "difficulty": 2,
+      "question": "Quel acteur est le partenaire de danse de « Bébé » dans Dirty Dancing ?",
+      "answer": "Patrick Swayze",
+      "accept": [],
+      "choices": [
+        "John Travolta",
+        "Kevin Bacon",
+        "Richard Gere"
+      ],
+      "explanation": "Le film est resté célèbre pour son porté final sur « (I've Had) The Time of My Life ».",
+      "wikipedia": "Dirty Dancing"
+    },
+    {
+      "id": "musique-b046",
+      "difficulty": 2,
+      "question": "Quelle chanteuse américaine a débuté en duo avec son mari Ike ?",
+      "answer": "Tina Turner",
+      "accept": [],
+      "choices": [
+        "Aretha Franklin",
+        "Diana Ross",
+        "Donna Summer"
+      ],
+      "explanation": "Née aux États-Unis, Tina Turner a fini par prendre la nationalité suisse.",
+      "wikipedia": "Tina Turner"
+    },
+    {
+      "id": "musique-b047",
+      "difficulty": 2,
+      "question": "Quelle chanteuse américaine était surnommée « la reine de la soul » ?",
+      "answer": "Aretha Franklin",
+      "accept": [],
+      "choices": [
+        "Tina Turner",
+        "Nina Simone",
+        "Whitney Houston"
+      ],
+      "explanation": "Son tube « Respect » est devenu un hymne pour les droits des femmes et des Noirs américains.",
+      "wikipedia": "Aretha Franklin"
+    },
+    {
+      "id": "musique-b048",
+      "difficulty": 3,
+      "question": "Quel chanteur américain, interprète de « Sex Machine », est surnommé « le parrain de la soul » ?",
+      "answer": "James Brown",
+      "accept": [],
+      "choices": [
+        "Ray Charles",
+        "Stevie Wonder",
+        "Marvin Gaye"
+      ],
+      "explanation": "Il chante aussi « I Got You (I Feel Good) », avec son cri reconnaissable entre mille.",
+      "wikipedia": "James Brown"
+    },
+    {
+      "id": "musique-b049",
+      "difficulty": 2,
+      "question": "Quel chanteur américain aveugle interprète « I Just Called to Say I Love You » ?",
+      "answer": "Stevie Wonder",
+      "accept": [],
+      "choices": [
+        "Ray Charles",
+        "Lionel Richie",
+        "Marvin Gaye"
+      ],
+      "explanation": "Enfant prodige, il a signé son premier contrat de disque à onze ans.",
+      "wikipedia": "Stevie Wonder"
+    },
+    {
+      "id": "musique-b050",
+      "difficulty": 2,
+      "question": "De quel instrument jouait Louis Armstrong ?",
+      "answer": "trompette",
+      "accept": [],
+      "choices": [
+        "saxophone",
+        "trombone",
+        "clarinette"
+      ],
+      "explanation": "Surnommé « Satchmo », il était tout aussi célèbre pour sa voix rocailleuse.",
+      "wikipedia": "Louis Armstrong"
+    },
+    {
+      "id": "musique-b051",
+      "difficulty": 2,
+      "question": "Quel crooner américain était surnommé « The Voice » ?",
+      "answer": "Frank Sinatra",
+      "accept": [],
+      "choices": [
+        "Dean Martin",
+        "Elvis Presley",
+        "Nat King Cole"
+      ],
+      "explanation": "On l'appelait aussi « Ol' Blue Eyes », pour ses yeux bleus.",
+      "wikipedia": "Frank Sinatra"
+    },
+    {
+      "id": "musique-b052",
+      "difficulty": 2,
+      "question": "De quelle chanson de Claude François « My Way » est-elle l'adaptation ?",
+      "answer": "Comme d'habitude",
+      "accept": [],
+      "choices": [
+        "Alexandrie Alexandra",
+        "Le téléphone pleure",
+        "Cette année-là"
+      ],
+      "explanation": "Le texte anglais a été écrit par Paul Anka pour Frank Sinatra.",
+      "wikipedia": "My Way"
+    },
+    {
+      "id": "musique-b053",
+      "difficulty": 2,
+      "question": "Quelle chanteuse américaine s'est fait connaître en 1998 avec « …Baby One More Time » ?",
+      "answer": "Britney Spears",
+      "accept": [],
+      "choices": [
+        "Christina Aguilera",
+        "Jennifer Lopez",
+        "Avril Lavigne"
+      ],
+      "explanation": "Dans le clip, la chanteuse, encore adolescente, danse en uniforme d'écolière.",
+      "wikipedia": "...Baby One More Time (chanson)"
+    },
+    {
+      "id": "musique-b054",
+      "difficulty": 2,
+      "question": "De quel pays la chanteuse Shakira est-elle originaire ?",
+      "answer": "Colombie",
+      "accept": [],
+      "choices": [
+        "Mexique",
+        "Espagne",
+        "Argentine"
+      ],
+      "explanation": "Elle a chanté « Waka Waka », l'hymne de la Coupe du monde de football 2010.",
+      "wikipedia": "Shakira"
+    },
+    {
+      "id": "musique-b055",
+      "difficulty": 3,
+      "question": "De quelle île des Caraïbes vient la chanteuse Rihanna ?",
+      "answer": "Barbade",
+      "accept": [
+        "la Barbade"
+      ],
+      "choices": [
+        "Jamaïque",
+        "Porto Rico",
+        "Cuba"
+      ],
+      "explanation": "En 2021, son île natale l'a proclamée héroïne nationale.",
+      "wikipedia": "Rihanna"
+    },
+    {
+      "id": "musique-b056",
+      "difficulty": 2,
+      "question": "Dans quel groupe Beyoncé a-t-elle débuté ?",
+      "answer": "Destiny's Child",
+      "accept": [
+        "Destinys Child",
+        "Destiny Child"
+      ],
+      "choices": [
+        "Spice Girls",
+        "Pussycat Dolls",
+        "TLC"
+      ],
+      "explanation": "Le groupe était dirigé par Mathew Knowles, le propre père de Beyoncé.",
+      "wikipedia": "Destiny's Child"
+    },
+    {
+      "id": "musique-b057",
+      "difficulty": 1,
+      "question": "Combien de chanteuses formaient les Spice Girls ?",
+      "answer": "cinq",
+      "accept": [
+        "5"
+      ],
+      "choices": [
+        "quatre",
+        "six",
+        "trois"
+      ],
+      "explanation": "Chacune avait son surnom : Scary, Sporty, Baby, Ginger et Posh, la future Victoria Beckham.",
+      "wikipedia": "Spice Girls"
+    },
+    {
+      "id": "musique-b058",
+      "difficulty": 2,
+      "question": "En quelle matière était la robe portée par Lady Gaga aux MTV Video Music Awards 2010 ?",
+      "answer": "viande",
+      "accept": [
+        "viande crue",
+        "bœuf",
+        "steak"
+      ],
+      "choices": [
+        "plastique",
+        "papier",
+        "plumes"
+      ],
+      "explanation": "Cette robe en viande crue a ensuite été conservée et exposée dans un musée.",
+      "wikipedia": "Lady Gaga"
+    },
+    {
+      "id": "musique-b059",
+      "difficulty": 2,
+      "question": "Quelle chanteuse britannique a intitulé ses albums « 19 », « 21 » et « 25 » ?",
+      "answer": "Adele",
+      "accept": [
+        "Adèle"
+      ],
+      "choices": [
+        "Amy Winehouse",
+        "Lily Allen",
+        "Dua Lipa"
+      ],
+      "explanation": "Ces nombres correspondent à son âge au moment où elle a écrit chaque album.",
+      "wikipedia": "Adele"
+    },
+    {
+      "id": "musique-b060",
+      "difficulty": 2,
+      "question": "Quelle chanteuse britannique refuse d'aller en cure de désintoxication dans « Rehab » ?",
+      "answer": "Amy Winehouse",
+      "accept": [],
+      "choices": [
+        "Adele",
+        "Lily Allen",
+        "Duffy"
+      ],
+      "explanation": "Reconnaissable à son immense chignon, elle est morte en 2011, à 27 ans.",
+      "wikipedia": "Rehab (chanson d'Amy Winehouse)"
+    },
+    {
+      "id": "musique-b061",
+      "difficulty": 1,
+      "question": "De quelle couleur sont les cheveux du chanteur Ed Sheeran ?",
+      "answer": "roux",
+      "accept": [
+        "rousse",
+        "roux",
+        "orange"
+      ],
+      "choices": [
+        "blonds",
+        "bruns",
+        "noirs"
+      ],
+      "explanation": "Il a débuté en jouant dans la rue et dans de petites salles, seul avec sa guitare.",
+      "wikipedia": "Ed Sheeran"
+    },
+    {
+      "id": "musique-b062",
+      "difficulty": 2,
+      "question": "De quel pays le chanteur Justin Bieber est-il originaire ?",
+      "answer": "Canada",
+      "accept": [],
+      "choices": [
+        "États-Unis",
+        "Australie",
+        "Angleterre"
+      ],
+      "explanation": "Il a été repéré grâce aux vidéos que sa mère publiait sur YouTube.",
+      "wikipedia": "Justin Bieber"
+    },
+    {
+      "id": "musique-b063",
+      "difficulty": 2,
+      "question": "De quel pays vient Psy, le chanteur de « Gangnam Style » ?",
+      "answer": "Corée du Sud",
+      "accept": [
+        "Corée"
+      ],
+      "choices": [
+        "Japon",
+        "Chine",
+        "Thaïlande"
+      ],
+      "explanation": "Son clip a été la première vidéo à dépasser le milliard de vues sur YouTube.",
+      "wikipedia": "Gangnam Style"
+    },
+    {
+      "id": "musique-b064",
+      "difficulty": 2,
+      "question": "Quel chanteur américain a fait danser la planète avec « Happy » en 2013 ?",
+      "answer": "Pharrell Williams",
+      "accept": [
+        "Pharrell"
+      ],
+      "choices": [
+        "Bruno Mars",
+        "Justin Timberlake",
+        "Kanye West"
+      ],
+      "explanation": "La chanson a été écrite pour le film d'animation « Moi, moche et méchant 2 ».",
+      "wikipedia": "Happy (chanson de Pharrell Williams)"
+    },
+    {
+      "id": "musique-b065",
+      "difficulty": 1,
+      "question": "En quelle langue est chanté le tube « Despacito » ?",
+      "answer": "espagnol",
+      "accept": [],
+      "choices": [
+        "portugais",
+        "italien",
+        "anglais"
+      ],
+      "explanation": "« Despacito » veut dire « tout doucement ».",
+      "wikipedia": "Despacito"
+    },
+    {
+      "id": "musique-b066",
+      "difficulty": 1,
+      "question": "Quel tube espagnol de l'été 1996 se danse avec une chorégraphie des bras ?",
+      "answer": "Macarena",
+      "accept": [
+        "La Macarena"
+      ],
+      "choices": [
+        "La Bamba",
+        "Lambada",
+        "Aserejé"
+      ],
+      "explanation": "Les deux chanteurs de Los del Río viennent d'Andalousie, près de Séville.",
+      "wikipedia": "Macarena (chanson)"
+    },
+    {
+      "id": "musique-b067",
+      "difficulty": 2,
+      "question": "Quel rappeur américain se fait aussi appeler Slim Shady ?",
+      "answer": "Eminem",
+      "accept": [],
+      "choices": [
+        "Snoop Dogg",
+        "50 Cent",
+        "Jay-Z"
+      ],
+      "explanation": "Il joue un rôle inspiré de sa propre vie dans le film « 8 Mile ».",
+      "wikipedia": "Eminem"
+    },
+    {
+      "id": "musique-b068",
+      "difficulty": 2,
+      "question": "Quelle chanteuse le rappeur Jay-Z a-t-il épousée en 2008 ?",
+      "answer": "Beyoncé",
+      "accept": [],
+      "choices": [
+        "Rihanna",
+        "Alicia Keys",
+        "Jennifer Lopez"
+      ],
+      "explanation": "Le couple a tourné un clip au musée du Louvre, devant la Joconde.",
+      "wikipedia": "Jay-Z"
+    },
+    {
+      "id": "musique-b069",
+      "difficulty": 3,
+      "question": "Quel groupe anglais a composé « Stairway to Heaven » ?",
+      "answer": "Led Zeppelin",
+      "accept": [],
+      "choices": [
+        "Deep Purple",
+        "Pink Floyd",
+        "Black Sabbath"
+      ],
+      "explanation": "Le morceau dure environ huit minutes et commence tout en douceur avant de s'emballer.",
+      "wikipedia": "Stairway to Heaven"
+    },
+    {
+      "id": "musique-b070",
+      "difficulty": 2,
+      "question": "Combien de frères formaient les Bee Gees ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "quatre",
+        "deux",
+        "cinq"
+      ],
+      "explanation": "Barry, Robin et Maurice Gibb étaient célèbres pour leurs voix très aiguës.",
+      "wikipedia": "Bee Gees"
+    },
+    {
+      "id": "musique-b071",
+      "difficulty": 1,
+      "question": "Quel sigle donne son titre au plus grand tube des Village People ?",
+      "answer": "YMCA",
+      "accept": [
+        "Y.M.C.A.",
+        "Y.M.C.A"
+      ],
+      "choices": [
+        "USA",
+        "NYC",
+        "FBI"
+      ],
+      "explanation": "Chaque chanteur portait un costume : policier, Indien, cow-boy, motard, soldat ou ouvrier de chantier.",
+      "wikipedia": "Y.M.C.A. (chanson)"
+    },
+    {
+      "id": "musique-b072",
+      "difficulty": 2,
+      "question": "Quel personnage russe Boney M. chante-t-il dans un tube disco de 1978 ?",
+      "answer": "Raspoutine",
+      "accept": [
+        "Rasputin"
+      ],
+      "choices": [
+        "Lénine",
+        "Ivan le Terrible",
+        "Staline"
+      ],
+      "explanation": "Boney M. a été créé en Allemagne par le producteur Frank Farian.",
+      "wikipedia": "Rasputin (chanson)"
+    },
+    {
+      "id": "musique-b073",
+      "difficulty": 2,
+      "question": "Quelle chanson de Gloria Gaynor est devenue l'hymne des Bleus en 1998 ?",
+      "answer": "I Will Survive",
+      "accept": [],
+      "choices": [
+        "We Are the Champions",
+        "Eye of the Tiger",
+        "Y.M.C.A."
+      ],
+      "explanation": "Les joueurs de l'équipe de France l'avaient adoptée dans leur vestiaire pendant la Coupe du monde.",
+      "wikipedia": "I Will Survive"
+    },
+    {
+      "id": "musique-b074",
+      "difficulty": 1,
+      "question": "Quel boxeur de cinéma s'entraîne au son de « Eye of the Tiger » ?",
+      "answer": "Rocky",
+      "accept": [
+        "Rocky Balboa"
+      ],
+      "choices": [
+        "Rambo",
+        "Terminator",
+        "Ali"
+      ],
+      "explanation": "Sylvester Stallone a lui-même commandé la chanson au groupe Survivor pour Rocky 3.",
+      "wikipedia": "Eye of the Tiger"
+    },
+    {
+      "id": "musique-b075",
+      "difficulty": 3,
+      "question": "Quel compositeur américain a signé la musique de Star Wars ?",
+      "answer": "John Williams",
+      "accept": [],
+      "choices": [
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Maurice Jarre"
+      ],
+      "explanation": "On lui doit aussi les musiques d'Indiana Jones, d'E.T. et des premiers Harry Potter.",
+      "wikipedia": "John Williams (compositeur)"
+    },
+    {
+      "id": "musique-b076",
+      "difficulty": 2,
+      "question": "Quel compositeur italien a signé la musique du Bon, la Brute et le Truand ?",
+      "answer": "Ennio Morricone",
+      "accept": [],
+      "choices": [
+        "Nino Rota",
+        "John Williams",
+        "Vladimir Cosma"
+      ],
+      "explanation": "Morricone et le réalisateur Sergio Leone avaient été camarades de classe à l'école.",
+      "wikipedia": "Ennio Morricone"
+    },
+    {
+      "id": "musique-b077",
+      "difficulty": 2,
+      "question": "Quel chanteur britannique a composé les chansons du Roi lion de Disney ?",
+      "answer": "Elton John",
+      "accept": [],
+      "choices": [
+        "Phil Collins",
+        "Sting",
+        "Paul McCartney"
+      ],
+      "explanation": "Il a reçu un Oscar pour « Can You Feel the Love Tonight ».",
+      "wikipedia": "Le Roi lion"
+    },
+    {
+      "id": "musique-b078",
+      "difficulty": 1,
+      "question": "Dans quel film de Disney entend-on « Libérée, délivrée » ?",
+      "answer": "La Reine des neiges",
+      "accept": [
+        "Reine des neiges",
+        "Frozen"
+      ],
+      "choices": [
+        "Raiponce",
+        "Vaiana",
+        "Rebelle"
+      ],
+      "explanation": "En version originale, la chanson s'appelle « Let It Go ».",
+      "wikipedia": "La Reine des neiges (film, 2013)"
+    },
+    {
+      "id": "musique-b079",
+      "difficulty": 1,
+      "question": "Quel ours chante « Il en faut peu pour être heureux » ?",
+      "answer": "Baloo",
+      "accept": [
+        "Balou"
+      ],
+      "choices": [
+        "Winnie l'ourson",
+        "Petit Jean",
+        "Paddington"
+      ],
+      "explanation": "La chanson vient du Livre de la jungle de Disney, sorti en 1967.",
+      "wikipedia": "Il en faut peu pour être heureux"
+    },
+    {
+      "id": "musique-b080",
+      "difficulty": 1,
+      "question": "Quelle nounou de cinéma chante « Supercalifragilisticexpialidocious » ?",
+      "answer": "Mary Poppins",
+      "accept": [],
+      "choices": [
+        "Nanny McPhee",
+        "Madame Doubtfire",
+        "Fifi Brindacier"
+      ],
+      "explanation": "Julie Andrews a remporté l'Oscar de la meilleure actrice pour ce rôle.",
+      "wikipedia": "Mary Poppins (film)"
+    },
+    {
+      "id": "musique-b081",
+      "difficulty": 1,
+      "question": "Dans quel film de Disney entend-on la chanson « Ce rêve bleu » ?",
+      "answer": "Aladdin",
+      "accept": [],
+      "choices": [
+        "La Petite Sirène",
+        "Pocahontas",
+        "Le Roi lion"
+      ],
+      "explanation": "Aladdin et Jasmine la chantent en survolant le monde sur un tapis volant.",
+      "wikipedia": "Ce rêve bleu"
+    },
+    {
+      "id": "musique-b082",
+      "difficulty": 2,
+      "question": "Quel crabe chante « Sous l'océan » dans La Petite Sirène ?",
+      "answer": "Sébastien",
+      "accept": [
+        "Sebastian"
+      ],
+      "choices": [
+        "Polochon",
+        "Eurêka",
+        "Triton"
+      ],
+      "explanation": "La chanson a remporté l'Oscar de la meilleure chanson originale.",
+      "wikipedia": "Sous l'océan"
+    },
+    {
+      "id": "musique-b083",
+      "difficulty": 2,
+      "question": "De quelle pièce de Shakespeare la comédie musicale West Side Story est-elle inspirée ?",
+      "answer": "Roméo et Juliette",
+      "accept": [],
+      "choices": [
+        "Hamlet",
+        "Othello",
+        "Le Songe d'une nuit d'été"
+      ],
+      "explanation": "Les familles rivales de Vérone y deviennent deux bandes de New York, les Jets et les Sharks.",
+      "wikipedia": "West Side Story"
+    },
+    {
+      "id": "musique-b084",
+      "difficulty": 2,
+      "question": "Dans quel pays se déroule La Mélodie du bonheur ?",
+      "answer": "Autriche",
+      "accept": [],
+      "choices": [
+        "Suisse",
+        "Allemagne",
+        "Suède"
+      ],
+      "explanation": "Le film s'inspire de l'histoire vraie de la famille von Trapp.",
+      "wikipedia": "La Mélodie du bonheur (film)"
+    },
+    {
+      "id": "musique-b085",
+      "difficulty": 1,
+      "question": "Quel accessoire Gene Kelly tient-il en dansant dans Chantons sous la pluie ?",
+      "answer": "parapluie",
+      "accept": [],
+      "choices": [
+        "canne",
+        "chapeau",
+        "journal"
+      ],
+      "explanation": "Gene Kelly a tourné cette scène alors qu'il avait une forte fièvre.",
+      "wikipedia": "Chantons sous la pluie"
+    },
+    {
+      "id": "musique-b086",
+      "difficulty": 2,
+      "question": "Au-delà de quoi Dorothy rêve-t-elle d'aller dans la chanson du Magicien d'Oz ?",
+      "answer": "arc-en-ciel",
+      "accept": [
+        "l'arc-en-ciel",
+        "arc en ciel",
+        "rainbow"
+      ],
+      "choices": [
+        "nuages",
+        "montagnes",
+        "océan"
+      ],
+      "explanation": "« Over the Rainbow » a failli être coupée au montage du film.",
+      "wikipedia": "Over the Rainbow"
+    },
+    {
+      "id": "musique-b087",
+      "difficulty": 2,
+      "question": "Dans quelle ville se déroule la comédie musicale Le Fantôme de l'Opéra ?",
+      "answer": "Paris",
+      "accept": [],
+      "choices": [
+        "Londres",
+        "Vienne",
+        "Milan"
+      ],
+      "explanation": "L'histoire vient d'un roman du Français Gaston Leroux et se passe à l'Opéra Garnier.",
+      "wikipedia": "Le Fantôme de l'Opéra (comédie musicale)"
+    },
+    {
+      "id": "musique-b088",
+      "difficulty": 1,
+      "question": "Quel écrivain a écrit le roman dont est tirée la comédie musicale Les Misérables ?",
+      "answer": "Victor Hugo",
+      "accept": [],
+      "choices": [
+        "Émile Zola",
+        "Alexandre Dumas",
+        "Honoré de Balzac"
+      ],
+      "explanation": "Créée à Paris en 1980, la comédie musicale a ensuite triomphé à Londres puis à Broadway.",
+      "wikipedia": "Les Misérables (comédie musicale)"
+    },
+    {
+      "id": "musique-b089",
+      "difficulty": 1,
+      "question": "Dans quelle ville se trouve Broadway, le quartier des comédies musicales ?",
+      "answer": "New York",
+      "accept": [],
+      "choices": [
+        "Los Angeles",
+        "Londres",
+        "Chicago"
+      ],
+      "explanation": "Broadway est d'abord une très longue avenue qui traverse Manhattan.",
+      "wikipedia": "Broadway (théâtre)"
+    },
+    {
+      "id": "musique-b090",
+      "difficulty": 2,
+      "question": "Dans quelle ville se déroule la comédie musicale La La Land ?",
+      "answer": "Los Angeles",
+      "accept": [],
+      "choices": [
+        "New York",
+        "Las Vegas",
+        "San Francisco"
+      ],
+      "explanation": "Le titre est un surnom de la ville, et désigne aussi le fait d'être dans la lune.",
+      "wikipedia": "La La Land (film)"
+    },
+    {
+      "id": "musique-b091",
+      "difficulty": 2,
+      "question": "Quelle actrice australienne tient le premier rôle de Moulin Rouge, sorti en 2001 ?",
+      "answer": "Nicole Kidman",
+      "accept": [],
+      "choices": [
+        "Cate Blanchett",
+        "Naomi Watts",
+        "Kylie Minogue"
+      ],
+      "explanation": "Elle y joue Satine, la vedette du cabaret, face à Ewan McGregor.",
+      "wikipedia": "Moulin Rouge (film, 2001)"
+    },
+    {
+      "id": "musique-b092",
+      "difficulty": 3,
+      "question": "Pour quel pays Céline Dion a-t-elle gagné l'Eurovision en 1988 ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Canada",
+        "France",
+        "Belgique"
+      ],
+      "explanation": "Elle l'a emporté avec « Ne partez pas sans moi », avec un seul point d'avance.",
+      "wikipedia": "Concours Eurovision de la chanson 1988"
+    },
+    {
+      "id": "musique-b093",
+      "difficulty": 3,
+      "question": "Quelle chanteuse a gagné l'Eurovision 1977 pour la France avec « L'Oiseau et l'Enfant » ?",
+      "answer": "Marie Myriam",
+      "accept": [],
+      "choices": [
+        "Mireille Mathieu",
+        "Nicoletta",
+        "Sheila"
+      ],
+      "explanation": "Née au Congo belge de parents portugais, elle n'avait que vingt ans le soir de sa victoire.",
+      "wikipedia": "Marie Myriam"
+    },
+    {
+      "id": "musique-b094",
+      "difficulty": 2,
+      "question": "Quelle chanteuse française a gagné l'Eurovision 1965 avec « Poupée de cire, poupée de son » ?",
+      "answer": "France Gall",
+      "accept": [],
+      "choices": [
+        "Sylvie Vartan",
+        "Françoise Hardy",
+        "Sheila"
+      ],
+      "explanation": "La chanson est signée Serge Gainsbourg, et France Gall concourait pour le Luxembourg.",
+      "wikipedia": "Poupée de cire, poupée de son"
+    },
+    {
+      "id": "musique-b095",
+      "difficulty": 2,
+      "question": "Qu'arborait sur le visage la chanteuse Conchita Wurst, gagnante de l'Eurovision 2014 ?",
+      "answer": "barbe",
+      "accept": [
+        "une barbe"
+      ],
+      "choices": [
+        "masque",
+        "tatouage",
+        "lunettes noires"
+      ],
+      "explanation": "Conchita Wurst est un personnage créé par le chanteur autrichien Thomas Neuwirth.",
+      "wikipedia": "Conchita Wurst"
+    },
+    {
+      "id": "musique-b096",
+      "difficulty": 2,
+      "question": "Combien de points un pays donne-t-il à sa chanson préférée à l'Eurovision ?",
+      "answer": "douze",
+      "accept": [
+        "12",
+        "12 points",
+        "douze points"
+      ],
+      "choices": [
+        "dix",
+        "vingt",
+        "quinze"
+      ],
+      "explanation": "Les points vont de 1 à 8, puis 10 et 12 : il n'existe ni 9 ni 11.",
+      "wikipedia": "Concours Eurovision de la chanson"
+    },
+    {
+      "id": "musique-b097",
+      "difficulty": 2,
+      "question": "Quel mot religieux donne son titre à la chanson la plus célèbre de Leonard Cohen ?",
+      "answer": "Hallelujah",
+      "accept": [
+        "Alléluia",
+        "Alleluia"
+      ],
+      "choices": [
+        "Amen",
+        "Hosanna",
+        "Gloria"
+      ],
+      "explanation": "On l'entend dans le film Shrek, et Jeff Buckley en a donné une reprise bouleversante.",
+      "wikipedia": "Hallelujah (chanson de Leonard Cohen)"
+    },
+    {
+      "id": "musique-b098",
+      "difficulty": 2,
+      "question": "Quelle chanteuse revient chaque Noël avec « All I Want for Christmas Is You » ?",
+      "answer": "Mariah Carey",
+      "accept": [],
+      "choices": [
+        "Céline Dion",
+        "Whitney Houston",
+        "Britney Spears"
+      ],
+      "explanation": "Sortie en 1994, la chanson remonte dans les classements à chaque mois de décembre.",
+      "wikipedia": "All I Want for Christmas Is You"
+    },
+    {
+      "id": "musique-b099",
+      "difficulty": 2,
+      "question": "Quel chanteur britannique du duo Wham! interprète « Last Christmas » ?",
+      "answer": "George Michael",
+      "accept": [],
+      "choices": [
+        "Elton John",
+        "Boy George",
+        "Rod Stewart"
+      ],
+      "explanation": "Triste coïncidence : George Michael est mort le jour de Noël 2016.",
+      "wikipedia": "Last Christmas (chanson)"
+    },
+    {
+      "id": "musique-b100",
+      "difficulty": 2,
+      "question": "Pour quel continent la chanson « We Are the World » a-t-elle été enregistrée en 1985 ?",
+      "answer": "Afrique",
+      "accept": [],
+      "choices": [
+        "Asie",
+        "Amérique du Sud",
+        "Océanie"
+      ],
+      "explanation": "Écrite par Michael Jackson et Lionel Richie, elle a réuni des dizaines de stars contre la famine en Éthiopie.",
+      "wikipedia": "We Are the World"
+    },
+    {
+      "id": "musique-b101",
+      "difficulty": 2,
+      "question": "Quel lien de parenté unit Liam et Noel Gallagher, du groupe Oasis ?",
+      "answer": "frères",
+      "accept": [
+        "frère",
+        "ils sont frères"
+      ],
+      "choices": [
+        "cousins",
+        "père et fils",
+        "oncle et neveu"
+      ],
+      "explanation": "Leurs disputes sont légendaires et ont fini par faire éclater le groupe en 2009.",
+      "wikipedia": "Oasis (groupe)"
+    },
+    {
+      "id": "musique-b102",
+      "difficulty": 2,
+      "question": "Quel groupe britannique mené par Chris Martin chante « Viva la Vida » ?",
+      "answer": "Coldplay",
+      "accept": [],
+      "choices": [
+        "Muse",
+        "Oasis",
+        "Radiohead"
+      ],
+      "explanation": "Le titre, « Vive la vie » en espagnol, vient d'un tableau de Frida Kahlo.",
+      "wikipedia": "Viva la Vida"
+    },
+    {
+      "id": "musique-b103",
+      "difficulty": 3,
+      "question": "Quel genre musical Taylor Swift chantait-elle à ses débuts ?",
+      "answer": "country",
+      "accept": [
+        "musique country"
+      ],
+      "choices": [
+        "rock",
+        "R&B",
+        "gospel"
+      ],
+      "explanation": "Adolescente, elle s'est installée avec sa famille près de Nashville, la capitale de la country.",
+      "wikipedia": "Taylor Swift"
+    },
+    {
+      "id": "musique-b104",
+      "difficulty": 3,
+      "question": "De quelle couleur le chanteur Johnny Cash s'habillait-il toujours sur scène ?",
+      "answer": "noir",
+      "accept": [
+        "en noir"
+      ],
+      "choices": [
+        "blanc",
+        "rouge",
+        "bleu"
+      ],
+      "explanation": "On le surnommait « l'Homme en noir », « The Man in Black ».",
+      "wikipedia": "Johnny Cash"
+    },
+    {
+      "id": "musique-b105",
+      "difficulty": 2,
+      "question": "Quel sport de glisse les Beach Boys ont-ils célébré dans leurs chansons ?",
+      "answer": "surf",
+      "accept": [],
+      "choices": [
+        "ski nautique",
+        "planche à voile",
+        "skateboard"
+      ],
+      "explanation": "Dennis Wilson, le batteur, était le seul vrai surfeur du groupe.",
+      "wikipedia": "The Beach Boys"
+    },
+    {
+      "id": "musique-b106",
+      "difficulty": 3,
+      "question": "Quel sport Julio Iglesias pratiquait-il au Real Madrid avant de devenir chanteur ?",
+      "answer": "football",
+      "accept": [
+        "foot"
+      ],
+      "choices": [
+        "tennis",
+        "basket-ball",
+        "cyclisme"
+      ],
+      "explanation": "Gardien de but, il a dû renoncer après un grave accident de voiture.",
+      "wikipedia": "Julio Iglesias"
+    },
+    {
+      "id": "musique-b107",
+      "difficulty": 2,
+      "question": "Quel chanteur portoricain a fait danser la planète avec « Un, dos, tres, María » ?",
+      "answer": "Ricky Martin",
+      "accept": [],
+      "choices": [
+        "Enrique Iglesias",
+        "Julio Iglesias",
+        "Marc Anthony"
+      ],
+      "explanation": "Il a aussi chanté « La Copa de la Vida », l'hymne de la Coupe du monde 1998.",
+      "wikipedia": "Ricky Martin"
+    },
+    {
+      "id": "musique-b108",
+      "difficulty": 2,
+      "question": "Quels objets la chanteuse allemande Nena compte-t-elle par 99 dans son tube de 1983 ?",
+      "answer": "ballons",
+      "accept": [
+        "ballon",
+        "ballons de baudruche"
+      ],
+      "choices": [
+        "bouteilles",
+        "bougies",
+        "roses"
+      ],
+      "explanation": "Dans « 99 Luftballons », ces ballons pris pour une menace déclenchent une guerre.",
+      "wikipedia": "99 Luftballons"
+    },
+    {
+      "id": "musique-b109",
+      "difficulty": 2,
+      "question": "Quel groupe de hard rock américain est célèbre pour ses maquillages noir et blanc ?",
+      "answer": "Kiss",
+      "accept": [],
+      "choices": [
+        "Metallica",
+        "Aerosmith",
+        "Guns N' Roses"
+      ],
+      "explanation": "Son bassiste Gene Simmons est connu pour tirer une langue démesurée et cracher du feu sur scène.",
+      "wikipedia": "Kiss (groupe)"
+    },
+    {
+      "id": "musique-b110",
+      "difficulty": 3,
+      "question": "De quel boys band britannique Robbie Williams est-il issu ?",
+      "answer": "Take That",
+      "accept": [],
+      "choices": [
+        "Backstreet Boys",
+        "Boyzone",
+        "Worlds Apart"
+      ],
+      "explanation": "Il a quitté le groupe en 1995 pour une carrière solo, marquée par le tube « Angels ».",
+      "wikipedia": "Robbie Williams"
+    },
+    {
+      "id": "musique-b111",
+      "difficulty": 2,
+      "question": "Dans quel boys band Harry Styles s'est-il fait connaître ?",
+      "answer": "One Direction",
+      "accept": [],
+      "choices": [
+        "Take That",
+        "Jonas Brothers",
+        "Backstreet Boys"
+      ],
+      "explanation": "Le groupe a été formé en 2010 pendant l'émission britannique The X Factor.",
+      "wikipedia": "One Direction"
+    },
+    {
+      "id": "musique-b112",
+      "difficulty": 2,
+      "question": "Quelle héroïne de série Disney Miley Cyrus incarnait-elle à ses débuts ?",
+      "answer": "Hannah Montana",
+      "accept": [],
+      "choices": [
+        "Lizzie McGuire",
+        "Violetta",
+        "Kim Possible"
+      ],
+      "explanation": "Dans la série, son père est joué par son vrai père, le chanteur de country Billy Ray Cyrus.",
+      "wikipedia": "Hannah Montana"
+    },
+    {
+      "id": "musique-b113",
+      "difficulty": 2,
+      "question": "Quelle actrice joue la fausse religieuse de Sister Act ?",
+      "answer": "Whoopi Goldberg",
+      "accept": [],
+      "choices": [
+        "Oprah Winfrey",
+        "Tina Turner",
+        "Whitney Houston"
+      ],
+      "explanation": "Elle y incarne une chanteuse de cabaret cachée dans un couvent, qui réveille la chorale des sœurs.",
+      "wikipedia": "Sister Act"
+    },
+    {
+      "id": "musique-b114",
+      "difficulty": 1,
+      "question": "Dans quel pays sont tournées les comédies musicales de Bollywood ?",
+      "answer": "Inde",
+      "accept": [],
+      "choices": [
+        "Pakistan",
+        "Thaïlande",
+        "Indonésie"
+      ],
+      "explanation": "Le mot est né du mélange de Bombay et de Hollywood.",
+      "wikipedia": "Bollywood"
+    },
+    {
+      "id": "musique-b115",
+      "difficulty": 3,
+      "question": "Quel ancien appareil à pavillon représente le trophée des Grammy Awards ?",
+      "answer": "gramophone",
+      "accept": [
+        "phonographe"
+      ],
+      "choices": [
+        "microphone",
+        "trompette",
+        "juke-box"
+      ],
+      "explanation": "Le mot « Grammy » est d'ailleurs un diminutif de gramophone.",
+      "wikipedia": "Grammy Awards"
+    },
+    {
+      "id": "musique-b116",
+      "difficulty": 2,
+      "question": "En quel métal est le disque qui récompense des ventes juste supérieures au disque d'or ?",
+      "answer": "platine",
+      "accept": [
+        "disque de platine"
+      ],
+      "choices": [
+        "argent",
+        "bronze",
+        "diamant"
+      ],
+      "explanation": "En France, au-dessus encore, on décerne le disque de diamant.",
+      "wikipedia": "Disque d'or"
+    },
+    {
+      "id": "musique-b117",
+      "difficulty": 3,
+      "question": "À quel âge sont morts Jimi Hendrix, Janis Joplin, Jim Morrison et Kurt Cobain ?",
+      "answer": "27 ans",
+      "accept": [
+        "27",
+        "vingt-sept",
+        "vingt-sept ans"
+      ],
+      "choices": [
+        "25 ans",
+        "30 ans",
+        "33 ans"
+      ],
+      "explanation": "On parle du « Club des 27 », rejoint en 2011 par Amy Winehouse.",
+      "wikipedia": "Club des 27"
+    },
+    {
+      "id": "musique-b118",
+      "difficulty": 2,
+      "question": "De quel pays vient la chanteuse Björk ?",
+      "answer": "Islande",
+      "accept": [],
+      "choices": [
+        "Norvège",
+        "Finlande",
+        "Danemark"
+      ],
+      "explanation": "Elle a reçu le prix d'interprétation féminine à Cannes en 2000 pour « Dancer in the Dark ».",
+      "wikipedia": "Björk"
+    },
+    {
+      "id": "musique-b119",
+      "difficulty": 2,
+      "question": "De quel pays vient le chanteur Youssou N'Dour ?",
+      "answer": "Sénégal",
+      "accept": [],
+      "choices": [
+        "Mali",
+        "Côte d'Ivoire",
+        "Cameroun"
+      ],
+      "explanation": "Il a chanté « 7 Seconds » avec Neneh Cherry, et il est même devenu ministre dans son pays.",
+      "wikipedia": "Youssou N'Dour"
+    },
+    {
+      "id": "musique-b120",
+      "difficulty": 2,
+      "question": "De quelle île viennent les musiciens du Buena Vista Social Club ?",
+      "answer": "Cuba",
+      "accept": [],
+      "choices": [
+        "Porto Rico",
+        "Jamaïque",
+        "Haïti"
+      ],
+      "explanation": "Ces musiciens, parfois très âgés, ont connu un succès mondial grâce à un album de 1997.",
+      "wikipedia": "Buena Vista Social Club"
+    },
+    {
+      "id": "musique-b121",
+      "difficulty": 2,
+      "question": "Dans quelle ville se trouve la plage d'Ipanema, rendue célèbre par une chanson ?",
+      "answer": "Rio de Janeiro",
+      "accept": [
+        "Rio"
+      ],
+      "choices": [
+        "São Paulo",
+        "Salvador de Bahia",
+        "Acapulco"
+      ],
+      "explanation": "« La Fille d'Ipanema » est un classique de la bossa nova, repris par d'innombrables artistes.",
+      "wikipedia": "The Girl from Ipanema"
+    },
+    {
+      "id": "musique-b122",
+      "difficulty": 2,
+      "question": "À quel président américain Marilyn Monroe a-t-elle chanté « Happy Birthday » en 1962 ?",
+      "answer": "Kennedy",
+      "accept": [
+        "JFK",
+        "John Kennedy",
+        "John Fitzgerald Kennedy"
+      ],
+      "choices": [
+        "Nixon",
+        "Eisenhower",
+        "Reagan"
+      ],
+      "explanation": "Sa robe était si moulante qu'elle a dû être cousue directement sur elle.",
+      "wikipedia": "Happy Birthday, Mr. President"
+    },
+    {
+      "id": "musique-b123",
+      "difficulty": 1,
+      "question": "Selon une chanson de Marilyn Monroe, quelles pierres sont les meilleures amies d'une femme ?",
+      "answer": "diamants",
+      "accept": [
+        "diamant",
+        "les diamants"
+      ],
+      "choices": [
+        "émeraudes",
+        "rubis",
+        "perles"
+      ],
+      "explanation": "Elle la chante en robe rose dans le film « Les hommes préfèrent les blondes ».",
+      "wikipedia": "Diamonds Are a Girl's Best Friend"
+    },
+    {
+      "id": "musique-b124",
+      "difficulty": 2,
+      "question": "Quel méchant de Star Wars est accompagné par la « Marche impériale » ?",
+      "answer": "Dark Vador",
+      "accept": [
+        "Vador",
+        "Darth Vader"
+      ],
+      "choices": [
+        "Palpatine",
+        "Jabba le Hutt",
+        "Dark Maul"
+      ],
+      "explanation": "On l'entend pour la première fois dans « L'Empire contre-attaque ».",
+      "wikipedia": "La Marche impériale"
+    },
+    {
+      "id": "musique-b125",
+      "difficulty": 1,
+      "question": "Quel agent secret britannique a son propre thème musical depuis 1962 ?",
+      "answer": "James Bond",
+      "accept": [
+        "007"
+      ],
+      "choices": [
+        "Austin Powers",
+        "Jason Bourne",
+        "Sherlock Holmes"
+      ],
+      "explanation": "Ce thème retentit pour la première fois dans « James Bond 007 contre Dr No ».",
+      "wikipedia": "James Bond Theme"
+    },
+    {
+      "id": "musique-b126",
+      "difficulty": 2,
+      "question": "Quel film avec Julia Roberts porte le titre d'une chanson de Roy Orbison ?",
+      "answer": "Pretty Woman",
+      "accept": [],
+      "choices": [
+        "Coup de foudre à Notting Hill",
+        "Erin Brockovich",
+        "Ghost"
+      ],
+      "explanation": "La chanson « Oh, Pretty Woman » date de 1964, plus de vingt-cinq ans avant le film.",
+      "wikipedia": "Oh, Pretty Woman"
+    },
+    {
+      "id": "musique-b127",
+      "difficulty": 1,
+      "question": "Quel animal la célèbre musique à deux notes des Dents de la mer annonce-t-elle ?",
+      "answer": "requin",
+      "accept": [
+        "grand requin blanc",
+        "requin blanc"
+      ],
+      "choices": [
+        "orque",
+        "crocodile",
+        "piranha"
+      ],
+      "explanation": "La musique est signée John Williams, qui a reçu un Oscar pour ce film.",
+      "wikipedia": "Les Dents de la mer"
+    }
+  ]
+}

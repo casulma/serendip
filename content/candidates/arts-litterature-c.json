@@ -1,0 +1,1888 @@
+{
+  "category": "arts-litterature",
+  "questions": [
+    {
+      "id": "arts-litterature-c001",
+      "difficulty": 1,
+      "question": "Qui a peint « La Joconde » ?",
+      "answer": "Léonard de Vinci",
+      "accept": [
+        "Vinci",
+        "de Vinci",
+        "Leonard de Vinci",
+        "Léonard"
+      ],
+      "choices": [
+        "Michel-Ange",
+        "Raphaël",
+        "Botticelli"
+      ],
+      "explanation": "Volée au Louvre en 1911, elle n'a été retrouvée que deux ans plus tard, en Italie.",
+      "wikipedia": "La Joconde"
+    },
+    {
+      "id": "arts-litterature-c002",
+      "difficulty": 1,
+      "question": "Dans quel musée parisien est exposée « La Joconde » ?",
+      "answer": "Louvre",
+      "accept": [
+        "musée du Louvre"
+      ],
+      "choices": [
+        "musée d'Orsay",
+        "Centre Pompidou",
+        "Grand Palais"
+      ],
+      "explanation": "Le Louvre est le musée le plus visité du monde.",
+      "wikipedia": "Musée du Louvre"
+    },
+    {
+      "id": "arts-litterature-c003",
+      "difficulty": 1,
+      "question": "Quel peintre néerlandais s'est coupé une oreille ?",
+      "answer": "Van Gogh",
+      "accept": [
+        "Vincent van Gogh"
+      ],
+      "choices": [
+        "Rembrandt",
+        "Vermeer",
+        "Gauguin"
+      ],
+      "explanation": "Le drame a eu lieu à Arles, fin 1888, après une dispute avec son ami Gauguin.",
+      "wikipedia": "Vincent van Gogh"
+    },
+    {
+      "id": "arts-litterature-c004",
+      "difficulty": 1,
+      "question": "Quelles fleurs jaunes Van Gogh a-t-il peintes dans une célèbre série de tableaux ?",
+      "answer": "tournesols",
+      "accept": [
+        "tournesol",
+        "les tournesols"
+      ],
+      "choices": [
+        "jonquilles",
+        "mimosas",
+        "boutons d'or"
+      ],
+      "explanation": "Il les a peints à Arles pour décorer la chambre de son ami Gauguin.",
+      "wikipedia": "Les Tournesols"
+    },
+    {
+      "id": "arts-litterature-c005",
+      "difficulty": 2,
+      "question": "Quel tableau de Picasso porte le nom d'une ville basque bombardée en 1937 ?",
+      "answer": "Guernica",
+      "accept": [],
+      "choices": [
+        "Bilbao",
+        "Pampelune",
+        "Saint-Sébastien"
+      ],
+      "explanation": "Peint en noir, gris et blanc, le tableau mesure près de huit mètres de large.",
+      "wikipedia": "Guernica (Picasso)"
+    },
+    {
+      "id": "arts-litterature-c006",
+      "difficulty": 1,
+      "question": "Quel peintre espagnol est célèbre pour ses montres molles ?",
+      "answer": "Dalí",
+      "accept": [
+        "Dali",
+        "Salvador Dalí",
+        "Salvador Dali"
+      ],
+      "choices": [
+        "Picasso",
+        "Miró",
+        "Goya"
+      ],
+      "explanation": "Ses montres molles lui auraient été inspirées par un camembert en train de couler.",
+      "wikipedia": "La Persistance de la mémoire"
+    },
+    {
+      "id": "arts-litterature-c007",
+      "difficulty": 1,
+      "question": "Quel peintre impressionniste a peint « Les Nymphéas » ?",
+      "answer": "Monet",
+      "accept": [
+        "Claude Monet"
+      ],
+      "choices": [
+        "Manet",
+        "Renoir",
+        "Degas"
+      ],
+      "explanation": "Il a peint environ 250 tableaux de nymphéas pendant les trente dernières années de sa vie.",
+      "wikipedia": "Les Nymphéas"
+    },
+    {
+      "id": "arts-litterature-c008",
+      "difficulty": 2,
+      "question": "Dans quel village normand peut-on visiter la maison et les jardins de Claude Monet ?",
+      "answer": "Giverny",
+      "accept": [],
+      "choices": [
+        "Honfleur",
+        "Étretat",
+        "Barbizon"
+      ],
+      "explanation": "Monet y a vécu plus de quarante ans et y a fait creuser son fameux bassin aux nénuphars.",
+      "wikipedia": "Giverny"
+    },
+    {
+      "id": "arts-litterature-c009",
+      "difficulty": 3,
+      "question": "Quel tableau de Monet a donné son nom à l'impressionnisme ?",
+      "answer": "Impression, soleil levant",
+      "accept": [
+        "Impression soleil levant",
+        "Soleil levant"
+      ],
+      "choices": [
+        "Les Nymphéas",
+        "Le Déjeuner sur l'herbe",
+        "La Nuit étoilée"
+      ],
+      "explanation": "Un critique s'est moqué du titre en parlant d'« impressionnistes » : le nom est resté.",
+      "wikipedia": "Impression, soleil levant"
+    },
+    {
+      "id": "arts-litterature-c010",
+      "difficulty": 2,
+      "question": "Quel artiste a peint le plafond de la chapelle Sixtine ?",
+      "answer": "Michel-Ange",
+      "accept": [
+        "Michelangelo",
+        "Michel Ange"
+      ],
+      "choices": [
+        "Léonard de Vinci",
+        "Raphaël",
+        "Botticelli"
+      ],
+      "explanation": "Il y a travaillé quatre ans, de 1508 à 1512, perché sur un échafaudage.",
+      "wikipedia": "Plafond de la chapelle Sixtine"
+    },
+    {
+      "id": "arts-litterature-c011",
+      "difficulty": 2,
+      "question": "Dans quelle ville italienne peut-on admirer le « David » de Michel-Ange ?",
+      "answer": "Florence",
+      "accept": [],
+      "choices": [
+        "Rome",
+        "Venise",
+        "Milan"
+      ],
+      "explanation": "Le David mesure plus de quatre mètres de haut et a été taillé dans un seul bloc de marbre.",
+      "wikipedia": "David (Michel-Ange)"
+    },
+    {
+      "id": "arts-litterature-c012",
+      "difficulty": 1,
+      "question": "Quelle sculpture de Rodin montre un homme nu assis, le menton appuyé sur la main ?",
+      "answer": "Le Penseur",
+      "accept": [
+        "Penseur"
+      ],
+      "choices": [
+        "Le Baiser",
+        "Le Rêveur",
+        "Le Philosophe"
+      ],
+      "explanation": "Il devait d'abord représenter le poète Dante, au sommet de « La Porte de l'Enfer ».",
+      "wikipedia": "Le Penseur"
+    },
+    {
+      "id": "arts-litterature-c013",
+      "difficulty": 2,
+      "question": "De quel sculpteur Camille Claudel fut-elle l'élève et la compagne ?",
+      "answer": "Rodin",
+      "accept": [
+        "Auguste Rodin"
+      ],
+      "choices": [
+        "Bartholdi",
+        "Bourdelle",
+        "Maillol"
+      ],
+      "explanation": "Camille Claudel était la sœur aînée de l'écrivain Paul Claudel.",
+      "wikipedia": "Camille Claudel"
+    },
+    {
+      "id": "arts-litterature-c014",
+      "difficulty": 1,
+      "question": "Que manque-t-il à la célèbre Vénus de Milo ?",
+      "answer": "bras",
+      "accept": [
+        "les bras",
+        "ses bras",
+        "deux bras",
+        "les deux bras"
+      ],
+      "choices": [
+        "tête",
+        "jambes",
+        "nez"
+      ],
+      "explanation": "Elle a été découverte en 1820 sur l'île grecque de Milo, d'où son nom.",
+      "wikipedia": "Vénus de Milo"
+    },
+    {
+      "id": "arts-litterature-c015",
+      "difficulty": 1,
+      "question": "Que brandit la statue de la Liberté dans sa main droite ?",
+      "answer": "flambeau",
+      "accept": [
+        "torche",
+        "flamme",
+        "un flambeau",
+        "une torche"
+      ],
+      "choices": [
+        "épée",
+        "drapeau",
+        "lance"
+      ],
+      "explanation": "Sa structure intérieure en métal a été conçue par Gustave Eiffel.",
+      "wikipedia": "Statue de la Liberté"
+    },
+    {
+      "id": "arts-litterature-c016",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouve la tour penchée de Pise ?",
+      "answer": "Italie",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Grèce",
+        "Portugal"
+      ],
+      "explanation": "La tour s'est mise à pencher dès sa construction, à cause d'un sol trop meuble.",
+      "wikipedia": "Tour de Pise"
+    },
+    {
+      "id": "arts-litterature-c017",
+      "difficulty": 1,
+      "question": "Quel monument parisien surnomme-t-on « la Dame de fer » ?",
+      "answer": "tour Eiffel",
+      "accept": [
+        "Eiffel"
+      ],
+      "choices": [
+        "Arc de triomphe",
+        "Notre-Dame",
+        "Sacré-Cœur"
+      ],
+      "explanation": "Elle devait être démontée au bout de vingt ans : son utilité comme antenne l'a sauvée.",
+      "wikipedia": "Tour Eiffel"
+    },
+    {
+      "id": "arts-litterature-c018",
+      "difficulty": 2,
+      "question": "Combien d'étages ouverts au public la tour Eiffel compte-t-elle ?",
+      "answer": "trois",
+      "accept": [
+        "3"
+      ],
+      "choices": [
+        "deux",
+        "quatre",
+        "cinq"
+      ],
+      "explanation": "Le troisième étage abrite un petit appartement que Gustave Eiffel s'était réservé.",
+      "wikipedia": "Tour Eiffel"
+    },
+    {
+      "id": "arts-litterature-c019",
+      "difficulty": 2,
+      "question": "Quel architecte catalan a conçu la Sagrada Família et le parc Güell ?",
+      "answer": "Gaudí",
+      "accept": [
+        "Gaudi",
+        "Antoni Gaudí",
+        "Antoni Gaudi"
+      ],
+      "choices": [
+        "Dalí",
+        "Le Corbusier",
+        "Calatrava"
+      ],
+      "explanation": "Gaudí est mort en 1926, renversé par un tramway à Barcelone.",
+      "wikipedia": "Antoni Gaudí"
+    },
+    {
+      "id": "arts-litterature-c020",
+      "difficulty": 2,
+      "question": "En mémoire de qui un empereur a-t-il fait construire le Taj Mahal ?",
+      "answer": "son épouse",
+      "accept": [
+        "épouse",
+        "sa femme",
+        "femme",
+        "son epouse"
+      ],
+      "choices": [
+        "sa mère",
+        "sa fille",
+        "son père"
+      ],
+      "explanation": "L'empereur Shah Jahan l'a fait bâtir pour son épouse Mumtaz Mahal, morte en mettant au monde leur quatorzième enfant.",
+      "wikipedia": "Taj Mahal"
+    },
+    {
+      "id": "arts-litterature-c021",
+      "difficulty": 1,
+      "question": "Quel tableau d'Edvard Munch montre un personnage hurlant, les mains sur les joues ?",
+      "answer": "Le Cri",
+      "accept": [
+        "Cri"
+      ],
+      "choices": [
+        "La Peur",
+        "L'Angoisse",
+        "Le Cauchemar"
+      ],
+      "explanation": "Il en existe plusieurs versions : deux ont été volées, puis retrouvées.",
+      "wikipedia": "Le Cri"
+    },
+    {
+      "id": "arts-litterature-c022",
+      "difficulty": 3,
+      "question": "Quel peintre a réalisé « La Jeune Fille à la perle » ?",
+      "answer": "Vermeer",
+      "accept": [
+        "Johannes Vermeer"
+      ],
+      "choices": [
+        "Rembrandt",
+        "Rubens",
+        "Van Gogh"
+      ],
+      "explanation": "On ne connaît de Vermeer que moins de quarante tableaux.",
+      "wikipedia": "La Jeune Fille à la perle"
+    },
+    {
+      "id": "arts-litterature-c023",
+      "difficulty": 2,
+      "question": "De quel pays les peintres Rembrandt et Vermeer étaient-ils originaires ?",
+      "answer": "Pays-Bas",
+      "accept": [
+        "Hollande",
+        "Pays Bas"
+      ],
+      "choices": [
+        "Belgique",
+        "Allemagne",
+        "Danemark"
+      ],
+      "explanation": "Leur époque, le XVIIe siècle, est surnommée le siècle d'or néerlandais.",
+      "wikipedia": "Siècle d'or néerlandais"
+    },
+    {
+      "id": "arts-litterature-c024",
+      "difficulty": 2,
+      "question": "Quel peintre a réalisé « La Liberté guidant le peuple » ?",
+      "answer": "Delacroix",
+      "accept": [
+        "Eugène Delacroix"
+      ],
+      "choices": [
+        "Géricault",
+        "David",
+        "Courbet"
+      ],
+      "explanation": "Le tableau évoque la révolution de 1830, et non celle de 1789 comme on le croit souvent.",
+      "wikipedia": "La Liberté guidant le peuple"
+    },
+    {
+      "id": "arts-litterature-c025",
+      "difficulty": 3,
+      "question": "Quel peintre a réalisé « Le Radeau de la Méduse » ?",
+      "answer": "Géricault",
+      "accept": [
+        "Gericault",
+        "Théodore Géricault"
+      ],
+      "choices": [
+        "Delacroix",
+        "David",
+        "Ingres"
+      ],
+      "explanation": "La toile s'inspire d'un vrai naufrage, celui de la frégate « La Méduse » en 1816.",
+      "wikipedia": "Le Radeau de La Méduse"
+    },
+    {
+      "id": "arts-litterature-c026",
+      "difficulty": 2,
+      "question": "Quel peintre autrichien a peint « Le Baiser » ?",
+      "answer": "Klimt",
+      "accept": [
+        "Gustav Klimt"
+      ],
+      "choices": [
+        "Schiele",
+        "Munch",
+        "Mucha"
+      ],
+      "explanation": "Le tableau est recouvert de véritables feuilles d'or.",
+      "wikipedia": "Le Baiser (Klimt)"
+    },
+    {
+      "id": "arts-litterature-c027",
+      "difficulty": 2,
+      "question": "Quel peintre belge a écrit « Ceci n'est pas une pipe » sous une pipe ?",
+      "answer": "Magritte",
+      "accept": [
+        "René Magritte"
+      ],
+      "choices": [
+        "Dalí",
+        "Hergé",
+        "Picasso"
+      ],
+      "explanation": "Le vrai titre de ce tableau est « La Trahison des images ».",
+      "wikipedia": "La Trahison des images"
+    },
+    {
+      "id": "arts-litterature-c028",
+      "difficulty": 2,
+      "question": "Quel artiste américain a peint des boîtes de soupe Campbell et des portraits de Marilyn Monroe ?",
+      "answer": "Andy Warhol",
+      "accept": [
+        "Warhol"
+      ],
+      "choices": [
+        "Roy Lichtenstein",
+        "Keith Haring",
+        "Jackson Pollock"
+      ],
+      "explanation": "Il prédisait qu'à l'avenir, chacun aurait droit à son quart d'heure de célébrité.",
+      "wikipedia": "Andy Warhol"
+    },
+    {
+      "id": "arts-litterature-c029",
+      "difficulty": 2,
+      "question": "Quel mouvement artistique Andy Warhol incarne-t-il ?",
+      "answer": "pop art",
+      "accept": [
+        "pop-art",
+        "le pop art"
+      ],
+      "choices": [
+        "street art",
+        "art déco",
+        "cubisme"
+      ],
+      "explanation": "Le pop art puise ses images dans la publicité, la bande dessinée et les objets du quotidien.",
+      "wikipedia": "Pop art"
+    },
+    {
+      "id": "arts-litterature-c030",
+      "difficulty": 2,
+      "question": "Quel mouvement de peinture a été lancé par Picasso et Braque ?",
+      "answer": "cubisme",
+      "accept": [
+        "le cubisme"
+      ],
+      "choices": [
+        "surréalisme",
+        "impressionnisme",
+        "fauvisme"
+      ],
+      "explanation": "Le mot vient des « petits cubes » qu'on voyait dans les tableaux de Braque.",
+      "wikipedia": "Cubisme"
+    },
+    {
+      "id": "arts-litterature-c031",
+      "difficulty": 2,
+      "question": "À quel mouvement artistique appartenaient Dalí et Magritte ?",
+      "answer": "surréalisme",
+      "accept": [
+        "le surréalisme",
+        "surrealisme"
+      ],
+      "choices": [
+        "cubisme",
+        "impressionnisme",
+        "réalisme"
+      ],
+      "explanation": "Le mouvement a été lancé à Paris en 1924 par le poète André Breton.",
+      "wikipedia": "Surréalisme"
+    },
+    {
+      "id": "arts-litterature-c032",
+      "difficulty": 1,
+      "question": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+      "answer": "vert",
+      "accept": [],
+      "choices": [
+        "violet",
+        "orange",
+        "marron"
+      ],
+      "explanation": "Le vert est une couleur dite secondaire, comme l'orange et le violet.",
+      "wikipedia": "Vert"
+    },
+    {
+      "id": "arts-litterature-c033",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la planchette sur laquelle le peintre mélange ses couleurs ?",
+      "answer": "palette",
+      "accept": [],
+      "choices": [
+        "chevalet",
+        "ardoise",
+        "spatule"
+      ],
+      "explanation": "Le pouce passe dans un trou pour la tenir d'une seule main.",
+      "wikipedia": "Palette (peinture)"
+    },
+    {
+      "id": "arts-litterature-c034",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le support en bois sur lequel le peintre pose sa toile ?",
+      "answer": "chevalet",
+      "accept": [],
+      "choices": [
+        "trépied",
+        "pupitre",
+        "lutrin"
+      ],
+      "explanation": "Le mot vient de « cheval » : comme lui, le chevalet porte une charge.",
+      "wikipedia": "Chevalet (peinture)"
+    },
+    {
+      "id": "arts-litterature-c035",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un tableau représentant des objets, des fruits ou des fleurs ?",
+      "answer": "nature morte",
+      "accept": [],
+      "choices": [
+        "trompe-l'œil",
+        "portrait",
+        "marine"
+      ],
+      "explanation": "Les Anglais disent « still life », c'est-à-dire « vie immobile ».",
+      "wikipedia": "Nature morte"
+    },
+    {
+      "id": "arts-litterature-c036",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on le portrait qu'un artiste fait de lui-même ?",
+      "answer": "autoportrait",
+      "accept": [
+        "auto-portrait"
+      ],
+      "choices": [
+        "caricature",
+        "portrait-robot",
+        "monogramme"
+      ],
+      "explanation": "Rembrandt en a réalisé près d'une centaine au cours de sa vie.",
+      "wikipedia": "Autoportrait"
+    },
+    {
+      "id": "arts-litterature-c037",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on une grande peinture réalisée directement sur un mur ?",
+      "answer": "fresque",
+      "accept": [
+        "peinture murale"
+      ],
+      "choices": [
+        "mosaïque",
+        "aquarelle",
+        "tapisserie"
+      ],
+      "explanation": "Le mot vient de l'italien « a fresco » : on peint sur un enduit encore frais.",
+      "wikipedia": "Fresque"
+    },
+    {
+      "id": "arts-litterature-c038",
+      "difficulty": 2,
+      "question": "Quel art consiste à assembler de petits cubes de pierre ou de verre colorés ?",
+      "answer": "mosaïque",
+      "accept": [
+        "mosaique"
+      ],
+      "choices": [
+        "vitrail",
+        "marqueterie",
+        "fresque"
+      ],
+      "explanation": "Les Romains en couvraient le sol de leurs villas.",
+      "wikipedia": "Mosaïque"
+    },
+    {
+      "id": "arts-litterature-c039",
+      "difficulty": 1,
+      "question": "Quel art japonais consiste à plier du papier ?",
+      "answer": "origami",
+      "accept": [],
+      "choices": [
+        "bonsaï",
+        "karaoké",
+        "sudoku"
+      ],
+      "explanation": "La figure la plus célèbre est la grue, un oiseau porte-bonheur au Japon.",
+      "wikipedia": "Origami"
+    },
+    {
+      "id": "arts-litterature-c040",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on les fenêtres en verre coloré des églises ?",
+      "answer": "vitraux",
+      "accept": [
+        "vitrail",
+        "les vitraux"
+      ],
+      "choices": [
+        "mosaïques",
+        "rosiers",
+        "verrières"
+      ],
+      "explanation": "Les morceaux de verre sont assemblés par des baguettes de plomb.",
+      "wikipedia": "Vitrail"
+    },
+    {
+      "id": "arts-litterature-c041",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on l'art de la belle écriture ?",
+      "answer": "calligraphie",
+      "accept": [],
+      "choices": [
+        "graphologie",
+        "typographie",
+        "sténographie"
+      ],
+      "explanation": "Le mot vient du grec et signifie littéralement « belle écriture ».",
+      "wikipedia": "Calligraphie"
+    },
+    {
+      "id": "arts-litterature-c042",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un dessin qui exagère les traits d'une personne pour faire rire ?",
+      "answer": "caricature",
+      "accept": [],
+      "choices": [
+        "portrait-robot",
+        "croquis",
+        "esquisse"
+      ],
+      "explanation": "Le mot vient de l'italien « caricare », qui veut dire « charger ».",
+      "wikipedia": "Caricature"
+    },
+    {
+      "id": "arts-litterature-c043",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on une sculpture qui ne représente que la tête et le haut du torse ?",
+      "answer": "buste",
+      "accept": [],
+      "choices": [
+        "statuette",
+        "médaillon",
+        "masque"
+      ],
+      "explanation": "Dans chaque mairie de France, on trouve un buste de Marianne.",
+      "wikipedia": "Buste"
+    },
+    {
+      "id": "arts-litterature-c044",
+      "difficulty": 2,
+      "question": "Quel artiste de rue britannique cache son identité depuis ses débuts ?",
+      "answer": "Banksy",
+      "accept": [],
+      "choices": [
+        "JR",
+        "Invader",
+        "Keith Haring"
+      ],
+      "explanation": "En 2018, l'un de ses tableaux s'est en partie autodétruit juste après avoir été vendu aux enchères.",
+      "wikipedia": "Banksy"
+    },
+    {
+      "id": "arts-litterature-c045",
+      "difficulty": 2,
+      "question": "Quelle couleur le peintre Yves Klein a-t-il rendue célèbre ?",
+      "answer": "bleu",
+      "accept": [
+        "bleu Klein",
+        "le bleu"
+      ],
+      "choices": [
+        "noir",
+        "rouge",
+        "jaune"
+      ],
+      "explanation": "Il a même déposé la formule de son bleu, connu sous les initiales IKB.",
+      "wikipedia": "Yves Klein"
+    },
+    {
+      "id": "arts-litterature-c046",
+      "difficulty": 2,
+      "question": "Quelle couleur le peintre Pierre Soulages a-t-il explorée toute sa vie ?",
+      "answer": "noir",
+      "accept": [
+        "le noir",
+        "outrenoir"
+      ],
+      "choices": [
+        "bleu",
+        "blanc",
+        "rouge"
+      ],
+      "explanation": "Il a inventé le mot « outrenoir » pour ses toiles, et a vécu jusqu'à 102 ans.",
+      "wikipedia": "Pierre Soulages"
+    },
+    {
+      "id": "arts-litterature-c047",
+      "difficulty": 3,
+      "question": "Dans quel pays Léonard de Vinci est-il mort ?",
+      "answer": "France",
+      "accept": [],
+      "choices": [
+        "Italie",
+        "Espagne",
+        "Suisse"
+      ],
+      "explanation": "Invité par François Ier, il a fini sa vie au Clos Lucé, à Amboise.",
+      "wikipedia": "Léonard de Vinci"
+    },
+    {
+      "id": "arts-litterature-c048",
+      "difficulty": 2,
+      "question": "Quel tableau de Léonard de Vinci représente le dernier repas de Jésus ?",
+      "answer": "La Cène",
+      "accept": [
+        "Cène",
+        "la Cene"
+      ],
+      "choices": [
+        "Les Noces de Cana",
+        "Le Jugement dernier",
+        "Le Banquet"
+      ],
+      "explanation": "Ce n'est pas une toile : l'œuvre est peinte sur le mur d'un réfectoire, à Milan.",
+      "wikipedia": "La Cène (Léonard de Vinci)"
+    },
+    {
+      "id": "arts-litterature-c049",
+      "difficulty": 1,
+      "question": "Que jette-t-on par tradition dans la fontaine de Trevi, à Rome ?",
+      "answer": "pièce",
+      "accept": [
+        "pièce de monnaie",
+        "une pièce",
+        "pièces",
+        "des pièces",
+        "monnaie"
+      ],
+      "choices": [
+        "fleur",
+        "bague",
+        "caillou"
+      ],
+      "explanation": "Les pièces sont ramassées régulièrement et reversées à une œuvre de charité.",
+      "wikipedia": "Fontaine de Trevi"
+    },
+    {
+      "id": "arts-litterature-c050",
+      "difficulty": 1,
+      "question": "Dans quelle ville italienne se trouve le pont des Soupirs ?",
+      "answer": "Venise",
+      "accept": [],
+      "choices": [
+        "Florence",
+        "Vérone",
+        "Rome"
+      ],
+      "explanation": "Les soupirs seraient ceux des prisonniers qui le traversaient pour rejoindre leur cachot.",
+      "wikipedia": "Pont des Soupirs"
+    },
+    {
+      "id": "arts-litterature-c051",
+      "difficulty": 3,
+      "question": "Big Ben n'est pas le nom de la tour : que désigne ce surnom à l'origine ?",
+      "answer": "cloche",
+      "accept": [
+        "la cloche",
+        "une cloche"
+      ],
+      "choices": [
+        "horloge",
+        "pont",
+        "palais"
+      ],
+      "explanation": "La tour elle-même s'appelle officiellement Elizabeth Tower depuis 2012.",
+      "wikipedia": "Big Ben"
+    },
+    {
+      "id": "arts-litterature-c052",
+      "difficulty": 1,
+      "question": "Quelle partie de Notre-Dame de Paris s'est effondrée dans l'incendie de 2019 ?",
+      "answer": "flèche",
+      "accept": [
+        "la flèche"
+      ],
+      "choices": [
+        "tour nord",
+        "grande rosace",
+        "grand orgue"
+      ],
+      "explanation": "Cette flèche n'était pas médiévale : elle avait été ajoutée au XIXe siècle par Viollet-le-Duc.",
+      "wikipedia": "Incendie de Notre-Dame de Paris"
+    },
+    {
+      "id": "arts-litterature-c053",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on les sculptures de monstres qui crachent l'eau de pluie des cathédrales ?",
+      "answer": "gargouilles",
+      "accept": [
+        "gargouille"
+      ],
+      "choices": [
+        "chimères",
+        "griffons",
+        "cariatides"
+      ],
+      "explanation": "Le mot est de la même famille que « gargouiller » et « gargariser ».",
+      "wikipedia": "Gargouille"
+    },
+    {
+      "id": "arts-litterature-c054",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le grand vitrail rond des cathédrales ?",
+      "answer": "rosace",
+      "accept": [
+        "rose"
+      ],
+      "choices": [
+        "rotonde",
+        "coupole",
+        "hublot"
+      ],
+      "explanation": "Celles de Notre-Dame de Paris mesurent environ treize mètres de diamètre.",
+      "wikipedia": "Rosace (architecture)"
+    },
+    {
+      "id": "arts-litterature-c055",
+      "difficulty": 1,
+      "question": "Quelle galerie du château de Versailles doit son nom à ses 357 miroirs ?",
+      "answer": "galerie des Glaces",
+      "accept": [
+        "Glaces",
+        "des Glaces"
+      ],
+      "choices": [
+        "galerie des Batailles",
+        "galerie d'Apollon",
+        "galerie des Lustres"
+      ],
+      "explanation": "C'est dans cette galerie qu'a été signé le traité de Versailles en 1919.",
+      "wikipedia": "Galerie des Glaces"
+    },
+    {
+      "id": "arts-litterature-c056",
+      "difficulty": 2,
+      "question": "Quel empereur a ordonné la construction de l'Arc de triomphe de Paris ?",
+      "answer": "Napoléon Ier",
+      "accept": [
+        "Napoléon",
+        "Napoléon Bonaparte",
+        "Bonaparte",
+        "Napoléon 1er",
+        "Napoleon"
+      ],
+      "choices": [
+        "Louis XIV",
+        "Napoléon III",
+        "Charlemagne"
+      ],
+      "explanation": "Il ne l'a jamais vu terminé : le monument a été achevé en 1836, quinze ans après sa mort.",
+      "wikipedia": "Arc de triomphe de l'Étoile"
+    },
+    {
+      "id": "arts-litterature-c057",
+      "difficulty": 2,
+      "question": "Qu'était le musée d'Orsay avant de devenir un musée ?",
+      "answer": "gare",
+      "accept": [
+        "une gare"
+      ],
+      "choices": [
+        "usine",
+        "hôpital",
+        "grand magasin"
+      ],
+      "explanation": "La grande horloge de la gare est toujours là, au-dessus des visiteurs.",
+      "wikipedia": "Musée d'Orsay"
+    },
+    {
+      "id": "arts-litterature-c058",
+      "difficulty": 1,
+      "question": "De quelle matière est faite la pyramide installée dans la cour du Louvre ?",
+      "answer": "verre",
+      "accept": [],
+      "choices": [
+        "marbre",
+        "pierre",
+        "plastique"
+      ],
+      "explanation": "Inaugurée en 1989, elle sert d'entrée principale au musée.",
+      "wikipedia": "Pyramide du Louvre"
+    },
+    {
+      "id": "arts-litterature-c059",
+      "difficulty": 1,
+      "question": "Sur quelle butte parisienne se dresse la basilique du Sacré-Cœur ?",
+      "answer": "Montmartre",
+      "accept": [
+        "butte Montmartre"
+      ],
+      "choices": [
+        "Montparnasse",
+        "Belleville",
+        "Chaillot"
+      ],
+      "explanation": "Sa pierre a la particularité de blanchir au contact de la pluie.",
+      "wikipedia": "Basilique du Sacré-Cœur de Montmartre"
+    },
+    {
+      "id": "arts-litterature-c060",
+      "difficulty": 2,
+      "question": "Quel château de la Loire, le plus grand de tous, a été bâti pour François Ier ?",
+      "answer": "Chambord",
+      "accept": [
+        "château de Chambord"
+      ],
+      "choices": [
+        "Chenonceau",
+        "Amboise",
+        "Blois"
+      ],
+      "explanation": "Son escalier à double hélice permet de monter et descendre sans jamais se croiser.",
+      "wikipedia": "Château de Chambord"
+    },
+    {
+      "id": "arts-litterature-c061",
+      "difficulty": 3,
+      "question": "Quel architecte a construit la Cité radieuse de Marseille ?",
+      "answer": "Le Corbusier",
+      "accept": [
+        "Corbusier"
+      ],
+      "choices": [
+        "Jean Nouvel",
+        "Gustave Eiffel",
+        "Baron Haussmann"
+      ],
+      "explanation": "Les Marseillais ont surnommé l'immeuble « la maison du fada ».",
+      "wikipedia": "Unité d'habitation de Marseille"
+    },
+    {
+      "id": "arts-litterature-c062",
+      "difficulty": 2,
+      "question": "Quel préfet a transformé Paris sous Napoléon III en perçant de grands boulevards ?",
+      "answer": "Haussmann",
+      "accept": [
+        "baron Haussmann"
+      ],
+      "choices": [
+        "Garnier",
+        "Eiffel",
+        "Vauban"
+      ],
+      "explanation": "Les immeubles « haussmanniens » donnent encore son visage à la capitale.",
+      "wikipedia": "Georges Eugène Haussmann"
+    },
+    {
+      "id": "arts-litterature-c063",
+      "difficulty": 2,
+      "question": "Quel architecte a donné son nom à l'Opéra de Paris inauguré en 1875 ?",
+      "answer": "Garnier",
+      "accept": [
+        "Charles Garnier"
+      ],
+      "choices": [
+        "Haussmann",
+        "Eiffel",
+        "Mansart"
+      ],
+      "explanation": "Le plafond de la salle a été repeint par Marc Chagall en 1964.",
+      "wikipedia": "Opéra Garnier"
+    },
+    {
+      "id": "arts-litterature-c064",
+      "difficulty": 2,
+      "question": "Quel monument de Bruxelles est formé de neuf grosses boules d'acier ?",
+      "answer": "Atomium",
+      "accept": [
+        "l'Atomium"
+      ],
+      "choices": [
+        "Manneken-Pis",
+        "Grand-Place",
+        "Berlaymont"
+      ],
+      "explanation": "Construit pour l'Exposition universelle de 1958, il représente un cristal de fer agrandi des milliards de fois.",
+      "wikipedia": "Atomium"
+    },
+    {
+      "id": "arts-litterature-c065",
+      "difficulty": 2,
+      "question": "Dans quelle capitale se trouve la statue de la Petite Sirène ?",
+      "answer": "Copenhague",
+      "accept": [],
+      "choices": [
+        "Stockholm",
+        "Oslo",
+        "Amsterdam"
+      ],
+      "explanation": "La statue rend hommage au conte d'Andersen et ne mesure que 1,25 mètre.",
+      "wikipedia": "La Petite Sirène (statue)"
+    },
+    {
+      "id": "arts-litterature-c066",
+      "difficulty": 2,
+      "question": "Dans quelle ville se trouve la cathédrale Saint-Basile, aux bulbes multicolores ?",
+      "answer": "Moscou",
+      "accept": [],
+      "choices": [
+        "Saint-Pétersbourg",
+        "Kiev",
+        "Istanbul"
+      ],
+      "explanation": "Elle se dresse sur la place Rouge, juste à côté du Kremlin.",
+      "wikipedia": "Cathédrale Saint-Basile-le-Bienheureux de Moscou"
+    },
+    {
+      "id": "arts-litterature-c067",
+      "difficulty": 1,
+      "question": "De quelle matière sont faites les statues du musée Grévin ?",
+      "answer": "cire",
+      "accept": [
+        "la cire"
+      ],
+      "choices": [
+        "plâtre",
+        "bronze",
+        "plastique"
+      ],
+      "explanation": "Le musée parisien a ouvert ses portes en 1882.",
+      "wikipedia": "Musée Grévin"
+    },
+    {
+      "id": "arts-litterature-c068",
+      "difficulty": 3,
+      "question": "Quel photographe a immortalisé « Le Baiser de l'hôtel de ville » ?",
+      "answer": "Doisneau",
+      "accept": [
+        "Robert Doisneau"
+      ],
+      "choices": [
+        "Cartier-Bresson",
+        "Yann Arthus-Bertrand",
+        "Man Ray"
+      ],
+      "explanation": "La scène n'était pas prise sur le vif : les deux amoureux posaient pour le photographe.",
+      "wikipedia": "Le Baiser de l'hôtel de ville"
+    },
+    {
+      "id": "arts-litterature-c069",
+      "difficulty": 2,
+      "question": "Quel photographe français est l'auteur de « La Terre vue du ciel » ?",
+      "answer": "Yann Arthus-Bertrand",
+      "accept": [
+        "Arthus-Bertrand",
+        "Arthus Bertrand"
+      ],
+      "choices": [
+        "Nicolas Hulot",
+        "Robert Doisneau",
+        "Jacques-Yves Cousteau"
+      ],
+      "explanation": "L'une de ses photos les plus connues montre un cœur dessiné par la nature en Nouvelle-Calédonie.",
+      "wikipedia": "Yann Arthus-Bertrand"
+    },
+    {
+      "id": "arts-litterature-c070",
+      "difficulty": 1,
+      "question": "Quelle marque est célèbre pour ses appareils photo à développement instantané ?",
+      "answer": "Polaroid",
+      "accept": [
+        "Polaroïd"
+      ],
+      "choices": [
+        "Kodak",
+        "Canon",
+        "Leica"
+      ],
+      "explanation": "La photo sortait de l'appareil et apparaissait sous les yeux en une minute environ.",
+      "wikipedia": "Polaroid"
+    },
+    {
+      "id": "arts-litterature-c071",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on un autoportrait pris avec son téléphone ?",
+      "answer": "selfie",
+      "accept": [],
+      "choices": [
+        "story",
+        "emoji",
+        "zoom"
+      ],
+      "explanation": "Au Québec, on préfère dire « égoportrait ».",
+      "wikipedia": "Selfie"
+    },
+    {
+      "id": "arts-litterature-c072",
+      "difficulty": 2,
+      "question": "Quelle invention doit-on au Français Nicéphore Niépce ?",
+      "answer": "photographie",
+      "accept": [
+        "la photographie",
+        "photo",
+        "la photo",
+        "appareil photo"
+      ],
+      "choices": [
+        "cinéma",
+        "téléphone",
+        "montgolfière"
+      ],
+      "explanation": "La plus ancienne photo conservée montre la vue depuis la fenêtre de sa maison, en Bourgogne.",
+      "wikipedia": "Nicéphore Niépce"
+    },
+    {
+      "id": "arts-litterature-c073",
+      "difficulty": 1,
+      "question": "Quelle créatrice française a lancé le parfum N° 5 et la petite robe noire ?",
+      "answer": "Coco Chanel",
+      "accept": [
+        "Chanel",
+        "Gabrielle Chanel"
+      ],
+      "choices": [
+        "Christian Dior",
+        "Sonia Rykiel",
+        "Jeanne Lanvin"
+      ],
+      "explanation": "Marilyn Monroe disait ne porter pour dormir que quelques gouttes de N° 5.",
+      "wikipedia": "Coco Chanel"
+    },
+    {
+      "id": "arts-litterature-c074",
+      "difficulty": 2,
+      "question": "Quel couturier français a fait de la marinière son emblème ?",
+      "answer": "Jean-Paul Gaultier",
+      "accept": [
+        "Gaultier",
+        "Jean Paul Gaultier"
+      ],
+      "choices": [
+        "Yves Saint Laurent",
+        "Karl Lagerfeld",
+        "Pierre Cardin"
+      ],
+      "explanation": "Il a aussi dessiné le célèbre corset à seins coniques de Madonna.",
+      "wikipedia": "Jean-Paul Gaultier"
+    },
+    {
+      "id": "arts-litterature-c075",
+      "difficulty": 2,
+      "question": "Quel couturier allemand au catogan blanc a dirigé la maison Chanel pendant plus de trente ans ?",
+      "answer": "Karl Lagerfeld",
+      "accept": [
+        "Lagerfeld"
+      ],
+      "choices": [
+        "Jean-Paul Gaultier",
+        "Hugo Boss",
+        "Yves Saint Laurent"
+      ],
+      "explanation": "Sa chatte Choupette était devenue une vraie vedette des réseaux sociaux.",
+      "wikipedia": "Karl Lagerfeld"
+    },
+    {
+      "id": "arts-litterature-c076",
+      "difficulty": 1,
+      "question": "De quelle couleur est la semelle des escarpins Louboutin ?",
+      "answer": "rouge",
+      "accept": [],
+      "choices": [
+        "noire",
+        "dorée",
+        "rose"
+      ],
+      "explanation": "L'idée lui serait venue en voyant son assistante se mettre du vernis à ongles.",
+      "wikipedia": "Christian Louboutin"
+    },
+    {
+      "id": "arts-litterature-c077",
+      "difficulty": 2,
+      "question": "Quelle maison de luxe française est célèbre pour ses carrés de soie et son sac Birkin ?",
+      "answer": "Hermès",
+      "accept": [
+        "Hermes"
+      ],
+      "choices": [
+        "Louis Vuitton",
+        "Chanel",
+        "Dior"
+      ],
+      "explanation": "À ses débuts, la maison fabriquait des harnais et des selles pour les chevaux.",
+      "wikipedia": "Hermès International"
+    },
+    {
+      "id": "arts-litterature-c078",
+      "difficulty": 1,
+      "question": "Quel animal sert de logo à la marque Lacoste ?",
+      "answer": "crocodile",
+      "accept": [
+        "croco",
+        "alligator"
+      ],
+      "choices": [
+        "lézard",
+        "caméléon",
+        "requin"
+      ],
+      "explanation": "« Le Crocodile » était le surnom du champion de tennis René Lacoste.",
+      "wikipedia": "Lacoste (entreprise)"
+    },
+    {
+      "id": "arts-litterature-c079",
+      "difficulty": 1,
+      "question": "Quel pantalon en toile bleue Levi Strauss a-t-il rendu célèbre ?",
+      "answer": "jean",
+      "accept": [
+        "jeans",
+        "blue-jean",
+        "blue jean"
+      ],
+      "choices": [
+        "salopette",
+        "bermuda",
+        "jogging"
+      ],
+      "explanation": "Le mot « jean » vient de la ville italienne de Gênes.",
+      "wikipedia": "Jeans"
+    },
+    {
+      "id": "arts-litterature-c080",
+      "difficulty": 2,
+      "question": "Quel vêtement très court la styliste Mary Quant a-t-elle popularisé dans les années 1960 ?",
+      "answer": "minijupe",
+      "accept": [
+        "mini-jupe",
+        "mini jupe"
+      ],
+      "choices": [
+        "bikini",
+        "short",
+        "débardeur"
+      ],
+      "explanation": "Elle l'aurait baptisée d'après sa voiture préférée, la Mini.",
+      "wikipedia": "Minijupe"
+    },
+    {
+      "id": "arts-litterature-c081",
+      "difficulty": 2,
+      "question": "Quelle ville italienne est considérée comme la capitale de la mode ?",
+      "answer": "Milan",
+      "accept": [
+        "Milano"
+      ],
+      "choices": [
+        "Rome",
+        "Florence",
+        "Turin"
+      ],
+      "explanation": "Prada, Armani et Versace y ont tous leur siège.",
+      "wikipedia": "Milan"
+    },
+    {
+      "id": "arts-litterature-c082",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la couture de luxe sur mesure, spécialité de Paris ?",
+      "answer": "haute couture",
+      "accept": [
+        "la haute couture"
+      ],
+      "choices": [
+        "prêt-à-porter",
+        "grande couture",
+        "couture royale"
+      ],
+      "explanation": "En France, l'appellation est protégée par la loi : seules quelques maisons y ont droit.",
+      "wikipedia": "Haute couture"
+    },
+    {
+      "id": "arts-litterature-c083",
+      "difficulty": 3,
+      "question": "Quel couturier a créé le premier smoking pour femme, en 1966 ?",
+      "answer": "Yves Saint Laurent",
+      "accept": [
+        "Saint Laurent",
+        "Saint-Laurent",
+        "YSL"
+      ],
+      "choices": [
+        "Christian Dior",
+        "Pierre Cardin",
+        "Karl Lagerfeld"
+      ],
+      "explanation": "Il avait pris la tête de la maison Dior à seulement 21 ans.",
+      "wikipedia": "Yves Saint Laurent"
+    },
+    {
+      "id": "arts-litterature-c084",
+      "difficulty": 1,
+      "question": "Comment s'appelle la longue robe traditionnelle japonaise ?",
+      "answer": "kimono",
+      "accept": [],
+      "choices": [
+        "sari",
+        "sarong",
+        "poncho"
+      ],
+      "explanation": "Le mot signifie simplement « chose que l'on porte ».",
+      "wikipedia": "Kimono"
+    },
+    {
+      "id": "arts-litterature-c085",
+      "difficulty": 1,
+      "question": "Quelle enseigne suédoise est célèbre pour ses meubles à monter soi-même ?",
+      "answer": "Ikea",
+      "accept": [
+        "IKEA"
+      ],
+      "choices": [
+        "H&M",
+        "Conforama",
+        "Volvo"
+      ],
+      "explanation": "Les deux premières lettres d'Ikea sont les initiales de son fondateur, Ingvar Kamprad.",
+      "wikipedia": "Ikea"
+    },
+    {
+      "id": "arts-litterature-c086",
+      "difficulty": 3,
+      "question": "Quel designer français est célèbre pour son presse-agrumes à trois longues pattes ?",
+      "answer": "Philippe Starck",
+      "accept": [
+        "Starck"
+      ],
+      "choices": [
+        "Jean Nouvel",
+        "Le Corbusier",
+        "Pierre Cardin"
+      ],
+      "explanation": "Il en aurait griffonné l'idée sur un set de table, dans une pizzeria.",
+      "wikipedia": "Juicy Salif"
+    },
+    {
+      "id": "arts-litterature-c087",
+      "difficulty": 3,
+      "question": "Quel peintre français est célèbre pour ses tableaux de danseuses de l'Opéra ?",
+      "answer": "Degas",
+      "accept": [
+        "Edgar Degas"
+      ],
+      "choices": [
+        "Renoir",
+        "Toulouse-Lautrec",
+        "Monet"
+      ],
+      "explanation": "Sa « Petite Danseuse de quatorze ans » porte un vrai tutu de tissu.",
+      "wikipedia": "Edgar Degas"
+    },
+    {
+      "id": "arts-litterature-c088",
+      "difficulty": 2,
+      "question": "Quel peintre a réalisé les célèbres affiches du Moulin Rouge ?",
+      "answer": "Toulouse-Lautrec",
+      "accept": [
+        "Toulouse Lautrec",
+        "Lautrec",
+        "Henri de Toulouse-Lautrec"
+      ],
+      "choices": [
+        "Mucha",
+        "Degas",
+        "Renoir"
+      ],
+      "explanation": "Né à Albi dans une famille noble, il ne mesurait qu'environ 1,52 mètre.",
+      "wikipedia": "Henri de Toulouse-Lautrec"
+    },
+    {
+      "id": "arts-litterature-c089",
+      "difficulty": 2,
+      "question": "Quel peintre français est parti vivre et peindre à Tahiti ?",
+      "answer": "Gauguin",
+      "accept": [
+        "Paul Gauguin"
+      ],
+      "choices": [
+        "Van Gogh",
+        "Cézanne",
+        "Matisse"
+      ],
+      "explanation": "Il est enterré aux îles Marquises, dans le même cimetière que Jacques Brel.",
+      "wikipedia": "Paul Gauguin"
+    },
+    {
+      "id": "arts-litterature-c090",
+      "difficulty": 2,
+      "question": "Quel peintre d'Aix-en-Provence a peint des dizaines de fois la montagne Sainte-Victoire ?",
+      "answer": "Cézanne",
+      "accept": [
+        "Cezanne",
+        "Paul Cézanne"
+      ],
+      "choices": [
+        "Van Gogh",
+        "Monet",
+        "Renoir"
+      ],
+      "explanation": "Il était l'ami d'enfance de l'écrivain Émile Zola.",
+      "wikipedia": "Paul Cézanne"
+    },
+    {
+      "id": "arts-litterature-c091",
+      "difficulty": 3,
+      "question": "Quel peintre a fait scandale avec « Le Déjeuner sur l'herbe » ?",
+      "answer": "Manet",
+      "accept": [
+        "Édouard Manet",
+        "Edouard Manet"
+      ],
+      "choices": [
+        "Monet",
+        "Renoir",
+        "Courbet"
+      ],
+      "explanation": "Le tableau montre une femme nue assise au milieu d'hommes en costume.",
+      "wikipedia": "Le Déjeuner sur l'herbe"
+    },
+    {
+      "id": "arts-litterature-c092",
+      "difficulty": 2,
+      "question": "Quel surnom, tiré de son métier, porte le peintre Henri Rousseau ?",
+      "answer": "le Douanier",
+      "accept": [
+        "Douanier",
+        "Douanier Rousseau",
+        "le Douanier Rousseau"
+      ],
+      "choices": [
+        "le Facteur",
+        "le Notaire",
+        "le Gendarme"
+      ],
+      "explanation": "Il a peint de luxuriantes jungles sans jamais avoir quitté la France.",
+      "wikipedia": "Henri Rousseau"
+    },
+    {
+      "id": "arts-litterature-c093",
+      "difficulty": 2,
+      "question": "Dans « La Naissance de Vénus » de Botticelli, sur quoi la déesse se tient-elle debout ?",
+      "answer": "coquillage",
+      "accept": [
+        "coquille",
+        "coquille Saint-Jacques",
+        "un coquillage"
+      ],
+      "choices": [
+        "dauphin",
+        "rocher",
+        "nuage"
+      ],
+      "explanation": "Le tableau est exposé à Florence, à la galerie des Offices.",
+      "wikipedia": "La Naissance de Vénus (Botticelli)"
+    },
+    {
+      "id": "arts-litterature-c094",
+      "difficulty": 2,
+      "question": "Quelle peintre mexicaine est célèbre pour ses autoportraits aux sourcils épais ?",
+      "answer": "Frida Kahlo",
+      "accept": [
+        "Kahlo"
+      ],
+      "choices": [
+        "Niki de Saint Phalle",
+        "Tamara de Lempicka",
+        "Camille Claudel"
+      ],
+      "explanation": "Gravement blessée dans un accident de bus à 18 ans, elle a commencé à peindre alitée.",
+      "wikipedia": "Frida Kahlo"
+    },
+    {
+      "id": "arts-litterature-c095",
+      "difficulty": 1,
+      "question": "De quel pays vient l'estampe « La Grande Vague de Kanagawa » ?",
+      "answer": "Japon",
+      "accept": [],
+      "choices": [
+        "Chine",
+        "Corée",
+        "Vietnam"
+      ],
+      "explanation": "Derrière la vague d'Hokusai, on aperçoit tout petit le mont Fuji.",
+      "wikipedia": "La Grande Vague de Kanagawa"
+    },
+    {
+      "id": "arts-litterature-c096",
+      "difficulty": 2,
+      "question": "Léonard, Michel-Ange, Raphaël : quel quatrième artiste donne son nom à une Tortue Ninja ?",
+      "answer": "Donatello",
+      "accept": [],
+      "choices": [
+        "Botticelli",
+        "Picasso",
+        "Le Caravage"
+      ],
+      "explanation": "Contrairement aux trois autres, le vrai Donatello était avant tout sculpteur.",
+      "wikipedia": "Tortues Ninja"
+    },
+    {
+      "id": "arts-litterature-c097",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on la soirée d'inauguration d'une exposition d'art ?",
+      "answer": "vernissage",
+      "accept": [
+        "le vernissage"
+      ],
+      "choices": [
+        "avant-première",
+        "générale",
+        "décrochage"
+      ],
+      "explanation": "Autrefois, les peintres passaient ce jour-là une dernière couche de vernis sur leurs toiles.",
+      "wikipedia": "Vernissage"
+    },
+    {
+      "id": "arts-litterature-c098",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on une personne fortunée qui soutient financièrement les artistes ?",
+      "answer": "mécène",
+      "accept": [
+        "mecene",
+        "un mécène"
+      ],
+      "choices": [
+        "antiquaire",
+        "galeriste",
+        "brocanteur"
+      ],
+      "explanation": "Le mot vient de Mécène, un riche Romain protecteur des poètes.",
+      "wikipedia": "Mécénat"
+    },
+    {
+      "id": "arts-litterature-c099",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on une œuvre peinte en trois panneaux ?",
+      "answer": "triptyque",
+      "accept": [
+        "tryptique",
+        "triptique"
+      ],
+      "choices": [
+        "trilogie",
+        "diptyque",
+        "trio"
+      ],
+      "explanation": "Les panneaux latéraux peuvent souvent se refermer sur celui du milieu, comme des volets.",
+      "wikipedia": "Triptyque"
+    },
+    {
+      "id": "arts-litterature-c100",
+      "difficulty": 3,
+      "question": "Comment appelle-t-on le bâtonnet de charbon de bois utilisé pour dessiner ?",
+      "answer": "fusain",
+      "accept": [],
+      "choices": [
+        "pastel",
+        "craie",
+        "mine"
+      ],
+      "explanation": "Le fusain est aussi le nom de l'arbuste dont on carbonise le bois.",
+      "wikipedia": "Fusain (dessin)"
+    },
+    {
+      "id": "arts-litterature-c101",
+      "difficulty": 1,
+      "question": "Quelle terre le potier façonne-t-il sur son tour ?",
+      "answer": "argile",
+      "accept": [
+        "glaise",
+        "terre glaise",
+        "l'argile"
+      ],
+      "choices": [
+        "plâtre",
+        "sable",
+        "ciment"
+      ],
+      "explanation": "Une fois cuite au four, l'argile devient de la terre cuite.",
+      "wikipedia": "Poterie"
+    },
+    {
+      "id": "arts-litterature-c102",
+      "difficulty": 2,
+      "question": "Pour quelle pierre blanche la ville italienne de Carrare est-elle célèbre ?",
+      "answer": "marbre",
+      "accept": [],
+      "choices": [
+        "granit",
+        "ardoise",
+        "calcaire"
+      ],
+      "explanation": "Michel-Ange venait y choisir lui-même ses blocs.",
+      "wikipedia": "Marbre de Carrare"
+    },
+    {
+      "id": "arts-litterature-c103",
+      "difficulty": 2,
+      "question": "À quelle déesse grecque le Parthénon d'Athènes était-il dédié ?",
+      "answer": "Athéna",
+      "accept": [
+        "Athena"
+      ],
+      "choices": [
+        "Aphrodite",
+        "Héra",
+        "Artémis"
+      ],
+      "explanation": "Le temple abritait une statue géante de la déesse, en or et en ivoire.",
+      "wikipedia": "Parthénon"
+    },
+    {
+      "id": "arts-litterature-c104",
+      "difficulty": 2,
+      "question": "Malgré son nom, quel est le plus vieux pont de Paris ?",
+      "answer": "Pont-Neuf",
+      "accept": [
+        "Pont Neuf",
+        "le Pont-Neuf"
+      ],
+      "choices": [
+        "pont des Arts",
+        "pont Alexandre-III",
+        "pont de l'Alma"
+      ],
+      "explanation": "Il a été achevé sous Henri IV, dont la statue à cheval trône au milieu du pont.",
+      "wikipedia": "Pont Neuf"
+    },
+    {
+      "id": "arts-litterature-c105",
+      "difficulty": 2,
+      "question": "Dans quel monument parisien reposent Victor Hugo, Voltaire et Marie Curie ?",
+      "answer": "Panthéon",
+      "accept": [
+        "le Panthéon"
+      ],
+      "choices": [
+        "Invalides",
+        "Notre-Dame",
+        "Père-Lachaise"
+      ],
+      "explanation": "Sur son fronton, on lit : « Aux grands hommes, la patrie reconnaissante ».",
+      "wikipedia": "Panthéon (Paris)"
+    },
+    {
+      "id": "arts-litterature-c106",
+      "difficulty": 2,
+      "question": "Quel métier exerçait Ferdinand Cheval, bâtisseur du « Palais idéal » ?",
+      "answer": "facteur",
+      "accept": [],
+      "choices": [
+        "maçon",
+        "douanier",
+        "berger"
+      ],
+      "explanation": "Il a ramassé des pierres pendant ses tournées et bâti seul son palais, en trente-trois ans.",
+      "wikipedia": "Palais idéal"
+    },
+    {
+      "id": "arts-litterature-c107",
+      "difficulty": 3,
+      "question": "Quel style artistique tout en courbes a donné les entrées du métro parisien vers 1900 ?",
+      "answer": "Art nouveau",
+      "accept": [
+        "l'Art nouveau"
+      ],
+      "choices": [
+        "Art déco",
+        "baroque",
+        "rococo"
+      ],
+      "explanation": "Ces entrées de métro ont été dessinées par l'architecte Hector Guimard.",
+      "wikipedia": "Art nouveau"
+    },
+    {
+      "id": "arts-litterature-c108",
+      "difficulty": 2,
+      "question": "Dans quel quartier d'affaires proche de Paris se dresse la Grande Arche ?",
+      "answer": "La Défense",
+      "accept": [
+        "Défense"
+      ],
+      "choices": [
+        "Bercy",
+        "Montparnasse",
+        "La Villette"
+      ],
+      "explanation": "Notre-Dame de Paris pourrait tenir tout entière sous l'Arche.",
+      "wikipedia": "Arche de la Défense"
+    },
+    {
+      "id": "arts-litterature-c109",
+      "difficulty": 1,
+      "question": "Dans quelle capitale se dresse la porte de Brandebourg ?",
+      "answer": "Berlin",
+      "accept": [],
+      "choices": [
+        "Vienne",
+        "Prague",
+        "Varsovie"
+      ],
+      "explanation": "Du temps du Mur, la porte se trouvait juste à la frontière entre Berlin-Est et Berlin-Ouest.",
+      "wikipedia": "Porte de Brandebourg"
+    },
+    {
+      "id": "arts-litterature-c110",
+      "difficulty": 1,
+      "question": "Quel couvre-chef rond et plat est un symbole de la France à l'étranger ?",
+      "answer": "béret",
+      "accept": [
+        "beret",
+        "béret basque"
+      ],
+      "choices": [
+        "casquette",
+        "képi",
+        "canotier"
+      ],
+      "explanation": "Bien qu'on le dise basque, le béret est né dans le Béarn voisin.",
+      "wikipedia": "Béret"
+    },
+    {
+      "id": "arts-litterature-c111",
+      "difficulty": 1,
+      "question": "Quelle partie du visage de « La Joconde » est célèbre pour son mystère ?",
+      "answer": "sourire",
+      "accept": [
+        "son sourire",
+        "le sourire",
+        "bouche"
+      ],
+      "choices": [
+        "regard",
+        "nez",
+        "front"
+      ],
+      "explanation": "Léonard de Vinci n'a jamais livré le tableau à son commanditaire : il l'a gardé jusqu'à sa mort.",
+      "wikipedia": "La Joconde"
+    },
+    {
+      "id": "arts-litterature-c112",
+      "difficulty": 1,
+      "question": "Quel peintre a donné son nom à un modèle de voiture Citroën ?",
+      "answer": "Picasso",
+      "accept": [
+        "Pablo Picasso"
+      ],
+      "choices": [
+        "Dalí",
+        "Monet",
+        "Renoir"
+      ],
+      "explanation": "La signature du peintre figurait sur la carrosserie de la Xsara Picasso.",
+      "wikipedia": "Citroën Xsara Picasso"
+    },
+    {
+      "id": "arts-litterature-c113",
+      "difficulty": 1,
+      "question": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?",
+      "answer": "rose",
+      "accept": [],
+      "choices": [
+        "orange",
+        "violet",
+        "mauve"
+      ],
+      "explanation": "Le mot vient tout simplement de la fleur.",
+      "wikipedia": "Rose (couleur)"
+    },
+    {
+      "id": "arts-litterature-c114",
+      "difficulty": 1,
+      "question": "Avec quel outil garni de poils l'artiste peintre étale-t-il ses couleurs ?",
+      "answer": "pinceau",
+      "accept": [
+        "pinceaux",
+        "un pinceau"
+      ],
+      "choices": [
+        "plume",
+        "burin",
+        "fusain"
+      ],
+      "explanation": "Les pinceaux les plus fins sont en poils de martre.",
+      "wikipedia": "Pinceau"
+    },
+    {
+      "id": "arts-litterature-c115",
+      "difficulty": 1,
+      "question": "Dans quelle ville américaine se dresse la statue de la Liberté ?",
+      "answer": "New York",
+      "accept": [
+        "New-York"
+      ],
+      "choices": [
+        "Washington",
+        "Boston",
+        "Los Angeles"
+      ],
+      "explanation": "Elle a traversé l'Atlantique en pièces détachées, rangées dans des caisses.",
+      "wikipedia": "Statue de la Liberté"
+    },
+    {
+      "id": "arts-litterature-c116",
+      "difficulty": 1,
+      "question": "Dans quel édifice religieux trouve-t-on un minaret ?",
+      "answer": "mosquée",
+      "accept": [
+        "une mosquée",
+        "mosquee"
+      ],
+      "choices": [
+        "synagogue",
+        "cathédrale",
+        "temple"
+      ],
+      "explanation": "C'est du haut du minaret qu'est lancé l'appel à la prière.",
+      "wikipedia": "Minaret"
+    },
+    {
+      "id": "arts-litterature-c117",
+      "difficulty": 1,
+      "question": "Comment appelle-t-on la tour d'une église qui abrite les cloches ?",
+      "answer": "clocher",
+      "accept": [
+        "le clocher"
+      ],
+      "choices": [
+        "donjon",
+        "beffroi",
+        "minaret"
+      ],
+      "explanation": "Un coq trône souvent à son sommet : il sert de girouette.",
+      "wikipedia": "Clocher"
+    }
+  ]
+}

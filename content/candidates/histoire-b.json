@@ -1,0 +1,2547 @@
+{
+  "category": "histoire",
+  "questions": [
+    {
+      "id": "histoire-b001",
+      "difficulty": 1,
+      "question": "Quel nom porte la période de renouveau des arts née en Italie au XVe siècle ?",
+      "answer": "Renaissance",
+      "accept": [],
+      "choices": [
+        "Moyen Âge",
+        "Belle Époque",
+        "Antiquité"
+      ],
+      "explanation": "Le mot dit tout : les artistes voulaient faire « renaître » la beauté de l'Antiquité grecque et romaine.",
+      "wikipedia": "Renaissance"
+    },
+    {
+      "id": "histoire-b002",
+      "difficulty": 1,
+      "question": "Quel génie italien de la Renaissance a dessiné des machines volantes ?",
+      "answer": "Léonard de Vinci",
+      "accept": [
+        "Vinci",
+        "Léonard",
+        "Leonardo da Vinci"
+      ],
+      "choices": [
+        "Michel-Ange",
+        "Galilée",
+        "Raphaël"
+      ],
+      "explanation": "Gaucher, il rédigeait ses carnets de droite à gauche : il faut un miroir pour les lire facilement.",
+      "wikipedia": "Léonard de Vinci"
+    },
+    {
+      "id": "histoire-b003",
+      "difficulty": 2,
+      "question": "Quel roi a invité Léonard de Vinci à venir finir sa vie en France ?",
+      "answer": "François Ier",
+      "accept": [
+        "François 1er",
+        "François I",
+        "François premier"
+      ],
+      "choices": [
+        "Louis XIV",
+        "Henri IV",
+        "Charles VIII"
+      ],
+      "explanation": "Léonard est arrivé à Amboise avec La Joconde dans ses bagages : voilà pourquoi elle est aujourd'hui au Louvre.",
+      "wikipedia": "François Ier (roi de France)"
+    },
+    {
+      "id": "histoire-b004",
+      "difficulty": 2,
+      "question": "Quelle bataille François Ier a-t-il remportée en 1515 ?",
+      "answer": "Marignan",
+      "accept": [
+        "bataille de Marignan"
+      ],
+      "choices": [
+        "Pavie",
+        "Azincourt",
+        "Austerlitz"
+      ],
+      "explanation": "Marignan se trouve en Italie, tout près de Milan, et la victoire tombe la première année du règne.",
+      "wikipedia": "Bataille de Marignan"
+    },
+    {
+      "id": "histoire-b005",
+      "difficulty": 2,
+      "question": "Quel animal, réputé vivre dans le feu, était l'emblème de François Ier ?",
+      "answer": "salamandre",
+      "accept": [],
+      "choices": [
+        "dragon",
+        "phénix",
+        "lion"
+      ],
+      "explanation": "On la retrouve sculptée des centaines de fois sur les murs et les plafonds du château de Chambord.",
+      "wikipedia": "Salamandre (emblème)"
+    },
+    {
+      "id": "histoire-b006",
+      "difficulty": 2,
+      "question": "Quel peintre italien a décoré le plafond de la chapelle Sixtine ?",
+      "answer": "Michel-Ange",
+      "accept": [
+        "Michelangelo"
+      ],
+      "choices": [
+        "Léonard de Vinci",
+        "Raphaël",
+        "Botticelli"
+      ],
+      "explanation": "Il se considérait comme sculpteur et a passé quatre ans à peindre ce plafond, la tête renversée en arrière.",
+      "wikipedia": "Plafond de la chapelle Sixtine"
+    },
+    {
+      "id": "histoire-b007",
+      "difficulty": 2,
+      "question": "Dans quelle ville italienne la famille Médicis régnait-elle ?",
+      "answer": "Florence",
+      "accept": [],
+      "choices": [
+        "Venise",
+        "Rome",
+        "Milan"
+      ],
+      "explanation": "Ces banquiers ont donné à la France deux reines : Catherine et Marie de Médicis.",
+      "wikipedia": "Maison de Médicis"
+    },
+    {
+      "id": "histoire-b008",
+      "difficulty": 1,
+      "question": "De quel pays viennent les gardes qui protègent le pape depuis 1506 ?",
+      "answer": "Suisse",
+      "accept": [],
+      "choices": [
+        "Italie",
+        "Autriche",
+        "Allemagne"
+      ],
+      "explanation": "Pour être garde suisse, il faut être suisse, catholique, célibataire et mesurer au moins 1,74 mètre.",
+      "wikipedia": "Garde suisse pontificale"
+    },
+    {
+      "id": "histoire-b009",
+      "difficulty": 2,
+      "question": "Pour quel pays naviguait Christophe Colomb quand il a atteint l'Amérique ?",
+      "answer": "Espagne",
+      "accept": [],
+      "choices": [
+        "Portugal",
+        "Italie",
+        "Angleterre"
+      ],
+      "explanation": "Né à Gênes, en Italie, il a été financé par la reine Isabelle de Castille après un refus du Portugal.",
+      "wikipedia": "Christophe Colomb"
+    },
+    {
+      "id": "histoire-b010",
+      "difficulty": 2,
+      "question": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+      "answer": "1492",
+      "accept": [],
+      "choices": [
+        "1515",
+        "1498",
+        "1453"
+      ],
+      "explanation": "Persuadé d'être arrivé aux Indes, il a appelé les habitants des « Indiens » : le nom leur est resté.",
+      "wikipedia": "Christophe Colomb"
+    },
+    {
+      "id": "histoire-b011",
+      "difficulty": 1,
+      "question": "Quel continent porte le prénom du navigateur Amerigo Vespucci ?",
+      "answer": "Amérique",
+      "accept": [],
+      "choices": [
+        "Afrique",
+        "Asie",
+        "Océanie"
+      ],
+      "explanation": "Le nom a été écrit pour la première fois sur une carte en 1507, à Saint-Dié, dans les Vosges.",
+      "wikipedia": "Amerigo Vespucci"
+    },
+    {
+      "id": "histoire-b012",
+      "difficulty": 1,
+      "question": "Quel navigateur portugais a donné son nom à un détroit d'Amérique du Sud ?",
+      "answer": "Magellan",
+      "accept": [
+        "Fernand de Magellan"
+      ],
+      "choices": [
+        "Vasco de Gama",
+        "Christophe Colomb",
+        "James Cook"
+      ],
+      "explanation": "Il n'a jamais bouclé son tour du monde : il a été tué aux Philippines, et son équipage a fini sans lui.",
+      "wikipedia": "Fernand de Magellan"
+    },
+    {
+      "id": "histoire-b013",
+      "difficulty": 2,
+      "question": "Quel navigateur portugais a rejoint l'Inde en contournant l'Afrique ?",
+      "answer": "Vasco de Gama",
+      "accept": [
+        "de Gama",
+        "Gama"
+      ],
+      "choices": [
+        "Magellan",
+        "Christophe Colomb",
+        "Marco Polo"
+      ],
+      "explanation": "Son voyage de 1498 a ouvert la route des épices, qui a fait la fortune de Lisbonne.",
+      "wikipedia": "Vasco de Gama"
+    },
+    {
+      "id": "histoire-b014",
+      "difficulty": 2,
+      "question": "Quel navigateur français a exploré le Canada pour François Ier ?",
+      "answer": "Jacques Cartier",
+      "accept": [
+        "Cartier"
+      ],
+      "choices": [
+        "Samuel de Champlain",
+        "La Pérouse",
+        "Surcouf"
+      ],
+      "explanation": "Ce marin de Saint-Malo a cru rapporter de l'or et des diamants : ce n'était que de la pyrite et du quartz.",
+      "wikipedia": "Jacques Cartier"
+    },
+    {
+      "id": "histoire-b015",
+      "difficulty": 2,
+      "question": "Quel peuple du Mexique a été vaincu par le conquistador Hernán Cortés ?",
+      "answer": "Aztèques",
+      "accept": [
+        "Aztèque",
+        "les Aztèques"
+      ],
+      "choices": [
+        "Incas",
+        "Mayas",
+        "Apaches"
+      ],
+      "explanation": "Leur capitale, bâtie sur un lac, se trouvait à l'emplacement de l'actuelle ville de Mexico.",
+      "wikipedia": "Aztèques"
+    },
+    {
+      "id": "histoire-b016",
+      "difficulty": 2,
+      "question": "Quelle civilisation a construit la cité du Machu Picchu ?",
+      "answer": "Incas",
+      "accept": [
+        "Inca",
+        "les Incas"
+      ],
+      "choices": [
+        "Aztèques",
+        "Mayas",
+        "Olmèques"
+      ],
+      "explanation": "Perchée à plus de 2 000 mètres, la cité est restée ignorée du monde jusqu'en 1911.",
+      "wikipedia": "Machu Picchu"
+    },
+    {
+      "id": "histoire-b017",
+      "difficulty": 2,
+      "question": "Quel pays européen a colonisé le Brésil ?",
+      "answer": "Portugal",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "France",
+        "Pays-Bas"
+      ],
+      "explanation": "C'est pourquoi le Brésil est le seul pays d'Amérique où l'on parle portugais.",
+      "wikipedia": "Brésil"
+    },
+    {
+      "id": "histoire-b018",
+      "difficulty": 1,
+      "question": "Quel inventeur allemand a mis au point l'imprimerie vers 1450 ?",
+      "answer": "Gutenberg",
+      "accept": [
+        "Johannes Gutenberg"
+      ],
+      "choices": [
+        "Luther",
+        "Diesel",
+        "Copernic"
+      ],
+      "explanation": "Orfèvre de métier, il a eu l'idée de fondre de petits caractères en métal réutilisables.",
+      "wikipedia": "Johannes Gutenberg"
+    },
+    {
+      "id": "histoire-b019",
+      "difficulty": 2,
+      "question": "Quel livre Gutenberg a-t-il choisi d'imprimer en premier ?",
+      "answer": "Bible",
+      "accept": [
+        "la Bible"
+      ],
+      "choices": [
+        "Coran",
+        "dictionnaire",
+        "Odyssée"
+      ],
+      "explanation": "Il en reste une cinquantaine d'exemplaires dans le monde, qui valent chacun une fortune.",
+      "wikipedia": "Bible de Gutenberg"
+    },
+    {
+      "id": "histoire-b020",
+      "difficulty": 2,
+      "question": "Quel moine allemand est à l'origine de la Réforme protestante ?",
+      "answer": "Luther",
+      "accept": [
+        "Martin Luther"
+      ],
+      "choices": [
+        "Calvin",
+        "Gutenberg",
+        "Érasme"
+      ],
+      "explanation": "En 1517, il dénonce dans 95 thèses la vente des indulgences, qui permettait d'acheter le pardon de ses péchés.",
+      "wikipedia": "Martin Luther"
+    },
+    {
+      "id": "histoire-b021",
+      "difficulty": 3,
+      "question": "Quel astronome polonais a affirmé le premier que la Terre tourne autour du Soleil ?",
+      "answer": "Copernic",
+      "accept": [
+        "Nicolas Copernic"
+      ],
+      "choices": [
+        "Galilée",
+        "Kepler",
+        "Newton"
+      ],
+      "explanation": "Prudent, il n'a laissé publier son livre que l'année de sa mort, en 1543.",
+      "wikipedia": "Nicolas Copernic"
+    },
+    {
+      "id": "histoire-b022",
+      "difficulty": 2,
+      "question": "Quel savant italien a été condamné pour avoir soutenu que la Terre tourne ?",
+      "answer": "Galilée",
+      "accept": [
+        "Galileo Galilei",
+        "Galileo"
+      ],
+      "choices": [
+        "Copernic",
+        "Léonard de Vinci",
+        "Newton"
+      ],
+      "explanation": "On lui prête la phrase « Et pourtant, elle tourne ! », qu'il aurait murmurée après avoir dû se renier.",
+      "wikipedia": "Galilée (savant)"
+    },
+    {
+      "id": "histoire-b023",
+      "difficulty": 1,
+      "question": "Quel fruit aurait inspiré à Newton sa théorie de la gravitation en tombant ?",
+      "answer": "pomme",
+      "accept": [],
+      "choices": [
+        "poire",
+        "noix",
+        "orange"
+      ],
+      "explanation": "Newton racontait lui-même l'histoire, mais rien ne dit que la pomme lui soit tombée sur la tête.",
+      "wikipedia": "Isaac Newton"
+    },
+    {
+      "id": "histoire-b024",
+      "difficulty": 2,
+      "question": "Quel massacre de protestants a eu lieu à Paris en août 1572 ?",
+      "answer": "Saint-Barthélemy",
+      "accept": [
+        "massacre de la Saint-Barthélemy",
+        "la Saint-Barthélemy"
+      ],
+      "choices": [
+        "Saint-Valentin",
+        "Saint-Sylvestre",
+        "Saint-Nicolas"
+      ],
+      "explanation": "Il a éclaté quelques jours après un mariage censé réconcilier catholiques et protestants : celui du futur Henri IV.",
+      "wikipedia": "Massacre de la Saint-Barthélemy"
+    },
+    {
+      "id": "histoire-b025",
+      "difficulty": 2,
+      "question": "Quel roi d'Angleterre a eu six épouses ?",
+      "answer": "Henri VIII",
+      "accept": [
+        "Henri 8",
+        "Henry VIII"
+      ],
+      "choices": [
+        "Henri IV",
+        "Richard III",
+        "Charles Ier"
+      ],
+      "explanation": "Deux de ses six femmes ont fini décapitées, et il a rompu avec le pape pour pouvoir divorcer.",
+      "wikipedia": "Henri VIII"
+    },
+    {
+      "id": "histoire-b026",
+      "difficulty": 3,
+      "question": "Quelle reine d'Écosse a été décapitée sur ordre de sa cousine Élisabeth Ire ?",
+      "answer": "Marie Stuart",
+      "accept": [
+        "Stuart",
+        "Marie Ire d'Écosse"
+      ],
+      "choices": [
+        "Anne Boleyn",
+        "Marie Tudor",
+        "Victoria"
+      ],
+      "explanation": "Elle a aussi été reine de France pendant un an et demi, comme épouse du jeune François II.",
+      "wikipedia": "Marie Stuart"
+    },
+    {
+      "id": "histoire-b027",
+      "difficulty": 3,
+      "question": "Quel nom portait la flotte espagnole lancée contre l'Angleterre en 1588 ?",
+      "answer": "Invincible Armada",
+      "accept": [
+        "Armada",
+        "l'Invincible Armada"
+      ],
+      "choices": [
+        "Grande Armée",
+        "Royal Navy",
+        "Sainte Ligue"
+      ],
+      "explanation": "Elle portait mal son nom : les navires anglais et les tempêtes en ont détruit une grande partie.",
+      "wikipedia": "Invincible Armada"
+    },
+    {
+      "id": "histoire-b028",
+      "difficulty": 2,
+      "question": "Quel roi de France a signé l'édit de Nantes ?",
+      "answer": "Henri IV",
+      "accept": [
+        "Henri 4",
+        "Henri de Navarre"
+      ],
+      "choices": [
+        "Louis XIV",
+        "François Ier",
+        "Louis XIII"
+      ],
+      "explanation": "Cet édit de 1598 autorisait le culte protestant ; Louis XIV, son petit-fils, l'a supprimé en 1685.",
+      "wikipedia": "Édit de Nantes"
+    },
+    {
+      "id": "histoire-b029",
+      "difficulty": 2,
+      "question": "Qui a assassiné Henri IV d'un coup de couteau en 1610 ?",
+      "answer": "Ravaillac",
+      "accept": [
+        "François Ravaillac"
+      ],
+      "choices": [
+        "Robespierre",
+        "Cartouche",
+        "Mandrin"
+      ],
+      "explanation": "Il a profité d'un embouteillage dans une rue étroite de Paris pour sauter sur le carrosse du roi.",
+      "wikipedia": "François Ravaillac"
+    },
+    {
+      "id": "histoire-b030",
+      "difficulty": 2,
+      "question": "Quel plat Henri IV voulait-il voir chaque dimanche sur la table des paysans ?",
+      "answer": "poule au pot",
+      "accept": [
+        "poule"
+      ],
+      "choices": [
+        "pot-au-feu",
+        "cassoulet",
+        "bœuf bourguignon"
+      ],
+      "explanation": "La formule a fait de lui le roi préféré des Français, surnommé « le bon roi Henri ».",
+      "wikipedia": "Poule au pot"
+    },
+    {
+      "id": "histoire-b031",
+      "difficulty": 2,
+      "question": "Quelle plante Jean Nicot a-t-il fait connaître en France ?",
+      "answer": "tabac",
+      "accept": [],
+      "choices": [
+        "café",
+        "thé",
+        "cacao"
+      ],
+      "explanation": "Il l'a envoyée à la reine Catherine de Médicis pour soigner ses migraines, et il a donné son nom à la nicotine.",
+      "wikipedia": "Jean Nicot"
+    },
+    {
+      "id": "histoire-b032",
+      "difficulty": 2,
+      "question": "Quel cardinal était le principal ministre de Louis XIII ?",
+      "answer": "Richelieu",
+      "accept": [
+        "cardinal de Richelieu"
+      ],
+      "choices": [
+        "Mazarin",
+        "Colbert",
+        "Fouquet"
+      ],
+      "explanation": "Alexandre Dumas en a fait le redoutable adversaire des Trois Mousquetaires.",
+      "wikipedia": "Armand Jean du Plessis de Richelieu"
+    },
+    {
+      "id": "histoire-b033",
+      "difficulty": 2,
+      "question": "Quelle institution chargée de veiller sur la langue française Richelieu a-t-il fondée ?",
+      "answer": "Académie française",
+      "accept": [
+        "Académie"
+      ],
+      "choices": [
+        "Comédie-Française",
+        "Sorbonne",
+        "Collège de France"
+      ],
+      "explanation": "Ses quarante membres sont surnommés les Immortels et portent un habit vert.",
+      "wikipedia": "Académie française"
+    },
+    {
+      "id": "histoire-b034",
+      "difficulty": 1,
+      "question": "Dans quel corps de soldats du roi servait le vrai d'Artagnan ?",
+      "answer": "mousquetaires",
+      "accept": [
+        "mousquetaire",
+        "mousquetaires du roi"
+      ],
+      "choices": [
+        "hussards",
+        "dragons",
+        "grenadiers"
+      ],
+      "explanation": "D'Artagnan a vraiment existé : ce Gascon est mort au combat en 1673, devant la ville de Maastricht.",
+      "wikipedia": "Charles de Batz de Castelmore d'Artagnan"
+    },
+    {
+      "id": "histoire-b035",
+      "difficulty": 1,
+      "question": "Quel roi de France était surnommé le Roi-Soleil ?",
+      "answer": "Louis XIV",
+      "accept": [
+        "Louis 14",
+        "Louis quatorze"
+      ],
+      "choices": [
+        "Louis XVI",
+        "Louis XV",
+        "Louis XIII"
+      ],
+      "explanation": "Devenu roi à quatre ans, il a régné 72 ans : c'est le plus long règne de l'histoire de France.",
+      "wikipedia": "Louis XIV"
+    },
+    {
+      "id": "histoire-b036",
+      "difficulty": 1,
+      "question": "Quel château Louis XIV a-t-il fait construire pour y installer sa cour ?",
+      "answer": "Versailles",
+      "accept": [
+        "château de Versailles"
+      ],
+      "choices": [
+        "Chambord",
+        "Fontainebleau",
+        "Chenonceau"
+      ],
+      "explanation": "Au départ, ce n'était qu'un petit pavillon de chasse construit par son père, Louis XIII.",
+      "wikipedia": "Château de Versailles"
+    },
+    {
+      "id": "histoire-b037",
+      "difficulty": 1,
+      "question": "Comment s'appelle la grande galerie de Versailles ornée de 357 miroirs ?",
+      "answer": "galerie des Glaces",
+      "accept": [
+        "Glaces"
+      ],
+      "choices": [
+        "galerie des Batailles",
+        "galerie d'Apollon",
+        "galerie des Rois"
+      ],
+      "explanation": "C'est là qu'a été signé en 1919 le traité de paix mettant fin à la Première Guerre mondiale.",
+      "wikipedia": "Galerie des Glaces"
+    },
+    {
+      "id": "histoire-b038",
+      "difficulty": 2,
+      "question": "Quel jardinier a dessiné les jardins du château de Versailles ?",
+      "answer": "Le Nôtre",
+      "accept": [
+        "André Le Nôtre",
+        "Lenôtre",
+        "Le Notre"
+      ],
+      "choices": [
+        "Le Vau",
+        "Mansart",
+        "La Quintinie"
+      ],
+      "explanation": "Louis XIV l'appréciait tant qu'il l'autorisait, dit-on, à l'embrasser.",
+      "wikipedia": "André Le Nôtre"
+    },
+    {
+      "id": "histoire-b039",
+      "difficulty": 1,
+      "question": "Quel auteur de comédies faisait rire Louis XIV avec ses pièces ?",
+      "answer": "Molière",
+      "accept": [
+        "Jean-Baptiste Poquelin"
+      ],
+      "choices": [
+        "Racine",
+        "Corneille",
+        "La Fontaine"
+      ],
+      "explanation": "Il est mort en 1673, quelques heures après avoir joué sur scène Le Malade imaginaire.",
+      "wikipedia": "Molière"
+    },
+    {
+      "id": "histoire-b040",
+      "difficulty": 2,
+      "question": "Quel prisonnier mystérieux de Louis XIV cachait toujours son visage ?",
+      "answer": "Masque de fer",
+      "accept": [
+        "homme au masque de fer",
+        "l'homme au masque de fer"
+      ],
+      "choices": [
+        "comte de Monte-Cristo",
+        "Fantômas",
+        "Quasimodo"
+      ],
+      "explanation": "Son masque était en réalité en velours noir, et personne ne sait avec certitude qui il était.",
+      "wikipedia": "Homme au masque de fer"
+    },
+    {
+      "id": "histoire-b041",
+      "difficulty": 1,
+      "question": "Quel vin pétillant le moine Dom Pérignon aurait-il mis au point ?",
+      "answer": "champagne",
+      "accept": [],
+      "choices": [
+        "crémant",
+        "clairette",
+        "mousseux"
+      ],
+      "explanation": "Dom Pérignon était l'exact contemporain de Louis XIV : ils sont nés et morts les mêmes années.",
+      "wikipedia": "Dom Pérignon"
+    },
+    {
+      "id": "histoire-b042",
+      "difficulty": 2,
+      "question": "Quelle machine Blaise Pascal a-t-il inventée à dix-neuf ans ?",
+      "answer": "machine à calculer",
+      "accept": [
+        "calculatrice",
+        "pascaline",
+        "machine à calcul"
+      ],
+      "choices": [
+        "machine à écrire",
+        "horloge",
+        "thermomètre"
+      ],
+      "explanation": "Il voulait soulager son père, chargé de calculer les impôts de la Normandie.",
+      "wikipedia": "Pascaline"
+    },
+    {
+      "id": "histoire-b043",
+      "difficulty": 2,
+      "question": "Quelle fleur a provoqué une folie spéculative en Hollande au XVIIe siècle ?",
+      "answer": "tulipe",
+      "accept": [
+        "tulipes"
+      ],
+      "choices": [
+        "rose",
+        "jacinthe",
+        "orchidée"
+      ],
+      "explanation": "Au plus fort de la fièvre, un seul bulbe pouvait se vendre le prix d'une maison.",
+      "wikipedia": "Tulipomanie"
+    },
+    {
+      "id": "histoire-b044",
+      "difficulty": 2,
+      "question": "Quel oiseau de l'île Maurice, incapable de voler, a disparu au XVIIe siècle ?",
+      "answer": "dodo",
+      "accept": [
+        "dronte"
+      ],
+      "choices": [
+        "kiwi",
+        "pingouin",
+        "émeu"
+      ],
+      "explanation": "Il ne craignait pas l'homme, ce qui en faisait un gibier facile pour les marins.",
+      "wikipedia": "Dodo (oiseau)"
+    },
+    {
+      "id": "histoire-b045",
+      "difficulty": 1,
+      "question": "Dans quel pays un empereur a-t-il fait bâtir le Taj Mahal pour son épouse ?",
+      "answer": "Inde",
+      "accept": [],
+      "choices": [
+        "Pakistan",
+        "Iran",
+        "Turquie"
+      ],
+      "explanation": "Ce palais de marbre blanc est en réalité un tombeau, élevé par amour pour une épouse morte en couches.",
+      "wikipedia": "Taj Mahal"
+    },
+    {
+      "id": "histoire-b046",
+      "difficulty": 2,
+      "question": "Quelle ville américaine s'appelait à l'origine La Nouvelle-Amsterdam ?",
+      "answer": "New York",
+      "accept": [
+        "New-York"
+      ],
+      "choices": [
+        "Boston",
+        "Philadelphie",
+        "Chicago"
+      ],
+      "explanation": "Fondée par des Hollandais, elle a été rebaptisée par les Anglais en 1664 en l'honneur du duc d'York.",
+      "wikipedia": "La Nouvelle-Amsterdam"
+    },
+    {
+      "id": "histoire-b047",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on un marin autorisé par son roi à attaquer les navires ennemis ?",
+      "answer": "corsaire",
+      "accept": [],
+      "choices": [
+        "pirate",
+        "flibustier",
+        "boucanier"
+      ],
+      "explanation": "La différence est de taille : capturé, un corsaire était prisonnier de guerre, alors qu'un pirate était pendu.",
+      "wikipedia": "Corsaire"
+    },
+    {
+      "id": "histoire-b048",
+      "difficulty": 3,
+      "question": "De quelle ville bretonne le corsaire Surcouf était-il originaire ?",
+      "answer": "Saint-Malo",
+      "accept": [
+        "Saint Malo"
+      ],
+      "choices": [
+        "Brest",
+        "Lorient",
+        "Concarneau"
+      ],
+      "explanation": "Surnommée la cité corsaire, la ville lui a élevé une statue qui pointe le doigt vers le large.",
+      "wikipedia": "Robert Surcouf"
+    },
+    {
+      "id": "histoire-b049",
+      "difficulty": 2,
+      "question": "Quel tsar a fondé la ville de Saint-Pétersbourg ?",
+      "answer": "Pierre le Grand",
+      "accept": [
+        "Pierre Ier",
+        "Pierre 1er"
+      ],
+      "choices": [
+        "Ivan le Terrible",
+        "Nicolas II",
+        "Alexandre Ier"
+      ],
+      "explanation": "Ce géant de plus de deux mètres voulait une capitale tournée vers l'Europe.",
+      "wikipedia": "Pierre Ier le Grand"
+    },
+    {
+      "id": "histoire-b050",
+      "difficulty": 1,
+      "question": "Quel titre portaient les empereurs de Russie ?",
+      "answer": "tsar",
+      "accept": [
+        "tzar",
+        "czar"
+      ],
+      "choices": [
+        "kaiser",
+        "sultan",
+        "khan"
+      ],
+      "explanation": "Le mot vient de « César », tout comme le mot allemand « kaiser ».",
+      "wikipedia": "Tsar"
+    },
+    {
+      "id": "histoire-b051",
+      "difficulty": 2,
+      "question": "Quel titre portait le souverain de l'Empire ottoman ?",
+      "answer": "sultan",
+      "accept": [],
+      "choices": [
+        "pacha",
+        "émir",
+        "tsar"
+      ],
+      "explanation": "Le plus célèbre d'entre eux, Soliman le Magnifique, a régné à l'époque de François Ier.",
+      "wikipedia": "Empire ottoman"
+    },
+    {
+      "id": "histoire-b052",
+      "difficulty": 2,
+      "question": "Quel roi a succédé à Louis XIV sur le trône de France ?",
+      "answer": "Louis XV",
+      "accept": [
+        "Louis 15",
+        "Louis quinze"
+      ],
+      "choices": [
+        "Louis XVI",
+        "Louis XIII",
+        "Louis XVIII"
+      ],
+      "explanation": "Ce n'était ni son fils ni son petit-fils, mais son arrière-petit-fils, âgé de cinq ans.",
+      "wikipedia": "Louis XV"
+    },
+    {
+      "id": "histoire-b053",
+      "difficulty": 3,
+      "question": "Quelle marquise fut la célèbre favorite de Louis XV ?",
+      "answer": "Pompadour",
+      "accept": [
+        "marquise de Pompadour",
+        "madame de Pompadour"
+      ],
+      "choices": [
+        "Montespan",
+        "Maintenon",
+        "Sévigné"
+      ],
+      "explanation": "Elle était née Jeanne-Antoinette Poisson, un nom dont ses ennemis se moquaient volontiers.",
+      "wikipedia": "Madame de Pompadour"
+    },
+    {
+      "id": "histoire-b054",
+      "difficulty": 2,
+      "question": "Quelle région de France fut terrorisée par une mystérieuse Bête sous Louis XV ?",
+      "answer": "Gévaudan",
+      "accept": [
+        "le Gévaudan"
+      ],
+      "choices": [
+        "Périgord",
+        "Berry",
+        "Sologne"
+      ],
+      "explanation": "La Bête aurait fait une centaine de victimes dans ce pays qui correspond à peu près à la Lozère.",
+      "wikipedia": "Bête du Gévaudan"
+    },
+    {
+      "id": "histoire-b055",
+      "difficulty": 2,
+      "question": "Quel nom donne-t-on au XVIIIe siècle, celui de Voltaire et de Rousseau ?",
+      "answer": "siècle des Lumières",
+      "accept": [
+        "Lumières",
+        "les Lumières"
+      ],
+      "choices": [
+        "Grand Siècle",
+        "Belle Époque",
+        "Renaissance"
+      ],
+      "explanation": "Les Lumières, ce sont celles de la raison et du savoir, censées chasser l'ignorance.",
+      "wikipedia": "Lumières (philosophie)"
+    },
+    {
+      "id": "histoire-b056",
+      "difficulty": 3,
+      "question": "Quel énorme ouvrage rassemblant tous les savoirs Diderot a-t-il dirigé ?",
+      "answer": "Encyclopédie",
+      "accept": [
+        "l'Encyclopédie"
+      ],
+      "choices": [
+        "Petit Larousse",
+        "Dictionnaire de l'Académie",
+        "Petit Robert"
+      ],
+      "explanation": "Il y a consacré plus de vingt ans de sa vie, malgré la censure.",
+      "wikipedia": "Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers"
+    },
+    {
+      "id": "histoire-b057",
+      "difficulty": 1,
+      "question": "Quel légume Parmentier a-t-il fait aimer aux Français ?",
+      "answer": "pomme de terre",
+      "accept": [
+        "patate",
+        "pommes de terre"
+      ],
+      "choices": [
+        "tomate",
+        "haricot",
+        "carotte"
+      ],
+      "explanation": "Il l'avait découverte en captivité en Prusse, où on en nourrissait les prisonniers.",
+      "wikipedia": "Antoine Parmentier"
+    },
+    {
+      "id": "histoire-b058",
+      "difficulty": 2,
+      "question": "Sur quel produit portait la gabelle, l'impôt le plus détesté sous les rois ?",
+      "answer": "sel",
+      "accept": [],
+      "choices": [
+        "pain",
+        "vin",
+        "tabac"
+      ],
+      "explanation": "Le sel était indispensable pour conserver la viande et le poisson : on appelait les contrebandiers des faux-sauniers.",
+      "wikipedia": "Gabelle du sel"
+    },
+    {
+      "id": "histoire-b059",
+      "difficulty": 2,
+      "question": "Quel savant suédois a donné son nom aux degrés de nos thermomètres ?",
+      "answer": "Celsius",
+      "accept": [
+        "Anders Celsius"
+      ],
+      "choices": [
+        "Fahrenheit",
+        "Kelvin",
+        "Nobel"
+      ],
+      "explanation": "À l'origine, son échelle était à l'envers : l'eau gelait à 100 degrés et bouillait à 0.",
+      "wikipedia": "Anders Celsius"
+    },
+    {
+      "id": "histoire-b060",
+      "difficulty": 2,
+      "question": "Quelle invention protégeant de la foudre doit-on à Benjamin Franklin ?",
+      "answer": "paratonnerre",
+      "accept": [],
+      "choices": [
+        "girouette",
+        "fusible",
+        "baromètre"
+      ],
+      "explanation": "Franklin est aussi l'un des pères de l'indépendance américaine : son visage orne le billet de cent dollars.",
+      "wikipedia": "Benjamin Franklin"
+    },
+    {
+      "id": "histoire-b061",
+      "difficulty": 1,
+      "question": "Quels frères ont fait s'envoler le premier ballon à air chaud en 1783 ?",
+      "answer": "Montgolfier",
+      "accept": [
+        "frères Montgolfier",
+        "les Montgolfier"
+      ],
+      "choices": [
+        "Lumière",
+        "Wright",
+        "Michelin"
+      ],
+      "explanation": "Ils étaient fabricants de papier en Ardèche, et leur premier ballon était en toile doublée de papier.",
+      "wikipedia": "Frères Montgolfier"
+    },
+    {
+      "id": "histoire-b062",
+      "difficulty": 2,
+      "question": "Quelle machine, perfectionnée par James Watt, a lancé la révolution industrielle ?",
+      "answer": "machine à vapeur",
+      "accept": [
+        "vapeur",
+        "la machine à vapeur"
+      ],
+      "choices": [
+        "métier à tisser",
+        "moteur à explosion",
+        "dynamo"
+      ],
+      "explanation": "En hommage, on a donné le nom de Watt à l'unité de puissance inscrite sur nos ampoules.",
+      "wikipedia": "James Watt"
+    },
+    {
+      "id": "histoire-b063",
+      "difficulty": 2,
+      "question": "Dans quel pays est née la révolution industrielle ?",
+      "answer": "Angleterre",
+      "accept": [
+        "Royaume-Uni",
+        "Grande-Bretagne"
+      ],
+      "choices": [
+        "Allemagne",
+        "France",
+        "États-Unis"
+      ],
+      "explanation": "Le pays avait tout pour cela : du charbon, du fer et des ingénieurs inventifs.",
+      "wikipedia": "Révolution industrielle"
+    },
+    {
+      "id": "histoire-b064",
+      "difficulty": 2,
+      "question": "Quel navigateur anglais a exploré l'Australie et le Pacifique au XVIIIe siècle ?",
+      "answer": "Cook",
+      "accept": [
+        "James Cook",
+        "capitaine Cook"
+      ],
+      "choices": [
+        "Nelson",
+        "Drake",
+        "Magellan"
+      ],
+      "explanation": "Après trois tours du monde, il est mort tué par des habitants de Hawaï en 1779.",
+      "wikipedia": "James Cook"
+    },
+    {
+      "id": "histoire-b065",
+      "difficulty": 3,
+      "question": "Sur quel navire anglais une célèbre mutinerie a-t-elle éclaté en 1789 ?",
+      "answer": "Bounty",
+      "accept": [
+        "le Bounty",
+        "la Bounty",
+        "HMS Bounty"
+      ],
+      "choices": [
+        "Potemkine",
+        "Mayflower",
+        "Victory"
+      ],
+      "explanation": "Les descendants des mutins vivent encore sur la petite île de Pitcairn, perdue dans le Pacifique.",
+      "wikipedia": "Mutinerie de la Bounty"
+    },
+    {
+      "id": "histoire-b066",
+      "difficulty": 3,
+      "question": "Quelle capitale européenne a été détruite par un séisme en 1755 ?",
+      "answer": "Lisbonne",
+      "accept": [],
+      "choices": [
+        "Rome",
+        "Athènes",
+        "Madrid"
+      ],
+      "explanation": "La terre a tremblé le matin de la Toussaint, puis un raz-de-marée et des incendies ont achevé la ville.",
+      "wikipedia": "Séisme de 1755 à Lisbonne"
+    },
+    {
+      "id": "histoire-b067",
+      "difficulty": 3,
+      "question": "Quel port français a été le plus actif dans la traite des esclaves ?",
+      "answer": "Nantes",
+      "accept": [],
+      "choices": [
+        "Bordeaux",
+        "La Rochelle",
+        "Marseille"
+      ],
+      "explanation": "La ville a inauguré en 2012 un mémorial de l'abolition de l'esclavage sur les quais de la Loire.",
+      "wikipedia": "Traite négrière à Nantes"
+    },
+    {
+      "id": "histoire-b068",
+      "difficulty": 3,
+      "question": "Dans quel port américain des colons ont-ils jeté du thé à la mer en 1773 ?",
+      "answer": "Boston",
+      "accept": [],
+      "choices": [
+        "New York",
+        "Philadelphie",
+        "Baltimore"
+      ],
+      "explanation": "Les colons, qui refusaient une taxe anglaise, s'étaient déguisés en Amérindiens pour monter à bord.",
+      "wikipedia": "Boston Tea Party"
+    },
+    {
+      "id": "histoire-b069",
+      "difficulty": 2,
+      "question": "Quel jour les Américains fêtent-ils leur indépendance ?",
+      "answer": "4 juillet",
+      "accept": [
+        "quatre juillet",
+        "le 4 juillet"
+      ],
+      "choices": [
+        "14 juillet",
+        "1er juillet",
+        "11 novembre"
+      ],
+      "explanation": "Ce jour-là, en 1776, treize colonies ont déclaré qu'elles ne dépendaient plus du roi d'Angleterre.",
+      "wikipedia": "Jour de l'Indépendance (États-Unis)"
+    },
+    {
+      "id": "histoire-b070",
+      "difficulty": 1,
+      "question": "Qui a été le premier président des États-Unis ?",
+      "answer": "George Washington",
+      "accept": [
+        "Washington"
+      ],
+      "choices": [
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
+      ],
+      "explanation": "La capitale du pays porte son nom, tout comme un État de la côte ouest.",
+      "wikipedia": "George Washington"
+    },
+    {
+      "id": "histoire-b071",
+      "difficulty": 2,
+      "question": "Quel marquis français est un héros de la guerre d'indépendance américaine ?",
+      "answer": "La Fayette",
+      "accept": [
+        "Lafayette",
+        "marquis de La Fayette"
+      ],
+      "choices": [
+        "Rochambeau",
+        "Mirabeau",
+        "Condorcet"
+      ],
+      "explanation": "Il n'avait que dix-neuf ans quand il a traversé l'Atlantique pour combattre aux côtés des Américains.",
+      "wikipedia": "Gilbert du Motier de La Fayette"
+    },
+    {
+      "id": "histoire-b072",
+      "difficulty": 2,
+      "question": "Quel nom donne-t-on à la France des rois d'avant 1789 ?",
+      "answer": "Ancien Régime",
+      "accept": [
+        "l'Ancien Régime"
+      ],
+      "choices": [
+        "Moyen Âge",
+        "Restauration",
+        "Empire"
+      ],
+      "explanation": "Ce sont les révolutionnaires qui ont inventé l'expression, pour désigner le monde qu'ils venaient de renverser.",
+      "wikipedia": "Ancien Régime"
+    },
+    {
+      "id": "histoire-b073",
+      "difficulty": 2,
+      "question": "Avant 1789, quel ordre complétait la noblesse et le clergé ?",
+      "answer": "tiers état",
+      "accept": [
+        "tiers-état",
+        "le tiers état",
+        "tiers"
+      ],
+      "choices": [
+        "bourgeoisie",
+        "paysannerie",
+        "chevalerie"
+      ],
+      "explanation": "Il regroupait tous ceux qui n'étaient ni nobles ni prêtres, soit l'immense majorité des Français.",
+      "wikipedia": "Tiers état"
+    },
+    {
+      "id": "histoire-b074",
+      "difficulty": 1,
+      "question": "En quelle année a commencé la Révolution française ?",
+      "answer": "1789",
+      "accept": [],
+      "choices": [
+        "1792",
+        "1799",
+        "1715"
+      ],
+      "explanation": "Cette année-là, en quelques mois, les privilèges sont abolis et les droits de l'homme proclamés.",
+      "wikipedia": "Révolution française"
+    },
+    {
+      "id": "histoire-b075",
+      "difficulty": 1,
+      "question": "Quelle prison parisienne a été prise d'assaut le 14 juillet ?",
+      "answer": "Bastille",
+      "accept": [
+        "la Bastille"
+      ],
+      "choices": [
+        "Conciergerie",
+        "Santé",
+        "Châtelet"
+      ],
+      "explanation": "Le jour de l'assaut, la forteresse ne renfermait plus que sept prisonniers.",
+      "wikipedia": "Prise de la Bastille"
+    },
+    {
+      "id": "histoire-b076",
+      "difficulty": 2,
+      "question": "Dans la salle de quel sport les députés ont-ils prêté serment en juin 1789 ?",
+      "answer": "jeu de paume",
+      "accept": [
+        "paume"
+      ],
+      "choices": [
+        "escrime",
+        "billard",
+        "pelote basque"
+      ],
+      "explanation": "Ancêtre du tennis, ce jeu se pratiquait d'abord à main nue, d'où son nom.",
+      "wikipedia": "Serment du Jeu de paume"
+    },
+    {
+      "id": "histoire-b077",
+      "difficulty": 1,
+      "question": "Complétez la devise de la République : « Liberté, Égalité, … » ?",
+      "answer": "Fraternité",
+      "accept": [],
+      "choices": [
+        "Solidarité",
+        "Unité",
+        "Laïcité"
+      ],
+      "explanation": "Née pendant la Révolution, la devise est inscrite au fronton des mairies et des écoles.",
+      "wikipedia": "Liberté, Égalité, Fraternité"
+    },
+    {
+      "id": "histoire-b078",
+      "difficulty": 2,
+      "question": "Sur le drapeau tricolore, quelle couleur représentait le roi ?",
+      "answer": "blanc",
+      "accept": [
+        "le blanc"
+      ],
+      "choices": [
+        "bleu",
+        "rouge",
+        "jaune"
+      ],
+      "explanation": "Le bleu et le rouge sont les couleurs de Paris : en 1789, on a glissé entre elles le blanc du roi.",
+      "wikipedia": "Drapeau de la France"
+    },
+    {
+      "id": "histoire-b079",
+      "difficulty": 1,
+      "question": "Quel prénom porte la femme qui symbolise la République française ?",
+      "answer": "Marianne",
+      "accept": [],
+      "choices": [
+        "Jeanne",
+        "Marie",
+        "Madeleine"
+      ],
+      "explanation": "Son buste trône dans les mairies, et Brigitte Bardot ou Catherine Deneuve lui ont prêté leurs traits.",
+      "wikipedia": "Marianne"
+    },
+    {
+      "id": "histoire-b080",
+      "difficulty": 2,
+      "question": "Comment appelle-t-on le bonnet rouge que porte Marianne ?",
+      "answer": "bonnet phrygien",
+      "accept": [
+        "phrygien"
+      ],
+      "choices": [
+        "bonnet jacobin",
+        "bonnet catalan",
+        "bonnet d'âne"
+      ],
+      "explanation": "Il rappelle le bonnet que recevaient, dans la Rome antique, les esclaves rendus à la liberté.",
+      "wikipedia": "Bonnet phrygien"
+    },
+    {
+      "id": "histoire-b081",
+      "difficulty": 2,
+      "question": "Quel surnom portaient les révolutionnaires parisiens vêtus d'un pantalon rayé ?",
+      "answer": "sans-culottes",
+      "accept": [
+        "sans-culotte",
+        "sans culottes"
+      ],
+      "choices": [
+        "jacobins",
+        "chouans",
+        "bonnets rouges"
+      ],
+      "explanation": "La culotte, qui s'arrêtait au genou, était le vêtement des nobles : le peuple, lui, portait le pantalon.",
+      "wikipedia": "Sans-culottes"
+    },
+    {
+      "id": "histoire-b082",
+      "difficulty": 1,
+      "question": "Quel chant de la Révolution est devenu l'hymne national français ?",
+      "answer": "La Marseillaise",
+      "accept": [
+        "Marseillaise"
+      ],
+      "choices": [
+        "Le Chant du départ",
+        "Ça ira",
+        "Le Chant des partisans"
+      ],
+      "explanation": "Elle doit son nom aux volontaires marseillais qui la chantaient en montant vers Paris.",
+      "wikipedia": "La Marseillaise"
+    },
+    {
+      "id": "histoire-b083",
+      "difficulty": 3,
+      "question": "Dans quelle ville La Marseillaise a-t-elle été composée ?",
+      "answer": "Strasbourg",
+      "accept": [],
+      "choices": [
+        "Marseille",
+        "Paris",
+        "Lyon"
+      ],
+      "explanation": "Rouget de Lisle l'a écrite en une nuit sous le titre « Chant de guerre pour l'armée du Rhin ».",
+      "wikipedia": "La Marseillaise"
+    },
+    {
+      "id": "histoire-b084",
+      "difficulty": 1,
+      "question": "Quelle machine servait à couper la tête des condamnés pendant la Révolution ?",
+      "answer": "guillotine",
+      "accept": [],
+      "choices": [
+        "hache",
+        "potence",
+        "garrot"
+      ],
+      "explanation": "Le docteur Guillotin ne l'a pas inventée : il voulait seulement une mort rapide et égale pour tous.",
+      "wikipedia": "Guillotine"
+    },
+    {
+      "id": "histoire-b085",
+      "difficulty": 1,
+      "question": "Quel roi de France a été guillotiné en 1793 ?",
+      "answer": "Louis XVI",
+      "accept": [
+        "Louis 16",
+        "Louis seize"
+      ],
+      "choices": [
+        "Louis XIV",
+        "Louis XV",
+        "Charles X"
+      ],
+      "explanation": "Passionné de serrurerie, il avait son propre atelier au château de Versailles.",
+      "wikipedia": "Louis XVI"
+    },
+    {
+      "id": "histoire-b086",
+      "difficulty": 3,
+      "question": "Dans quelle ville de Lorraine Louis XVI a-t-il été arrêté pendant sa fuite ?",
+      "answer": "Varennes",
+      "accept": [
+        "Varennes-en-Argonne"
+      ],
+      "choices": [
+        "Valmy",
+        "Verdun",
+        "Metz"
+      ],
+      "explanation": "La famille royale, déguisée, a été rattrapée à une cinquantaine de kilomètres seulement de la frontière.",
+      "wikipedia": "Fuite de Louis XVI et arrestation à Varennes"
+    },
+    {
+      "id": "histoire-b087",
+      "difficulty": 3,
+      "question": "Sur quelle place parisienne Louis XVI a-t-il été guillotiné ?",
+      "answer": "place de la Concorde",
+      "accept": [
+        "Concorde",
+        "place de la Révolution"
+      ],
+      "choices": [
+        "place de la Bastille",
+        "place Vendôme",
+        "place des Vosges"
+      ],
+      "explanation": "Elle s'appelait alors place de la Révolution ; l'obélisque de Louxor n'y a été dressé qu'en 1836.",
+      "wikipedia": "Place de la Concorde"
+    },
+    {
+      "id": "histoire-b088",
+      "difficulty": 2,
+      "question": "Quelle pâtisserie Marie-Antoinette aurait conseillé au peuple de manger, faute de pain ?",
+      "answer": "brioche",
+      "accept": [
+        "de la brioche"
+      ],
+      "choices": [
+        "croissant",
+        "macaron",
+        "pain d'épices"
+      ],
+      "explanation": "Rien ne prouve qu'elle l'ait dit : Rousseau attribuait déjà cette phrase à « une grande princesse ».",
+      "wikipedia": "Qu'ils mangent de la brioche !"
+    },
+    {
+      "id": "histoire-b089",
+      "difficulty": 2,
+      "question": "Quel révolutionnaire a été poignardé dans sa baignoire ?",
+      "answer": "Marat",
+      "accept": [
+        "Jean-Paul Marat"
+      ],
+      "choices": [
+        "Robespierre",
+        "Danton",
+        "Mirabeau"
+      ],
+      "explanation": "Il y passait des heures pour soulager une maladie de peau ; c'est Charlotte Corday qui l'a tué.",
+      "wikipedia": "Jean-Paul Marat"
+    },
+    {
+      "id": "histoire-b090",
+      "difficulty": 2,
+      "question": "Quel révolutionnaire, surnommé « l'Incorruptible », a dirigé la Terreur ?",
+      "answer": "Robespierre",
+      "accept": [
+        "Maximilien de Robespierre",
+        "Maximilien Robespierre"
+      ],
+      "choices": [
+        "Danton",
+        "Marat",
+        "Saint-Just"
+      ],
+      "explanation": "Il a fini comme ses adversaires : guillotiné à son tour, en juillet 1794.",
+      "wikipedia": "Maximilien de Robespierre"
+    },
+    {
+      "id": "histoire-b091",
+      "difficulty": 2,
+      "question": "Quelle unité de longueur a été créée pendant la Révolution française ?",
+      "answer": "mètre",
+      "accept": [
+        "le mètre"
+      ],
+      "choices": [
+        "pied",
+        "yard",
+        "mile"
+      ],
+      "explanation": "Il a été défini comme la dix-millionième partie de la distance entre le pôle Nord et l'équateur.",
+      "wikipedia": "Mètre"
+    },
+    {
+      "id": "histoire-b092",
+      "difficulty": 2,
+      "question": "Quel fromage normand serait né pendant la Révolution française ?",
+      "answer": "camembert",
+      "accept": [],
+      "choices": [
+        "livarot",
+        "pont-l'évêque",
+        "neufchâtel"
+      ],
+      "explanation": "Selon la légende, une fermière, Marie Harel, aurait reçu la recette d'un prêtre qu'elle cachait.",
+      "wikipedia": "Camembert (fromage)"
+    },
+    {
+      "id": "histoire-b093",
+      "difficulty": 1,
+      "question": "Sur quelle île Napoléon Bonaparte est-il né ?",
+      "answer": "Corse",
+      "accept": [
+        "la Corse"
+      ],
+      "choices": [
+        "Elbe",
+        "Sardaigne",
+        "Sicile"
+      ],
+      "explanation": "Il est né à Ajaccio en 1769, un an seulement après que la Corse fut devenue française.",
+      "wikipedia": "Napoléon Ier"
+    },
+    {
+      "id": "histoire-b094",
+      "difficulty": 2,
+      "question": "Sur quelle île de l'Atlantique Napoléon est-il mort en exil ?",
+      "answer": "Sainte-Hélène",
+      "accept": [
+        "Sainte Hélène",
+        "Ste-Hélène"
+      ],
+      "choices": [
+        "île d'Elbe",
+        "Corse",
+        "Malte"
+      ],
+      "explanation": "Les Anglais avaient choisi une île si isolée que s'en évader était impossible.",
+      "wikipedia": "Sainte-Hélène (île)"
+    },
+    {
+      "id": "histoire-b095",
+      "difficulty": 2,
+      "question": "Dans quel pays actuel se trouve Waterloo, lieu de la dernière défaite de Napoléon ?",
+      "answer": "Belgique",
+      "accept": [],
+      "choices": [
+        "Pays-Bas",
+        "Allemagne",
+        "France"
+      ],
+      "explanation": "Le champ de bataille est à une vingtaine de kilomètres de Bruxelles, dominé par une butte surmontée d'un lion.",
+      "wikipedia": "Bataille de Waterloo"
+    },
+    {
+      "id": "histoire-b096",
+      "difficulty": 2,
+      "question": "Quelle décoration française au ruban rouge a été créée en 1802 ?",
+      "answer": "Légion d'honneur",
+      "accept": [
+        "la Légion d'honneur"
+      ],
+      "choices": [
+        "croix de guerre",
+        "Médaille militaire",
+        "ordre du Mérite"
+      ],
+      "explanation": "Bonaparte voulait récompenser aussi bien les soldats que les civils, ce qui était alors une nouveauté.",
+      "wikipedia": "Ordre national de la Légion d'honneur"
+    },
+    {
+      "id": "histoire-b097",
+      "difficulty": 2,
+      "question": "Quel examen, passé chaque année par les lycéens, a été créé en 1808 ?",
+      "answer": "baccalauréat",
+      "accept": [
+        "bac"
+      ],
+      "choices": [
+        "brevet",
+        "certificat d'études",
+        "concours général"
+      ],
+      "explanation": "La première session, en 1809, n'a compté que 31 bacheliers, et toutes les épreuves étaient orales.",
+      "wikipedia": "Baccalauréat en France"
+    },
+    {
+      "id": "histoire-b098",
+      "difficulty": 2,
+      "question": "Quel territoire d'Amérique la France a-t-elle vendu aux États-Unis en 1803 ?",
+      "answer": "Louisiane",
+      "accept": [
+        "la Louisiane"
+      ],
+      "choices": [
+        "Floride",
+        "Texas",
+        "Alaska"
+      ],
+      "explanation": "Bien plus vaste que l'État actuel, ce territoire a fait doubler la taille des États-Unis.",
+      "wikipedia": "Vente de la Louisiane"
+    },
+    {
+      "id": "histoire-b099",
+      "difficulty": 3,
+      "question": "Quel amiral anglais a battu la flotte française à Trafalgar ?",
+      "answer": "Nelson",
+      "accept": [
+        "Horatio Nelson",
+        "amiral Nelson"
+      ],
+      "choices": [
+        "Wellington",
+        "Cook",
+        "Drake"
+      ],
+      "explanation": "Il est mort pendant la bataille ; sa statue domine Londres du haut d'une colonne, à Trafalgar Square.",
+      "wikipedia": "Horatio Nelson"
+    },
+    {
+      "id": "histoire-b100",
+      "difficulty": 3,
+      "question": "Quel pays des Caraïbes, ancienne colonie française, est devenu indépendant en 1804 ?",
+      "answer": "Haïti",
+      "accept": [
+        "Haiti"
+      ],
+      "choices": [
+        "Cuba",
+        "Jamaïque",
+        "Martinique"
+      ],
+      "explanation": "Née d'une révolte d'esclaves, c'est la première république noire de l'histoire.",
+      "wikipedia": "Haïti"
+    },
+    {
+      "id": "histoire-b101",
+      "difficulty": 3,
+      "question": "Quel roi, renversé en 1848, fut le dernier à régner sur la France ?",
+      "answer": "Louis-Philippe",
+      "accept": [
+        "Louis-Philippe Ier",
+        "Louis Philippe"
+      ],
+      "choices": [
+        "Charles X",
+        "Louis XVIII",
+        "Louis XVI"
+      ],
+      "explanation": "Il ne portait pas le titre de roi de France mais celui de « roi des Français ».",
+      "wikipedia": "Louis-Philippe Ier"
+    },
+    {
+      "id": "histoire-b102",
+      "difficulty": 2,
+      "question": "En 1848, qu'est-ce que Victor Schœlcher a fait abolir dans les colonies françaises ?",
+      "answer": "esclavage",
+      "accept": [
+        "l'esclavage"
+      ],
+      "choices": [
+        "peine de mort",
+        "travail des enfants",
+        "servage"
+      ],
+      "explanation": "Ses cendres ont été transférées au Panthéon en 1949.",
+      "wikipedia": "Victor Schœlcher"
+    },
+    {
+      "id": "histoire-b103",
+      "difficulty": 3,
+      "question": "Qui fut le premier président de la République française, élu en 1848 ?",
+      "answer": "Napoléon III",
+      "accept": [
+        "Louis-Napoléon Bonaparte",
+        "Louis Napoléon Bonaparte",
+        "Bonaparte"
+      ],
+      "choices": [
+        "Adolphe Thiers",
+        "Lamartine",
+        "Victor Hugo"
+      ],
+      "explanation": "Ne pouvant pas se représenter, il a fait un coup d'État puis s'est proclamé empereur.",
+      "wikipedia": "Napoléon III"
+    },
+    {
+      "id": "histoire-b104",
+      "difficulty": 2,
+      "question": "Quel lien de parenté unissait Napoléon III à Napoléon Ier ?",
+      "answer": "neveu",
+      "accept": [
+        "son neveu",
+        "oncle et neveu"
+      ],
+      "choices": [
+        "fils",
+        "petit-fils",
+        "frère"
+      ],
+      "explanation": "Il était le fils de Louis Bonaparte, frère de l'Empereur, que celui-ci avait fait roi de Hollande.",
+      "wikipedia": "Napoléon III"
+    },
+    {
+      "id": "histoire-b105",
+      "difficulty": 2,
+      "question": "Quel préfet a transformé Paris en y perçant de grands boulevards ?",
+      "answer": "Haussmann",
+      "accept": [
+        "baron Haussmann",
+        "Georges Eugène Haussmann"
+      ],
+      "choices": [
+        "Eiffel",
+        "Poubelle",
+        "Garnier"
+      ],
+      "explanation": "En moins de vingt ans, il a fait raser des quartiers entiers et créé aussi égouts, parcs et gares.",
+      "wikipedia": "Georges Eugène Haussmann"
+    },
+    {
+      "id": "histoire-b106",
+      "difficulty": 2,
+      "question": "Quel architecte a donné son nom à l'Opéra de Paris inauguré en 1875 ?",
+      "answer": "Garnier",
+      "accept": [
+        "Charles Garnier"
+      ],
+      "choices": [
+        "Haussmann",
+        "Eiffel",
+        "Baltard"
+      ],
+      "explanation": "Il avait trente-cinq ans et était inconnu quand il a remporté le concours, devant 170 concurrents.",
+      "wikipedia": "Opéra Garnier"
+    },
+    {
+      "id": "histoire-b107",
+      "difficulty": 2,
+      "question": "Quel écrivain s'est exilé à Guernesey pour s'opposer à Napoléon III ?",
+      "answer": "Victor Hugo",
+      "accept": [
+        "Hugo"
+      ],
+      "choices": [
+        "Émile Zola",
+        "Alexandre Dumas",
+        "Balzac"
+      ],
+      "explanation": "Son exil a duré près de vingt ans, et c'est là-bas qu'il a terminé Les Misérables.",
+      "wikipedia": "Victor Hugo"
+    },
+    {
+      "id": "histoire-b108",
+      "difficulty": 2,
+      "question": "Quel monument parisien abrite les tombes de Voltaire, Rousseau et Victor Hugo ?",
+      "answer": "Panthéon",
+      "accept": [
+        "le Panthéon"
+      ],
+      "choices": [
+        "Invalides",
+        "Père-Lachaise",
+        "Notre-Dame"
+      ],
+      "explanation": "Sur son fronton, on peut lire : « Aux grands hommes, la patrie reconnaissante ».",
+      "wikipedia": "Panthéon (Paris)"
+    },
+    {
+      "id": "histoire-b109",
+      "difficulty": 1,
+      "question": "Dans quelle ville des Pyrénées Bernadette Soubirous a-t-elle dit voir la Vierge en 1858 ?",
+      "answer": "Lourdes",
+      "accept": [],
+      "choices": [
+        "Lisieux",
+        "Pau",
+        "Fatima"
+      ],
+      "explanation": "Bernadette avait quatorze ans ; la petite ville reçoit depuis des millions de pèlerins chaque année.",
+      "wikipedia": "Bernadette Soubirous"
+    },
+    {
+      "id": "histoire-b110",
+      "difficulty": 3,
+      "question": "Quelle ville de la Côte d'Azur n'est devenue française qu'en 1860 ?",
+      "answer": "Nice",
+      "accept": [],
+      "choices": [
+        "Cannes",
+        "Toulon",
+        "Antibes"
+      ],
+      "explanation": "Elle a été rattachée à la France la même année que la Savoie, après un vote de ses habitants.",
+      "wikipedia": "Annexion du comté de Nice à la France"
+    },
+    {
+      "id": "histoire-b111",
+      "difficulty": 2,
+      "question": "Quelle région, avec une partie de la Lorraine, la France a-t-elle perdue en 1871 ?",
+      "answer": "Alsace",
+      "accept": [
+        "l'Alsace"
+      ],
+      "choices": [
+        "Champagne",
+        "Franche-Comté",
+        "Savoie"
+      ],
+      "explanation": "Elle est restée allemande pendant près d'un demi-siècle, jusqu'à la fin de la Première Guerre mondiale.",
+      "wikipedia": "Alsace-Lorraine"
+    },
+    {
+      "id": "histoire-b112",
+      "difficulty": 3,
+      "question": "Par quel moyen de transport Gambetta a-t-il quitté Paris assiégé en 1870 ?",
+      "answer": "ballon",
+      "accept": [
+        "montgolfière",
+        "ballon à gaz",
+        "en ballon"
+      ],
+      "choices": [
+        "train",
+        "bateau",
+        "diligence"
+      ],
+      "explanation": "Pendant le siège, des dizaines de ballons ont ainsi emporté du courrier et des passagers par-dessus les lignes prussiennes.",
+      "wikipedia": "Léon Gambetta"
+    },
+    {
+      "id": "histoire-b113",
+      "difficulty": 3,
+      "question": "Quel nom porte l'insurrection qui a soulevé Paris au printemps 1871 ?",
+      "answer": "Commune",
+      "accept": [
+        "Commune de Paris",
+        "la Commune"
+      ],
+      "choices": [
+        "Fronde",
+        "Terreur",
+        "Résistance"
+      ],
+      "explanation": "Elle n'a duré que 72 jours et s'est achevée par la « Semaine sanglante ».",
+      "wikipedia": "Commune de Paris"
+    },
+    {
+      "id": "histoire-b114",
+      "difficulty": 3,
+      "question": "Quel numéro porte la République proclamée en France en 1870 ?",
+      "answer": "Troisième",
+      "accept": [
+        "IIIe",
+        "3",
+        "3e",
+        "III",
+        "troisième République",
+        "trois"
+      ],
+      "choices": [
+        "Deuxième",
+        "Quatrième",
+        "Première"
+      ],
+      "explanation": "Elle a duré soixante-dix ans : c'est à ce jour la plus longue de nos républiques.",
+      "wikipedia": "Troisième République (France)"
+    },
+    {
+      "id": "histoire-b115",
+      "difficulty": 1,
+      "question": "Quel ministre a rendu l'école gratuite et obligatoire dans les années 1880 ?",
+      "answer": "Jules Ferry",
+      "accept": [
+        "Ferry"
+      ],
+      "choices": [
+        "Jules Verne",
+        "Victor Hugo",
+        "Léon Gambetta"
+      ],
+      "explanation": "Des centaines d'écoles portent son nom : c'est l'un des plus donnés aux établissements scolaires français.",
+      "wikipedia": "Jules Ferry"
+    },
+    {
+      "id": "histoire-b116",
+      "difficulty": 2,
+      "question": "Quel préfet de Paris a donné son nom à la boîte à ordures ?",
+      "answer": "Poubelle",
+      "accept": [
+        "Eugène Poubelle"
+      ],
+      "choices": [
+        "Haussmann",
+        "Lépine",
+        "Bottin"
+      ],
+      "explanation": "Dès 1884, il imposait trois boîtes différentes : le tri des déchets n'a rien de nouveau.",
+      "wikipedia": "Eugène Poubelle"
+    },
+    {
+      "id": "histoire-b117",
+      "difficulty": 1,
+      "question": "Quel ingénieur a donné son nom à la tour bâtie à Paris pour l'Exposition de 1889 ?",
+      "answer": "Eiffel",
+      "accept": [
+        "Gustave Eiffel"
+      ],
+      "choices": [
+        "Haussmann",
+        "Garnier",
+        "Bartholdi"
+      ],
+      "explanation": "La tour ne devait rester debout que vingt ans : son utilité pour la radio l'a sauvée.",
+      "wikipedia": "Tour Eiffel"
+    },
+    {
+      "id": "histoire-b118",
+      "difficulty": 2,
+      "question": "Quel cabaret de Montmartre, ouvert en 1889, a rendu célèbre le french cancan ?",
+      "answer": "Moulin Rouge",
+      "accept": [
+        "le Moulin Rouge",
+        "Moulin-Rouge"
+      ],
+      "choices": [
+        "Folies Bergère",
+        "Lido",
+        "Crazy Horse"
+      ],
+      "explanation": "Le peintre Toulouse-Lautrec y avait sa table et en a dessiné les plus célèbres affiches.",
+      "wikipedia": "Moulin-Rouge"
+    },
+    {
+      "id": "histoire-b119",
+      "difficulty": 3,
+      "question": "Quel capitaine français a été condamné à tort pour trahison en 1894 ?",
+      "answer": "Dreyfus",
+      "accept": [
+        "Alfred Dreyfus"
+      ],
+      "choices": [
+        "Pétain",
+        "Nemo",
+        "Haddock"
+      ],
+      "explanation": "Envoyé au bagne en Guyane, il n'a été reconnu innocent que douze ans plus tard.",
+      "wikipedia": "Alfred Dreyfus"
+    },
+    {
+      "id": "histoire-b120",
+      "difficulty": 2,
+      "question": "Quel écrivain a publié « J'accuse… ! » pour défendre le capitaine Dreyfus ?",
+      "answer": "Zola",
+      "accept": [
+        "Émile Zola"
+      ],
+      "choices": [
+        "Victor Hugo",
+        "Jean Jaurès",
+        "Clemenceau"
+      ],
+      "explanation": "Son article lui a valu une condamnation à un an de prison : il s'est réfugié en Angleterre.",
+      "wikipedia": "J'accuse…!"
+    },
+    {
+      "id": "histoire-b121",
+      "difficulty": 2,
+      "question": "Quel baron français a fait renaître les Jeux olympiques ?",
+      "answer": "Coubertin",
+      "accept": [
+        "Pierre de Coubertin",
+        "de Coubertin"
+      ],
+      "choices": [
+        "Rothschild",
+        "Haussmann",
+        "Cuvier"
+      ],
+      "explanation": "Les premiers Jeux modernes ont eu lieu en 1896 à Athènes, en hommage à la Grèce antique.",
+      "wikipedia": "Pierre de Coubertin"
+    },
+    {
+      "id": "histoire-b122",
+      "difficulty": 1,
+      "question": "Quel transport souterrain a ouvert à Paris en 1900 ?",
+      "answer": "métro",
+      "accept": [
+        "métropolitain",
+        "le métro"
+      ],
+      "choices": [
+        "tramway",
+        "RER",
+        "funiculaire"
+      ],
+      "explanation": "La première ligne reliait déjà la porte de Vincennes à la porte Maillot : c'est toujours la ligne 1.",
+      "wikipedia": "Métro de Paris"
+    },
+    {
+      "id": "histoire-b123",
+      "difficulty": 1,
+      "question": "Quelle reine a régné sur le Royaume-Uni de 1837 à 1901 ?",
+      "answer": "Victoria",
+      "accept": [
+        "reine Victoria"
+      ],
+      "choices": [
+        "Élisabeth Ire",
+        "Anne",
+        "Marie Stuart"
+      ],
+      "explanation": "Ses enfants et petits-enfants ont épousé tant de princes qu'on la surnommait « la grand-mère de l'Europe ».",
+      "wikipedia": "Victoria (reine)"
+    },
+    {
+      "id": "histoire-b124",
+      "difficulty": 1,
+      "question": "Dans quelle ville Jack l'Éventreur a-t-il semé la terreur en 1888 ?",
+      "answer": "Londres",
+      "accept": [],
+      "choices": [
+        "New York",
+        "Édimbourg",
+        "Dublin"
+      ],
+      "explanation": "Plus d'un siècle après, personne ne sait qui se cachait derrière ce surnom.",
+      "wikipedia": "Jack l'Éventreur"
+    },
+    {
+      "id": "histoire-b125",
+      "difficulty": 1,
+      "question": "Quel nom porte la célèbre cloche de l'horloge du Parlement de Londres ?",
+      "answer": "Big Ben",
+      "accept": [
+        "BigBen"
+      ],
+      "choices": [
+        "Tower Bell",
+        "Old Tom",
+        "Great Paul"
+      ],
+      "explanation": "Big Ben est le surnom de la cloche, qui pèse plus de treize tonnes, et non celui de la tour.",
+      "wikipedia": "Big Ben"
+    },
+    {
+      "id": "histoire-b126",
+      "difficulty": 3,
+      "question": "Dans quel pays le premier timbre-poste a-t-il été émis, en 1840 ?",
+      "answer": "Royaume-Uni",
+      "accept": [
+        "Angleterre",
+        "Grande-Bretagne"
+      ],
+      "choices": [
+        "France",
+        "États-Unis",
+        "Suisse"
+      ],
+      "explanation": "Ce timbre noir à l'effigie de la reine Victoria coûtait un penny, d'où son nom de « Penny Black ».",
+      "wikipedia": "Penny Black"
+    },
+    {
+      "id": "histoire-b127",
+      "difficulty": 2,
+      "question": "Quel pays a été frappé par une terrible famine due à la maladie de la pomme de terre ?",
+      "answer": "Irlande",
+      "accept": [],
+      "choices": [
+        "Écosse",
+        "Pologne",
+        "Islande"
+      ],
+      "explanation": "Vers 1845, la famine a tué environ un million d'Irlandais et poussé autant d'autres à émigrer.",
+      "wikipedia": "Grande Famine en Irlande"
+    },
+    {
+      "id": "histoire-b128",
+      "difficulty": 1,
+      "question": "De quel pays Sissi était-elle l'impératrice ?",
+      "answer": "Autriche",
+      "accept": [
+        "Autriche-Hongrie"
+      ],
+      "choices": [
+        "Allemagne",
+        "Russie",
+        "Bavière"
+      ],
+      "explanation": "Née en Bavière, elle a été assassinée en 1898 à Genève par un anarchiste italien.",
+      "wikipedia": "Élisabeth de Wittelsbach"
+    },
+    {
+      "id": "histoire-b129",
+      "difficulty": 2,
+      "question": "Quel pays le général Garibaldi a-t-il contribué à unifier ?",
+      "answer": "Italie",
+      "accept": [],
+      "choices": [
+        "Espagne",
+        "Grèce",
+        "Allemagne"
+      ],
+      "explanation": "Ses volontaires étaient surnommés les « Chemises rouges », et lui-même était né à Nice.",
+      "wikipedia": "Giuseppe Garibaldi"
+    },
+    {
+      "id": "histoire-b130",
+      "difficulty": 3,
+      "question": "Quel chancelier a unifié l'Allemagne en 1871 ?",
+      "answer": "Bismarck",
+      "accept": [
+        "Otto von Bismarck",
+        "von Bismarck"
+      ],
+      "choices": [
+        "Guillaume II",
+        "Metternich",
+        "Hindenburg"
+      ],
+      "explanation": "Comble de l'humiliation pour les Français, l'Empire allemand a été proclamé à Versailles, dans la galerie des Glaces.",
+      "wikipedia": "Otto von Bismarck"
+    },
+    {
+      "id": "histoire-b131",
+      "difficulty": 2,
+      "question": "Quel pays d'Amérique du Sud porte le nom du libérateur Simón Bolívar ?",
+      "answer": "Bolivie",
+      "accept": [],
+      "choices": [
+        "Colombie",
+        "Venezuela",
+        "Équateur"
+      ],
+      "explanation": "Bolívar, lui, était né à Caracas, dans l'actuel Venezuela.",
+      "wikipedia": "Simón Bolívar"
+    },
+    {
+      "id": "histoire-b132",
+      "difficulty": 2,
+      "question": "Quel philosophe allemand a écrit Le Capital ?",
+      "answer": "Marx",
+      "accept": [
+        "Karl Marx"
+      ],
+      "choices": [
+        "Engels",
+        "Nietzsche",
+        "Freud"
+      ],
+      "explanation": "Exilé, il a passé plus de trente ans à Londres, où se trouve sa tombe.",
+      "wikipedia": "Karl Marx"
+    },
+    {
+      "id": "histoire-b133",
+      "difficulty": 2,
+      "question": "Quelle organisation humanitaire le Suisse Henry Dunant a-t-il fondée ?",
+      "answer": "Croix-Rouge",
+      "accept": [
+        "la Croix-Rouge",
+        "Croix Rouge"
+      ],
+      "choices": [
+        "Armée du salut",
+        "Médecins sans frontières",
+        "Unicef"
+      ],
+      "explanation": "Son emblème reprend le drapeau suisse en inversant les couleurs.",
+      "wikipedia": "Henry Dunant"
+    },
+    {
+      "id": "histoire-b134",
+      "difficulty": 2,
+      "question": "Sur quel continent l'explorateur Livingstone a-t-il été retrouvé par Stanley ?",
+      "answer": "Afrique",
+      "accept": [],
+      "choices": [
+        "Asie",
+        "Amérique du Sud",
+        "Océanie"
+      ],
+      "explanation": "Stanley l'aurait salué d'un très britannique : « Docteur Livingstone, je présume ? »",
+      "wikipedia": "David Livingstone"
+    },
+    {
+      "id": "histoire-b135",
+      "difficulty": 1,
+      "question": "Quel canal, inauguré en 1869, relie la Méditerranée à la mer Rouge ?",
+      "answer": "canal de Suez",
+      "accept": [
+        "Suez"
+      ],
+      "choices": [
+        "canal de Panama",
+        "canal de Corinthe",
+        "canal du Midi"
+      ],
+      "explanation": "Il évite aux navires de faire tout le tour de l'Afrique pour passer d'Europe en Asie.",
+      "wikipedia": "Canal de Suez"
+    },
+    {
+      "id": "histoire-b136",
+      "difficulty": 1,
+      "question": "Quel métal précieux a provoqué une ruée vers la Californie en 1848 ?",
+      "answer": "or",
+      "accept": [
+        "l'or"
+      ],
+      "choices": [
+        "argent",
+        "cuivre",
+        "platine"
+      ],
+      "explanation": "En quelques années, San Francisco est passée du statut de village à celui de grande ville.",
+      "wikipedia": "Ruée vers l'or en Californie"
+    },
+    {
+      "id": "histoire-b137",
+      "difficulty": 1,
+      "question": "Quel pantalon de travail Levi Strauss a-t-il fait breveter en 1873 ?",
+      "answer": "jean",
+      "accept": [
+        "jeans",
+        "blue-jean",
+        "blue jean"
+      ],
+      "choices": [
+        "salopette",
+        "bermuda",
+        "jogging"
+      ],
+      "explanation": "Le mot « denim » vient de la « toile de Nîmes », et « jean » de la ville de Gênes.",
+      "wikipedia": "Jeans"
+    },
+    {
+      "id": "histoire-b138",
+      "difficulty": 2,
+      "question": "Quelle guerre a opposé le Nord et le Sud des États-Unis de 1861 à 1865 ?",
+      "answer": "guerre de Sécession",
+      "accept": [
+        "Sécession",
+        "guerre civile américaine"
+      ],
+      "choices": [
+        "guerre d'Indépendance",
+        "guerre de Sept Ans",
+        "guerre du Mexique"
+      ],
+      "explanation": "Elle reste à ce jour la guerre la plus meurtrière de l'histoire des États-Unis.",
+      "wikipedia": "Guerre de Sécession"
+    },
+    {
+      "id": "histoire-b139",
+      "difficulty": 2,
+      "question": "Quel président américain a aboli l'esclavage avant d'être assassiné en 1865 ?",
+      "answer": "Lincoln",
+      "accept": [
+        "Abraham Lincoln"
+      ],
+      "choices": [
+        "Washington",
+        "Jefferson",
+        "Roosevelt"
+      ],
+      "explanation": "Il a été abattu d'un coup de pistolet alors qu'il assistait à une pièce de théâtre.",
+      "wikipedia": "Abraham Lincoln"
+    },
+    {
+      "id": "histoire-b140",
+      "difficulty": 2,
+      "question": "À quel pays les États-Unis ont-ils acheté l'Alaska en 1867 ?",
+      "answer": "Russie",
+      "accept": [],
+      "choices": [
+        "Canada",
+        "Royaume-Uni",
+        "Japon"
+      ],
+      "explanation": "À l'époque, beaucoup d'Américains se sont moqués de l'achat de ce « frigo » payé 7,2 millions de dollars.",
+      "wikipedia": "Achat de l'Alaska"
+    },
+    {
+      "id": "histoire-b141",
+      "difficulty": 2,
+      "question": "Quel chef apache a donné son nom au cri des parachutistes américains ?",
+      "answer": "Geronimo",
+      "accept": [
+        "Géronimo"
+      ],
+      "choices": [
+        "Sitting Bull",
+        "Cochise",
+        "Crazy Horse"
+      ],
+      "explanation": "Il a tenu tête pendant des années aux armées mexicaine et américaine avant de se rendre en 1886.",
+      "wikipedia": "Geronimo"
+    },
+    {
+      "id": "histoire-b142",
+      "difficulty": 2,
+      "question": "Quel animal des grandes plaines américaines a failli disparaître au XIXe siècle ?",
+      "answer": "bison",
+      "accept": [
+        "bisons"
+      ],
+      "choices": [
+        "mustang",
+        "castor",
+        "coyote"
+      ],
+      "explanation": "Ils étaient des dizaines de millions ; il n'en restait que quelques centaines à la fin du siècle.",
+      "wikipedia": "Bison d'Amérique du Nord"
+    },
+    {
+      "id": "histoire-b143",
+      "difficulty": 1,
+      "question": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+      "answer": "France",
+      "accept": [
+        "la France"
+      ],
+      "choices": [
+        "Royaume-Uni",
+        "Italie",
+        "Pays-Bas"
+      ],
+      "explanation": "Elle a traversé l'Atlantique en pièces détachées, rangées dans plus de deux cents caisses.",
+      "wikipedia": "Statue de la Liberté"
+    },
+    {
+      "id": "histoire-b144",
+      "difficulty": 1,
+      "question": "Quelle boisson a été inventée en 1886 par un pharmacien d'Atlanta ?",
+      "answer": "Coca-Cola",
+      "accept": [
+        "Coca",
+        "Coca Cola"
+      ],
+      "choices": [
+        "Pepsi-Cola",
+        "Schweppes",
+        "Orangina"
+      ],
+      "explanation": "Elle était d'abord vendue comme un remède contre la fatigue et les maux de tête.",
+      "wikipedia": "Coca-Cola"
+    },
+    {
+      "id": "histoire-b145",
+      "difficulty": 1,
+      "question": "Quel savant français a mis au point le vaccin contre la rage ?",
+      "answer": "Pasteur",
+      "accept": [
+        "Louis Pasteur"
+      ],
+      "choices": [
+        "Pierre Curie",
+        "Fleming",
+        "Claude Bernard"
+      ],
+      "explanation": "Il n'était pas médecin mais chimiste : en 1885, il sauve le petit Joseph Meister, mordu par un chien.",
+      "wikipedia": "Louis Pasteur"
+    },
+    {
+      "id": "histoire-b146",
+      "difficulty": 3,
+      "question": "De quel animal le mot « vaccin » tire-t-il son nom ?",
+      "answer": "vache",
+      "accept": [
+        "la vache"
+      ],
+      "choices": [
+        "cheval",
+        "mouton",
+        "poule"
+      ],
+      "explanation": "Le premier vaccin utilisait une maladie des vaches, la vaccine, pour protéger les humains de la variole.",
+      "wikipedia": "Vaccin"
+    },
+    {
+      "id": "histoire-b147",
+      "difficulty": 2,
+      "question": "Quel naturaliste anglais a exposé la théorie de l'évolution des espèces ?",
+      "answer": "Darwin",
+      "accept": [
+        "Charles Darwin"
+      ],
+      "choices": [
+        "Newton",
+        "Lamarck",
+        "Mendel"
+      ],
+      "explanation": "Ses idées sont nées d'un voyage de cinq ans autour du monde, notamment aux îles Galápagos.",
+      "wikipedia": "Charles Darwin"
+    },
+    {
+      "id": "histoire-b148",
+      "difficulty": 2,
+      "question": "Quelle invention doit-on au Français Nicéphore Niépce ?",
+      "answer": "photographie",
+      "accept": [
+        "photo",
+        "la photographie"
+      ],
+      "choices": [
+        "cinéma",
+        "télégraphe",
+        "machine à coudre"
+      ],
+      "explanation": "Sa première photo, prise depuis sa fenêtre, a demandé plusieurs jours de pose.",
+      "wikipedia": "Nicéphore Niépce"
+    },
+    {
+      "id": "histoire-b149",
+      "difficulty": 1,
+      "question": "Quel Français a inventé l'écriture en relief pour les aveugles ?",
+      "answer": "Braille",
+      "accept": [
+        "Louis Braille"
+      ],
+      "choices": [
+        "Morse",
+        "Pasteur",
+        "Niépce"
+      ],
+      "explanation": "Devenu aveugle enfant après un accident dans l'atelier de son père, il a créé son alphabet à seize ans.",
+      "wikipedia": "Louis Braille"
+    },
+    {
+      "id": "histoire-b150",
+      "difficulty": 1,
+      "question": "Quel code fait de points et de traits servait à envoyer les télégrammes ?",
+      "answer": "morse",
+      "accept": [
+        "code morse",
+        "le morse"
+      ],
+      "choices": [
+        "braille",
+        "binaire",
+        "sémaphore"
+      ],
+      "explanation": "Son signal le plus connu est le SOS : trois points, trois traits, trois points.",
+      "wikipedia": "Code Morse international"
+    },
+    {
+      "id": "histoire-b151",
+      "difficulty": 1,
+      "question": "Quelle invention doit-on à Graham Bell en 1876 ?",
+      "answer": "téléphone",
+      "accept": [
+        "le téléphone"
+      ],
+      "choices": [
+        "télégraphe",
+        "radio",
+        "phonographe"
+      ],
+      "explanation": "Sa mère et son épouse étaient sourdes, et il a d'abord travaillé comme professeur pour enfants sourds.",
+      "wikipedia": "Alexandre Graham Bell"
+    },
+    {
+      "id": "histoire-b152",
+      "difficulty": 1,
+      "question": "Quel inventeur américain a mis au point l'ampoule électrique en 1879 ?",
+      "answer": "Edison",
+      "accept": [
+        "Thomas Edison"
+      ],
+      "choices": [
+        "Tesla",
+        "Bell",
+        "Franklin"
+      ],
+      "explanation": "Il a déposé plus de mille brevets, dont celui du phonographe.",
+      "wikipedia": "Thomas Edison"
+    },
+    {
+      "id": "histoire-b153",
+      "difficulty": 2,
+      "question": "Quel chimiste suédois, inventeur de la dynamite, a créé de célèbres prix ?",
+      "answer": "Nobel",
+      "accept": [
+        "Alfred Nobel"
+      ],
+      "choices": [
+        "Celsius",
+        "Pasteur",
+        "Pulitzer"
+      ],
+      "explanation": "Il a légué sa fortune pour récompenser chaque année ceux qui rendent service à l'humanité.",
+      "wikipedia": "Alfred Nobel"
+    },
+    {
+      "id": "histoire-b154",
+      "difficulty": 3,
+      "question": "Quel véhicule à deux roues et sans pédales est l'ancêtre du vélo ?",
+      "answer": "draisienne",
+      "accept": [],
+      "choices": [
+        "grand-bi",
+        "trottinette",
+        "tandem"
+      ],
+      "explanation": "Inventée en 1817 par le baron allemand Drais, elle revit aujourd'hui grâce aux tout-petits.",
+      "wikipedia": "Draisienne"
+    },
+    {
+      "id": "histoire-b155",
+      "difficulty": 2,
+      "question": "Quel véhicule l'Allemand Carl Benz a-t-il fait breveter en 1886 ?",
+      "answer": "automobile",
+      "accept": [
+        "voiture",
+        "l'automobile"
+      ],
+      "choices": [
+        "moto",
+        "camion",
+        "tracteur"
+      ],
+      "explanation": "C'est sa femme Bertha qui a fait le premier long trajet, une centaine de kilomètres, sans le prévenir.",
+      "wikipedia": "Carl Benz"
+    },
+    {
+      "id": "histoire-b156",
+      "difficulty": 1,
+      "question": "Quel ingénieur allemand a donné son nom à un moteur et à un carburant ?",
+      "answer": "Diesel",
+      "accept": [
+        "Rudolf Diesel"
+      ],
+      "choices": [
+        "Benz",
+        "Daimler",
+        "Porsche"
+      ],
+      "explanation": "Il a disparu mystérieusement en mer en 1913, lors d'une traversée de la Manche.",
+      "wikipedia": "Rudolf Diesel"
+    },
+    {
+      "id": "histoire-b157",
+      "difficulty": 2,
+      "question": "Quel mot Clément Ader a-t-il inventé pour désigner sa machine volante ?",
+      "answer": "avion",
+      "accept": [],
+      "choices": [
+        "aéroplane",
+        "planeur",
+        "hélicoptère"
+      ],
+      "explanation": "Il l'a tiré du latin « avis », qui signifie oiseau ; son engin avait d'ailleurs des ailes de chauve-souris.",
+      "wikipedia": "Clément Ader"
+    },
+    {
+      "id": "histoire-b158",
+      "difficulty": 1,
+      "question": "Quels frères ont inventé le cinématographe en 1895 ?",
+      "answer": "Lumière",
+      "accept": [
+        "frères Lumière",
+        "les Lumière"
+      ],
+      "choices": [
+        "Montgolfier",
+        "Wright",
+        "Pathé"
+      ],
+      "explanation": "Lors de leur première séance payante, à Paris, trente-trois spectateurs seulement avaient pris un billet.",
+      "wikipedia": "Auguste et Louis Lumière"
+    },
+    {
+      "id": "histoire-b159",
+      "difficulty": 1,
+      "question": "Quels rayons, découverts en 1895, permettent de voir les os à travers la peau ?",
+      "answer": "rayons X",
+      "accept": [
+        "X",
+        "les rayons X"
+      ],
+      "choices": [
+        "ultraviolets",
+        "infrarouges",
+        "rayons gamma"
+      ],
+      "explanation": "La première radio montre la main de l'épouse du découvreur, avec son alliance bien visible.",
+      "wikipedia": "Rayon X"
+    }
+  ]
+}

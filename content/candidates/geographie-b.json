@@ -462,7 +462,7 @@
     "Poucette"
    ],
    "explanation": "La statue a été décapitée plusieurs fois par des vandales.",
-   "wikipedia": "La Petite Sirène (statue)"
+   "wikipedia": "La Petite Sirène (Copenhague)"
   },
   {
    "id": "geographie-b033",
@@ -664,7 +664,7 @@
     "Tolède"
    ],
    "explanation": "Son nom vient de l'arabe et signifie « la Rouge ».",
-   "wikipedia": "Alhambra"
+   "wikipedia": "Alhambra (Grenade)"
   },
   {
    "id": "geographie-b047",
@@ -708,7 +708,7 @@
     "marsala"
    ],
    "explanation": "Le porto est produit dans la vallée du Douro.",
-   "wikipedia": "Porto (vin)"
+   "wikipedia": "Porto (DOC)"
   },
   {
    "id": "geographie-b050",
@@ -1174,7 +1174,7 @@
     "Naples"
    ],
    "explanation": "Milan est aussi la capitale italienne de la mode.",
-   "wikipedia": "Teatro alla Scala"
+   "wikipedia": "La Scala"
   },
   {
    "id": "geographie-b082",
@@ -1298,7 +1298,7 @@
     "jaune"
    ],
    "explanation": "Le drapeau suisse est l'un des deux seuls drapeaux nationaux carrés, avec celui du Vatican.",
-   "wikipedia": "Drapeau de la Suisse"
+   "wikipedia": "Drapeau et armoiries de la Suisse"
   },
   {
    "id": "geographie-b090",
@@ -1354,7 +1354,7 @@
     "Bruxelles"
    ],
    "explanation": "La maison où elle se cachait est devenue un musée.",
-   "wikipedia": "Maison d'Anne Frank"
+   "wikipedia": "Maison Anne Frank"
   },
   {
    "id": "geographie-b094",
@@ -1414,16 +1414,14 @@
   },
   {
    "id": "geographie-b098",
-   "difficulty": 2,
-   "question": "Quelles sont les deux couleurs du drapeau grec ?",
-   "answer": "bleu et blanc",
-   "accept": [
-    "blanc et bleu"
-   ],
+   "difficulty": 1,
+   "question": "Quelle couleur accompagne le blanc sur le drapeau grec ?",
+   "answer": "bleu",
+   "accept": [],
    "choices": [
-    "bleu et jaune",
-    "rouge et blanc",
-    "vert et blanc"
+    "rouge",
+    "vert",
+    "jaune"
    ],
    "explanation": "Elles évoquent le ciel et la mer.",
    "wikipedia": "Drapeau de la Grèce"
