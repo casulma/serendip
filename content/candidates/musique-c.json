@@ -81,7 +81,7 @@
     },
     {
       "id": "musique-c006",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?",
       "answer": "Bach",
       "accept": [
@@ -125,7 +125,7 @@
         "Bizet",
         "Satie"
       ],
-      "explanation": "Dans le Boléro, la même mélodie revient sans cesse sur un rythme de caisse claire, dans un long crescendo.",
+      "explanation": "Ravel a écrit le Boléro en 1928 pour la danseuse Ida Rubinstein, qui l'a créé sur la scène de l'Opéra Garnier.",
       "wikipedia": "Boléro (Ravel)"
     },
     {
@@ -243,7 +243,7 @@
     },
     {
       "id": "musique-c016",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Quel héros suisse a inspiré à Rossini un opéra à l'ouverture célèbre ?",
       "answer": "Guillaume Tell",
       "accept": [
@@ -251,8 +251,8 @@
       ],
       "choices": [
         "Robin des Bois",
-        "Zorro",
-        "Ivanhoé"
+        "Guillaume le Conquérant",
+        "Don Quichotte"
       ],
       "explanation": "C'est le dernier opéra de Rossini ; le héros doit y transpercer d'une flèche une pomme posée sur la tête de son fils.",
       "wikipedia": "Guillaume Tell (opéra)"
@@ -376,7 +376,7 @@
       ],
       "choices": [
         "chat",
-        "oiseau",
+        "oie",
         "loup"
       ],
       "explanation": "Pataud et se dandinant, le canard ne se sauve pas assez vite : il est avalé par le loup.",
@@ -460,7 +460,7 @@
     },
     {
       "id": "musique-c030",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Comment surnomme-t-on les jeunes élèves de l'école de danse de l'Opéra de Paris ?",
       "answer": "petits rats",
       "accept": [
@@ -519,7 +519,7 @@
       "choices": [
         "baryton",
         "basse",
-        "contre-ténor"
+        "soprano"
       ],
       "explanation": "Pavarotti a formé avec Plácido Domingo et José Carreras le trio des « Trois Ténors ».",
       "wikipedia": "Luciano Pavarotti"
@@ -729,7 +729,7 @@
       ],
       "choices": [
         "médiator",
-        "baguette",
+        "mailloche",
         "plectre"
       ],
       "explanation": "L'archet doit son nom à sa ressemblance avec un arc.",
@@ -792,7 +792,7 @@
       ],
       "choices": [
         "ébéniste",
-        "facteur",
+        "menuisier",
         "archetier"
       ],
       "explanation": "Le mot vient du luth, un instrument à cordes qui descend lui-même de l'oud arabe.",
@@ -881,7 +881,7 @@
     },
     {
       "id": "musique-c056",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quel appareil bat la mesure avec un tic-tac régulier ?",
       "answer": "métronome",
       "accept": [
@@ -981,7 +981,7 @@
     {
       "id": "musique-c062",
       "difficulty": 2,
-      "question": "Quel tambour d'Afrique de l'Ouest en forme de calice se joue à mains nues ?",
+      "question": "Quel tambour d'Afrique de l'Ouest se joue à mains nues ?",
       "answer": "djembé",
       "accept": [
         "djembe",
@@ -1012,7 +1012,7 @@
     {
       "id": "musique-c064",
       "difficulty": 1,
-      "question": "Quel instrument à vent des générations de collégiens français ont-ils appris en cours de musique ?",
+      "question": "Quel instrument à vent apprend-on traditionnellement au collège, en cours de musique ?",
       "answer": "flûte à bec",
       "accept": [
         "flûte",
@@ -1029,7 +1029,7 @@
     },
     {
       "id": "musique-c065",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quel instrument de la famille des cuivres possède une coulisse ?",
       "answer": "trombone",
       "accept": [
@@ -1477,7 +1477,7 @@
     },
     {
       "id": "musique-c093",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quelle danse du Moulin Rouge est célèbre pour ses jupons et ses levers de jambe ?",
       "answer": "french cancan",
       "accept": [
@@ -1593,7 +1593,7 @@
     },
     {
       "id": "musique-c100",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quel est le titre de l'hymne national britannique ?",
       "answer": "God Save the King",
       "accept": [
@@ -1767,7 +1767,7 @@
         "lapin",
         "lièvre"
       ],
-      "explanation": "« Il est passé par ici, il repassera par là » : dans le jeu, le furet est un anneau caché de main en main.",
+      "explanation": "« Il est passé par ici, il repassera par là » : la rengaine accompagne un jeu traditionnel, le jeu du furet.",
       "wikipedia": "Il court, il court, le furet"
     },
     {

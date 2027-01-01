@@ -11,7 +11,7 @@ Un jury a déjà estimé la difficulté de ton lot. Toi, tu es le producteur de 
 2. Repère les plus faibles. Par ordre de gravité :
    - **une erreur** : réponse ou explication fausse ou douteuse, deux réponses possibles ;
    - **trop dure ou pointue** : le public resterait muet, ou la réponse ne dit rien à personne ;
-   - **un doublon** dans le lot : deux questions sur le même fait, ou l'explication de l'une donne la réponse de l'autre (désigne la moins bonne des deux) ;
+   - **un doublon** dans le lot : deux questions sur le même fait (désigne la moins bonne des deux). Attention : qu'un énoncé ou une explication cite la réponse d'une autre question n'est **pas** un défaut. Une partie tire dix questions parmi des milliers, deux questions du même lot ne se suivent presque jamais ;
    - **des propositions ratées** : une fausse proposition peut se défendre, ou toutes s'éliminent d'elles-mêmes ;
    - **plate** : aucun plaisir à répondre (calcul mental, définition de dictionnaire, question dont tout le monde se moque) ;
    - **mal tournée** : énoncé lourd, indice qui donne la réponse, réponse pénible à taper.
