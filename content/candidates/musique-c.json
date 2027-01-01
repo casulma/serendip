@@ -412,7 +412,7 @@
         "brochet"
       ],
       "explanation": "Schubert y reprend la mélodie d'une de ses chansons, qui raconte la capture d'une truite par un pêcheur rusé.",
-      "wikipedia": "La Truite (quintette)"
+      "wikipedia": "Franz Schubert"
     },
     {
       "id": "musique-c027",
@@ -456,7 +456,7 @@
         "crinoline"
       ],
       "explanation": "Le tutu long et vaporeux est dit « romantique » ; le tutu court et raide, à l'horizontale, est dit « plateau ».",
-      "wikipedia": "Tutu (ballet)"
+      "wikipedia": "Tutu"
     },
     {
       "id": "musique-c030",
@@ -733,7 +733,7 @@
         "plectre"
       ],
       "explanation": "La mèche de l'archet est frottée de colophane, une résine qui l'aide à accrocher les cordes.",
-      "wikipedia": "Archet"
+      "wikipedia": "Archet (musique)"
     },
     {
       "id": "musique-c047",
@@ -749,7 +749,7 @@
         "sanglier"
       ],
       "explanation": "Un archet de violon est garni de crins de cheval tendus entre ses deux extrémités, la pointe et la hausse.",
-      "wikipedia": "Archet"
+      "wikipedia": "Archet (musique)"
     },
     {
       "id": "musique-c048",
@@ -1105,7 +1105,7 @@
         "sept"
       ],
       "explanation": "Les notes s'écrivent sur les cinq lignes, mais aussi dans les quatre interlignes.",
-      "wikipedia": "Portée"
+      "wikipedia": "Portée (musique)"
     },
     {
       "id": "musique-c070",
@@ -1188,7 +1188,7 @@
         "staccato"
       ],
       "explanation": "Son contraire est le decrescendo, ou diminuendo.",
-      "wikipedia": "Crescendo"
+      "wikipedia": "Nuance (musique)"
     },
     {
       "id": "musique-c075",
@@ -1242,20 +1242,6 @@
     },
     {
       "id": "musique-c078",
-      "difficulty": 2,
-      "question": "Quel mot latin le public crie-t-il pour réclamer un morceau de plus ?",
-      "answer": "bis",
-      "accept": [],
-      "choices": [
-        "bravo",
-        "encore",
-        "ter"
-      ],
-      "explanation": "« Bis » signifie « deux fois » en latin ; les Anglais, eux, crient « encore ! », en français dans le texte.",
-      "wikipedia": "Rappel (spectacle)"
-    },
-    {
-      "id": "musique-c079",
       "difficulty": 1,
       "question": "Comment appelle-t-on le fait de faire semblant de chanter sur une bande enregistrée ?",
       "answer": "play-back",
@@ -1272,7 +1258,7 @@
       "wikipedia": "Playback"
     },
     {
-      "id": "musique-c080",
+      "id": "musique-c079",
       "difficulty": 1,
       "question": "Quel divertissement venu du Japon consiste à chanter en suivant les paroles sur un écran ?",
       "answer": "karaoké",
@@ -1289,7 +1275,7 @@
       "wikipedia": "Karaoké"
     },
     {
-      "id": "musique-c081",
+      "id": "musique-c080",
       "difficulty": 1,
       "question": "Quel jour de l'année a lieu la Fête de la musique ?",
       "answer": "21 juin",
@@ -1306,7 +1292,7 @@
       "wikipedia": "Fête de la musique"
     },
     {
-      "id": "musique-c082",
+      "id": "musique-c081",
       "difficulty": 2,
       "question": "Quel ministre de la Culture a lancé la Fête de la musique en 1982 ?",
       "answer": "Jack Lang",
@@ -1322,7 +1308,7 @@
       "wikipedia": "Fête de la musique"
     },
     {
-      "id": "musique-c083",
+      "id": "musique-c082",
       "difficulty": 2,
       "question": "Quel genre musical né chez les Noirs américains porte le nom anglais d'une couleur ?",
       "answer": "blues",
@@ -1338,7 +1324,7 @@
       "wikipedia": "Blues"
     },
     {
-      "id": "musique-c084",
+      "id": "musique-c083",
       "difficulty": 2,
       "question": "Quel genre musical est né dans le Bronx, à New York, dans les années 1970 ?",
       "answer": "rap",
@@ -1356,7 +1342,7 @@
       "wikipedia": "Rap"
     },
     {
-      "id": "musique-c085",
+      "id": "musique-c084",
       "difficulty": 2,
       "question": "De quel pays le fado est-il le chant traditionnel ?",
       "answer": "Portugal",
@@ -1370,7 +1356,7 @@
       "wikipedia": "Fado"
     },
     {
-      "id": "musique-c086",
+      "id": "musique-c085",
       "difficulty": 2,
       "question": "De quel pays le raï est-il originaire ?",
       "answer": "Algérie",
@@ -1384,7 +1370,7 @@
       "wikipedia": "Raï"
     },
     {
-      "id": "musique-c087",
+      "id": "musique-c086",
       "difficulty": 2,
       "question": "Quel genre musical antillais a été popularisé par le groupe Kassav' ?",
       "answer": "zouk",
@@ -1400,7 +1386,7 @@
       "wikipedia": "Zouk"
     },
     {
-      "id": "musique-c088",
+      "id": "musique-c087",
       "difficulty": 1,
       "question": "De quel pays viennent les mariachis ?",
       "answer": "Mexique",
@@ -1414,7 +1400,7 @@
       "wikipedia": "Mariachi"
     },
     {
-      "id": "musique-c089",
+      "id": "musique-c088",
       "difficulty": 1,
       "question": "De quel pays le tango est-il originaire ?",
       "answer": "Argentine",
@@ -1428,7 +1414,7 @@
       "wikipedia": "Tango (danse)"
     },
     {
-      "id": "musique-c090",
+      "id": "musique-c089",
       "difficulty": 1,
       "question": "De quel pays la samba est-elle originaire ?",
       "answer": "Brésil",
@@ -1439,10 +1425,10 @@
         "Mexique"
       ],
       "explanation": "Chaque année, les écoles de samba de Rio de Janeiro s'affrontent pendant le carnaval.",
-      "wikipedia": "Samba"
+      "wikipedia": "Samba (musique)"
     },
     {
-      "id": "musique-c091",
+      "id": "musique-c090",
       "difficulty": 2,
       "question": "De quelle région d'Espagne le flamenco est-il originaire ?",
       "answer": "Andalousie",
@@ -1456,7 +1442,7 @@
       "wikipedia": "Flamenco"
     },
     {
-      "id": "musique-c092",
+      "id": "musique-c091",
       "difficulty": 2,
       "question": "Quelle danse de salon espagnole s'inspire de la corrida ?",
       "answer": "paso doble",
@@ -1474,7 +1460,7 @@
       "wikipedia": "Paso doble"
     },
     {
-      "id": "musique-c093",
+      "id": "musique-c092",
       "difficulty": 1,
       "question": "Quelle danse à trois temps a fait la réputation de Vienne ?",
       "answer": "valse",
@@ -1490,7 +1476,7 @@
       "wikipedia": "Valse"
     },
     {
-      "id": "musique-c094",
+      "id": "musique-c093",
       "difficulty": 2,
       "question": "Quelle danse du Moulin Rouge est célèbre pour ses jupons et ses levers de jambe ?",
       "answer": "french cancan",
@@ -1507,7 +1493,7 @@
       "wikipedia": "Cancan"
     },
     {
-      "id": "musique-c095",
+      "id": "musique-c094",
       "difficulty": 2,
       "question": "Quelle danse grecque a été inventée pour le film « Zorba le Grec » ?",
       "answer": "sirtaki",
@@ -1523,7 +1509,7 @@
       "wikipedia": "Sirtaki"
     },
     {
-      "id": "musique-c096",
+      "id": "musique-c095",
       "difficulty": 2,
       "question": "Comment appelle-t-on une fête de nuit bretonne où l'on danse au son des musiciens ?",
       "answer": "fest-noz",
@@ -1540,7 +1526,7 @@
       "wikipedia": "Fest-noz"
     },
     {
-      "id": "musique-c097",
+      "id": "musique-c096",
       "difficulty": 1,
       "question": "Quelle danse fait résonner des fers fixés sous les chaussures ?",
       "answer": "claquettes",
@@ -1556,7 +1542,7 @@
       "wikipedia": "Claquettes"
     },
     {
-      "id": "musique-c098",
+      "id": "musique-c097",
       "difficulty": 2,
       "question": "Quelle danse de rue, où l'on tourne sur la tête, est entrée aux Jeux olympiques de Paris ?",
       "answer": "breakdance",
@@ -1575,7 +1561,7 @@
       "wikipedia": "Breakdance"
     },
     {
-      "id": "musique-c099",
+      "id": "musique-c098",
       "difficulty": 2,
       "question": "Qui a composé « La Marseillaise » ?",
       "answer": "Rouget de Lisle",
@@ -1592,7 +1578,7 @@
       "wikipedia": "La Marseillaise"
     },
     {
-      "id": "musique-c100",
+      "id": "musique-c099",
       "difficulty": 3,
       "question": "Dans quelle ville « La Marseillaise » a-t-elle été composée ?",
       "answer": "Strasbourg",
@@ -1606,7 +1592,7 @@
       "wikipedia": "La Marseillaise"
     },
     {
-      "id": "musique-c101",
+      "id": "musique-c100",
       "difficulty": 2,
       "question": "Quel est le titre de l'hymne national britannique ?",
       "answer": "God Save the King",
@@ -1622,7 +1608,7 @@
       "wikipedia": "God Save the King"
     },
     {
-      "id": "musique-c102",
+      "id": "musique-c101",
       "difficulty": 1,
       "question": "De quel pays vient le chant « Bella ciao » ?",
       "answer": "Italie",
@@ -1636,7 +1622,7 @@
       "wikipedia": "Bella ciao (chant)"
     },
     {
-      "id": "musique-c103",
+      "id": "musique-c102",
       "difficulty": 1,
       "question": "Dans « Au clair de la lune », à qui demande-t-on de prêter sa plume ?",
       "answer": "Pierrot",
@@ -1652,7 +1638,7 @@
       "wikipedia": "Au clair de la lune"
     },
     {
-      "id": "musique-c104",
+      "id": "musique-c103",
       "difficulty": 1,
       "question": "Quelle comptine chantée en canon demande « Dormez-vous ? » à un moine ?",
       "answer": "Frère Jacques",
@@ -1666,7 +1652,7 @@
       "wikipedia": "Frère Jacques (chanson)"
     },
     {
-      "id": "musique-c105",
+      "id": "musique-c104",
       "difficulty": 1,
       "question": "Dans la comptine, que fait le meunier pendant que son moulin va trop vite ?",
       "answer": "il dort",
@@ -1681,10 +1667,10 @@
         "il pêche"
       ],
       "explanation": "« Meunier, tu dors, ton moulin va trop vite » : les enfants chantent le refrain en moulinant des bras.",
-      "wikipedia": "Meunier, tu dors"
+      "wikipedia": "Meunier tu dors"
     },
     {
-      "id": "musique-c106",
+      "id": "musique-c105",
       "difficulty": 1,
       "question": "Dans la comptine « Une souris verte », où court la souris ?",
       "answer": "dans l'herbe",
@@ -1698,10 +1684,10 @@
         "dans le grenier"
       ],
       "explanation": "Trempée dans l'huile puis dans l'eau, la souris de la comptine devient « un escargot tout chaud ».",
-      "wikipedia": "Une souris verte"
+      "wikipedia": "Une souris verte (chanson)"
     },
     {
-      "id": "musique-c107",
+      "id": "musique-c106",
       "difficulty": 1,
       "question": "Dans la chanson « Alouette, gentille alouette », que promet-on de faire à l'oiseau ?",
       "answer": "plumer",
@@ -1719,7 +1705,7 @@
       "wikipedia": "Alouette (chanson)"
     },
     {
-      "id": "musique-c108",
+      "id": "musique-c107",
       "difficulty": 2,
       "question": "Dans la chanson, quel personnage « s'en va-t-en guerre » ?",
       "answer": "Malbrough",
@@ -1738,7 +1724,7 @@
       "wikipedia": "Malbrough s'en va-t-en guerre"
     },
     {
-      "id": "musique-c109",
+      "id": "musique-c108",
       "difficulty": 1,
       "question": "Complétez la chanson : « Il était un petit navire qui n'avait ja-ja-jamais… » ?",
       "answer": "navigué",
@@ -1752,7 +1738,7 @@
       "wikipedia": "Il était un petit navire"
     },
     {
-      "id": "musique-c110",
+      "id": "musique-c109",
       "difficulty": 1,
       "question": "Complétez le titre de la comptine : « Savez-vous planter les… » ?",
       "answer": "choux",
@@ -1766,10 +1752,10 @@
         "navets"
       ],
       "explanation": "Dans la chanson, on les plante avec le doigt, le pied, le genou, le coude, et même avec le nez.",
-      "wikipedia": "Savez-vous planter les choux ?"
+      "wikipedia": "Savez-vous planter les choux"
     },
     {
-      "id": "musique-c111",
+      "id": "musique-c110",
       "difficulty": 1,
       "question": "Quel petit animal « court, court » dans une célèbre ronde enfantine ?",
       "answer": "furet",
@@ -1785,7 +1771,7 @@
       "wikipedia": "Il court, il court, le furet"
     },
     {
-      "id": "musique-c112",
+      "id": "musique-c111",
       "difficulty": 1,
       "question": "Quelle boisson les « Chevaliers de la Table ronde » veulent-ils goûter dans la chanson ?",
       "answer": "vin",
@@ -1799,10 +1785,10 @@
         "hydromel"
       ],
       "explanation": "Le chanteur de cette chanson à boire demande à être enterré dans une cave, « où il y a du bon vin ».",
-      "wikipedia": "Chevaliers de la Table ronde (chanson)"
+      "wikipedia": "Chevaliers de la table ronde (chanson)"
     },
     {
-      "id": "musique-c113",
+      "id": "musique-c112",
       "difficulty": 1,
       "question": "Quel chant de Noël s'adresse au « roi des forêts » ?",
       "answer": "Mon beau sapin",
@@ -1819,7 +1805,7 @@
       "wikipedia": "Mon beau sapin"
     },
     {
-      "id": "musique-c114",
+      "id": "musique-c113",
       "difficulty": 1,
       "question": "Complétez ce chant d'adieu : « Ce n'est qu'un… » ?",
       "answer": "au revoir",
@@ -1832,7 +1818,7 @@
         "rêve"
       ],
       "explanation": "C'est la version française d'une vieille chanson écossaise, « Auld Lang Syne », chantée au Nouvel An.",
-      "wikipedia": "Ce n'est qu'un au revoir"
+      "wikipedia": "Auld Lang Syne"
     }
   ]
 }

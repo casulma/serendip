@@ -193,24 +193,6 @@
     },
     {
       "id": "sciences-c013",
-      "difficulty": 2,
-      "question": "Quel métier exerçait Roland Garros, dont un stade de tennis porte le nom ?",
-      "answer": "aviateur",
-      "accept": [
-        "pilote",
-        "pilote d'avion",
-        "aviation"
-      ],
-      "choices": [
-        "joueur de tennis",
-        "architecte",
-        "médecin"
-      ],
-      "explanation": "En 1913, il a réussi la première traversée de la Méditerranée en avion.",
-      "wikipedia": "Roland Garros"
-    },
-    {
-      "id": "sciences-c014",
       "difficulty": 1,
       "question": "Quelle marque de pneus a pour mascotte le bonhomme Bibendum ?",
       "answer": "Michelin",
@@ -224,7 +206,7 @@
       "wikipedia": "Bibendum"
     },
     {
-      "id": "sciences-c015",
+      "id": "sciences-c014",
       "difficulty": 1,
       "question": "Quel animal est l'emblème de la marque Peugeot ?",
       "answer": "lion",
@@ -238,21 +220,7 @@
       "wikipedia": "Peugeot"
     },
     {
-      "id": "sciences-c016",
-      "difficulty": 1,
-      "question": "Quelle marque italienne de voitures de sport a pour emblème un cheval cabré ?",
-      "answer": "Ferrari",
-      "accept": [],
-      "choices": [
-        "Lamborghini",
-        "Maserati",
-        "Alfa Romeo"
-      ],
-      "explanation": "Ce cheval ornait l'avion de Francesco Baracca, as italien de la Première Guerre mondiale.",
-      "wikipedia": "Ferrari (entreprise)"
-    },
-    {
-      "id": "sciences-c017",
+      "id": "sciences-c015",
       "difficulty": 1,
       "question": "Quelle marque allemande de voitures a pour logo une étoile à trois branches ?",
       "answer": "Mercedes",
@@ -268,7 +236,7 @@
       "wikipedia": "Mercedes-Benz"
     },
     {
-      "id": "sciences-c018",
+      "id": "sciences-c016",
       "difficulty": 1,
       "question": "Quelle marque française a produit la 2 CV ?",
       "answer": "Citroën",
@@ -284,7 +252,7 @@
       "wikipedia": "Citroën 2 CV"
     },
     {
-      "id": "sciences-c019",
+      "id": "sciences-c017",
       "difficulty": 1,
       "question": "Quelle marque allemande a produit la Coccinelle ?",
       "answer": "Volkswagen",
@@ -300,7 +268,7 @@
       "wikipedia": "Volkswagen Coccinelle"
     },
     {
-      "id": "sciences-c020",
+      "id": "sciences-c018",
       "difficulty": 2,
       "question": "De quel pays vient la marque de voitures Volvo ?",
       "answer": "Suède",
@@ -314,7 +282,7 @@
       "wikipedia": "Volvo"
     },
     {
-      "id": "sciences-c021",
+      "id": "sciences-c019",
       "difficulty": 1,
       "question": "Que signifie le sigle TGV ?",
       "answer": "train à grande vitesse",
@@ -330,7 +298,7 @@
       "wikipedia": "TGV"
     },
     {
-      "id": "sciences-c022",
+      "id": "sciences-c020",
       "difficulty": 1,
       "question": "Quel train à grande vitesse relie Paris à Londres ?",
       "answer": "Eurostar",
@@ -340,11 +308,11 @@
         "Orient-Express",
         "Transsibérien"
       ],
-      "explanation": "Il passe sous la mer par un tunnel d'une cinquantaine de kilomètres.",
+      "explanation": "Dans le tunnel sous la Manche, il roule à 160 km/h.",
       "wikipedia": "Eurostar"
     },
     {
-      "id": "sciences-c023",
+      "id": "sciences-c021",
       "difficulty": 2,
       "question": "Dans quelle ville le premier métro du monde a-t-il ouvert, en 1863 ?",
       "answer": "Londres",
@@ -358,7 +326,7 @@
       "wikipedia": "Métro de Londres"
     },
     {
-      "id": "sciences-c024",
+      "id": "sciences-c022",
       "difficulty": 2,
       "question": "Quel pays a mis en service le train à grande vitesse Shinkansen ?",
       "answer": "Japon",
@@ -372,7 +340,7 @@
       "wikipedia": "Shinkansen"
     },
     {
-      "id": "sciences-c025",
+      "id": "sciences-c023",
       "difficulty": 1,
       "question": "Quelle entreprise publique fait rouler les trains en France ?",
       "answer": "SNCF",
@@ -386,7 +354,7 @@
       "wikipedia": "Société nationale des chemins de fer français"
     },
     {
-      "id": "sciences-c026",
+      "id": "sciences-c024",
       "difficulty": 1,
       "question": "Quel constructeur européen d'avions a son siège à Toulouse ?",
       "answer": "Airbus",
@@ -400,7 +368,7 @@
       "wikipedia": "Airbus Commercial Aircraft"
     },
     {
-      "id": "sciences-c027",
+      "id": "sciences-c025",
       "difficulty": 1,
       "question": "Quel constructeur américain fabrique le 747, surnommé « Jumbo Jet » ?",
       "answer": "Boeing",
@@ -414,7 +382,7 @@
       "wikipedia": "Boeing 747"
     },
     {
-      "id": "sciences-c028",
+      "id": "sciences-c026",
       "difficulty": 2,
       "question": "De quelle couleur est en réalité la « boîte noire » d'un avion ?",
       "answer": "orange",
@@ -425,10 +393,10 @@
         "jaune"
       ],
       "explanation": "Cette couleur vive aide à la retrouver après un accident.",
-      "wikipedia": "Boîte noire (aéronautique)"
+      "wikipedia": "Enregistreur de vol"
     },
     {
-      "id": "sciences-c029",
+      "id": "sciences-c027",
       "difficulty": 1,
       "question": "Quel mot désigne un engin volant sans pilote à bord, souvent télécommandé ?",
       "answer": "drone",
@@ -442,7 +410,7 @@
       "wikipedia": "Drone"
     },
     {
-      "id": "sciences-c030",
+      "id": "sciences-c028",
       "difficulty": 3,
       "question": "Quel comte allemand a donné son nom à de célèbres ballons dirigeables ?",
       "answer": "Zeppelin",
@@ -459,7 +427,7 @@
       "wikipedia": "Ferdinand von Zeppelin"
     },
     {
-      "id": "sciences-c031",
+      "id": "sciences-c029",
       "difficulty": 2,
       "question": "Quel carburant alimente les réacteurs des avions de ligne ?",
       "answer": "kérosène",
@@ -471,11 +439,11 @@
         "essence",
         "hydrogène"
       ],
-      "explanation": "Avant l'aviation, ce dérivé du pétrole servait surtout à alimenter les lampes.",
+      "explanation": "Avant l'aviation, il servait de combustible pour les lampes à pétrole.",
       "wikipedia": "Kérosène"
     },
     {
-      "id": "sciences-c032",
+      "id": "sciences-c030",
       "difficulty": 2,
       "question": "Quel constructeur français fabrique l'avion de chasse Rafale ?",
       "answer": "Dassault",
@@ -491,7 +459,7 @@
       "wikipedia": "Dassault Rafale"
     },
     {
-      "id": "sciences-c033",
+      "id": "sciences-c031",
       "difficulty": 1,
       "question": "Comment appelle-t-on le côté gauche d'un bateau ?",
       "answer": "bâbord",
@@ -507,7 +475,7 @@
       "wikipedia": "Bâbord et tribord"
     },
     {
-      "id": "sciences-c034",
+      "id": "sciences-c032",
       "difficulty": 2,
       "question": "Comment appelle-t-on l'avant d'un bateau ?",
       "answer": "proue",
@@ -519,11 +487,11 @@
         "quille",
         "bâbord"
       ],
-      "explanation": "Les anciens voiliers y portaient une sculpture, la figure de proue.",
+      "explanation": "Les navires y portaient autrefois une sculpture, la figure de proue.",
       "wikipedia": "Proue"
     },
     {
-      "id": "sciences-c035",
+      "id": "sciences-c033",
       "difficulty": 1,
       "question": "Quel général a donné son nom au porte-avions nucléaire français ?",
       "answer": "Charles de Gaulle",
@@ -539,7 +507,7 @@
       "wikipedia": "Charles de Gaulle (porte-avions)"
     },
     {
-      "id": "sciences-c036",
+      "id": "sciences-c034",
       "difficulty": 2,
       "question": "Comment appelle-t-on un véhicule marin qui glisse sur un coussin d'air ?",
       "answer": "aéroglisseur",
@@ -556,7 +524,7 @@
       "wikipedia": "Aéroglisseur"
     },
     {
-      "id": "sciences-c037",
+      "id": "sciences-c035",
       "difficulty": 2,
       "question": "Quel pont de Londres s'ouvre en deux pour laisser passer les bateaux ?",
       "answer": "Tower Bridge",
@@ -570,7 +538,7 @@
       "wikipedia": "Tower Bridge"
     },
     {
-      "id": "sciences-c038",
+      "id": "sciences-c036",
       "difficulty": 1,
       "question": "Quel matériau de construction mélange ciment, sable, gravier et eau ?",
       "answer": "béton",
@@ -582,11 +550,11 @@
         "plâtre",
         "bitume"
       ],
-      "explanation": "Les Romains en utilisaient déjà pour la coupole du Panthéon de Rome.",
-      "wikipedia": "Béton"
+      "explanation": "Les Romains en faisaient déjà grand usage pour leurs monuments.",
+      "wikipedia": "Béton de ciment"
     },
     {
-      "id": "sciences-c039",
+      "id": "sciences-c037",
       "difficulty": 1,
       "question": "Comment appelle-t-on le signe @ des adresses électroniques ?",
       "answer": "arobase",
@@ -604,8 +572,8 @@
       "wikipedia": "Arobase"
     },
     {
-      "id": "sciences-c040",
-      "difficulty": 2,
+      "id": "sciences-c038",
+      "difficulty": 3,
       "question": "Que signifient les trois lettres « www » au début d'une adresse Internet ?",
       "answer": "World Wide Web",
       "accept": [],
@@ -618,7 +586,7 @@
       "wikipedia": "World Wide Web"
     },
     {
-      "id": "sciences-c041",
+      "id": "sciences-c039",
       "difficulty": 1,
       "question": "Quel moteur de recherche a été créé par Larry Page et Sergey Brin ?",
       "answer": "Google",
@@ -632,7 +600,7 @@
       "wikipedia": "Google"
     },
     {
-      "id": "sciences-c042",
+      "id": "sciences-c040",
       "difficulty": 1,
       "question": "Quelle encyclopédie en ligne est rédigée par des bénévoles ?",
       "answer": "Wikipédia",
@@ -648,7 +616,7 @@
       "wikipedia": "Wikipédia"
     },
     {
-      "id": "sciences-c043",
+      "id": "sciences-c041",
       "difficulty": 1,
       "question": "Quel site de vidéos en ligne a été racheté par Google en 2006 ?",
       "answer": "YouTube",
@@ -660,11 +628,11 @@
         "Netflix",
         "Vimeo"
       ],
-      "explanation": "La toute première vidéo, en 2005, montre l'un des fondateurs devant les éléphants d'un zoo.",
+      "explanation": "La toute première vidéo, « Me at the zoo », montre l'un des fondateurs en visite au zoo.",
       "wikipedia": "YouTube"
     },
     {
-      "id": "sciences-c044",
+      "id": "sciences-c042",
       "difficulty": 1,
       "question": "Quelle entreprise de vente en ligne a été fondée par Jeff Bezos ?",
       "answer": "Amazon",
@@ -678,7 +646,7 @@
       "wikipedia": "Amazon"
     },
     {
-      "id": "sciences-c045",
+      "id": "sciences-c043",
       "difficulty": 1,
       "question": "Quel réseau social a été rebaptisé X par Elon Musk ?",
       "answer": "Twitter",
@@ -689,10 +657,10 @@
         "Snapchat"
       ],
       "explanation": "Son logo était un oiseau bleu et ses messages s'appelaient des tweets, « gazouillis » en anglais.",
-      "wikipedia": "Twitter"
+      "wikipedia": "X (réseau social)"
     },
     {
-      "id": "sciences-c046",
+      "id": "sciences-c044",
       "difficulty": 1,
       "question": "Quel robot conversationnel a été lancé fin 2022 par l'entreprise OpenAI ?",
       "answer": "ChatGPT",
@@ -708,21 +676,7 @@
       "wikipedia": "ChatGPT"
     },
     {
-      "id": "sciences-c047",
-      "difficulty": 3,
-      "question": "Quel système d'exploitation a pour mascotte un manchot ?",
-      "answer": "Linux",
-      "accept": [],
-      "choices": [
-        "Android",
-        "Windows",
-        "macOS"
-      ],
-      "explanation": "La mascotte s'appelle Tux, et le système doit son nom à son créateur finlandais, Linus Torvalds.",
-      "wikipedia": "Linux"
-    },
-    {
-      "id": "sciences-c048",
+      "id": "sciences-c045",
       "difficulty": 1,
       "question": "Quel système pour téléphones a pour mascotte un petit robot vert ?",
       "answer": "Android",
@@ -736,23 +690,7 @@
       "wikipedia": "Android"
     },
     {
-      "id": "sciences-c049",
-      "difficulty": 2,
-      "question": "Combien de bits compte un octet ?",
-      "answer": "huit",
-      "accept": [
-        "8"
-      ],
-      "choices": [
-        "dix",
-        "seize",
-        "quatre"
-      ],
-      "explanation": "Le mot vient du préfixe « octo », huit, comme dans octogone.",
-      "wikipedia": "Octet"
-    },
-    {
-      "id": "sciences-c050",
+      "id": "sciences-c046",
       "difficulty": 1,
       "question": "Comment appelle-t-on un programme malveillant qui infecte un ordinateur et se propage ?",
       "answer": "virus",
@@ -768,7 +706,7 @@
       "wikipedia": "Virus informatique"
     },
     {
-      "id": "sciences-c051",
+      "id": "sciences-c047",
       "difficulty": 1,
       "question": "Comment appelle-t-on les courriels publicitaires indésirables ?",
       "answer": "spam",
@@ -785,7 +723,7 @@
       "wikipedia": "Spam"
     },
     {
-      "id": "sciences-c052",
+      "id": "sciences-c048",
       "difficulty": 1,
       "question": "Quel nom porte la connexion sans fil qui relie nos appareils à la box Internet ?",
       "answer": "Wi-Fi",
@@ -802,7 +740,7 @@
       "wikipedia": "Wi-Fi"
     },
     {
-      "id": "sciences-c053",
+      "id": "sciences-c049",
       "difficulty": 2,
       "question": "Quelle technologie sans fil porte le surnom d'un roi viking, « à la dent bleue » ?",
       "answer": "Bluetooth",
@@ -816,7 +754,7 @@
       "wikipedia": "Bluetooth"
     },
     {
-      "id": "sciences-c054",
+      "id": "sciences-c050",
       "difficulty": 1,
       "question": "Sur quel petit terminal français tapait-on « 3615 » dans les années 1980 ?",
       "answer": "Minitel",
@@ -832,7 +770,7 @@
       "wikipedia": "Minitel"
     },
     {
-      "id": "sciences-c055",
+      "id": "sciences-c051",
       "difficulty": 1,
       "question": "Quelles sont les six premières lettres d'un clavier d'ordinateur français ?",
       "answer": "AZERTY",
@@ -846,7 +784,7 @@
       "wikipedia": "AZERTY"
     },
     {
-      "id": "sciences-c056",
+      "id": "sciences-c052",
       "difficulty": 1,
       "question": "Quel mot japonais désigne les petites images qu'on glisse dans les messages ?",
       "answer": "emoji",
@@ -861,10 +799,10 @@
         "origami"
       ],
       "explanation": "Le mot signifie « image-lettre » et n'a aucun lien avec le mot « émotion ».",
-      "wikipedia": "Emoji"
+      "wikipedia": "Émoji"
     },
     {
-      "id": "sciences-c057",
+      "id": "sciences-c053",
       "difficulty": 1,
       "question": "Quel accessoire d'ordinateur porte le nom d'un petit rongeur ?",
       "answer": "souris",
@@ -880,7 +818,7 @@
       "wikipedia": "Souris (informatique)"
     },
     {
-      "id": "sciences-c058",
+      "id": "sciences-c054",
       "difficulty": 2,
       "question": "Comment surnomme-t-on la région de Californie où sont installés Apple et Google ?",
       "answer": "Silicon Valley",
@@ -896,7 +834,7 @@
       "wikipedia": "Silicon Valley"
     },
     {
-      "id": "sciences-c059",
+      "id": "sciences-c055",
       "difficulty": 1,
       "question": "Que signifient les lettres IA en informatique ?",
       "answer": "intelligence artificielle",
@@ -910,7 +848,7 @@
       "wikipedia": "Intelligence artificielle"
     },
     {
-      "id": "sciences-c060",
+      "id": "sciences-c056",
       "difficulty": 1,
       "question": "Quel sigle désigne le système de guidage par satellite des voitures ?",
       "answer": "GPS",
@@ -920,11 +858,11 @@
         "ABS",
         "SMS"
       ],
-      "explanation": "Ce système créé par l'armée américaine s'appuie sur une trentaine de satellites.",
+      "explanation": "Ce système a été mis en place par l'armée américaine, à des fins militaires, avant de guider les automobilistes.",
       "wikipedia": "Global Positioning System"
     },
     {
-      "id": "sciences-c061",
+      "id": "sciences-c057",
       "difficulty": 1,
       "question": "Quel sigle de trois lettres désigne la petite clé où l'on stocke ses fichiers ?",
       "answer": "USB",
@@ -940,7 +878,7 @@
       "wikipedia": "Clé USB"
     },
     {
-      "id": "sciences-c062",
+      "id": "sciences-c058",
       "difficulty": 1,
       "question": "Quel code-barres carré se scanne avec l'appareil photo d'un téléphone ?",
       "answer": "QR code",
@@ -958,7 +896,7 @@
       "wikipedia": "Code QR"
     },
     {
-      "id": "sciences-c063",
+      "id": "sciences-c059",
       "difficulty": 1,
       "question": "Comment appelle-t-on le fil de verre, fin comme un cheveu, qui transporte Internet à très haut débit ?",
       "answer": "fibre optique",
@@ -975,7 +913,7 @@
       "wikipedia": "Fibre optique"
     },
     {
-      "id": "sciences-c064",
+      "id": "sciences-c060",
       "difficulty": 1,
       "question": "Quel faisceau de lumière très concentrée lit les CD et les codes-barres ?",
       "answer": "laser",
@@ -991,7 +929,7 @@
       "wikipedia": "Laser"
     },
     {
-      "id": "sciences-c065",
+      "id": "sciences-c061",
       "difficulty": 2,
       "question": "Quelle technique fabrique un objet couche par couche à partir d'un fichier informatique ?",
       "answer": "impression 3D",
@@ -1009,7 +947,7 @@
       "wikipedia": "Impression 3D"
     },
     {
-      "id": "sciences-c066",
+      "id": "sciences-c062",
       "difficulty": 2,
       "question": "Dans quel pays la carte à puce a-t-elle été inventée ?",
       "answer": "France",
@@ -1023,7 +961,7 @@
       "wikipedia": "Carte à puce"
     },
     {
-      "id": "sciences-c067",
+      "id": "sciences-c063",
       "difficulty": 2,
       "question": "Quelle marque japonaise a lancé le Walkman ?",
       "answer": "Sony",
@@ -1037,21 +975,7 @@
       "wikipedia": "Walkman"
     },
     {
-      "id": "sciences-c068",
-      "difficulty": 1,
-      "question": "Quelle marque japonaise a lancé la Game Boy ?",
-      "answer": "Nintendo",
-      "accept": [],
-      "choices": [
-        "Sega",
-        "Sony",
-        "Atari"
-      ],
-      "explanation": "Avant les jeux vidéo, l'entreprise fabriquait des cartes à jouer, depuis 1889.",
-      "wikipedia": "Nintendo"
-    },
-    {
-      "id": "sciences-c069",
+      "id": "sciences-c064",
       "difficulty": 2,
       "question": "Quelle marque finlandaise dominait le marché des téléphones portables dans les années 2000 ?",
       "answer": "Nokia",
@@ -1061,25 +985,11 @@
         "Motorola",
         "Samsung"
       ],
-      "explanation": "Son modèle 3310 est resté célèbre pour sa solidité et son jeu Snake.",
+      "explanation": "Son modèle 3310 s'est vendu à 126 millions d'exemplaires.",
       "wikipedia": "Nokia"
     },
     {
-      "id": "sciences-c070",
-      "difficulty": 1,
-      "question": "Quelle marque sud-coréenne fabrique les téléphones Galaxy ?",
-      "answer": "Samsung",
-      "accept": [],
-      "choices": [
-        "LG",
-        "Huawei",
-        "Sony"
-      ],
-      "explanation": "Samsung signifie « trois étoiles » en coréen.",
-      "wikipedia": "Samsung"
-    },
-    {
-      "id": "sciences-c071",
+      "id": "sciences-c065",
       "difficulty": 2,
       "question": "Quel appareil inventé par Edison a permis pour la première fois d'enregistrer la voix ?",
       "answer": "phonographe",
@@ -1093,7 +1003,7 @@
       "wikipedia": "Phonographe"
     },
     {
-      "id": "sciences-c072",
+      "id": "sciences-c066",
       "difficulty": 2,
       "question": "Combien de tours par minute fait un disque vinyle grand format ?",
       "answer": "33",
@@ -1111,7 +1021,7 @@
       "wikipedia": "Disque microsillon"
     },
     {
-      "id": "sciences-c073",
+      "id": "sciences-c067",
       "difficulty": 1,
       "question": "Quel appareil de cuisine réchauffe les plats grâce à des ondes ?",
       "answer": "micro-ondes",
@@ -1125,11 +1035,11 @@
         "grille-pain",
         "autocuiseur"
       ],
-      "explanation": "Son inventeur, Percy Spencer, aurait eu l'idée en voyant fondre une barre chocolatée dans sa poche, près d'un radar.",
+      "explanation": "Son inventeur, Percy Spencer, travaillait sur des radars quand il a trouvé une barre de chocolat fondue dans sa poche.",
       "wikipedia": "Four à micro-ondes"
     },
     {
-      "id": "sciences-c074",
+      "id": "sciences-c068",
       "difficulty": 2,
       "question": "Sous quel nom de marque connaît-on la fermeture auto-agrippante, ou « scratch » ?",
       "answer": "Velcro",
@@ -1143,7 +1053,7 @@
       "wikipedia": "Velcro"
     },
     {
-      "id": "sciences-c075",
+      "id": "sciences-c069",
       "difficulty": 1,
       "question": "Quel nom de marque donne-t-on couramment à la fermeture à glissière ?",
       "answer": "Éclair",
@@ -1157,10 +1067,10 @@
         "Express"
       ],
       "explanation": "Les anglophones, eux, l'appellent « zip ».",
-      "wikipedia": "Fermeture à glissière"
+      "wikipedia": "Fermeture éclair"
     },
     {
-      "id": "sciences-c076",
+      "id": "sciences-c070",
       "difficulty": 2,
       "question": "Quelle marque française a lancé la Cocotte-Minute ?",
       "answer": "SEB",
@@ -1176,9 +1086,9 @@
       "wikipedia": "Groupe SEB"
     },
     {
-      "id": "sciences-c077",
+      "id": "sciences-c071",
       "difficulty": 2,
-      "question": "Quel revêtement antiadhésif a donné la première syllabe du nom Tefal ?",
+      "question": "Quel revêtement antiadhésif recouvre les poêles Tefal ?",
       "answer": "Téflon",
       "accept": [
         "teflon"
@@ -1192,7 +1102,7 @@
       "wikipedia": "Tefal"
     },
     {
-      "id": "sciences-c078",
+      "id": "sciences-c072",
       "difficulty": 1,
       "question": "De quelle couleur sont les Post-it d'origine ?",
       "answer": "jaune",
@@ -1206,7 +1116,7 @@
       "wikipedia": "Post-it"
     },
     {
-      "id": "sciences-c079",
+      "id": "sciences-c073",
       "difficulty": 1,
       "question": "Quel instrument permet d'observer des microbes invisibles à l'œil nu ?",
       "answer": "microscope",
@@ -1216,11 +1126,11 @@
         "périscope",
         "stéthoscope"
       ],
-      "explanation": "Au XVIIe siècle, le Néerlandais Van Leeuwenhoek a été l'un des premiers à observer ainsi des bactéries.",
+      "explanation": "En 1676, le Néerlandais Van Leeuwenhoek a ainsi découvert l'existence des micro-organismes.",
       "wikipedia": "Microscope"
     },
     {
-      "id": "sciences-c080",
+      "id": "sciences-c074",
       "difficulty": 1,
       "question": "Quel instrument le médecin utilise-t-il pour écouter le cœur et les poumons ?",
       "answer": "stéthoscope",
@@ -1236,7 +1146,7 @@
       "wikipedia": "Stéthoscope"
     },
     {
-      "id": "sciences-c081",
+      "id": "sciences-c075",
       "difficulty": 1,
       "question": "Quel instrument permet à un sous-marin de voir au-dessus de la surface ?",
       "answer": "périscope",
@@ -1252,7 +1162,7 @@
       "wikipedia": "Périscope"
     },
     {
-      "id": "sciences-c082",
+      "id": "sciences-c076",
       "difficulty": 1,
       "question": "Quel appareil repère les avions grâce à des ondes et flashe les automobilistes trop rapides ?",
       "answer": "radar",
@@ -1262,11 +1172,11 @@
         "laser",
         "GPS"
       ],
-      "explanation": "Le mot est un sigle anglais… et un palindrome : il se lit dans les deux sens.",
+      "explanation": "Le mot est un acronyme anglais : « radio detection and ranging ».",
       "wikipedia": "Radar"
     },
     {
-      "id": "sciences-c083",
+      "id": "sciences-c077",
       "difficulty": 2,
       "question": "Quel appareil permet à un sous-marin de repérer les obstacles grâce aux sons ?",
       "answer": "sonar",
@@ -1276,11 +1186,11 @@
         "périscope",
         "sismographe"
       ],
-      "explanation": "Les dauphins et les chauves-souris utilisent le même principe : l'écholocalisation.",
+      "explanation": "Les baleines, les dauphins et les chauves-souris se repèrent de la même façon : c'est l'écholocalisation.",
       "wikipedia": "Sonar"
     },
     {
-      "id": "sciences-c084",
+      "id": "sciences-c078",
       "difficulty": 2,
       "question": "Quel mot, venu du français « m'aider », les pilotes répètent-ils trois fois en cas de détresse ?",
       "answer": "Mayday",
@@ -1296,7 +1206,7 @@
       "wikipedia": "Mayday"
     },
     {
-      "id": "sciences-c085",
+      "id": "sciences-c079",
       "difficulty": 1,
       "question": "Quel instrument ancien donne l'heure grâce à l'ombre d'une tige ?",
       "answer": "cadran solaire",
@@ -1310,7 +1220,7 @@
       "wikipedia": "Cadran solaire"
     },
     {
-      "id": "sciences-c086",
+      "id": "sciences-c080",
       "difficulty": 3,
       "question": "De quelle nationalité est Ernő Rubik, l'inventeur du célèbre cube ?",
       "answer": "hongroise",
@@ -1327,7 +1237,7 @@
       "wikipedia": "Rubik's Cube"
     },
     {
-      "id": "sciences-c087",
+      "id": "sciences-c081",
       "difficulty": 2,
       "question": "Dans quel pays les briques Lego ont-elles été inventées ?",
       "answer": "Danemark",
@@ -1341,7 +1251,7 @@
       "wikipedia": "Lego"
     },
     {
-      "id": "sciences-c088",
+      "id": "sciences-c082",
       "difficulty": 2,
       "question": "Dans quel pays le papier a-t-il été inventé ?",
       "answer": "Chine",
@@ -1355,7 +1265,7 @@
       "wikipedia": "Papier"
     },
     {
-      "id": "sciences-c089",
+      "id": "sciences-c083",
       "difficulty": 1,
       "question": "Quel procédé de conservation du lait porte le nom de Louis Pasteur ?",
       "answer": "pasteurisation",
@@ -1365,11 +1275,11 @@
         "lyophilisation",
         "congélation"
       ],
-      "explanation": "Pasteur l'a d'abord mise au point pour empêcher le vin de tourner.",
+      "explanation": "Le procédé est né des travaux de Pasteur sur la conservation du vin.",
       "wikipedia": "Pasteurisation"
     },
     {
-      "id": "sciences-c090",
+      "id": "sciences-c084",
       "difficulty": 1,
       "question": "Quel véhicule à deux roues est surnommé « la petite reine » ?",
       "answer": "vélo",
@@ -1383,10 +1293,10 @@
         "mobylette"
       ],
       "explanation": "Le surnom viendrait de la jeune reine Wilhelmine des Pays-Bas, qui aimait se déplacer à bicyclette.",
-      "wikipedia": "Bicyclette"
+      "wikipedia": "Vélo"
     },
     {
-      "id": "sciences-c091",
+      "id": "sciences-c085",
       "difficulty": 3,
       "question": "Que signifie en italien le nom du scooter Vespa ?",
       "answer": "guêpe",
@@ -1399,11 +1309,11 @@
         "frelon",
         "libellule"
       ],
-      "explanation": "Enrico Piaggio trouvait que l'engin, avec sa taille fine et son bourdonnement, ressemblait à l'insecte.",
+      "explanation": "En découvrant l'engin, Enrico Piaggio se serait exclamé : « Elle a l'air d'une guêpe ! »",
       "wikipedia": "Vespa"
     },
     {
-      "id": "sciences-c092",
+      "id": "sciences-c086",
       "difficulty": 1,
       "question": "Quel animal a donné son nom à l'unité de puissance des moteurs de voiture ?",
       "answer": "cheval",
@@ -1416,11 +1326,11 @@
         "taureau",
         "âne"
       ],
-      "explanation": "James Watt l'a imaginée pour comparer ses machines à vapeur aux chevaux qu'elles remplaçaient.",
+      "explanation": "James Watt a créé le cheval-vapeur pour vendre ses machines à des clients qui utilisaient jusque-là des chevaux.",
       "wikipedia": "Cheval-vapeur"
     },
     {
-      "id": "sciences-c093",
+      "id": "sciences-c087",
       "difficulty": 1,
       "question": "Dans une voiture à boîte manuelle, quelle pédale se trouve tout à gauche ?",
       "answer": "embrayage",
@@ -1437,7 +1347,7 @@
       "wikipedia": "Embrayage"
     },
     {
-      "id": "sciences-c094",
+      "id": "sciences-c088",
       "difficulty": 1,
       "question": "Quel coussin de sécurité se gonfle en une fraction de seconde en cas de choc en voiture ?",
       "answer": "airbag",
@@ -1451,26 +1361,26 @@
         "appuie-tête"
       ],
       "explanation": "Il se déploie en quelques dizaines de millisecondes.",
-      "wikipedia": "Coussin gonflable de sécurité"
+      "wikipedia": "Airbag"
     },
     {
-      "id": "sciences-c095",
+      "id": "sciences-c089",
       "difficulty": 2,
-      "question": "Quel concours français, créé par un préfet de police, récompense chaque année des inventeurs ?",
+      "question": "Quel concours français récompense chaque année les meilleurs inventeurs ?",
       "answer": "Lépine",
       "accept": [
         "concours Lépine"
       ],
       "choices": [
-        "Goncourt",
-        "Poubelle",
-        "Eiffel"
+        "Eiffel",
+        "Pasteur",
+        "Goncourt"
       ],
       "explanation": "Le stylo à bille et le fer à repasser à vapeur y ont été présentés.",
       "wikipedia": "Concours Lépine"
     },
     {
-      "id": "sciences-c096",
+      "id": "sciences-c090",
       "difficulty": 3,
       "question": "Quelle ville italienne a donné son nom au jean ?",
       "answer": "Gênes",
@@ -1483,11 +1393,11 @@
         "Milan",
         "Venise"
       ],
-      "explanation": "Le mot vient de la prononciation anglaise de Gênes ; « denim », lui, vient « de Nîmes ».",
-      "wikipedia": "Jeans"
+      "explanation": "« Jean » serait une déformation anglaise du nom de Gênes, ville réputée pour sa toile bleue.",
+      "wikipedia": "Pantalon en jeans"
     },
     {
-      "id": "sciences-c097",
+      "id": "sciences-c091",
       "difficulty": 3,
       "question": "La tour Eiffel a été construite pour fêter le centenaire de quel événement ?",
       "answer": "Révolution française",
@@ -1506,7 +1416,7 @@
       "wikipedia": "Tour Eiffel"
     },
     {
-      "id": "sciences-c098",
+      "id": "sciences-c092",
       "difficulty": 2,
       "question": "En quel métal la tour Eiffel est-elle construite ?",
       "answer": "fer",
@@ -1518,11 +1428,11 @@
         "fonte",
         "bronze"
       ],
-      "explanation": "Ses 18 038 pièces sont assemblées par 2,5 millions de rivets.",
+      "explanation": "Elle a été construite en deux ans, deux mois et cinq jours, avec 2,5 millions de rivets.",
       "wikipedia": "Tour Eiffel"
     },
     {
-      "id": "sciences-c099",
+      "id": "sciences-c093",
       "difficulty": 3,
       "question": "Quel animal de ferme a volé en montgolfière en 1783 avec un canard et un coq ?",
       "answer": "mouton",
@@ -1538,7 +1448,7 @@
       "wikipedia": "Frères Montgolfier"
     },
     {
-      "id": "sciences-c100",
+      "id": "sciences-c094",
       "difficulty": 3,
       "question": "Dans quelle ville italienne la marque Fiat est-elle née ?",
       "answer": "Turin",
@@ -1554,7 +1464,7 @@
       "wikipedia": "Fiat"
     },
     {
-      "id": "sciences-c101",
+      "id": "sciences-c095",
       "difficulty": 3,
       "question": "Quelle ville américaine est surnommée « Motor City », la capitale de l'automobile ?",
       "answer": "Détroit",
@@ -1570,7 +1480,7 @@
       "wikipedia": "Détroit (Michigan)"
     },
     {
-      "id": "sciences-c102",
+      "id": "sciences-c096",
       "difficulty": 2,
       "question": "À quel jeu l'ordinateur Deep Blue a-t-il battu le champion du monde en 1997 ?",
       "answer": "échecs",
@@ -1588,7 +1498,7 @@
       "wikipedia": "Deep Blue"
     },
     {
-      "id": "sciences-c103",
+      "id": "sciences-c097",
       "difficulty": 1,
       "question": "Sur un ordinateur, à quoi sert le raccourci clavier Ctrl + C ?",
       "answer": "copier",
@@ -1602,25 +1512,11 @@
         "couper",
         "annuler"
       ],
-      "explanation": "Pour coller, c'est Ctrl + V : la touche voisine sur le clavier.",
+      "explanation": "Pour coller, c'est Ctrl + V : les touches C et V sont voisines sur le clavier.",
       "wikipedia": "Copier-coller"
     },
     {
-      "id": "sciences-c104",
-      "difficulty": 2,
-      "question": "Quel jeu vidéo de briques qui tombent a été inventé en URSS en 1984 ?",
-      "answer": "Tetris",
-      "accept": [],
-      "choices": [
-        "Pac-Man",
-        "Pong",
-        "Space Invaders"
-      ],
-      "explanation": "Son créateur, Alexeï Pajitnov, a formé le nom avec « tetra », quatre, et « tennis », son sport préféré.",
-      "wikipedia": "Tetris"
-    },
-    {
-      "id": "sciences-c105",
+      "id": "sciences-c098",
       "difficulty": 1,
       "question": "Quelle invention ronde, apparue il y a plus de 5 000 ans, a révolutionné les transports ?",
       "answer": "roue",
@@ -1632,11 +1528,11 @@
         "boussole",
         "charrue"
       ],
-      "explanation": "Les civilisations de l'Amérique précolombienne ne l'utilisaient pas pour le transport.",
+      "explanation": "Elle est apparue en Mésopotamie, peut-être inspirée du tour de potier.",
       "wikipedia": "Roue"
     },
     {
-      "id": "sciences-c106",
+      "id": "sciences-c099",
       "difficulty": 1,
       "question": "Quel fruit croqué sert de logo à la marque Apple ?",
       "answer": "pomme",
@@ -1648,11 +1544,11 @@
         "cerise",
         "orange"
       ],
-      "explanation": "Le Macintosh doit lui aussi son nom à une variété de pomme, la McIntosh.",
+      "explanation": "Apple veut tout simplement dire « pomme » en anglais.",
       "wikipedia": "Apple"
     },
     {
-      "id": "sciences-c107",
+      "id": "sciences-c100",
       "difficulty": 1,
       "question": "Quel réseau social de partage de photos a été racheté par Facebook en 2012 ?",
       "answer": "Instagram",
@@ -1664,11 +1560,11 @@
         "Pinterest",
         "TikTok"
       ],
-      "explanation": "Facebook l'a payé un milliard de dollars, alors que l'application n'avait que treize employés.",
+      "explanation": "L'application de photos avait été créée à peine deux ans plus tôt, en 2010.",
       "wikipedia": "Instagram"
     },
     {
-      "id": "sciences-c108",
+      "id": "sciences-c101",
       "difficulty": 2,
       "question": "Quelle plateforme de streaming a commencé par louer des DVD par correspondance ?",
       "answer": "Netflix",
@@ -1682,7 +1578,7 @@
       "wikipedia": "Netflix"
     },
     {
-      "id": "sciences-c109",
+      "id": "sciences-c102",
       "difficulty": 2,
       "question": "Que signifie le « e » du mot e-mail ?",
       "answer": "électronique",
@@ -1699,21 +1595,7 @@
       "wikipedia": "Courrier électronique"
     },
     {
-      "id": "sciences-c110",
-      "difficulty": 1,
-      "question": "Quelle est la couleur traditionnelle des voitures Ferrari ?",
-      "answer": "rouge",
-      "accept": [],
-      "choices": [
-        "jaune",
-        "noir",
-        "bleu"
-      ],
-      "explanation": "Le rouge était la couleur attribuée aux voitures italiennes dans les premières courses internationales.",
-      "wikipedia": "Rosso corsa"
-    },
-    {
-      "id": "sciences-c111",
+      "id": "sciences-c103",
       "difficulty": 2,
       "question": "Quel métal très léger donne son nom aux batteries des téléphones portables ?",
       "answer": "lithium",
@@ -1723,11 +1605,11 @@
         "zinc",
         "cuivre"
       ],
-      "explanation": "C'est le plus léger de tous les métaux : il flotte sur l'eau.",
+      "explanation": "C'est le moins dense de tous les métaux : il est deux fois plus léger que l'eau.",
       "wikipedia": "Lithium"
     },
     {
-      "id": "sciences-c112",
+      "id": "sciences-c104",
       "difficulty": 1,
       "question": "Quel engin de chantier porte le nom d'un oiseau échassier ?",
       "answer": "grue",
@@ -1740,10 +1622,10 @@
         "autruche"
       ],
       "explanation": "En anglais aussi, l'engin et l'oiseau portent le même nom : crane.",
-      "wikipedia": "Grue (engin de levage)"
+      "wikipedia": "Grue (engin)"
     },
     {
-      "id": "sciences-c113",
+      "id": "sciences-c105",
       "difficulty": 2,
       "question": "Quel outil contient une bulle d'air pour vérifier qu'une étagère est bien horizontale ?",
       "answer": "niveau",
@@ -1759,7 +1641,7 @@
       "wikipedia": "Niveau à bulle"
     },
     {
-      "id": "sciences-c114",
+      "id": "sciences-c106",
       "difficulty": 1,
       "question": "Comment appelle-t-on le poste de pilotage d'un avion ?",
       "answer": "cockpit",
@@ -1772,10 +1654,10 @@
         "fuselage"
       ],
       "explanation": "Le mot anglais désignait à l'origine l'arène des combats de coqs.",
-      "wikipedia": "Cockpit"
+      "wikipedia": "Poste de pilotage"
     },
     {
-      "id": "sciences-c115",
+      "id": "sciences-c107",
       "difficulty": 2,
       "question": "Sur quel fleuve le haut barrage d'Assouan a-t-il été construit ?",
       "answer": "Nil",
@@ -1787,7 +1669,7 @@
         "Euphrate",
         "Niger"
       ],
-      "explanation": "Il a fallu déplacer pierre par pierre les temples d'Abou Simbel pour les sauver des eaux.",
+      "explanation": "Les temples d'Abou Simbel ont dû être déplacés pour échapper aux eaux du lac de retenue.",
       "wikipedia": "Haut barrage d'Assouan"
     }
   ]

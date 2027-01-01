@@ -41,9 +41,9 @@
         "chaudron"
       ],
       "choices": [
-        "un tonneau de cervoise",
-        "un puits",
-        "la mer"
+        "tonneau de cervoise",
+        "puits",
+        "mer"
       ],
       "explanation": "Les effets de la potion étant permanents chez lui, le druide lui en refuse la moindre gorgée.",
       "wikipedia": "Obélix"
@@ -241,7 +241,7 @@
         "Grosminet",
         "Belzébuth"
       ],
-      "explanation": "Ce chat roux rêve surtout de croquer les Schtroumpfs, quand son maître veut en faire de l'or.",
+      "explanation": "Gargamel veut capturer les Schtroumpfs pour fabriquer la pierre philosophale, celle qui change les métaux en or.",
       "wikipedia": "Gargamel"
     },
     {
@@ -255,9 +255,9 @@
         "maisons champignons"
       ],
       "choices": [
-        "des arbres creux",
-        "des terriers",
-        "des citrouilles"
+        "arbres creux",
+        "terriers",
+        "citrouilles"
       ],
       "explanation": "Les Schtroumpfs sont d'abord apparus comme personnages secondaires dans la série Johan et Pirlouit.",
       "wikipedia": "Les Schtroumpfs"
@@ -334,7 +334,7 @@
         "Kid Paddle",
         "Le Petit Spirou"
       ],
-      "explanation": "Le dessinateur suisse Zep a choisi son pseudonyme en hommage au groupe Led Zeppelin.",
+      "explanation": "Son nom viendrait de « p'tit œuf » : Zep trouvait que son personnage avait la tête en forme d'œuf.",
       "wikipedia": "Titeuf"
     },
     {
@@ -463,7 +463,7 @@
     },
     {
       "id": "arts-litterature-b030",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Quel jour de la semaine le chat Garfield déteste-t-il ?",
       "answer": "lundi",
       "accept": [],
@@ -667,7 +667,7 @@
         "Carabosse",
         "Morgane"
       ],
-      "explanation": "Au théâtre, elle n'était à l'origine qu'un point lumineux accompagné d'un tintement de clochettes.",
+      "explanation": "Dans la pièce d'origine, en 1904, elle s'appelle Tinker Bell, un nom d'abord traduit en France par Tinn-Tamm.",
       "wikipedia": "Fée Clochette"
     },
     {
@@ -740,8 +740,7 @@
       "answer": "or",
       "accept": [
         "doré",
-        "d'or",
-        "jaune"
+        "d'or"
       ],
       "choices": [
         "argent",
@@ -1243,7 +1242,7 @@
     {
       "id": "arts-litterature-b078",
       "difficulty": 1,
-      "question": "Quel romancier américain, auteur de « Shining » et « Misery », est le maître de l'horreur ?",
+      "question": "Quel romancier américain, auteur de « Shining » et « Misery », est surnommé le maître de l'horreur ?",
       "answer": "Stephen King",
       "accept": [
         "King"
@@ -1251,7 +1250,7 @@
       "choices": [
         "Dan Brown",
         "Edgar Allan Poe",
-        "Alfred Hitchcock"
+        "John Grisham"
       ],
       "explanation": "Sa femme a repêché dans la poubelle le manuscrit de Carrie, son tout premier roman publié.",
       "wikipedia": "Stephen King"
@@ -1259,7 +1258,7 @@
     {
       "id": "arts-litterature-b079",
       "difficulty": 1,
-      "question": "Dans le roman « Ça » de Stephen King, de quel personnage de cirque le monstre prend-il l'apparence ?",
+      "question": "Dans « Ça », de Stephen King, en quel personnage de cirque le monstre se déguise-t-il ?",
       "answer": "clown",
       "accept": [
         "un clown"
@@ -1290,16 +1289,17 @@
       "id": "arts-litterature-b081",
       "difficulty": 3,
       "question": "Dans le roman « Frankenstein », quel personnage porte ce nom ?",
-      "answer": "savant",
+      "answer": "le savant",
       "accept": [
-        "le savant",
+        "savant",
         "docteur",
         "le docteur",
         "créateur",
         "scientifique",
         "médecin",
         "étudiant",
-        "Victor"
+        "Victor",
+        "Victor Frankenstein"
       ],
       "choices": [
         "le monstre",
@@ -1316,9 +1316,9 @@
       "answer": "Big Brother",
       "accept": [],
       "choices": [
-        "Dark Vador",
-        "le Président",
-        "Terminator"
+        "Oncle Sam",
+        "le Grand Chef",
+        "le Président"
       ],
       "explanation": "L'auteur, George Orwell, a écrit ce roman en 1948 et en aurait inversé les deux derniers chiffres.",
       "wikipedia": "1984 (roman)"
@@ -1333,9 +1333,9 @@
         "les livres"
       ],
       "choices": [
-        "des maisons",
-        "des forêts",
-        "des tableaux"
+        "maisons",
+        "forêts",
+        "tableaux"
       ],
       "explanation": "Le titre évoque la température à laquelle le papier s'enflammerait.",
       "wikipedia": "Fahrenheit 451"
@@ -1449,7 +1449,7 @@
         "pirate",
         "sumo"
       ],
-      "explanation": "Son nom désigne aussi une rondelle de pâte de poisson ornée d'une spirale, servie dans les ramen.",
+      "explanation": "Dans son univers, chaque pays possède un village caché de ninjas, dirigé par un chef appelé Kage.",
       "wikipedia": "Naruto"
     },
     {
@@ -1465,7 +1465,7 @@
         "tennis",
         "baseball"
       ],
-      "explanation": "De grands joueurs comme Zinédine Zidane ont raconté avoir été marqués par ce dessin animé.",
+      "explanation": "Le dessin animé tiré du manga est arrivé en France en 1988, sur la chaîne La Cinq.",
       "wikipedia": "Captain Tsubasa"
     },
     {
@@ -1510,8 +1510,8 @@
       ],
       "choices": [
         "Metropolis",
-        "New York",
-        "Chicago"
+        "Chicago",
+        "Los Angeles"
       ],
       "explanation": "Gotham est aussi un vieux surnom de New York.",
       "wikipedia": "Gotham City"
@@ -1561,7 +1561,7 @@
         "épée",
         "arc"
       ],
-      "explanation": "Son tout premier numéro, en 1941, le montrait donnant un coup de poing à Hitler.",
+      "explanation": "Le personnage a été créé avant même l'entrée en guerre des États-Unis dans la Seconde Guerre mondiale.",
       "wikipedia": "Captain America"
     },
     {
@@ -1659,8 +1659,8 @@
       ],
       "choices": [
         "loup",
-        "justicier",
-        "masque"
+        "aigle",
+        "taureau"
       ],
       "explanation": "Le justicier masqué est né en 1919 dans un roman-feuilleton américain.",
       "wikipedia": "Zorro"

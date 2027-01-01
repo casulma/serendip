@@ -179,20 +179,6 @@
     },
     {
       "id": "sciences-a013",
-      "difficulty": 3,
-      "question": "Quelle partie du cerveau, à l'arrière du crâne, coordonne l'équilibre et les mouvements ?",
-      "answer": "cervelet",
-      "accept": [],
-      "choices": [
-        "hypothalamus",
-        "cortex",
-        "hypophyse"
-      ],
-      "explanation": "Son nom signifie simplement « petit cerveau ».",
-      "wikipedia": "Cervelet"
-    },
-    {
-      "id": "sciences-a014",
       "difficulty": 1,
       "question": "Quel est l'os le plus long du corps humain ?",
       "answer": "fémur",
@@ -206,21 +192,7 @@
       "wikipedia": "Fémur"
     },
     {
-      "id": "sciences-a015",
-      "difficulty": 3,
-      "question": "Combien d'os compte le squelette d'un adulte ?",
-      "answer": "206",
-      "accept": [],
-      "choices": [
-        "186",
-        "226",
-        "306"
-      ],
-      "explanation": "Un nouveau-né en compte bien plus, autour de 300 : beaucoup se soudent entre eux pendant la croissance.",
-      "wikipedia": "Squelette humain"
-    },
-    {
-      "id": "sciences-a016",
+      "id": "sciences-a014",
       "difficulty": 1,
       "question": "Quel petit os protège l'avant du genou ?",
       "answer": "rotule",
@@ -236,7 +208,7 @@
       "wikipedia": "Patella (os)"
     },
     {
-      "id": "sciences-a017",
+      "id": "sciences-a015",
       "difficulty": 2,
       "question": "Quel os relie l'épaule au sternum et se casse souvent lors des chutes à vélo ?",
       "answer": "clavicule",
@@ -250,23 +222,7 @@
       "wikipedia": "Clavicule"
     },
     {
-      "id": "sciences-a018",
-      "difficulty": 3,
-      "question": "Combien de paires de côtes le corps humain compte-t-il ?",
-      "answer": "12",
-      "accept": [
-        "douze"
-      ],
-      "choices": [
-        "10",
-        "14",
-        "8"
-      ],
-      "explanation": "Les deux dernières paires sont dites « flottantes », car elles ne sont pas reliées au sternum.",
-      "wikipedia": "Côte (os)"
-    },
-    {
-      "id": "sciences-a019",
+      "id": "sciences-a016",
       "difficulty": 1,
       "question": "Comment appelle-t-on les os empilés qui forment la colonne du dos ?",
       "answer": "vertèbres",
@@ -282,7 +238,7 @@
       "wikipedia": "Vertèbre cervicale"
     },
     {
-      "id": "sciences-a020",
+      "id": "sciences-a017",
       "difficulty": 2,
       "question": "Quel petit os termine la colonne vertébrale, tout en bas du dos ?",
       "answer": "coccyx",
@@ -296,7 +252,7 @@
       "wikipedia": "Coccyx"
     },
     {
-      "id": "sciences-a021",
+      "id": "sciences-a018",
       "difficulty": 2,
       "question": "Dans quelle partie du corps se trouve l'étrier, le plus petit os humain ?",
       "answer": "oreille",
@@ -312,7 +268,7 @@
       "wikipedia": "Étrier (os)"
     },
     {
-      "id": "sciences-a022",
+      "id": "sciences-a019",
       "difficulty": 1,
       "question": "Quel doigt porte traditionnellement l'alliance ?",
       "answer": "annulaire",
@@ -326,7 +282,7 @@
       "wikipedia": "Annulaire (anatomie)"
     },
     {
-      "id": "sciences-a023",
+      "id": "sciences-a020",
       "difficulty": 1,
       "question": "Comment appelle-t-on le plus petit doigt de la main ?",
       "answer": "auriculaire",
@@ -340,7 +296,7 @@
       "wikipedia": "Auriculaire (anatomie)"
     },
     {
-      "id": "sciences-a024",
+      "id": "sciences-a021",
       "difficulty": 1,
       "question": "Quel muscle du bras gonfle-t-on pour montrer sa force ?",
       "answer": "biceps",
@@ -354,7 +310,7 @@
       "wikipedia": "Muscle biceps brachial"
     },
     {
-      "id": "sciences-a025",
+      "id": "sciences-a022",
       "difficulty": 1,
       "question": "Quels muscles du ventre dessinent la fameuse « tablette de chocolat » ?",
       "answer": "abdominaux",
@@ -370,7 +326,7 @@
       "wikipedia": "Muscle droit de l'abdomen"
     },
     {
-      "id": "sciences-a026",
+      "id": "sciences-a023",
       "difficulty": 2,
       "question": "Quel muscle, situé sous les poumons, est responsable du hoquet ?",
       "answer": "diaphragme",
@@ -384,7 +340,7 @@
       "wikipedia": "Hoquet"
     },
     {
-      "id": "sciences-a027",
+      "id": "sciences-a024",
       "difficulty": 3,
       "question": "Quel petit rongeur a donné son nom au mot « muscle » ?",
       "answer": "souris",
@@ -398,7 +354,7 @@
       "wikipedia": "Muscle"
     },
     {
-      "id": "sciences-a028",
+      "id": "sciences-a025",
       "difficulty": 2,
       "question": "Quel pigment donne sa couleur à la peau quand on bronze ?",
       "answer": "mélanine",
@@ -412,7 +368,7 @@
       "wikipedia": "Mélanine"
     },
     {
-      "id": "sciences-a029",
+      "id": "sciences-a026",
       "difficulty": 2,
       "question": "De quelle matière sont faits les cheveux et les ongles ?",
       "answer": "kératine",
@@ -426,7 +382,7 @@
       "wikipedia": "Kératine"
     },
     {
-      "id": "sciences-a030",
+      "id": "sciences-a027",
       "difficulty": 2,
       "question": "Quels rayons du soleil provoquent les coups de soleil ?",
       "answer": "ultraviolets",
@@ -445,7 +401,7 @@
       "wikipedia": "Coup de soleil"
     },
     {
-      "id": "sciences-a031",
+      "id": "sciences-a028",
       "difficulty": 1,
       "question": "Quel liquide la peau sécrète-t-elle pour refroidir le corps ?",
       "answer": "sueur",
@@ -461,7 +417,7 @@
       "wikipedia": "Sueur"
     },
     {
-      "id": "sciences-a032",
+      "id": "sciences-a029",
       "difficulty": 1,
       "question": "Quel oiseau de basse-cour a donné son nom à la chair hérissée par le froid ?",
       "answer": "poule",
@@ -475,7 +431,7 @@
       "wikipedia": "Chair de poule"
     },
     {
-      "id": "sciences-a033",
+      "id": "sciences-a030",
       "difficulty": 1,
       "question": "Quel fruit a donné son nom à la bosse visible sur le cou des hommes ?",
       "answer": "pomme",
@@ -491,7 +447,7 @@
       "wikipedia": "Proéminence laryngée du cartilage thyroïde"
     },
     {
-      "id": "sciences-a034",
+      "id": "sciences-a031",
       "difficulty": 1,
       "question": "Quelle cicatrice le cordon ombilical laisse-t-il au milieu du ventre ?",
       "answer": "nombril",
@@ -507,7 +463,7 @@
       "wikipedia": "Nombril"
     },
     {
-      "id": "sciences-a035",
+      "id": "sciences-a032",
       "difficulty": 1,
       "question": "Quel sens permet de sentir les odeurs ?",
       "answer": "odorat",
@@ -521,7 +477,7 @@
       "wikipedia": "Olfaction"
     },
     {
-      "id": "sciences-a036",
+      "id": "sciences-a033",
       "difficulty": 1,
       "question": "Quel sens perd une personne qui devient sourde ?",
       "answer": "ouïe",
@@ -537,7 +493,7 @@
       "wikipedia": "Ouïe (sens)"
     },
     {
-      "id": "sciences-a037",
+      "id": "sciences-a034",
       "difficulty": 2,
       "question": "Quelle partie colorée de l'œil porte le nom d'une fleur ?",
       "answer": "iris",
@@ -551,7 +507,7 @@
       "wikipedia": "Iris (anatomie)"
     },
     {
-      "id": "sciences-a038",
+      "id": "sciences-a035",
       "difficulty": 3,
       "question": "Quelle lentille naturelle de l'œil devient opaque en cas de cataracte ?",
       "answer": "cristallin",
@@ -565,7 +521,7 @@
       "wikipedia": "Cataracte (maladie)"
     },
     {
-      "id": "sciences-a039",
+      "id": "sciences-a036",
       "difficulty": 1,
       "question": "Quel défaut de la vue empêche de voir net de loin ?",
       "answer": "myopie",
@@ -579,7 +535,7 @@
       "wikipedia": "Myopie"
     },
     {
-      "id": "sciences-a040",
+      "id": "sciences-a037",
       "difficulty": 2,
       "question": "Quel trouble de la vue fait confondre le rouge et le vert ?",
       "answer": "daltonisme",
@@ -593,7 +549,7 @@
       "wikipedia": "Daltonisme"
     },
     {
-      "id": "sciences-a041",
+      "id": "sciences-a038",
       "difficulty": 1,
       "question": "Quelle est la couleur d'yeux la plus répandue dans le monde ?",
       "answer": "marron",
@@ -607,11 +563,11 @@
         "noir",
         "vert"
       ],
-      "explanation": "Le vert est la couleur la plus rare.",
+      "explanation": "Les yeux verts sont parmi les plus rares : environ 2 % de la population mondiale.",
       "wikipedia": "Couleur des yeux"
     },
     {
-      "id": "sciences-a042",
+      "id": "sciences-a039",
       "difficulty": 2,
       "question": "Comment appelle-t-on un sifflement que l'on entend en permanence dans l'oreille ?",
       "answer": "acouphène",
@@ -627,7 +583,7 @@
       "wikipedia": "Acouphène"
     },
     {
-      "id": "sciences-a043",
+      "id": "sciences-a040",
       "difficulty": 1,
       "question": "Comment appelle-t-on les petits reliefs de la langue qui perçoivent les saveurs ?",
       "answer": "papilles",
@@ -644,7 +600,7 @@
       "wikipedia": "Langue (anatomie humaine)"
     },
     {
-      "id": "sciences-a044",
+      "id": "sciences-a041",
       "difficulty": 2,
       "question": "Quel groupe sanguin est dit « donneur universel » ?",
       "answer": "O",
@@ -663,7 +619,7 @@
       "wikipedia": "Groupe sanguin"
     },
     {
-      "id": "sciences-a045",
+      "id": "sciences-a042",
       "difficulty": 2,
       "question": "Quelles cellules du sang défendent le corps contre les microbes ?",
       "answer": "globules blancs",
@@ -674,13 +630,13 @@
       "choices": [
         "globules rouges",
         "plaquettes",
-        "neurones"
+        "anticorps"
       ],
       "explanation": "Ils sont bien moins nombreux que les globules rouges, mais ce sont les soldats du système immunitaire.",
       "wikipedia": "Leucocyte"
     },
     {
-      "id": "sciences-a046",
+      "id": "sciences-a043",
       "difficulty": 2,
       "question": "Environ combien de litres de sang le corps d'un adulte contient-il ?",
       "answer": "5 litres",
@@ -698,7 +654,7 @@
       "wikipedia": "Sang"
     },
     {
-      "id": "sciences-a047",
+      "id": "sciences-a044",
       "difficulty": 1,
       "question": "Quelle graisse du sang bouche les artères quand elle est en excès ?",
       "answer": "cholestérol",
@@ -712,7 +668,7 @@
       "wikipedia": "Cholestérol"
     },
     {
-      "id": "sciences-a048",
+      "id": "sciences-a045",
       "difficulty": 1,
       "question": "Sous quel nom médical désigne-t-on la crise cardiaque ?",
       "answer": "infarctus",
@@ -728,7 +684,7 @@
       "wikipedia": "Infarctus du myocarde"
     },
     {
-      "id": "sciences-a049",
+      "id": "sciences-a046",
       "difficulty": 2,
       "question": "Quelle hormone est surnommée « l'hormone du sommeil » ?",
       "answer": "mélatonine",
@@ -742,7 +698,7 @@
       "wikipedia": "Mélatonine"
     },
     {
-      "id": "sciences-a050",
+      "id": "sciences-a047",
       "difficulty": 1,
       "question": "Combien de dents compte la dentition complète d'un adulte ?",
       "answer": "32",
@@ -758,7 +714,7 @@
       "wikipedia": "dent (anatomie humaine)"
     },
     {
-      "id": "sciences-a051",
+      "id": "sciences-a048",
       "difficulty": 1,
       "question": "Quelles dents poussent en dernier, souvent à l'âge adulte ?",
       "answer": "dents de sagesse",
@@ -774,7 +730,7 @@
       "wikipedia": "Dent de sagesse"
     },
     {
-      "id": "sciences-a052",
+      "id": "sciences-a049",
       "difficulty": 2,
       "question": "Quelle matière très dure recouvre nos dents ?",
       "answer": "émail",
@@ -788,7 +744,7 @@
       "wikipedia": "Émail dentaire"
     },
     {
-      "id": "sciences-a053",
+      "id": "sciences-a050",
       "difficulty": 1,
       "question": "Quelle maladie des dents est favorisée par le sucre ?",
       "answer": "carie",
@@ -804,7 +760,7 @@
       "wikipedia": "Carie dentaire"
     },
     {
-      "id": "sciences-a054",
+      "id": "sciences-a051",
       "difficulty": 1,
       "question": "Quel minéral, abondant dans le lait, fortifie les os ?",
       "answer": "calcium",
@@ -818,7 +774,7 @@
       "wikipedia": "Calcium"
     },
     {
-      "id": "sciences-a055",
+      "id": "sciences-a052",
       "difficulty": 1,
       "question": "Quelle vitamine fait la réputation des oranges et des kiwis ?",
       "answer": "vitamine C",
@@ -834,7 +790,7 @@
       "wikipedia": "Vitamine C"
     },
     {
-      "id": "sciences-a056",
+      "id": "sciences-a053",
       "difficulty": 2,
       "question": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
       "answer": "D",
@@ -850,7 +806,7 @@
       "wikipedia": "Vitamine D"
     },
     {
-      "id": "sciences-a057",
+      "id": "sciences-a054",
       "difficulty": 3,
       "question": "Quelle maladie des marins était due au manque de vitamine C ?",
       "answer": "scorbut",
@@ -864,7 +820,7 @@
       "wikipedia": "Scorbut"
     },
     {
-      "id": "sciences-a058",
+      "id": "sciences-a055",
       "difficulty": 1,
       "question": "Combien de fruits et légumes par jour est-il recommandé de manger ?",
       "answer": "cinq",
@@ -880,7 +836,7 @@
       "wikipedia": "Programme national nutrition santé"
     },
     {
-      "id": "sciences-a059",
+      "id": "sciences-a056",
       "difficulty": 1,
       "question": "Quelle substance du tabac rend les fumeurs dépendants ?",
       "answer": "nicotine",
@@ -894,7 +850,7 @@
       "wikipedia": "Nicotine"
     },
     {
-      "id": "sciences-a060",
+      "id": "sciences-a057",
       "difficulty": 2,
       "question": "Que mesure-t-on en calories ?",
       "answer": "énergie",
@@ -910,7 +866,7 @@
       "wikipedia": "Calorie"
     },
     {
-      "id": "sciences-a061",
+      "id": "sciences-a058",
       "difficulty": 2,
       "question": "Quelle est la boisson la plus bue dans le monde après l'eau ?",
       "answer": "thé",
@@ -924,7 +880,7 @@
       "wikipedia": "Thé"
     },
     {
-      "id": "sciences-a062",
+      "id": "sciences-a059",
       "difficulty": 1,
       "question": "Quelle maladie, qui porte le nom d'un médecin allemand, efface peu à peu la mémoire ?",
       "answer": "Alzheimer",
@@ -940,7 +896,7 @@
       "wikipedia": "Maladie d'Alzheimer"
     },
     {
-      "id": "sciences-a063",
+      "id": "sciences-a060",
       "difficulty": 2,
       "question": "Quelle maladie du cerveau est connue pour les tremblements qu'elle provoque ?",
       "answer": "Parkinson",
@@ -956,7 +912,7 @@
       "wikipedia": "Maladie de Parkinson"
     },
     {
-      "id": "sciences-a064",
+      "id": "sciences-a061",
       "difficulty": 1,
       "question": "Quelle maladie oblige à surveiller son taux de sucre dans le sang ?",
       "answer": "diabète",
@@ -970,7 +926,7 @@
       "wikipedia": "Diabète sucré"
     },
     {
-      "id": "sciences-a065",
+      "id": "sciences-a062",
       "difficulty": 2,
       "question": "Quelle maladie infantile couvre la peau de boutons qui démangent ?",
       "answer": "varicelle",
@@ -984,7 +940,7 @@
       "wikipedia": "Varicelle"
     },
     {
-      "id": "sciences-a066",
+      "id": "sciences-a063",
       "difficulty": 2,
       "question": "Quelle maladie fait gonfler les joues des enfants ?",
       "answer": "oreillons",
@@ -998,23 +954,21 @@
       "wikipedia": "Oreillons"
     },
     {
-      "id": "sciences-a067",
+      "id": "sciences-a064",
       "difficulty": 2,
-      "question": "Quelle maladie tropicale très meurtrière est transmise par le moustique anophèle ?",
+      "question": "Quelle maladie tropicale, transmise par un moustique, est aussi appelée malaria ?",
       "answer": "paludisme",
-      "accept": [
-        "malaria"
-      ],
+      "accept": [],
       "choices": [
         "dengue",
         "fièvre jaune",
         "chikungunya"
       ],
-      "explanation": "Son nom vient du latin palus, le marais ; son autre nom, malaria, signifie « mauvais air » en italien.",
+      "explanation": "Son nom vient du latin palus, le marais ; malaria, lui, signifie « mauvais air » en italien.",
       "wikipedia": "Paludisme"
     },
     {
-      "id": "sciences-a068",
+      "id": "sciences-a065",
       "difficulty": 2,
       "question": "Quelle maladie peut-on attraper après une morsure de tique en forêt ?",
       "answer": "maladie de Lyme",
@@ -1031,7 +985,7 @@
       "wikipedia": "Maladie de Lyme"
     },
     {
-      "id": "sciences-a069",
+      "id": "sciences-a066",
       "difficulty": 1,
       "question": "Quelle maladie mortelle peut être transmise par la morsure d'un chien ou d'un renard ?",
       "answer": "rage",
@@ -1045,7 +999,7 @@
       "wikipedia": "Rage (maladie)"
     },
     {
-      "id": "sciences-a070",
+      "id": "sciences-a067",
       "difficulty": 2,
       "question": "Quelle maladie redoute-t-on après s'être blessé avec un clou rouillé ?",
       "answer": "tétanos",
@@ -1059,7 +1013,7 @@
       "wikipedia": "Tétanos"
     },
     {
-      "id": "sciences-a071",
+      "id": "sciences-a068",
       "difficulty": 2,
       "question": "Quel pays a donné son nom à la terrible grippe de 1918 ?",
       "answer": "Espagne",
@@ -1073,7 +1027,7 @@
       "wikipedia": "Grippe espagnole"
     },
     {
-      "id": "sciences-a072",
+      "id": "sciences-a069",
       "difficulty": 1,
       "question": "Quelle maladie apparue en Chine fin 2019 a provoqué des confinements dans le monde entier ?",
       "answer": "Covid-19",
@@ -1091,7 +1045,7 @@
       "wikipedia": "Covid-19"
     },
     {
-      "id": "sciences-a073",
+      "id": "sciences-a070",
       "difficulty": 2,
       "question": "Quel sigle de trois lettres désigne le virus du sida ?",
       "answer": "VIH",
@@ -1107,9 +1061,9 @@
       "wikipedia": "Virus de l'immunodéficience humaine"
     },
     {
-      "id": "sciences-a074",
+      "id": "sciences-a071",
       "difficulty": 3,
-      "question": "Quelle maladie est la seule à avoir été éradiquée grâce à la vaccination ?",
+      "question": "Quelle maladie humaine est la seule à avoir été éradiquée grâce à la vaccination ?",
       "answer": "variole",
       "accept": [],
       "choices": [
@@ -1121,7 +1075,7 @@
       "wikipedia": "Variole"
     },
     {
-      "id": "sciences-a075",
+      "id": "sciences-a072",
       "difficulty": 2,
       "question": "Quelle maladie respiratoire soulage-t-on avec de la Ventoline ?",
       "answer": "asthme",
@@ -1135,7 +1089,7 @@
       "wikipedia": "Asthme"
     },
     {
-      "id": "sciences-a076",
+      "id": "sciences-a073",
       "difficulty": 2,
       "question": "Quel crustacé a donné son nom au cancer ?",
       "answer": "crabe",
@@ -1149,7 +1103,7 @@
       "wikipedia": "Cancer"
     },
     {
-      "id": "sciences-a077",
+      "id": "sciences-a074",
       "difficulty": 1,
       "question": "Quel traitement du cancer fait souvent tomber les cheveux ?",
       "answer": "chimiothérapie",
@@ -1165,7 +1119,7 @@
       "wikipedia": "Chimiothérapie"
     },
     {
-      "id": "sciences-a078",
+      "id": "sciences-a075",
       "difficulty": 1,
       "question": "De quelle couleur est le ruban de la lutte contre le cancer du sein ?",
       "answer": "rose",
@@ -1179,7 +1133,7 @@
       "wikipedia": "Octobre rose"
     },
     {
-      "id": "sciences-a079",
+      "id": "sciences-a076",
       "difficulty": 2,
       "question": "Quel insecte africain transmet la maladie du sommeil ?",
       "answer": "mouche tsé-tsé",
@@ -1197,7 +1151,7 @@
       "wikipedia": "Mouche tsé-tsé"
     },
     {
-      "id": "sciences-a080",
+      "id": "sciences-a077",
       "difficulty": 1,
       "question": "Quel félin a donné son nom au moustique rayé arrivé en France dans les années 2000 ?",
       "answer": "tigre",
@@ -1213,8 +1167,8 @@
       "wikipedia": "Aedes albopictus"
     },
     {
-      "id": "sciences-a081",
-      "difficulty": 2,
+      "id": "sciences-a078",
+      "difficulty": 1,
       "question": "Combien de jours durait à l'origine une quarantaine ?",
       "answer": "40",
       "accept": [
@@ -1229,7 +1183,7 @@
       "wikipedia": "Quarantaine"
     },
     {
-      "id": "sciences-a082",
+      "id": "sciences-a079",
       "difficulty": 2,
       "question": "Comment appelle-t-on une personne qui se croit toujours malade ?",
       "answer": "hypocondriaque",
@@ -1246,7 +1200,7 @@
       "wikipedia": "Hypocondrie"
     },
     {
-      "id": "sciences-a083",
+      "id": "sciences-a080",
       "difficulty": 1,
       "question": "Comment appelle-t-on une personne qui marche en dormant ?",
       "answer": "somnambule",
@@ -1260,7 +1214,7 @@
       "wikipedia": "Somnambulisme"
     },
     {
-      "id": "sciences-a084",
+      "id": "sciences-a081",
       "difficulty": 1,
       "question": "Quel réflexe réputé contagieux fait ouvrir grand la bouche ?",
       "answer": "bâillement",
@@ -1277,7 +1231,7 @@
       "wikipedia": "Bâillement"
     },
     {
-      "id": "sciences-a085",
+      "id": "sciences-a082",
       "difficulty": 1,
       "question": "Quelle est la température normale du corps humain, en degrés Celsius ?",
       "answer": "37",
@@ -1294,7 +1248,7 @@
       "wikipedia": "Température corporelle humaine"
     },
     {
-      "id": "sciences-a086",
+      "id": "sciences-a083",
       "difficulty": 2,
       "question": "Contre quelle maladie le vaccin BCG protège-t-il ?",
       "answer": "tuberculose",
@@ -1308,7 +1262,7 @@
       "wikipedia": "Vaccin bilié de Calmette et Guérin"
     },
     {
-      "id": "sciences-a087",
+      "id": "sciences-a084",
       "difficulty": 2,
       "question": "Quel premier antibiotique Alexander Fleming a-t-il découvert grâce à une moisissure ?",
       "answer": "pénicilline",
@@ -1322,7 +1276,7 @@
       "wikipedia": "Pénicilline"
     },
     {
-      "id": "sciences-a088",
+      "id": "sciences-a085",
       "difficulty": 2,
       "question": "Contre quels microbes les antibiotiques sont-ils efficaces ?",
       "answer": "bactéries",
@@ -1338,7 +1292,7 @@
       "wikipedia": "Antibiotique"
     },
     {
-      "id": "sciences-a089",
+      "id": "sciences-a086",
       "difficulty": 2,
       "question": "Quel médicament très courant vient à l'origine de l'écorce de saule ?",
       "answer": "aspirine",
@@ -1352,7 +1306,7 @@
       "wikipedia": "Acide acétylsalicylique"
     },
     {
-      "id": "sciences-a090",
+      "id": "sciences-a087",
       "difficulty": 2,
       "question": "Comment appelle-t-on un faux médicament qui soulage parce que le patient y croit ?",
       "answer": "placebo",
@@ -1366,7 +1320,7 @@
       "wikipedia": "Effet placebo"
     },
     {
-      "id": "sciences-a091",
+      "id": "sciences-a088",
       "difficulty": 1,
       "question": "Quelle médecine chinoise utilise de fines aiguilles ?",
       "answer": "acupuncture",
@@ -1382,7 +1336,7 @@
       "wikipedia": "Acupuncture"
     },
     {
-      "id": "sciences-a092",
+      "id": "sciences-a089",
       "difficulty": 2,
       "question": "Quel médecin grec a donné son nom au serment des médecins ?",
       "answer": "Hippocrate",
@@ -1396,7 +1350,7 @@
       "wikipedia": "Serment d'Hippocrate"
     },
     {
-      "id": "sciences-a093",
+      "id": "sciences-a090",
       "difficulty": 2,
       "question": "Quel animal s'enroule autour du caducée des médecins ?",
       "answer": "serpent",
@@ -1410,7 +1364,7 @@
       "wikipedia": "Caducée"
     },
     {
-      "id": "sciences-a094",
+      "id": "sciences-a091",
       "difficulty": 1,
       "question": "De quelle couleur est la croix des pharmacies en France ?",
       "answer": "verte",
@@ -1422,11 +1376,11 @@
         "bleue",
         "blanche"
       ],
-      "explanation": "La croix rouge, elle, est réservée à la Croix-Rouge.",
+      "explanation": "Les pharmaciens ont d'abord arboré une croix rouge, avant que celle-ci ne soit réservée à la Croix-Rouge.",
       "wikipedia": "Croix verte (pharmacie)"
     },
     {
-      "id": "sciences-a095",
+      "id": "sciences-a092",
       "difficulty": 1,
       "question": "Quel numéro compose-t-on pour appeler le SAMU ?",
       "answer": "15",
@@ -1443,7 +1397,7 @@
       "wikipedia": "Service d'aide médicale urgente"
     },
     {
-      "id": "sciences-a096",
+      "id": "sciences-a093",
       "difficulty": 1,
       "question": "Quel examen permet de voir le bébé dans le ventre de sa mère ?",
       "answer": "échographie",
@@ -1459,7 +1413,7 @@
       "wikipedia": "Échographie"
     },
     {
-      "id": "sciences-a097",
+      "id": "sciences-a094",
       "difficulty": 1,
       "question": "Combien de mois dure une grossesse ?",
       "answer": "neuf",
@@ -1477,7 +1431,7 @@
       "wikipedia": "Grossesse"
     },
     {
-      "id": "sciences-a098",
+      "id": "sciences-a095",
       "difficulty": 1,
       "question": "Quelle opération permet de faire naître un bébé en ouvrant le ventre de la mère ?",
       "answer": "césarienne",
@@ -1491,7 +1445,7 @@
       "wikipedia": "Césarienne"
     },
     {
-      "id": "sciences-a099",
+      "id": "sciences-a096",
       "difficulty": 1,
       "question": "Quel professionnel de santé accompagne les femmes pendant l'accouchement ?",
       "answer": "sage-femme",
@@ -1508,7 +1462,7 @@
       "wikipedia": "Sage-femme"
     },
     {
-      "id": "sciences-a100",
+      "id": "sciences-a097",
       "difficulty": 1,
       "question": "Quel médecin soigne les enfants ?",
       "answer": "pédiatre",
@@ -1522,7 +1476,7 @@
       "wikipedia": "Pédiatrie"
     },
     {
-      "id": "sciences-a101",
+      "id": "sciences-a098",
       "difficulty": 1,
       "question": "Quel médecin endort les patients avant une opération ?",
       "answer": "anesthésiste",
@@ -1536,7 +1490,7 @@
       "wikipedia": "Anesthésie"
     },
     {
-      "id": "sciences-a102",
+      "id": "sciences-a099",
       "difficulty": 3,
       "question": "Dans quel pays a eu lieu la première greffe du cœur, en 1967 ?",
       "answer": "Afrique du Sud",
@@ -1550,7 +1504,7 @@
       "wikipedia": "Christiaan Barnard"
     },
     {
-      "id": "sciences-a103",
+      "id": "sciences-a100",
       "difficulty": 3,
       "question": "Combien de chromosomes contient une cellule humaine ?",
       "answer": "46",
@@ -1566,7 +1520,7 @@
       "wikipedia": "Chromosome"
     },
     {
-      "id": "sciences-a104",
+      "id": "sciences-a101",
       "difficulty": 1,
       "question": "Quelle molécule en forme de double hélice porte notre patrimoine génétique ?",
       "answer": "ADN",
@@ -1582,7 +1536,7 @@
       "wikipedia": "Acide désoxyribonucléique"
     },
     {
-      "id": "sciences-a105",
+      "id": "sciences-a102",
       "difficulty": 2,
       "question": "Quel médecin provençal du XVIe siècle est resté célèbre pour ses prophéties ?",
       "answer": "Nostradamus",
@@ -1596,7 +1550,7 @@
       "wikipedia": "Nostradamus"
     },
     {
-      "id": "sciences-a106",
+      "id": "sciences-a103",
       "difficulty": 2,
       "question": "Quel médecin autrichien a inventé la psychanalyse ?",
       "answer": "Freud",
@@ -1612,7 +1566,7 @@
       "wikipedia": "Sigmund Freud"
     },
     {
-      "id": "sciences-a107",
+      "id": "sciences-a104",
       "difficulty": 2,
       "question": "Quel animal Pavlov faisait-il saliver au son d'une cloche ?",
       "answer": "chien",
@@ -1628,7 +1582,7 @@
       "wikipedia": "Ivan Pavlov"
     },
     {
-      "id": "sciences-a108",
+      "id": "sciences-a105",
       "difficulty": 1,
       "question": "Quelle émission télévisée collecte chaque année des dons contre les maladies génétiques ?",
       "answer": "Téléthon",
@@ -1642,7 +1596,7 @@
       "wikipedia": "Téléthon"
     },
     {
-      "id": "sciences-a109",
+      "id": "sciences-a106",
       "difficulty": 1,
       "question": "Comment s'appelle la carte verte de l'Assurance maladie ?",
       "answer": "carte Vitale",
@@ -1658,7 +1612,7 @@
       "wikipedia": "Carte Vitale"
     },
     {
-      "id": "sciences-a110",
+      "id": "sciences-a107",
       "difficulty": 2,
       "question": "Comment appelle-t-on une personne aussi habile de la main gauche que de la droite ?",
       "answer": "ambidextre",

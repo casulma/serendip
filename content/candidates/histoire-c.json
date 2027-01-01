@@ -52,25 +52,6 @@
   },
   {
    "id": "histoire-c004",
-   "difficulty": 2,
-   "question": "De quoi l'État français s'est-il séparé par la loi de 1905 ?",
-   "answer": "Église",
-   "accept": [
-    "Églises",
-    "les Églises",
-    "religion",
-    "la religion"
-   ],
-   "choices": [
-    "armée",
-    "monarchie",
-    "école"
-   ],
-   "explanation": "Cette loi fonde la laïcité française : la République ne reconnaît ni ne salarie aucun culte.",
-   "wikipedia": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État"
-  },
-  {
-   "id": "histoire-c005",
    "difficulty": 1,
    "question": "En quelle année a éclaté la Première Guerre mondiale ?",
    "answer": "1914",
@@ -84,7 +65,7 @@
    "wikipedia": "Première Guerre mondiale"
   },
   {
-   "id": "histoire-c006",
+   "id": "histoire-c005",
    "difficulty": 2,
    "question": "Dans quelle ville l'archiduc François-Ferdinand a-t-il été assassiné en 1914 ?",
    "answer": "Sarajevo",
@@ -98,7 +79,7 @@
    "wikipedia": "Attentat de Sarajevo"
   },
   {
-   "id": "histoire-c007",
+   "id": "histoire-c006",
    "difficulty": 1,
    "question": "Comment surnommait-on les soldats français de la Première Guerre mondiale ?",
    "answer": "poilus",
@@ -115,7 +96,7 @@
    "wikipedia": "Poilu"
   },
   {
-   "id": "histoire-c008",
+   "id": "histoire-c007",
    "difficulty": 2,
    "question": "Quels véhicules parisiens ont conduit des soldats vers la bataille de la Marne en 1914 ?",
    "answer": "taxis",
@@ -132,8 +113,8 @@
    "wikipedia": "Taxis de la Marne"
   },
   {
-   "id": "histoire-c009",
-   "difficulty": 2,
+   "id": "histoire-c008",
+   "difficulty": 1,
    "question": "Quelle ville de la Meuse a donné son nom à la grande bataille de 1916 ?",
    "answer": "Verdun",
    "accept": [],
@@ -146,7 +127,7 @@
    "wikipedia": "Bataille de Verdun"
   },
   {
-   "id": "histoire-c010",
+   "id": "histoire-c009",
    "difficulty": 2,
    "question": "Quel gaz de combat de 14-18 porte le nom d'un condiment ?",
    "answer": "moutarde",
@@ -163,7 +144,7 @@
    "wikipedia": "Gaz moutarde"
   },
   {
-   "id": "histoire-c011",
+   "id": "histoire-c010",
    "difficulty": 3,
    "question": "Quelle danseuse et espionne a été fusillée à Vincennes en 1917 ?",
    "answer": "Mata Hari",
@@ -177,7 +158,7 @@
    "wikipedia": "Mata Hari"
   },
   {
-   "id": "histoire-c012",
+   "id": "histoire-c011",
    "difficulty": 2,
    "question": "Quel homme politique français était surnommé « le Tigre » ?",
    "answer": "Clemenceau",
@@ -193,7 +174,7 @@
    "wikipedia": "Georges Clemenceau"
   },
   {
-   "id": "histoire-c013",
+   "id": "histoire-c012",
    "difficulty": 2,
    "question": "Quel fondateur du journal L'Humanité a été assassiné à Paris en juillet 1914 ?",
    "answer": "Jaurès",
@@ -209,7 +190,7 @@
    "wikipedia": "Jean Jaurès"
   },
   {
-   "id": "histoire-c014",
+   "id": "histoire-c013",
    "difficulty": 1,
    "question": "Quelle date commémore chaque année l'armistice de 1918 ?",
    "answer": "11 novembre",
@@ -226,7 +207,7 @@
    "wikipedia": "Armistice du 11 novembre 1918"
   },
   {
-   "id": "histoire-c015",
+   "id": "histoire-c014",
    "difficulty": 2,
    "question": "Dans quel type de véhicule a été signé l'armistice de 1918 ?",
    "answer": "wagon",
@@ -244,7 +225,7 @@
    "wikipedia": "Armistice du 11 novembre 1918"
   },
   {
-   "id": "histoire-c016",
+   "id": "histoire-c015",
    "difficulty": 1,
    "question": "Dans quel château a été signé le traité de paix de 1919 avec l'Allemagne ?",
    "answer": "Versailles",
@@ -260,7 +241,7 @@
    "wikipedia": "Traité de Versailles"
   },
   {
-   "id": "histoire-c017",
+   "id": "histoire-c016",
    "difficulty": 1,
    "question": "Sous quel monument parisien repose le Soldat inconnu ?",
    "answer": "Arc de triomphe",
@@ -276,7 +257,7 @@
    "wikipedia": "Tombe du Soldat inconnu (France)"
   },
   {
-   "id": "histoire-c018",
+   "id": "histoire-c017",
    "difficulty": 2,
    "question": "Quel tsar de Russie a été renversé par la révolution de 1917 ?",
    "answer": "Nicolas II",
@@ -293,7 +274,7 @@
    "wikipedia": "Nicolas II"
   },
   {
-   "id": "histoire-c019",
+   "id": "histoire-c018",
    "difficulty": 1,
    "question": "Qui a dirigé la révolution russe d'octobre 1917 ?",
    "answer": "Lénine",
@@ -309,7 +290,7 @@
    "wikipedia": "Vladimir Ilitch Lénine"
   },
   {
-   "id": "histoire-c020",
+   "id": "histoire-c019",
    "difficulty": 2,
    "question": "Quelle grippe a fait des millions de morts en 1918 ?",
    "answer": "espagnole",
@@ -325,7 +306,7 @@
    "wikipedia": "Grippe espagnole"
   },
   {
-   "id": "histoire-c021",
+   "id": "histoire-c020",
    "difficulty": 2,
    "question": "Comment appelle-t-on les années 1920 en France ?",
    "answer": "Années folles",
@@ -339,7 +320,7 @@
    "wikipedia": "Années folles"
   },
   {
-   "id": "histoire-c022",
+   "id": "histoire-c021",
    "difficulty": 2,
    "question": "Quel aviateur américain a traversé l'Atlantique seul et sans escale en 1927 ?",
    "answer": "Lindbergh",
@@ -355,7 +336,7 @@
    "wikipedia": "Charles Lindbergh"
   },
   {
-   "id": "histoire-c023",
+   "id": "histoire-c022",
    "difficulty": 2,
    "question": "Comment appelle-t-on l'interdiction de l'alcool aux États-Unis dans les années 1920 ?",
    "answer": "Prohibition",
@@ -371,7 +352,7 @@
    "wikipedia": "Prohibition"
   },
   {
-   "id": "histoire-c024",
+   "id": "histoire-c023",
    "difficulty": 2,
    "question": "Quel gangster de Chicago était surnommé « Scarface » ?",
    "answer": "Al Capone",
@@ -387,8 +368,8 @@
    "wikipedia": "Al Capone"
   },
   {
-   "id": "histoire-c025",
-   "difficulty": 2,
+   "id": "histoire-c024",
+   "difficulty": 1,
    "question": "Quel dictateur italien se faisait appeler « le Duce » ?",
    "answer": "Mussolini",
    "accept": [
@@ -403,7 +384,7 @@
    "wikipedia": "Benito Mussolini"
   },
   {
-   "id": "histoire-c026",
+   "id": "histoire-c025",
    "difficulty": 2,
    "question": "Quel général a dirigé l'Espagne en dictateur jusqu'en 1975 ?",
    "answer": "Franco",
@@ -419,7 +400,7 @@
    "wikipedia": "Francisco Franco"
   },
   {
-   "id": "histoire-c027",
+   "id": "histoire-c026",
    "difficulty": 1,
    "question": "Quel gouvernement de gauche a créé les congés payés en 1936 ?",
    "answer": "Front populaire",
@@ -433,7 +414,7 @@
    "wikipedia": "Front populaire (France)"
   },
   {
-   "id": "histoire-c028",
+   "id": "histoire-c027",
    "difficulty": 3,
    "question": "Qui dirigeait le gouvernement du Front populaire en 1936 ?",
    "answer": "Léon Blum",
@@ -449,7 +430,7 @@
    "wikipedia": "Léon Blum"
   },
   {
-   "id": "histoire-c029",
+   "id": "histoire-c028",
    "difficulty": 3,
    "question": "Quel athlète noir américain a gagné quatre médailles d'or aux Jeux de Berlin en 1936 ?",
    "answer": "Jesse Owens",
@@ -461,11 +442,11 @@
     "Mohamed Ali",
     "Bob Beamon"
    ],
-   "explanation": "Ses victoires ont contredit, sous les yeux d'Hitler, les théories nazies sur la supériorité de la « race aryenne ».",
+   "explanation": "Il s'est imposé sur 100 mètres, 200 mètres, au saut en longueur et avec le relais 4 × 100 mètres.",
    "wikipedia": "Jesse Owens"
   },
   {
-   "id": "histoire-c030",
+   "id": "histoire-c029",
    "difficulty": 2,
    "question": "Dans quel pays Adolf Hitler est-il né ?",
    "answer": "Autriche",
@@ -479,7 +460,7 @@
    "wikipedia": "Adolf Hitler"
   },
   {
-   "id": "histoire-c031",
+   "id": "histoire-c030",
    "difficulty": 2,
    "question": "Quel pays l'Allemagne a-t-elle envahi le 1er septembre 1939 ?",
    "answer": "Pologne",
@@ -493,7 +474,7 @@
    "wikipedia": "Campagne de Pologne (1939)"
   },
   {
-   "id": "histoire-c032",
+   "id": "histoire-c031",
    "difficulty": 2,
    "question": "Quelle ligne de fortifications devait protéger la France d'une invasion allemande ?",
    "answer": "Maginot",
@@ -509,7 +490,7 @@
    "wikipedia": "Ligne Maginot"
   },
   {
-   "id": "histoire-c033",
+   "id": "histoire-c032",
    "difficulty": 1,
    "question": "Depuis quelle ville le général de Gaulle a-t-il lancé son appel du 18 juin 1940 ?",
    "answer": "Londres",
@@ -523,8 +504,8 @@
    "wikipedia": "Appel du 18 Juin"
   },
   {
-   "id": "histoire-c034",
-   "difficulty": 2,
+   "id": "histoire-c033",
+   "difficulty": 1,
    "question": "Quel maréchal a dirigé la France sous l'Occupation ?",
    "answer": "Pétain",
    "accept": [
@@ -539,7 +520,7 @@
    "wikipedia": "Philippe Pétain"
   },
   {
-   "id": "histoire-c035",
+   "id": "histoire-c034",
    "difficulty": 2,
    "question": "Quel préfet a unifié la Résistance avant d'être arrêté par la Gestapo en 1943 ?",
    "answer": "Jean Moulin",
@@ -555,7 +536,7 @@
    "wikipedia": "Jean Moulin"
   },
   {
-   "id": "histoire-c036",
+   "id": "histoire-c035",
    "difficulty": 2,
    "question": "Comment appelait-on les groupes de résistants cachés dans les forêts et les montagnes ?",
    "answer": "maquis",
@@ -572,7 +553,7 @@
    "wikipedia": "Maquis (Résistance)"
   },
   {
-   "id": "histoire-c037",
+   "id": "histoire-c036",
    "difficulty": 2,
    "question": "Quelle croix à deux barres était l'emblème de la France libre ?",
    "answer": "Lorraine",
@@ -588,7 +569,7 @@
    "wikipedia": "Croix de Lorraine"
   },
   {
-   "id": "histoire-c038",
+   "id": "histoire-c037",
    "difficulty": 2,
    "question": "Quelle chanson est devenue l'hymne de la Résistance française ?",
    "answer": "Le Chant des partisans",
@@ -604,7 +585,7 @@
    "wikipedia": "Le Chant des partisans"
   },
   {
-   "id": "histoire-c039",
+   "id": "histoire-c038",
    "difficulty": 2,
    "question": "Quelle artiste de music-hall, résistante, est entrée au Panthéon en 2021 ?",
    "answer": "Joséphine Baker",
@@ -616,11 +597,11 @@
     "Mistinguett",
     "Arletty"
    ],
-   "explanation": "Pendant la guerre, elle cachait des messages secrets dans ses partitions.",
+   "explanation": "Pendant la guerre, la vedette des Années folles a travaillé pour les services de renseignement de la France libre.",
    "wikipedia": "Joséphine Baker"
   },
   {
-   "id": "histoire-c040",
+   "id": "histoire-c039",
    "difficulty": 1,
    "question": "Quelle adolescente juive a tenu son journal, cachée à Amsterdam pendant la guerre ?",
    "answer": "Anne Frank",
@@ -636,7 +617,7 @@
    "wikipedia": "Anne Frank"
   },
   {
-   "id": "histoire-c041",
+   "id": "histoire-c040",
    "difficulty": 1,
    "question": "Quel Premier ministre britannique a tenu tête à Hitler pendant la guerre ?",
    "answer": "Churchill",
@@ -652,7 +633,7 @@
    "wikipedia": "Winston Churchill"
   },
   {
-   "id": "histoire-c042",
+   "id": "histoire-c041",
    "difficulty": 1,
    "question": "Quel dictateur dirigeait l'URSS pendant la Seconde Guerre mondiale ?",
    "answer": "Staline",
@@ -668,7 +649,7 @@
    "wikipedia": "Joseph Staline"
   },
   {
-   "id": "histoire-c043",
+   "id": "histoire-c042",
    "difficulty": 2,
    "question": "Quelle base américaine d'Hawaï le Japon a-t-il attaquée en décembre 1941 ?",
    "answer": "Pearl Harbor",
@@ -682,8 +663,8 @@
    "wikipedia": "Attaque de Pearl Harbor"
   },
   {
-   "id": "histoire-c044",
-   "difficulty": 2,
+   "id": "histoire-c043",
+   "difficulty": 1,
    "question": "Comment appelait-on les pilotes japonais des avions-suicides ?",
    "answer": "kamikazes",
    "accept": [
@@ -698,7 +679,7 @@
    "wikipedia": "Kamikaze"
   },
   {
-   "id": "histoire-c045",
+   "id": "histoire-c044",
    "difficulty": 2,
    "question": "Dans quelle ville soviétique l'armée allemande a-t-elle capitulé en février 1943 ?",
    "answer": "Stalingrad",
@@ -712,7 +693,7 @@
    "wikipedia": "Bataille de Stalingrad"
   },
   {
-   "id": "histoire-c046",
+   "id": "histoire-c045",
    "difficulty": 1,
    "question": "Dans quelle région française les Alliés ont-ils débarqué le 6 juin 1944 ?",
    "answer": "Normandie",
@@ -726,25 +707,7 @@
    "wikipedia": "Débarquement de Normandie"
   },
   {
-   "id": "histoire-c047",
-   "difficulty": 3,
-   "question": "Quel général français est entré dans Paris en août 1944 à la tête de la 2e DB ?",
-   "answer": "Leclerc",
-   "accept": [
-    "général Leclerc",
-    "Philippe Leclerc",
-    "Leclerc de Hauteclocque"
-   ],
-   "choices": [
-    "de Lattre de Tassigny",
-    "Kœnig",
-    "Juin"
-   ],
-   "explanation": "Leclerc était son nom de guerre : il s'appelait Philippe de Hauteclocque.",
-   "wikipedia": "Philippe Leclerc de Hauteclocque"
-  },
-  {
-   "id": "histoire-c048",
+   "id": "histoire-c046",
    "difficulty": 2,
    "question": "En quelle année les Françaises ont-elles obtenu le droit de vote ?",
    "answer": "1944",
@@ -758,7 +721,7 @@
    "wikipedia": "Droit de vote des femmes"
   },
   {
-   "id": "histoire-c049",
+   "id": "histoire-c047",
    "difficulty": 3,
    "question": "Quelle conférence a réuni Churchill, Roosevelt et Staline en Crimée en 1945 ?",
    "answer": "Yalta",
@@ -770,11 +733,11 @@
     "Téhéran",
     "Munich"
    ],
-   "explanation": "Yalta est une station balnéaire au bord de la mer Noire.",
+   "explanation": "La conférence s'est tenue au palais de Livadia, tout près de la station balnéaire de Yalta.",
    "wikipedia": "Conférence de Yalta"
   },
   {
-   "id": "histoire-c050",
+   "id": "histoire-c048",
    "difficulty": 3,
    "question": "Quel président américain a été élu quatre fois de suite ?",
    "answer": "Roosevelt",
@@ -791,7 +754,7 @@
    "wikipedia": "Franklin Delano Roosevelt"
   },
   {
-   "id": "histoire-c051",
+   "id": "histoire-c049",
    "difficulty": 2,
    "question": "Quel camp nazi, situé en Pologne, a été libéré par l'Armée rouge en janvier 1945 ?",
    "answer": "Auschwitz",
@@ -803,11 +766,11 @@
     "Buchenwald",
     "Treblinka"
    ],
-   "explanation": "Plus d'un million de personnes y ont été assassinées, en grande majorité des Juifs.",
+   "explanation": "Près d'un million de Juifs y ont été assassinés : c'est le plus grand cimetière du monde.",
    "wikipedia": "Auschwitz"
   },
   {
-   "id": "histoire-c052",
+   "id": "histoire-c050",
    "difficulty": 2,
    "question": "Quel nom portait la police secrète de l'Allemagne nazie ?",
    "answer": "Gestapo",
@@ -821,7 +784,7 @@
    "wikipedia": "Gestapo"
   },
   {
-   "id": "histoire-c053",
+   "id": "histoire-c051",
    "difficulty": 1,
    "question": "Quelle date commémore chaque année en France la victoire sur l'Allemagne nazie ?",
    "answer": "8 mai",
@@ -838,7 +801,7 @@
    "wikipedia": "8 mai 1945"
   },
   {
-   "id": "histoire-c054",
+   "id": "histoire-c052",
    "difficulty": 1,
    "question": "En quelle année s'est terminée la Seconde Guerre mondiale ?",
    "answer": "1945",
@@ -852,7 +815,7 @@
    "wikipedia": "Seconde Guerre mondiale"
   },
   {
-   "id": "histoire-c055",
+   "id": "histoire-c053",
    "difficulty": 1,
    "question": "Sur quelle ville japonaise la première bombe atomique a-t-elle été larguée ?",
    "answer": "Hiroshima",
@@ -866,7 +829,7 @@
    "wikipedia": "Bombardements atomiques d'Hiroshima et de Nagasaki"
   },
   {
-   "id": "histoire-c056",
+   "id": "histoire-c054",
    "difficulty": 3,
    "question": "Quel nom de code portait le projet américain de bombe atomique ?",
    "answer": "Manhattan",
@@ -882,7 +845,7 @@
    "wikipedia": "Projet Manhattan"
   },
   {
-   "id": "histoire-c057",
+   "id": "histoire-c055",
    "difficulty": 2,
    "question": "Dans quelle ville allemande les chefs nazis ont-ils été jugés après la guerre ?",
    "answer": "Nuremberg",
@@ -896,7 +859,7 @@
    "wikipedia": "Procès de Nuremberg"
   },
   {
-   "id": "histoire-c058",
+   "id": "histoire-c056",
    "difficulty": 2,
    "question": "Comment surnomme-t-on les années de forte croissance qui ont suivi 1945 ?",
    "answer": "Trente Glorieuses",
@@ -912,23 +875,7 @@
    "wikipedia": "Trente Glorieuses"
   },
   {
-   "id": "histoire-c059",
-   "difficulty": 3,
-   "question": "Quel plan américain a aidé l'Europe à se reconstruire après 1945 ?",
-   "answer": "Marshall",
-   "accept": [
-    "plan Marshall"
-   ],
-   "choices": [
-    "Truman",
-    "Roosevelt",
-    "Monnet"
-   ],
-   "explanation": "Il porte le nom du général George Marshall, qui a reçu le prix Nobel de la paix.",
-   "wikipedia": "Plan Marshall"
-  },
-  {
-   "id": "histoire-c060",
+   "id": "histoire-c057",
    "difficulty": 1,
    "question": "Quel prêtre a lancé un appel pour les sans-abri pendant l'hiver 1954 ?",
    "answer": "abbé Pierre",
@@ -945,7 +892,7 @@
    "wikipedia": "Abbé Pierre"
   },
   {
-   "id": "histoire-c061",
+   "id": "histoire-c058",
    "difficulty": 2,
    "question": "Dans quel pays actuel se trouve Diên Biên Phu, où la France a été battue en 1954 ?",
    "answer": "Viêt Nam",
@@ -962,7 +909,7 @@
    "wikipedia": "Bataille de Diên Biên Phu"
   },
   {
-   "id": "histoire-c062",
+   "id": "histoire-c059",
    "difficulty": 2,
    "question": "Dans quelle ville a été signé en 1957 le traité fondateur de l'Europe ?",
    "answer": "Rome",
@@ -976,7 +923,7 @@
    "wikipedia": "Communauté économique européenne"
   },
   {
-   "id": "histoire-c063",
+   "id": "histoire-c060",
    "difficulty": 1,
    "question": "Quelle République est née en France en 1958 ?",
    "answer": "Cinquième",
@@ -992,11 +939,11 @@
     "Troisième",
     "Sixième"
    ],
-   "explanation": "Elle est déjà la plus longue de toutes les républiques françaises.",
+   "explanation": "Sa Constitution a été approuvée par référendum à une très large majorité, le 28 septembre 1958.",
    "wikipedia": "Cinquième République (France)"
   },
   {
-   "id": "histoire-c064",
+   "id": "histoire-c061",
    "difficulty": 1,
    "question": "Comment se termine la célèbre phrase de De Gaulle à Alger : « Je vous ai… » ?",
    "answer": "compris",
@@ -1008,11 +955,11 @@
     "écoutés",
     "sauvés"
    ],
-   "explanation": "Cette phrase de 1958 était assez floue pour que chacun y entende ce qu'il voulait.",
+   "explanation": "De Gaulle a lancé cette phrase du haut d'un balcon, devant une foule immense réunie sur la place du Forum.",
    "wikipedia": "Je vous ai compris"
   },
   {
-   "id": "histoire-c065",
+   "id": "histoire-c062",
    "difficulty": 2,
    "question": "Quels accords ont mis fin à la guerre d'Algérie en 1962 ?",
    "answer": "Évian",
@@ -1029,7 +976,7 @@
    "wikipedia": "Accords d'Évian"
   },
   {
-   "id": "histoire-c066",
+   "id": "histoire-c063",
    "difficulty": 2,
    "question": "Dans quel village de Haute-Marne le général de Gaulle est-il enterré ?",
    "answer": "Colombey-les-Deux-Églises",
@@ -1046,7 +993,7 @@
    "wikipedia": "Colombey les Deux Églises"
   },
   {
-   "id": "histoire-c067",
+   "id": "histoire-c064",
    "difficulty": 1,
    "question": "Complétez ce slogan de Mai 68 : « Sous les pavés, … » ?",
    "answer": "la plage",
@@ -1058,11 +1005,11 @@
     "la terre",
     "la rage"
    ],
-   "explanation": "Les pavés parisiens étaient posés sur un lit de sable : en les arrachant, les manifestants découvraient la « plage ».",
+   "explanation": "Les pavés parisiens reposaient sur un lit de sable : en les arrachant, les manifestants découvraient la « plage ».",
    "wikipedia": "Sous les pavés, la plage !"
   },
   {
-   "id": "histoire-c068",
+   "id": "histoire-c065",
    "difficulty": 2,
    "question": "Quel président a succédé à Georges Pompidou en 1974 ?",
    "answer": "Giscard d'Estaing",
@@ -1080,7 +1027,7 @@
    "wikipedia": "Valéry Giscard d'Estaing"
   },
   {
-   "id": "histoire-c069",
+   "id": "histoire-c066",
    "difficulty": 1,
    "question": "À quel âge la majorité a-t-elle été abaissée en France en 1974 ?",
    "answer": "18 ans",
@@ -1098,7 +1045,7 @@
    "wikipedia": "Majorité civile en France"
   },
   {
-   "id": "histoire-c070",
+   "id": "histoire-c067",
    "difficulty": 1,
    "question": "Quelle ministre a fait voter la loi autorisant l'avortement en 1975 ?",
    "answer": "Simone Veil",
@@ -1114,7 +1061,7 @@
    "wikipedia": "Simone Veil"
   },
   {
-   "id": "histoire-c071",
+   "id": "histoire-c068",
    "difficulty": 1,
    "question": "Quel président socialiste a été élu en mai 1981 ?",
    "answer": "Mitterrand",
@@ -1126,11 +1073,11 @@
     "Rocard",
     "Mauroy"
    ],
-   "explanation": "Avec deux septennats, il est resté 14 ans à l'Élysée : un record.",
+   "explanation": "Avec deux septennats, il est resté quatorze ans à l'Élysée : un record.",
    "wikipedia": "François Mitterrand"
   },
   {
-   "id": "histoire-c072",
+   "id": "histoire-c069",
    "difficulty": 2,
    "question": "Quel ministre de la Justice a fait abolir la peine de mort en 1981 ?",
    "answer": "Badinter",
@@ -1146,7 +1093,7 @@
    "wikipedia": "Robert Badinter"
   },
   {
-   "id": "histoire-c073",
+   "id": "histoire-c070",
    "difficulty": 2,
    "question": "Quel humoriste a voulu se présenter à l'élection présidentielle de 1981 ?",
    "answer": "Coluche",
@@ -1160,7 +1107,7 @@
    "wikipedia": "Coluche"
   },
   {
-   "id": "histoire-c074",
+   "id": "histoire-c071",
    "difficulty": 2,
    "question": "Quel mot désigne un président et un Premier ministre de bords politiques opposés ?",
    "answer": "cohabitation",
@@ -1174,7 +1121,7 @@
    "wikipedia": "Cohabitation (politique)"
   },
   {
-   "id": "histoire-c075",
+   "id": "histoire-c072",
    "difficulty": 3,
    "question": "Qui a été la première femme Premier ministre en France ?",
    "answer": "Édith Cresson",
@@ -1190,7 +1137,7 @@
    "wikipedia": "Édith Cresson"
   },
   {
-   "id": "histoire-c076",
+   "id": "histoire-c073",
    "difficulty": 1,
    "question": "Quel président français a d'abord été maire de Paris pendant 18 ans ?",
    "answer": "Chirac",
@@ -1206,7 +1153,7 @@
    "wikipedia": "Jacques Chirac"
   },
   {
-   "id": "histoire-c077",
+   "id": "histoire-c074",
    "difficulty": 2,
    "question": "Quel fruit était l'emblème de la campagne de Jacques Chirac en 1995 ?",
    "answer": "pomme",
@@ -1223,7 +1170,7 @@
    "wikipedia": "Élection présidentielle française de 1995"
   },
   {
-   "id": "histoire-c078",
+   "id": "histoire-c075",
    "difficulty": 1,
    "question": "Combien d'années durait le mandat du président français avant le quinquennat ?",
    "answer": "7 ans",
@@ -1241,7 +1188,7 @@
    "wikipedia": "Septennat"
   },
   {
-   "id": "histoire-c079",
+   "id": "histoire-c076",
    "difficulty": 3,
    "question": "Quel traité signé en 1992 a créé l'Union européenne ?",
    "answer": "Maastricht",
@@ -1257,7 +1204,7 @@
    "wikipedia": "Traité de Maastricht"
   },
   {
-   "id": "histoire-c080",
+   "id": "histoire-c077",
    "difficulty": 1,
    "question": "Quel avion supersonique franco-britannique a décollé pour la première fois en 1969 ?",
    "answer": "Concorde",
@@ -1273,7 +1220,7 @@
    "wikipedia": "Concorde (avion)"
   },
   {
-   "id": "histoire-c081",
+   "id": "histoire-c078",
    "difficulty": 1,
    "question": "Quel train rapide a été inauguré en 1981 entre Paris et Lyon ?",
    "answer": "TGV",
@@ -1289,7 +1236,7 @@
    "wikipedia": "TGV"
   },
   {
-   "id": "histoire-c082",
+   "id": "histoire-c079",
    "difficulty": 2,
    "question": "Quelle organisation humanitaire a été fondée en 1971 par des médecins français ?",
    "answer": "Médecins sans frontières",
@@ -1305,7 +1252,7 @@
    "wikipedia": "Médecins sans frontières"
   },
   {
-   "id": "histoire-c083",
+   "id": "histoire-c080",
    "difficulty": 1,
    "question": "Comment appelle-t-on la longue rivalité entre les États-Unis et l'URSS après 1945 ?",
    "answer": "guerre froide",
@@ -1321,7 +1268,7 @@
    "wikipedia": "Guerre froide"
   },
   {
-   "id": "histoire-c084",
+   "id": "histoire-c081",
    "difficulty": 2,
    "question": "Quelle expression de Churchill désignait la frontière entre l'Europe de l'Ouest et de l'Est ?",
    "answer": "rideau de fer",
@@ -1337,7 +1284,7 @@
    "wikipedia": "Rideau de fer"
   },
   {
-   "id": "histoire-c085",
+   "id": "histoire-c082",
    "difficulty": 2,
    "question": "Quelle alliance militaire occidentale a été créée en 1949 ?",
    "answer": "OTAN",
@@ -1354,7 +1301,7 @@
    "wikipedia": "Organisation du traité de l'Atlantique nord"
   },
   {
-   "id": "histoire-c086",
+   "id": "histoire-c083",
    "difficulty": 1,
    "question": "Quel outil accompagne la faucille sur le drapeau de l'URSS ?",
    "answer": "marteau",
@@ -1370,7 +1317,7 @@
    "wikipedia": "Drapeau de l'Union des républiques socialistes soviétiques"
   },
   {
-   "id": "histoire-c087",
+   "id": "histoire-c084",
    "difficulty": 1,
    "question": "Comment s'appelaient les services secrets de l'URSS ?",
    "answer": "KGB",
@@ -1384,7 +1331,7 @@
    "wikipedia": "KGB"
   },
   {
-   "id": "histoire-c088",
+   "id": "histoire-c085",
    "difficulty": 2,
    "question": "Quel pays d'Asie est coupé en deux, Nord et Sud, depuis la guerre de 1950-1953 ?",
    "answer": "Corée",
@@ -1398,7 +1345,7 @@
    "wikipedia": "Guerre de Corée"
   },
   {
-   "id": "histoire-c089",
+   "id": "histoire-c086",
    "difficulty": 1,
    "question": "Qui a proclamé la République populaire de Chine en 1949 ?",
    "answer": "Mao Zedong",
@@ -1416,7 +1363,7 @@
    "wikipedia": "Mao Zedong"
   },
   {
-   "id": "histoire-c090",
+   "id": "histoire-c087",
    "difficulty": 1,
    "question": "De quelle couleur était le célèbre Petit Livre de Mao ?",
    "answer": "rouge",
@@ -1430,7 +1377,7 @@
    "wikipedia": "Petit Livre rouge"
   },
   {
-   "id": "histoire-c091",
+   "id": "histoire-c088",
    "difficulty": 1,
    "question": "Quel dirigeant barbu a pris le pouvoir à Cuba en 1959 ?",
    "answer": "Fidel Castro",
@@ -1446,7 +1393,7 @@
    "wikipedia": "Fidel Castro"
   },
   {
-   "id": "histoire-c092",
+   "id": "histoire-c089",
    "difficulty": 1,
    "question": "Quel révolutionnaire argentin au béret étoilé figure sur d'innombrables tee-shirts ?",
    "answer": "Che Guevara",
@@ -1465,7 +1412,7 @@
    "wikipedia": "Che Guevara"
   },
   {
-   "id": "histoire-c093",
+   "id": "histoire-c090",
    "difficulty": 2,
    "question": "Sur quelle île les Soviétiques ont-ils installé des missiles nucléaires en 1962 ?",
    "answer": "Cuba",
@@ -1479,7 +1426,7 @@
    "wikipedia": "Crise des missiles de Cuba"
   },
   {
-   "id": "histoire-c094",
+   "id": "histoire-c091",
    "difficulty": 1,
    "question": "Dans quelle ville un mur est-il tombé le 9 novembre 1989 ?",
    "answer": "Berlin",
@@ -1493,23 +1440,7 @@
    "wikipedia": "Mur de Berlin"
   },
   {
-   "id": "histoire-c095",
-   "difficulty": 2,
-   "question": "Quel sigle désignait l'Allemagne de l'Est ?",
-   "answer": "RDA",
-   "accept": [
-    "République démocratique allemande"
-   ],
-   "choices": [
-    "RFA",
-    "URSS",
-    "CEE"
-   ],
-   "explanation": "Sa petite voiture en plastique, la Trabant, est devenue le symbole de la RDA.",
-   "wikipedia": "République démocratique allemande"
-  },
-  {
-   "id": "histoire-c096",
+   "id": "histoire-c092",
    "difficulty": 2,
    "question": "Quelle capitale a connu en 1968 un « Printemps » écrasé par les chars soviétiques ?",
    "answer": "Prague",
@@ -1523,7 +1454,7 @@
    "wikipedia": "Printemps de Prague"
   },
   {
-   "id": "histoire-c097",
+   "id": "histoire-c093",
    "difficulty": 1,
    "question": "Quel pape polonais a été élu en 1978 ?",
    "answer": "Jean-Paul II",
@@ -1541,7 +1472,7 @@
    "wikipedia": "Jean-Paul II"
   },
   {
-   "id": "histoire-c098",
+   "id": "histoire-c094",
    "difficulty": 2,
    "question": "Quel dernier dirigeant de l'URSS a lancé la perestroïka ?",
    "answer": "Gorbatchev",
@@ -1554,11 +1485,11 @@
     "Brejnev",
     "Khrouchtchev"
    ],
-   "explanation": "Reconnaissable à la tache de naissance sur son front, il a reçu le prix Nobel de la paix en 1990.",
+   "explanation": "Très populaire en Occident, où l'on parlait de « Gorbymania », il a reçu le prix Nobel de la paix en 1990.",
    "wikipedia": "Mikhaïl Gorbatchev"
   },
   {
-   "id": "histoire-c099",
+   "id": "histoire-c095",
    "difficulty": 1,
    "question": "Quelle centrale nucléaire ukrainienne a explosé en 1986 ?",
    "answer": "Tchernobyl",
@@ -1570,11 +1501,11 @@
     "Zaporijjia",
     "Three Mile Island"
    ],
-   "explanation": "La ville voisine de Pripiat, évacuée en quelques heures, est restée une ville fantôme.",
+   "explanation": "La ville voisine de Prypiat, à trois kilomètres de la centrale, a dû être entièrement évacuée.",
    "wikipedia": "Catastrophe nucléaire de Tchernobyl"
   },
   {
-   "id": "histoire-c100",
+   "id": "histoire-c096",
    "difficulty": 2,
    "question": "Dans quelle ville se trouve la place Tian'anmen, théâtre de la répression de 1989 ?",
    "answer": "Pékin",
@@ -1590,7 +1521,7 @@
    "wikipedia": "Manifestations de la place Tian'anmen"
   },
   {
-   "id": "histoire-c101",
+   "id": "histoire-c097",
    "difficulty": 2,
    "question": "Dans quelle ville du Texas le président Kennedy a-t-il été assassiné en 1963 ?",
    "answer": "Dallas",
@@ -1604,23 +1535,7 @@
    "wikipedia": "Assassinat de John F. Kennedy"
   },
   {
-   "id": "histoire-c102",
-   "difficulty": 2,
-   "question": "Quel était le prénom de l'épouse du président Kennedy ?",
-   "answer": "Jackie",
-   "accept": [
-    "Jacqueline"
-   ],
-   "choices": [
-    "Marilyn",
-    "Nancy",
-    "Grace"
-   ],
-   "explanation": "Elle s'est remariée avec l'armateur grec Aristote Onassis.",
-   "wikipedia": "Jacqueline Kennedy-Onassis"
-  },
-  {
-   "id": "histoire-c103",
+   "id": "histoire-c098",
    "difficulty": 1,
    "question": "Quelle actrice a chanté « Happy Birthday, Mr. President » pour Kennedy ?",
    "answer": "Marilyn Monroe",
@@ -1637,7 +1552,7 @@
    "wikipedia": "Happy Birthday, Mr. President"
   },
   {
-   "id": "histoire-c104",
+   "id": "histoire-c099",
    "difficulty": 1,
    "question": "Quel pasteur américain a prononcé le discours « I have a dream » ?",
    "answer": "Martin Luther King",
@@ -1654,7 +1569,7 @@
    "wikipedia": "I have a dream"
   },
   {
-   "id": "histoire-c105",
+   "id": "histoire-c100",
    "difficulty": 2,
    "question": "Dans quel véhicule Rosa Parks a-t-elle refusé de céder sa place en 1955 ?",
    "answer": "bus",
@@ -1671,7 +1586,7 @@
    "wikipedia": "Rosa Parks"
   },
   {
-   "id": "histoire-c106",
+   "id": "histoire-c101",
    "difficulty": 2,
    "question": "Quel scandale a poussé le président Nixon à démissionner en 1974 ?",
    "answer": "Watergate",
@@ -1687,7 +1602,7 @@
    "wikipedia": "Scandale du Watergate"
   },
   {
-   "id": "histoire-c107",
+   "id": "histoire-c102",
    "difficulty": 2,
    "question": "Quel ancien acteur de Hollywood a été élu président des États-Unis en 1980 ?",
    "answer": "Reagan",
@@ -1703,7 +1618,7 @@
    "wikipedia": "Ronald Reagan"
   },
   {
-   "id": "histoire-c108",
+   "id": "histoire-c103",
    "difficulty": 1,
    "question": "Quel pays Gandhi a-t-il mené à l'indépendance en 1947 ?",
    "answer": "Inde",
@@ -1719,7 +1634,7 @@
    "wikipedia": "Mohandas Karamchand Gandhi"
   },
   {
-   "id": "histoire-c109",
+   "id": "histoire-c104",
    "difficulty": 2,
    "question": "Quel surnom, qui signifie « grande âme », donnait-on à Gandhi ?",
    "answer": "Mahatma",
@@ -1733,7 +1648,7 @@
    "wikipedia": "Mohandas Karamchand Gandhi"
   },
   {
-   "id": "histoire-c110",
+   "id": "histoire-c105",
    "difficulty": 2,
    "question": "Dans quelle ville de l'Inde Mère Teresa a-t-elle soigné les plus pauvres ?",
    "answer": "Calcutta",
@@ -1749,7 +1664,7 @@
    "wikipedia": "Mère Teresa"
   },
   {
-   "id": "histoire-c111",
+   "id": "histoire-c106",
    "difficulty": 2,
    "question": "De quelle région de l'Himalaya le dalaï-lama s'est-il exilé en 1959 ?",
    "answer": "Tibet",
@@ -1763,7 +1678,7 @@
    "wikipedia": "Tenzin Gyatso"
   },
   {
-   "id": "histoire-c112",
+   "id": "histoire-c107",
    "difficulty": 1,
    "question": "Dans quel pays Nelson Mandela a-t-il été élu président en 1994 ?",
    "answer": "Afrique du Sud",
@@ -1777,7 +1692,7 @@
    "wikipedia": "Nelson Mandela"
   },
   {
-   "id": "histoire-c113",
+   "id": "histoire-c108",
    "difficulty": 3,
    "question": "Combien d'années Nelson Mandela a-t-il passées en prison ?",
    "answer": "27",
@@ -1794,7 +1709,7 @@
    "wikipedia": "Nelson Mandela"
   },
   {
-   "id": "histoire-c114",
+   "id": "histoire-c109",
    "difficulty": 2,
    "question": "Comment appelait-on le régime de séparation des Noirs et des Blancs en Afrique du Sud ?",
    "answer": "apartheid",
@@ -1810,7 +1725,7 @@
    "wikipedia": "Apartheid"
   },
   {
-   "id": "histoire-c115",
+   "id": "histoire-c110",
    "difficulty": 2,
    "question": "Quel État a été créé au Proche-Orient en 1948 ?",
    "answer": "Israël",
@@ -1818,47 +1733,13 @@
    "choices": [
     "Liban",
     "Jordanie",
-    "Palestine"
+    "Syrie"
    ],
    "explanation": "Son indépendance a été proclamée à Tel-Aviv par David Ben Gourion.",
    "wikipedia": "Israël"
   },
   {
-   "id": "histoire-c116",
-   "difficulty": 2,
-   "question": "Quel général a dirigé le Chili en dictateur de 1973 à 1990 ?",
-   "answer": "Pinochet",
-   "accept": [
-    "Augusto Pinochet"
-   ],
-   "choices": [
-    "Videla",
-    "Allende",
-    "Perón"
-   ],
-   "explanation": "Il a pris le pouvoir par un coup d'État un 11 septembre.",
-   "wikipedia": "Augusto Pinochet"
-  },
-  {
-   "id": "histoire-c117",
-   "difficulty": 3,
-   "question": "Quelles îles l'Argentine et le Royaume-Uni se sont-ils disputées lors d'une guerre en 1982 ?",
-   "answer": "Malouines",
-   "accept": [
-    "îles Malouines",
-    "Falkland",
-    "îles Falkland"
-   ],
-   "choices": [
-    "Canaries",
-    "Galápagos",
-    "Bermudes"
-   ],
-   "explanation": "Leur nom français vient des marins de Saint-Malo, les Malouins.",
-   "wikipedia": "Guerre des Malouines"
-  },
-  {
-   "id": "histoire-c118",
+   "id": "histoire-c111",
    "difficulty": 1,
    "question": "Quelle Première ministre britannique était surnommée « la Dame de fer » ?",
    "answer": "Thatcher",
@@ -1874,7 +1755,7 @@
    "wikipedia": "Margaret Thatcher"
   },
   {
-   "id": "histoire-c119",
+   "id": "histoire-c112",
    "difficulty": 2,
    "question": "Quel pays l'Irak de Saddam Hussein a-t-il envahi en 1990 ?",
    "answer": "Koweït",
@@ -1891,7 +1772,7 @@
    "wikipedia": "Guerre du Golfe"
   },
   {
-   "id": "histoire-c120",
+   "id": "histoire-c113",
    "difficulty": 1,
    "question": "Quelle reine a été couronnée à Londres en 1953 ?",
    "answer": "Elizabeth II",
@@ -1910,7 +1791,7 @@
    "wikipedia": "Élisabeth II"
   },
   {
-   "id": "histoire-c121",
+   "id": "histoire-c114",
    "difficulty": 2,
    "question": "Quelle actrice américaine a épousé le prince Rainier de Monaco en 1956 ?",
    "answer": "Grace Kelly",
@@ -1926,7 +1807,7 @@
    "wikipedia": "Grace Kelly"
   },
   {
-   "id": "histoire-c122",
+   "id": "histoire-c115",
    "difficulty": 1,
    "question": "Dans quelle ville la princesse Diana est-elle morte en 1997 ?",
    "answer": "Paris",
@@ -1940,7 +1821,7 @@
    "wikipedia": "Diana Spencer"
   },
   {
-   "id": "histoire-c123",
+   "id": "histoire-c116",
    "difficulty": 2,
    "question": "Quel sommet a été gravi pour la première fois en 1953 ?",
    "answer": "Everest",
@@ -1956,7 +1837,7 @@
    "wikipedia": "Everest"
   },
   {
-   "id": "histoire-c124",
+   "id": "histoire-c117",
    "difficulty": 3,
    "question": "Dans quelle ville allemande les Jeux olympiques de 1972 ont-ils été endeuillés par une prise d'otages ?",
    "answer": "Munich",
@@ -1970,21 +1851,7 @@
    "wikipedia": "Prise d'otages des Jeux olympiques de Munich"
   },
   {
-   "id": "histoire-c125",
-   "difficulty": 2,
-   "question": "De quel pays européen le Congo de Kinshasa était-il une colonie jusqu'en 1960 ?",
-   "answer": "Belgique",
-   "accept": [],
-   "choices": [
-    "France",
-    "Portugal",
-    "Pays-Bas"
-   ],
-   "explanation": "Le Congo a d'abord été la propriété personnelle du roi des Belges Léopold II.",
-   "wikipedia": "Congo belge"
-  },
-  {
-   "id": "histoire-c126",
+   "id": "histoire-c118",
    "difficulty": 1,
    "question": "Quel animal était Laïka, premier être vivant envoyé en orbite ?",
    "answer": "chien",
@@ -2002,7 +1869,7 @@
    "wikipedia": "Laïka"
   },
   {
-   "id": "histoire-c127",
+   "id": "histoire-c119",
    "difficulty": 2,
    "question": "Qui a été le premier homme dans l'espace, en 1961 ?",
    "answer": "Gagarine",
@@ -2018,7 +1885,7 @@
    "wikipedia": "Youri Gagarine"
   },
   {
-   "id": "histoire-c128",
+   "id": "histoire-c120",
    "difficulty": 1,
    "question": "Complétez la phrase d'Armstrong : « Un petit pas pour l'homme, un bond de géant pour… » ?",
    "answer": "l'humanité",
@@ -2032,22 +1899,6 @@
    ],
    "explanation": "Des centaines de millions de téléspectateurs ont suivi l'événement en direct.",
    "wikipedia": "Apollo 11"
-  },
-  {
-   "id": "histoire-c129",
-   "difficulty": 3,
-   "question": "Qui a été le premier Français dans l'espace, en 1982 ?",
-   "answer": "Jean-Loup Chrétien",
-   "accept": [
-    "Chrétien"
-   ],
-   "choices": [
-    "Patrick Baudry",
-    "Thomas Pesquet",
-    "Jean-François Clervoy"
-   ],
-   "explanation": "Il a volé à bord d'un vaisseau soviétique Soyouz.",
-   "wikipedia": "Jean-Loup Chrétien"
   }
  ]
 }

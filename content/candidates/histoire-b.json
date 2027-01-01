@@ -51,7 +51,7 @@
     },
     {
       "id": "histoire-b004",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "Quel animal, réputé vivre dans le feu, était l'emblème de François Ier ?",
       "answer": "salamandre",
       "accept": [],
@@ -61,7 +61,7 @@
         "lion"
       ],
       "explanation": "On la retrouve sculptée des centaines de fois sur les murs et les plafonds du château de Chambord.",
-      "wikipedia": "Salamandre (emblème)"
+      "wikipedia": "François Ier (roi de France)"
     },
     {
       "id": "histoire-b005",
@@ -152,7 +152,7 @@
     },
     {
       "id": "histoire-b011",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "Quel navigateur français a exploré le Canada pour François Ier ?",
       "answer": "Jacques Cartier",
       "accept": [
@@ -202,7 +202,7 @@
     },
     {
       "id": "histoire-b014",
-      "difficulty": 2,
+      "difficulty": 1,
       "question": "Quel pays européen a colonisé le Brésil ?",
       "answer": "Portugal",
       "accept": [],
@@ -390,7 +390,7 @@
         "thé",
         "cacao"
       ],
-      "explanation": "Il l'a envoyée à la reine Catherine de Médicis pour soigner ses migraines, et il a donné son nom à la nicotine.",
+      "explanation": "Il l'a envoyée à la reine Catherine de Médicis comme remède contre les migraines, et a laissé son nom à la nicotine.",
       "wikipedia": "Jean Nicot"
     },
     {
@@ -456,7 +456,7 @@
         "Louis XV",
         "Louis XIII"
       ],
-      "explanation": "Devenu roi à quatre ans, il a régné 72 ans : c'est le plus long règne de l'histoire de France.",
+      "explanation": "Il a régné 72 ans : c'est le plus long règne de toute l'histoire de France.",
       "wikipedia": "Louis XIV"
     },
     {
@@ -519,7 +519,7 @@
         "clairette",
         "mousseux"
       ],
-      "explanation": "Dom Pérignon était l'exact contemporain de Louis XIV : ils sont nés et morts les mêmes années.",
+      "explanation": "Dom Pérignon était le contemporain de Louis XIV : les deux hommes sont morts la même année, en 1715.",
       "wikipedia": "Dom Pérignon"
     },
     {
@@ -553,7 +553,7 @@
         "jacinthe",
         "orchidée"
       ],
-      "explanation": "Au plus fort de la fièvre, un seul bulbe pouvait se vendre le prix d'une maison.",
+      "explanation": "Au plus fort de la fièvre, en 1637, un seul bulbe pouvait valoir le prix de deux maisons.",
       "wikipedia": "Tulipomanie"
     },
     {
@@ -599,13 +599,13 @@
         "Lorient",
         "Concarneau"
       ],
-      "explanation": "Surnommée la cité corsaire, la ville lui a élevé une statue qui pointe le doigt vers le large.",
+      "explanation": "Il a fait fortune très jeune en capturant des navires anglais dans l'océan Indien.",
       "wikipedia": "Robert Surcouf"
     },
     {
       "id": "histoire-b039",
       "difficulty": 2,
-      "question": "Quel tsar a fondé la ville de Saint-Pétersbourg ?",
+      "question": "Quel souverain russe a fondé la ville de Saint-Pétersbourg ?",
       "answer": "Pierre le Grand",
       "accept": [
         "Pierre Ier",
@@ -705,22 +705,6 @@
     },
     {
       "id": "histoire-b045",
-      "difficulty": 3,
-      "question": "Quel énorme ouvrage rassemblant tous les savoirs Diderot a-t-il dirigé ?",
-      "answer": "Encyclopédie",
-      "accept": [
-        "l'Encyclopédie"
-      ],
-      "choices": [
-        "Petit Larousse",
-        "Dictionnaire de l'Académie",
-        "Petit Robert"
-      ],
-      "explanation": "Il y a consacré plus de vingt ans de sa vie, malgré la censure.",
-      "wikipedia": "Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers"
-    },
-    {
-      "id": "histoire-b046",
       "difficulty": 1,
       "question": "Quel légume Parmentier a-t-il fait aimer aux Français ?",
       "answer": "pomme de terre",
@@ -737,7 +721,7 @@
       "wikipedia": "Antoine Parmentier"
     },
     {
-      "id": "histoire-b047",
+      "id": "histoire-b046",
       "difficulty": 2,
       "question": "Sur quel produit portait la gabelle, l'impôt le plus détesté sous les rois ?",
       "answer": "sel",
@@ -751,7 +735,7 @@
       "wikipedia": "Gabelle du sel"
     },
     {
-      "id": "histoire-b048",
+      "id": "histoire-b047",
       "difficulty": 2,
       "question": "Quelle invention protégeant de la foudre doit-on à Benjamin Franklin ?",
       "answer": "paratonnerre",
@@ -765,7 +749,7 @@
       "wikipedia": "Benjamin Franklin"
     },
     {
-      "id": "histoire-b049",
+      "id": "histoire-b048",
       "difficulty": 2,
       "question": "Quelle machine, perfectionnée par James Watt, a lancé la révolution industrielle ?",
       "answer": "machine à vapeur",
@@ -782,7 +766,7 @@
       "wikipedia": "James Watt"
     },
     {
-      "id": "histoire-b050",
+      "id": "histoire-b049",
       "difficulty": 2,
       "question": "Dans quel pays est née la révolution industrielle ?",
       "answer": "Angleterre",
@@ -799,8 +783,8 @@
       "wikipedia": "Révolution industrielle"
     },
     {
-      "id": "histoire-b051",
-      "difficulty": 2,
+      "id": "histoire-b050",
+      "difficulty": 3,
       "question": "Quel navigateur anglais a exploré l'Australie et le Pacifique au XVIIIe siècle ?",
       "answer": "Cook",
       "accept": [
@@ -812,11 +796,11 @@
         "Drake",
         "Magellan"
       ],
-      "explanation": "Après trois tours du monde, il est mort tué par des habitants de Hawaï en 1779.",
+      "explanation": "Après trois grandes expéditions, il est mort à Hawaï en 1779, tué lors d'une querelle avec des habitants.",
       "wikipedia": "James Cook"
     },
     {
-      "id": "histoire-b052",
+      "id": "histoire-b051",
       "difficulty": 3,
       "question": "Sur quel navire anglais une célèbre mutinerie a-t-elle éclaté en 1789 ?",
       "answer": "Bounty",
@@ -834,7 +818,7 @@
       "wikipedia": "Mutinerie du Bounty"
     },
     {
-      "id": "histoire-b053",
+      "id": "histoire-b052",
       "difficulty": 3,
       "question": "Quelle capitale européenne a été détruite par un séisme en 1755 ?",
       "answer": "Lisbonne",
@@ -848,7 +832,7 @@
       "wikipedia": "Séisme de 1755 à Lisbonne"
     },
     {
-      "id": "histoire-b054",
+      "id": "histoire-b053",
       "difficulty": 3,
       "question": "Dans quel port américain des colons ont-ils jeté du thé à la mer en 1773 ?",
       "answer": "Boston",
@@ -862,7 +846,7 @@
       "wikipedia": "Boston Tea Party"
     },
     {
-      "id": "histoire-b055",
+      "id": "histoire-b054",
       "difficulty": 2,
       "question": "Quel jour les Américains fêtent-ils leur indépendance ?",
       "answer": "4 juillet",
@@ -879,7 +863,7 @@
       "wikipedia": "Jour de l'Indépendance (États-Unis)"
     },
     {
-      "id": "histoire-b056",
+      "id": "histoire-b055",
       "difficulty": 1,
       "question": "Qui a été le premier président des États-Unis ?",
       "answer": "George Washington",
@@ -895,7 +879,7 @@
       "wikipedia": "George Washington"
     },
     {
-      "id": "histoire-b057",
+      "id": "histoire-b056",
       "difficulty": 2,
       "question": "Quel marquis français est un héros de la guerre d'indépendance américaine ?",
       "answer": "La Fayette",
@@ -912,8 +896,8 @@
       "wikipedia": "Gilbert du Motier de La Fayette"
     },
     {
-      "id": "histoire-b058",
-      "difficulty": 2,
+      "id": "histoire-b057",
+      "difficulty": 3,
       "question": "Quel nom donne-t-on à la France des rois d'avant 1789 ?",
       "answer": "Ancien Régime",
       "accept": [
@@ -924,11 +908,11 @@
         "Restauration",
         "Empire"
       ],
-      "explanation": "Ce sont les révolutionnaires qui ont inventé l'expression, pour désigner le monde qu'ils venaient de renverser.",
+      "explanation": "L'expression est née pendant la Révolution, pour désigner le monde que l'on venait de renverser.",
       "wikipedia": "Ancien Régime"
     },
     {
-      "id": "histoire-b059",
+      "id": "histoire-b058",
       "difficulty": 2,
       "question": "Avant 1789, quel ordre complétait la noblesse et le clergé ?",
       "answer": "tiers état",
@@ -946,7 +930,7 @@
       "wikipedia": "Tiers état"
     },
     {
-      "id": "histoire-b060",
+      "id": "histoire-b059",
       "difficulty": 1,
       "question": "En quelle année a commencé la Révolution française ?",
       "answer": "1789",
@@ -960,7 +944,7 @@
       "wikipedia": "Révolution française"
     },
     {
-      "id": "histoire-b061",
+      "id": "histoire-b060",
       "difficulty": 1,
       "question": "Quelle prison parisienne a été prise d'assaut le 14 juillet ?",
       "answer": "Bastille",
@@ -976,8 +960,8 @@
       "wikipedia": "Prise de la Bastille"
     },
     {
-      "id": "histoire-b062",
-      "difficulty": 2,
+      "id": "histoire-b061",
+      "difficulty": 3,
       "question": "Dans la salle de quel sport les députés ont-ils prêté serment en juin 1789 ?",
       "answer": "jeu de paume",
       "accept": [
@@ -992,7 +976,7 @@
       "wikipedia": "Serment du Jeu de paume"
     },
     {
-      "id": "histoire-b063",
+      "id": "histoire-b062",
       "difficulty": 1,
       "question": "Complétez la devise de la République : « Liberté, Égalité, … » ?",
       "answer": "Fraternité",
@@ -1006,7 +990,7 @@
       "wikipedia": "Liberté, Égalité, Fraternité"
     },
     {
-      "id": "histoire-b064",
+      "id": "histoire-b063",
       "difficulty": 2,
       "question": "Sur le drapeau tricolore, quelle couleur représentait le roi ?",
       "answer": "blanc",
@@ -1022,7 +1006,7 @@
       "wikipedia": "Drapeau de la France"
     },
     {
-      "id": "histoire-b065",
+      "id": "histoire-b064",
       "difficulty": 1,
       "question": "Quel prénom porte la femme qui symbolise la République française ?",
       "answer": "Marianne",
@@ -1036,7 +1020,7 @@
       "wikipedia": "Marianne"
     },
     {
-      "id": "histoire-b066",
+      "id": "histoire-b065",
       "difficulty": 2,
       "question": "Comment appelle-t-on le bonnet rouge que porte Marianne ?",
       "answer": "bonnet phrygien",
@@ -1052,7 +1036,7 @@
       "wikipedia": "Bonnet phrygien"
     },
     {
-      "id": "histoire-b067",
+      "id": "histoire-b066",
       "difficulty": 2,
       "question": "Quel surnom portaient les révolutionnaires parisiens vêtus d'un pantalon rayé ?",
       "answer": "sans-culottes",
@@ -1069,7 +1053,7 @@
       "wikipedia": "Sans-culottes"
     },
     {
-      "id": "histoire-b068",
+      "id": "histoire-b067",
       "difficulty": 1,
       "question": "Quel chant de la Révolution est devenu l'hymne national français ?",
       "answer": "La Marseillaise",
@@ -1085,7 +1069,7 @@
       "wikipedia": "La Marseillaise"
     },
     {
-      "id": "histoire-b069",
+      "id": "histoire-b068",
       "difficulty": 1,
       "question": "Quelle machine servait à couper la tête des condamnés pendant la Révolution ?",
       "answer": "guillotine",
@@ -1099,7 +1083,7 @@
       "wikipedia": "Guillotine"
     },
     {
-      "id": "histoire-b070",
+      "id": "histoire-b069",
       "difficulty": 1,
       "question": "Quel roi de France a été guillotiné en 1793 ?",
       "answer": "Louis XVI",
@@ -1116,7 +1100,7 @@
       "wikipedia": "Louis XVI"
     },
     {
-      "id": "histoire-b071",
+      "id": "histoire-b070",
       "difficulty": 3,
       "question": "Dans quelle ville de Lorraine Louis XVI a-t-il été arrêté pendant sa fuite ?",
       "answer": "Varennes",
@@ -1128,11 +1112,11 @@
         "Verdun",
         "Metz"
       ],
-      "explanation": "La famille royale, déguisée, a été rattrapée à une cinquantaine de kilomètres seulement de la frontière.",
+      "explanation": "Partie de Paris en pleine nuit, la famille royale déguisée a été reconnue en route, puis ramenée sous escorte.",
       "wikipedia": "Fuite de Varennes"
     },
     {
-      "id": "histoire-b072",
+      "id": "histoire-b071",
       "difficulty": 3,
       "question": "Sur quelle place parisienne Louis XVI a-t-il été guillotiné ?",
       "answer": "Concorde",
@@ -1149,7 +1133,7 @@
       "wikipedia": "Place de la Concorde"
     },
     {
-      "id": "histoire-b073",
+      "id": "histoire-b072",
       "difficulty": 2,
       "question": "Quelle pâtisserie Marie-Antoinette aurait conseillé au peuple de manger, faute de pain ?",
       "answer": "brioche",
@@ -1165,7 +1149,7 @@
       "wikipedia": "Qu'ils mangent de la brioche !"
     },
     {
-      "id": "histoire-b074",
+      "id": "histoire-b073",
       "difficulty": 2,
       "question": "Quel révolutionnaire a été poignardé dans sa baignoire ?",
       "answer": "Marat",
@@ -1181,7 +1165,7 @@
       "wikipedia": "Jean-Paul Marat"
     },
     {
-      "id": "histoire-b075",
+      "id": "histoire-b074",
       "difficulty": 2,
       "question": "Quel révolutionnaire, surnommé « l'Incorruptible », a dirigé la Terreur ?",
       "answer": "Robespierre",
@@ -1198,7 +1182,7 @@
       "wikipedia": "Maximilien de Robespierre"
     },
     {
-      "id": "histoire-b076",
+      "id": "histoire-b075",
       "difficulty": 2,
       "question": "Quelle unité de longueur a été créée pendant la Révolution française ?",
       "answer": "mètre",
@@ -1214,8 +1198,8 @@
       "wikipedia": "Mètre"
     },
     {
-      "id": "histoire-b077",
-      "difficulty": 2,
+      "id": "histoire-b076",
+      "difficulty": 3,
       "question": "Quel fromage normand serait né pendant la Révolution française ?",
       "answer": "camembert",
       "accept": [],
@@ -1228,7 +1212,7 @@
       "wikipedia": "Camembert (fromage)"
     },
     {
-      "id": "histoire-b078",
+      "id": "histoire-b077",
       "difficulty": 1,
       "question": "Sur quelle île Napoléon Bonaparte est-il né ?",
       "answer": "Corse",
@@ -1244,7 +1228,7 @@
       "wikipedia": "Napoléon Ier"
     },
     {
-      "id": "histoire-b079",
+      "id": "histoire-b078",
       "difficulty": 2,
       "question": "Sur quelle île de l'Atlantique Napoléon est-il mort en exil ?",
       "answer": "Sainte-Hélène",
@@ -1261,7 +1245,7 @@
       "wikipedia": "Sainte-Hélène (île)"
     },
     {
-      "id": "histoire-b080",
+      "id": "histoire-b079",
       "difficulty": 2,
       "question": "Dans quel pays actuel se trouve Waterloo, lieu de la dernière défaite de Napoléon ?",
       "answer": "Belgique",
@@ -1275,8 +1259,8 @@
       "wikipedia": "Bataille de Waterloo"
     },
     {
-      "id": "histoire-b081",
-      "difficulty": 2,
+      "id": "histoire-b080",
+      "difficulty": 1,
       "question": "Quelle décoration française au ruban rouge a été créée en 1802 ?",
       "answer": "Légion d'honneur",
       "accept": [
@@ -1291,8 +1275,8 @@
       "wikipedia": "Ordre national de la Légion d'honneur"
     },
     {
-      "id": "histoire-b082",
-      "difficulty": 2,
+      "id": "histoire-b081",
+      "difficulty": 1,
       "question": "Quel examen, passé chaque année par les lycéens, a été créé en 1808 ?",
       "answer": "baccalauréat",
       "accept": [
@@ -1303,11 +1287,11 @@
         "certificat d'études",
         "concours général"
       ],
-      "explanation": "La première session, en 1809, n'a compté que 31 bacheliers, et toutes les épreuves étaient orales.",
+      "explanation": "La toute première session, en 1809, n'a compté que 31 bacheliers dans toute la France.",
       "wikipedia": "Baccalauréat en France"
     },
     {
-      "id": "histoire-b083",
+      "id": "histoire-b082",
       "difficulty": 2,
       "question": "Quel territoire d'Amérique la France a-t-elle vendu aux États-Unis en 1803 ?",
       "answer": "Louisiane",
@@ -1323,7 +1307,7 @@
       "wikipedia": "Vente de la Louisiane"
     },
     {
-      "id": "histoire-b084",
+      "id": "histoire-b083",
       "difficulty": 3,
       "question": "Quel amiral anglais a battu la flotte française à Trafalgar ?",
       "answer": "Nelson",
@@ -1340,7 +1324,7 @@
       "wikipedia": "Horatio Nelson"
     },
     {
-      "id": "histoire-b085",
+      "id": "histoire-b084",
       "difficulty": 3,
       "question": "Quel pays des Caraïbes, ancienne colonie française, est devenu indépendant en 1804 ?",
       "answer": "Haïti",
@@ -1356,7 +1340,7 @@
       "wikipedia": "Haïti"
     },
     {
-      "id": "histoire-b086",
+      "id": "histoire-b085",
       "difficulty": 3,
       "question": "Quel roi, renversé en 1848, fut le dernier à régner sur la France ?",
       "answer": "Louis-Philippe",
@@ -1373,7 +1357,7 @@
       "wikipedia": "Louis-Philippe Ier"
     },
     {
-      "id": "histoire-b087",
+      "id": "histoire-b086",
       "difficulty": 2,
       "question": "En 1848, qu'est-ce que Victor Schœlcher a fait abolir dans les colonies françaises ?",
       "answer": "esclavage",
@@ -1389,7 +1373,7 @@
       "wikipedia": "Victor Schœlcher"
     },
     {
-      "id": "histoire-b088",
+      "id": "histoire-b087",
       "difficulty": 3,
       "question": "Qui fut le premier président de la République française, élu en 1848 ?",
       "answer": "Napoléon III",
@@ -1407,7 +1391,7 @@
       "wikipedia": "Napoléon III"
     },
     {
-      "id": "histoire-b089",
+      "id": "histoire-b088",
       "difficulty": 2,
       "question": "Quel lien de parenté unissait Napoléon III à Napoléon Ier ?",
       "answer": "neveu",
@@ -1424,7 +1408,7 @@
       "wikipedia": "Napoléon III"
     },
     {
-      "id": "histoire-b090",
+      "id": "histoire-b089",
       "difficulty": 2,
       "question": "Quel écrivain s'est exilé à Guernesey pour s'opposer à Napoléon III ?",
       "answer": "Victor Hugo",
@@ -1440,7 +1424,7 @@
       "wikipedia": "Victor Hugo"
     },
     {
-      "id": "histoire-b091",
+      "id": "histoire-b090",
       "difficulty": 1,
       "question": "Dans quelle ville des Pyrénées Bernadette Soubirous a-t-elle dit voir la Vierge en 1858 ?",
       "answer": "Lourdes",
@@ -1454,7 +1438,7 @@
       "wikipedia": "Bernadette Soubirous"
     },
     {
-      "id": "histoire-b092",
+      "id": "histoire-b091",
       "difficulty": 3,
       "question": "Quelle ville de la Côte d'Azur n'est devenue française qu'en 1860 ?",
       "answer": "Nice",
@@ -1468,7 +1452,7 @@
       "wikipedia": "Annexion du comté de Nice à la France"
     },
     {
-      "id": "histoire-b093",
+      "id": "histoire-b092",
       "difficulty": 2,
       "question": "Quelle région, avec une partie de la Lorraine, la France a-t-elle perdue en 1871 ?",
       "answer": "Alsace",
@@ -1484,7 +1468,7 @@
       "wikipedia": "Alsace-Lorraine"
     },
     {
-      "id": "histoire-b094",
+      "id": "histoire-b093",
       "difficulty": 3,
       "question": "Quel nom porte l'insurrection qui a soulevé Paris au printemps 1871 ?",
       "answer": "Commune",
@@ -1501,28 +1485,7 @@
       "wikipedia": "Commune de Paris"
     },
     {
-      "id": "histoire-b095",
-      "difficulty": 3,
-      "question": "Quel numéro porte la République proclamée en France en 1870 ?",
-      "answer": "Troisième",
-      "accept": [
-        "IIIe",
-        "3",
-        "3e",
-        "III",
-        "troisième République",
-        "trois"
-      ],
-      "choices": [
-        "Deuxième",
-        "Quatrième",
-        "Première"
-      ],
-      "explanation": "Elle a duré soixante-dix ans : c'est à ce jour la plus longue de nos républiques.",
-      "wikipedia": "Troisième République (France)"
-    },
-    {
-      "id": "histoire-b096",
+      "id": "histoire-b094",
       "difficulty": 1,
       "question": "Quel ministre a rendu l'école gratuite et obligatoire dans les années 1880 ?",
       "answer": "Jules Ferry",
@@ -1538,7 +1501,7 @@
       "wikipedia": "Jules Ferry"
     },
     {
-      "id": "histoire-b097",
+      "id": "histoire-b095",
       "difficulty": 1,
       "question": "Quel ingénieur a donné son nom à la tour bâtie à Paris pour l'Exposition de 1889 ?",
       "answer": "Eiffel",
@@ -1554,8 +1517,8 @@
       "wikipedia": "Tour Eiffel"
     },
     {
-      "id": "histoire-b098",
-      "difficulty": 2,
+      "id": "histoire-b096",
+      "difficulty": 1,
       "question": "Quel cabaret de Montmartre, ouvert en 1889, a rendu célèbre le french cancan ?",
       "answer": "Moulin Rouge",
       "accept": [
@@ -1571,8 +1534,8 @@
       "wikipedia": "Moulin-Rouge"
     },
     {
-      "id": "histoire-b099",
-      "difficulty": 3,
+      "id": "histoire-b097",
+      "difficulty": 2,
       "question": "Quel capitaine français a été condamné à tort pour trahison en 1894 ?",
       "answer": "Dreyfus",
       "accept": [
@@ -1587,7 +1550,7 @@
       "wikipedia": "Alfred Dreyfus"
     },
     {
-      "id": "histoire-b100",
+      "id": "histoire-b098",
       "difficulty": 2,
       "question": "Quel baron français a fait renaître les Jeux olympiques ?",
       "answer": "Coubertin",
@@ -1604,7 +1567,7 @@
       "wikipedia": "Pierre de Coubertin"
     },
     {
-      "id": "histoire-b101",
+      "id": "histoire-b099",
       "difficulty": 1,
       "question": "Quelle reine a régné sur le Royaume-Uni de 1837 à 1901 ?",
       "answer": "Victoria",
@@ -1613,14 +1576,14 @@
       ],
       "choices": [
         "Élisabeth Ire",
-        "Anne",
-        "Marie Stuart"
+        "Élisabeth II",
+        "Anne"
       ],
       "explanation": "Ses enfants et petits-enfants ont épousé tant de princes qu'on la surnommait « la grand-mère de l'Europe ».",
       "wikipedia": "Victoria (reine)"
     },
     {
-      "id": "histoire-b102",
+      "id": "histoire-b100",
       "difficulty": 1,
       "question": "Dans quelle ville Jack l'Éventreur a-t-il semé la terreur en 1888 ?",
       "answer": "Londres",
@@ -1634,7 +1597,7 @@
       "wikipedia": "Jack l'Éventreur"
     },
     {
-      "id": "histoire-b103",
+      "id": "histoire-b101",
       "difficulty": 3,
       "question": "Dans quel pays le premier timbre-poste a-t-il été émis, en 1840 ?",
       "answer": "Royaume-Uni",
@@ -1651,7 +1614,7 @@
       "wikipedia": "Penny Black"
     },
     {
-      "id": "histoire-b104",
+      "id": "histoire-b102",
       "difficulty": 2,
       "question": "Quel pays a été ravagé vers 1845 par la famine de la pomme de terre ?",
       "answer": "Irlande",
@@ -1665,7 +1628,7 @@
       "wikipedia": "Grande famine irlandaise"
     },
     {
-      "id": "histoire-b105",
+      "id": "histoire-b103",
       "difficulty": 1,
       "question": "De quel pays Sissi était-elle l'impératrice ?",
       "answer": "Autriche",
@@ -1681,7 +1644,7 @@
       "wikipedia": "Élisabeth de Wittelsbach"
     },
     {
-      "id": "histoire-b106",
+      "id": "histoire-b104",
       "difficulty": 2,
       "question": "Quel pays le général Garibaldi a-t-il contribué à unifier ?",
       "answer": "Italie",
@@ -1695,7 +1658,7 @@
       "wikipedia": "Giuseppe Garibaldi"
     },
     {
-      "id": "histoire-b107",
+      "id": "histoire-b105",
       "difficulty": 3,
       "question": "Quel chancelier a unifié l'Allemagne en 1871 ?",
       "answer": "Bismarck",
@@ -1712,7 +1675,7 @@
       "wikipedia": "Otto von Bismarck"
     },
     {
-      "id": "histoire-b108",
+      "id": "histoire-b106",
       "difficulty": 2,
       "question": "Quel philosophe allemand a écrit Le Capital ?",
       "answer": "Marx",
@@ -1728,7 +1691,7 @@
       "wikipedia": "Karl Marx"
     },
     {
-      "id": "histoire-b109",
+      "id": "histoire-b107",
       "difficulty": 2,
       "question": "Quelle organisation humanitaire le Suisse Henry Dunant a-t-il fondée ?",
       "answer": "Croix-Rouge",
@@ -1745,8 +1708,8 @@
       "wikipedia": "Henry Dunant"
     },
     {
-      "id": "histoire-b110",
-      "difficulty": 2,
+      "id": "histoire-b108",
+      "difficulty": 1,
       "question": "Sur quel continent l'explorateur Livingstone a-t-il été retrouvé par Stanley ?",
       "answer": "Afrique",
       "accept": [],
@@ -1759,7 +1722,7 @@
       "wikipedia": "David Livingstone"
     },
     {
-      "id": "histoire-b111",
+      "id": "histoire-b109",
       "difficulty": 1,
       "question": "Quel canal, inauguré en 1869, relie la Méditerranée à la mer Rouge ?",
       "answer": "canal de Suez",
@@ -1775,7 +1738,7 @@
       "wikipedia": "Canal de Suez"
     },
     {
-      "id": "histoire-b112",
+      "id": "histoire-b110",
       "difficulty": 1,
       "question": "Quel métal précieux a provoqué une ruée vers la Californie en 1848 ?",
       "answer": "or",
@@ -1791,7 +1754,7 @@
       "wikipedia": "Ruée vers l'or en Californie"
     },
     {
-      "id": "histoire-b113",
+      "id": "histoire-b111",
       "difficulty": 2,
       "question": "Quelle guerre a opposé le Nord et le Sud des États-Unis de 1861 à 1865 ?",
       "answer": "guerre de Sécession",
@@ -1808,7 +1771,7 @@
       "wikipedia": "Guerre de Sécession"
     },
     {
-      "id": "histoire-b114",
+      "id": "histoire-b112",
       "difficulty": 2,
       "question": "Quel président américain a aboli l'esclavage avant d'être assassiné en 1865 ?",
       "answer": "Lincoln",
@@ -1824,7 +1787,7 @@
       "wikipedia": "Abraham Lincoln"
     },
     {
-      "id": "histoire-b115",
+      "id": "histoire-b113",
       "difficulty": 2,
       "question": "À quel pays les États-Unis ont-ils acheté l'Alaska en 1867 ?",
       "answer": "Russie",
@@ -1838,7 +1801,7 @@
       "wikipedia": "Achat de l'Alaska"
     },
     {
-      "id": "histoire-b116",
+      "id": "histoire-b114",
       "difficulty": 2,
       "question": "Quel chef apache a donné son nom au cri des parachutistes américains ?",
       "answer": "Geronimo",
@@ -1854,7 +1817,7 @@
       "wikipedia": "Geronimo"
     },
     {
-      "id": "histoire-b117",
+      "id": "histoire-b115",
       "difficulty": 1,
       "question": "Quel savant français a mis au point le vaccin contre la rage ?",
       "answer": "Pasteur",
@@ -1870,7 +1833,7 @@
       "wikipedia": "Louis Pasteur"
     },
     {
-      "id": "histoire-b118",
+      "id": "histoire-b116",
       "difficulty": 3,
       "question": "De quel animal le mot « vaccin » tire-t-il son nom ?",
       "answer": "vache",
@@ -1886,7 +1849,7 @@
       "wikipedia": "Vaccin"
     },
     {
-      "id": "histoire-b119",
+      "id": "histoire-b117",
       "difficulty": 2,
       "question": "Quel naturaliste anglais a exposé la théorie de l'évolution des espèces ?",
       "answer": "Darwin",
@@ -1902,7 +1865,7 @@
       "wikipedia": "Charles Darwin"
     },
     {
-      "id": "histoire-b120",
+      "id": "histoire-b118",
       "difficulty": 1,
       "question": "Quelle invention doit-on à Graham Bell en 1876 ?",
       "answer": "téléphone",
@@ -1918,8 +1881,8 @@
       "wikipedia": "Alexander Graham Bell"
     },
     {
-      "id": "histoire-b121",
-      "difficulty": 2,
+      "id": "histoire-b119",
+      "difficulty": 1,
       "question": "Quel véhicule l'Allemand Carl Benz a-t-il fait breveter en 1886 ?",
       "answer": "automobile",
       "accept": [
@@ -1935,7 +1898,7 @@
       "wikipedia": "Carl Benz"
     },
     {
-      "id": "histoire-b122",
+      "id": "histoire-b120",
       "difficulty": 1,
       "question": "Quels rayons, découverts en 1895, permettent de voir les os à travers la peau ?",
       "answer": "rayons X",

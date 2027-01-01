@@ -33,7 +33,7 @@
     },
     {
       "id": "nature-c003",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "Comment appelle-t-on l'enveloppe piquante de la châtaigne ?",
       "answer": "bogue",
       "accept": [
@@ -44,7 +44,7 @@
         "cosse",
         "écorce"
       ],
-      "explanation": "En informatique, le mot officiel pour « bug » est aussi « bogue » : de quoi se piquer les doigts dans les deux cas.",
+      "explanation": "Elle s'ouvre toute seule à l'automne, quand les châtaignes sont mûres.",
       "wikipedia": "Bogue (botanique)"
     },
     {
@@ -58,7 +58,7 @@
         "sapin",
         "chêne"
       ],
-      "explanation": "Il faut environ 40 litres de sève pour obtenir un seul litre de sirop.",
+      "explanation": "Il faut 35 à 40 litres de sève pour obtenir un seul litre de sirop.",
       "wikipedia": "Sirop d'érable"
     },
     {
@@ -72,7 +72,7 @@
         "hêtre",
         "tilleul"
       ],
-      "explanation": "Au printemps, on récolte aussi sa sève pour en faire une boisson.",
+      "explanation": "On prête à sa sève et à son écorce de nombreuses vertus médicinales.",
       "wikipedia": "Bouleau"
     },
     {
@@ -117,7 +117,7 @@
         "tilleul"
       ],
       "explanation": "L'écorce de saule contient une substance proche de l'aspirine, utilisée depuis l'Antiquité contre la douleur.",
-      "wikipedia": "Saule pleureur"
+      "wikipedia": "Saule"
     },
     {
       "id": "nature-c009",
@@ -130,29 +130,11 @@
         "sapin",
         "cèdre"
       ],
-      "explanation": "Avant de tomber, ses aiguilles virent au jaune d'or et illuminent la montagne.",
+      "explanation": "C'est l'un des rares conifères à se retrouver tout nu en hiver, comme un chêne ou un hêtre.",
       "wikipedia": "Mélèze"
     },
     {
       "id": "nature-c010",
-      "difficulty": 2,
-      "question": "Comment qualifie-t-on les feuilles qui tombent chaque automne ?",
-      "answer": "caduques",
-      "accept": [
-        "caduc",
-        "caduque",
-        "caducs"
-      ],
-      "choices": [
-        "persistantes",
-        "éphémères",
-        "vivaces"
-      ],
-      "explanation": "Le mot vient du latin cadere, « tomber » : c'est aussi l'origine du mot « cadavre ».",
-      "wikipedia": "Plante décidue"
-    },
-    {
-      "id": "nature-c011",
       "difficulty": 2,
       "question": "Quel arbre géant de Californie est le plus haut du monde ?",
       "answer": "séquoia",
@@ -168,7 +150,7 @@
       "wikipedia": "Sequoia sempervirens"
     },
     {
-      "id": "nature-c012",
+      "id": "nature-c011",
       "difficulty": 1,
       "question": "Quel arbre africain au tronc énorme stocke l'eau comme une citerne ?",
       "answer": "baobab",
@@ -182,9 +164,9 @@
       "wikipedia": "Baobab africain"
     },
     {
-      "id": "nature-c013",
+      "id": "nature-c012",
       "difficulty": 2,
-      "question": "Quelle plante géante d'Asie, en réalité une herbe, peut pousser de près d'un mètre par jour ?",
+      "question": "Quelle plante géante d'Asie peut pousser de près d'un mètre par jour ?",
       "answer": "bambou",
       "accept": [],
       "choices": [
@@ -196,7 +178,7 @@
       "wikipedia": "Bambou"
     },
     {
-      "id": "nature-c014",
+      "id": "nature-c013",
       "difficulty": 2,
       "question": "Comment appelle-t-on les cercles du tronc qui révèlent l'âge d'un arbre ?",
       "answer": "cernes",
@@ -214,7 +196,7 @@
       "wikipedia": "Cerne (botanique)"
     },
     {
-      "id": "nature-c015",
+      "id": "nature-c014",
       "difficulty": 3,
       "question": "Quel arbre tropical fournit le latex qui donne le caoutchouc naturel ?",
       "answer": "hévéa",
@@ -230,7 +212,7 @@
       "wikipedia": "Hévéa"
     },
     {
-      "id": "nature-c016",
+      "id": "nature-c015",
       "difficulty": 2,
       "question": "Avec les fleurs de quel arbre prépare-t-on une tisane réputée calmante ?",
       "answer": "tilleul",
@@ -244,7 +226,7 @@
       "wikipedia": "Tilia"
     },
     {
-      "id": "nature-c017",
+      "id": "nature-c016",
       "difficulty": 2,
       "question": "Quel arbre au tronc tacheté borde les routes et les places du Midi ?",
       "answer": "platane",
@@ -258,7 +240,7 @@
       "wikipedia": "Platane"
     },
     {
-      "id": "nature-c018",
+      "id": "nature-c017",
       "difficulty": 1,
       "question": "Sous quelle plante s'embrasse-t-on au Nouvel An ?",
       "answer": "gui",
@@ -272,7 +254,7 @@
       "wikipedia": "Gui (plante)"
     },
     {
-      "id": "nature-c019",
+      "id": "nature-c018",
       "difficulty": 1,
       "question": "Quel arbuste aux feuilles piquantes et aux boules rouges décore les tables de Noël ?",
       "answer": "houx",
@@ -286,7 +268,7 @@
       "wikipedia": "Houx"
     },
     {
-      "id": "nature-c020",
+      "id": "nature-c019",
       "difficulty": 1,
       "question": "Comment appelle-t-on l'art japonais de cultiver des arbres miniatures en pot ?",
       "answer": "bonsaï",
@@ -302,7 +284,7 @@
       "wikipedia": "Bonsaï"
     },
     {
-      "id": "nature-c021",
+      "id": "nature-c020",
       "difficulty": 1,
       "question": "Quelle fleur offre-t-on le 1er mai ?",
       "answer": "muguet",
@@ -312,11 +294,11 @@
         "jonquille",
         "violette"
       ],
-      "explanation": "La tradition remonterait au roi Charles IX, qui en offrit aux dames de la cour.",
+      "explanation": "La tradition remonterait au roi Charles IX, qui en offrit autour de lui comme porte-bonheur en 1561.",
       "wikipedia": "Muguet de mai"
     },
     {
-      "id": "nature-c022",
+      "id": "nature-c021",
       "difficulty": 1,
       "question": "Quelle grande fleur jaune se tourne vers le soleil ?",
       "answer": "tournesol",
@@ -326,11 +308,11 @@
         "marguerite",
         "jonquille"
       ],
-      "explanation": "Son nom italien, girasole, dit la même chose : « qui tourne avec le soleil ».",
+      "explanation": "On l'appelle aussi « soleil » ou « grand-soleil », et ses graines donnent une huile très courante.",
       "wikipedia": "Tournesol"
     },
     {
-      "id": "nature-c023",
+      "id": "nature-c022",
       "difficulty": 1,
       "question": "Quelle fleur rouge pousse au milieu des champs de blé ?",
       "answer": "coquelicot",
@@ -340,11 +322,11 @@
         "pivoine",
         "œillet"
       ],
-      "explanation": "Les Britanniques en portent un à la boutonnière chaque 11 novembre, en souvenir des soldats morts à la guerre.",
+      "explanation": "Au Royaume-Uni, on en vend chaque 11 novembre, jour du Souvenir, en mémoire des soldats morts à la guerre.",
       "wikipedia": "Coquelicot"
     },
     {
-      "id": "nature-c024",
+      "id": "nature-c023",
       "difficulty": 1,
       "question": "Quelle fleur effeuille-t-on en disant « un peu, beaucoup, passionnément » ?",
       "answer": "marguerite",
@@ -354,11 +336,11 @@
         "rose",
         "tulipe"
       ],
-      "explanation": "Son nom vient d'un mot grec qui signifie « perle ».",
+      "explanation": "Son cœur jaune est en réalité un bouquet de centaines de minuscules fleurs.",
       "wikipedia": "Marguerite commune"
     },
     {
-      "id": "nature-c025",
+      "id": "nature-c024",
       "difficulty": 1,
       "question": "Quelle fleur dépose-t-on sur les tombes à la Toussaint ?",
       "answer": "chrysanthème",
@@ -370,11 +352,11 @@
         "dahlia",
         "lys"
       ],
-      "explanation": "Au Japon, c'est au contraire une fleur de fête, emblème de l'empereur.",
+      "explanation": "Au Japon, c'est au contraire la fleur de l'empereur, dont le trône est appelé « trône du chrysanthème ».",
       "wikipedia": "Chrysanthème"
     },
     {
-      "id": "nature-c026",
+      "id": "nature-c025",
       "difficulty": 2,
       "question": "Quelle fleur est l'emblème de la ville de Toulouse ?",
       "answer": "violette",
@@ -388,7 +370,7 @@
       "wikipedia": "Violette de Toulouse"
     },
     {
-      "id": "nature-c027",
+      "id": "nature-c026",
       "difficulty": 3,
       "question": "Quelle plante piquante est l'emblème de l'Écosse ?",
       "answer": "chardon",
@@ -398,11 +380,11 @@
         "houx",
         "bruyère"
       ],
-      "explanation": "Selon la légende, un envahisseur marchant pieds nus sur un chardon poussa un cri qui réveilla les Écossais.",
-      "wikipedia": "Chardon"
+      "explanation": "Le plus prestigieux ordre de chevalerie écossais s'appelle d'ailleurs l'ordre du Chardon.",
+      "wikipedia": "Ordre du Chardon"
     },
     {
-      "id": "nature-c028",
+      "id": "nature-c027",
       "difficulty": 1,
       "question": "Quel arbre en fleurs les Japonais viennent-ils admirer chaque printemps ?",
       "answer": "cerisier",
@@ -418,7 +400,7 @@
       "wikipedia": "Hanami"
     },
     {
-      "id": "nature-c029",
+      "id": "nature-c028",
       "difficulty": 3,
       "question": "Quel légume est l'emblème du pays de Galles ?",
       "answer": "poireau",
@@ -428,11 +410,11 @@
         "navet",
         "artichaut"
       ],
-      "explanation": "Les supporters gallois en arborent parfois un, géant, dans les tribunes de rugby.",
+      "explanation": "Les Gallois ont un second emblème végétal, plus facile à porter à la boutonnière : le narcisse.",
       "wikipedia": "Poireau"
     },
     {
-      "id": "nature-c030",
+      "id": "nature-c029",
       "difficulty": 2,
       "question": "Quel arbre aux petites boules jaunes fleurit en plein hiver sur la Côte d'Azur ?",
       "answer": "mimosa",
@@ -442,11 +424,11 @@
         "forsythia",
         "citronnier"
       ],
-      "explanation": "Originaire d'Australie, il n'a été planté sur la Côte d'Azur qu'au XIXe siècle.",
+      "explanation": "Venu d'Australie, il s'est si bien plu sur la Côte d'Azur qu'il s'y est répandu dans la nature.",
       "wikipedia": "Acacia dealbata"
     },
     {
-      "id": "nature-c031",
+      "id": "nature-c030",
       "difficulty": 2,
       "question": "Quelle fleur blanche en étoile est le symbole des Alpes ?",
       "answer": "edelweiss",
@@ -460,7 +442,7 @@
       "wikipedia": "Edelweiss"
     },
     {
-      "id": "nature-c032",
+      "id": "nature-c031",
       "difficulty": 1,
       "question": "Sur les feuilles de quelle plante d'étang imagine-t-on les grenouilles assises ?",
       "answer": "nénuphar",
@@ -477,9 +459,9 @@
       "wikipedia": "Nénuphar"
     },
     {
-      "id": "nature-c033",
+      "id": "nature-c032",
       "difficulty": 3,
-      "question": "De quelle famille de fleurs, très appréciée en pot, la vanille fait-elle partie ?",
+      "question": "À quelle famille de fleurs la vanille appartient-elle ?",
       "answer": "orchidées",
       "accept": [
         "orchidée"
@@ -493,7 +475,7 @@
       "wikipedia": "Vanille"
     },
     {
-      "id": "nature-c034",
+      "id": "nature-c033",
       "difficulty": 3,
       "question": "De quelle fleur tire-t-on le safran ?",
       "answer": "crocus",
@@ -503,11 +485,11 @@
         "tulipe",
         "tournesol"
       ],
-      "explanation": "Il faut environ 150 fleurs pour un seul gramme de safran, l'épice la plus chère du monde.",
+      "explanation": "Il faut environ 150 fleurs pour obtenir un seul gramme de safran sec.",
       "wikipedia": "Safran (épice)"
     },
     {
-      "id": "nature-c035",
+      "id": "nature-c034",
       "difficulty": 2,
       "question": "De quelle fleur tire-t-on l'opium ?",
       "answer": "pavot",
@@ -521,7 +503,7 @@
       "wikipedia": "Opium"
     },
     {
-      "id": "nature-c036",
+      "id": "nature-c035",
       "difficulty": 1,
       "question": "Comment appelle-t-on la poudre jaune des fleurs que transportent les abeilles ?",
       "answer": "pollen",
@@ -535,7 +517,7 @@
       "wikipedia": "Pollen"
     },
     {
-      "id": "nature-c037",
+      "id": "nature-c036",
       "difficulty": 1,
       "question": "Comment appelle-t-on les parties colorées qui entourent le cœur d'une fleur ?",
       "answer": "pétales",
@@ -551,7 +533,7 @@
       "wikipedia": "Pétale"
     },
     {
-      "id": "nature-c038",
+      "id": "nature-c037",
       "difficulty": 1,
       "question": "Sur quelle fleur souffle-t-on pour faire s'envoler les graines ?",
       "answer": "pissenlit",
@@ -565,7 +547,7 @@
       "wikipedia": "Pissenlit"
     },
     {
-      "id": "nature-c039",
+      "id": "nature-c038",
       "difficulty": 1,
       "question": "Combien de feuilles doit avoir un trèfle pour porter bonheur ?",
       "answer": "quatre",
@@ -581,7 +563,7 @@
       "wikipedia": "Trèfle à quatre feuilles"
     },
     {
-      "id": "nature-c040",
+      "id": "nature-c039",
       "difficulty": 1,
       "question": "Quelle plante piquante du désert stocke l'eau dans sa tige ?",
       "answer": "cactus",
@@ -595,7 +577,7 @@
       "wikipedia": "Cactaceae"
     },
     {
-      "id": "nature-c041",
+      "id": "nature-c040",
       "difficulty": 1,
       "question": "Quelle plante pique la peau quand on la frôle, mais se mange en soupe ?",
       "answer": "ortie",
@@ -611,7 +593,7 @@
       "wikipedia": "Grande ortie"
     },
     {
-      "id": "nature-c042",
+      "id": "nature-c041",
       "difficulty": 1,
       "question": "La tomate est un légume en cuisine, mais qu'est-elle pour un botaniste ?",
       "answer": "fruit",
@@ -627,7 +609,7 @@
       "wikipedia": "Tomate"
     },
     {
-      "id": "nature-c043",
+      "id": "nature-c042",
       "difficulty": 2,
       "question": "Quel fruit rouge porte ses graines à l'extérieur ?",
       "answer": "fraise",
@@ -641,7 +623,7 @@
       "wikipedia": "Fraise"
     },
     {
-      "id": "nature-c044",
+      "id": "nature-c043",
       "difficulty": 2,
       "question": "De quel continent la pomme de terre est-elle originaire ?",
       "answer": "Amérique",
@@ -657,7 +639,7 @@
       "wikipedia": "Pomme de terre"
     },
     {
-      "id": "nature-c045",
+      "id": "nature-c044",
       "difficulty": 1,
       "question": "Quel fruit fait-on sécher pour obtenir un pruneau ?",
       "answer": "prune",
@@ -671,7 +653,7 @@
       "wikipedia": "Pruneau"
     },
     {
-      "id": "nature-c046",
+      "id": "nature-c045",
       "difficulty": 1,
       "question": "Quel fruit jaune pousse en régimes sur une herbe géante ?",
       "answer": "banane",
@@ -685,7 +667,7 @@
       "wikipedia": "Bananier"
     },
     {
-      "id": "nature-c047",
+      "id": "nature-c046",
       "difficulty": 1,
       "question": "De quel fruit la Granny Smith est-elle une variété ?",
       "answer": "pomme",
@@ -696,10 +678,10 @@
         "pêche"
       ],
       "explanation": "Elle doit son nom à une grand-mère australienne, Maria Ann Smith, qui la découvrit dans son jardin.",
-      "wikipedia": "Granny Smith (pomme)"
+      "wikipedia": "Granny Smith"
     },
     {
-      "id": "nature-c048",
+      "id": "nature-c047",
       "difficulty": 2,
       "question": "De quel fruit la conférence et la williams sont-elles des variétés ?",
       "answer": "poire",
@@ -709,11 +691,11 @@
         "prune",
         "pêche"
       ],
-      "explanation": "La conférence doit son nom à un prix remporté lors d'une conférence sur la poire à Londres, en 1885.",
+      "explanation": "La conférence doit son nom à un premier prix remporté à la conférence britannique de la poire, à Londres, en 1895.",
       "wikipedia": "Conférence (poire)"
     },
     {
-      "id": "nature-c049",
+      "id": "nature-c048",
       "difficulty": 2,
       "question": "Quel fruit de l'apéritif pousse sous terre ?",
       "answer": "cacahuète",
@@ -731,7 +713,7 @@
       "wikipedia": "Arachide"
     },
     {
-      "id": "nature-c050",
+      "id": "nature-c049",
       "difficulty": 1,
       "question": "Quel légume fait pleurer quand on l'épluche ?",
       "answer": "oignon",
@@ -744,11 +726,11 @@
         "poireau",
         "radis"
       ],
-      "explanation": "Pour pleurer moins, on conseille de l'éplucher sous un filet d'eau.",
+      "explanation": "En le coupant, on libère des molécules volatiles très irritantes pour les yeux.",
       "wikipedia": "Oignon"
     },
     {
-      "id": "nature-c051",
+      "id": "nature-c050",
       "difficulty": 1,
       "question": "Quel légume orange est censé rendre aimable ?",
       "answer": "carotte",
@@ -760,11 +742,11 @@
         "navet",
         "patate douce"
       ],
-      "explanation": "Les premières carottes cultivées étaient violettes, jaunes ou blanches ; la carotte orange est apparue plus tard.",
+      "explanation": "Toutes les carottes ne sont pas orange : il en existe des violettes, des jaunes et des blanches.",
       "wikipedia": "Carotte"
     },
     {
-      "id": "nature-c052",
+      "id": "nature-c051",
       "difficulty": 1,
       "question": "Quel gros légume orange creuse-t-on pour Halloween ?",
       "answer": "citrouille",
@@ -777,11 +759,11 @@
         "melon",
         "aubergine"
       ],
-      "explanation": "En Irlande, avant de découvrir la citrouille en Amérique, on creusait des navets.",
+      "explanation": "À l'origine, en Europe, on creusait des navets : la citrouille est une idée américaine.",
       "wikipedia": "Halloween"
     },
     {
-      "id": "nature-c053",
+      "id": "nature-c052",
       "difficulty": 1,
       "question": "Avec les fèves de quel arbre fabrique-t-on le chocolat ?",
       "answer": "cacaoyer",
@@ -794,11 +776,11 @@
         "cocotier",
         "caroubier"
       ],
-      "explanation": "Les Aztèques utilisaient ses fèves comme monnaie.",
+      "explanation": "Les Mayas cultivaient déjà le cacaoyer, à l'ombre d'arbres plus grands.",
       "wikipedia": "Cacaoyer"
     },
     {
-      "id": "nature-c054",
+      "id": "nature-c053",
       "difficulty": 1,
       "question": "Quelle céréale pousse les pieds dans l'eau en Asie ?",
       "answer": "riz",
@@ -812,7 +794,7 @@
       "wikipedia": "Riz"
     },
     {
-      "id": "nature-c055",
+      "id": "nature-c054",
       "difficulty": 1,
       "question": "Avec quelle céréale fait-on le pop-corn ?",
       "answer": "maïs",
@@ -828,7 +810,7 @@
       "wikipedia": "Pop-corn"
     },
     {
-      "id": "nature-c056",
+      "id": "nature-c055",
       "difficulty": 2,
       "question": "De quelle racine tire-t-on la majorité du sucre produit en France ?",
       "answer": "betterave",
@@ -845,7 +827,7 @@
       "wikipedia": "Betterave sucrière"
     },
     {
-      "id": "nature-c057",
+      "id": "nature-c056",
       "difficulty": 2,
       "question": "Quelle plante grimpante donne à la bière son amertume ?",
       "answer": "houblon",
@@ -855,11 +837,11 @@
         "malt",
         "vigne"
       ],
-      "explanation": "Seules les fleurs femelles, appelées cônes, servent aux brasseurs.",
+      "explanation": "Les brasseurs utilisent ses fleurs femelles, regroupées en petits « cônes ».",
       "wikipedia": "Houblon"
     },
     {
-      "id": "nature-c058",
+      "id": "nature-c057",
       "difficulty": 1,
       "question": "Quel fruit à la peau brune et poilue porte le nom d'un oiseau néo-zélandais ?",
       "answer": "kiwi",
@@ -873,7 +855,7 @@
       "wikipedia": "Kiwi"
     },
     {
-      "id": "nature-c059",
+      "id": "nature-c058",
       "difficulty": 1,
       "question": "Quel légume breton mange-t-on feuille à feuille, jusqu'au cœur ?",
       "answer": "artichaut",
@@ -887,7 +869,7 @@
       "wikipedia": "Artichaut"
     },
     {
-      "id": "nature-c060",
+      "id": "nature-c059",
       "difficulty": 2,
       "question": "Comment appelle-t-on l'endive en Belgique et dans le nord de la France ?",
       "answer": "chicon",
@@ -899,11 +881,11 @@
         "scarole",
         "salsifis"
       ],
-      "explanation": "L'endive est née par hasard en Belgique, au XIXe siècle, dans une cave plongée dans le noir.",
+      "explanation": "On la fait pousser dans le noir, ce qui lui garde sa couleur blanche.",
       "wikipedia": "Endive"
     },
     {
-      "id": "nature-c061",
+      "id": "nature-c060",
       "difficulty": 2,
       "question": "Quelle épice est faite de l'écorce d'un arbre ?",
       "answer": "cannelle",
@@ -917,7 +899,7 @@
       "wikipedia": "Cannelle"
     },
     {
-      "id": "nature-c062",
+      "id": "nature-c061",
       "difficulty": 3,
       "question": "Quel agrume parfume le thé Earl Grey ?",
       "answer": "bergamote",
@@ -931,21 +913,7 @@
       "wikipedia": "Bergamote"
     },
     {
-      "id": "nature-c063",
-      "difficulty": 1,
-      "question": "Quelle fibre végétale blanche sert à tisser les jeans et les tee-shirts ?",
-      "answer": "coton",
-      "accept": [],
-      "choices": [
-        "lin",
-        "chanvre",
-        "jute"
-      ],
-      "explanation": "Le coton est la fibre naturelle la plus produite dans le monde.",
-      "wikipedia": "Coton"
-    },
-    {
-      "id": "nature-c064",
+      "id": "nature-c062",
       "difficulty": 3,
       "question": "Avec quelle plante mexicaine fabrique-t-on la tequila ?",
       "answer": "agave",
@@ -959,7 +927,7 @@
       "wikipedia": "Tequila"
     },
     {
-      "id": "nature-c065",
+      "id": "nature-c063",
       "difficulty": 2,
       "question": "Quelles petites graines du pin met-on dans le pesto ?",
       "answer": "pignons",
@@ -976,7 +944,7 @@
       "wikipedia": "Pignon (pin)"
     },
     {
-      "id": "nature-c066",
+      "id": "nature-c064",
       "difficulty": 2,
       "question": "Quel champignon rouge à points blancs illustre les livres de contes ?",
       "answer": "amanite tue-mouches",
@@ -989,11 +957,11 @@
         "girolle",
         "cèpe"
       ],
-      "explanation": "Elle doit son nom à un vieil usage : trempée dans du lait, elle servait à attirer et tuer les mouches.",
+      "explanation": "Posée dans une assiette de lait sucré, elle servait autrefois d'insecticide contre les mouches.",
       "wikipedia": "Amanite tue-mouches"
     },
     {
-      "id": "nature-c067",
+      "id": "nature-c065",
       "difficulty": 1,
       "question": "Quel champignon de luxe cherche-t-on avec un chien ou un cochon ?",
       "answer": "truffe",
@@ -1007,7 +975,7 @@
       "wikipedia": "Truffe (champignon)"
     },
     {
-      "id": "nature-c068",
+      "id": "nature-c066",
       "difficulty": 1,
       "question": "Quel champignon blanc très courant porte le nom de la capitale française ?",
       "answer": "champignon de Paris",
@@ -1021,8 +989,8 @@
       "wikipedia": "Agaricus bisporus"
     },
     {
-      "id": "nature-c069",
-      "difficulty": 2,
+      "id": "nature-c067",
+      "difficulty": 3,
       "question": "Quel champignon jaune orangé appelle-t-on aussi « chanterelle » ?",
       "answer": "girolle",
       "accept": [],
@@ -1035,39 +1003,7 @@
       "wikipedia": "Cantharellus cibarius"
     },
     {
-      "id": "nature-c070",
-      "difficulty": 2,
-      "question": "De quel type d'organisme vivant la pénicilline, premier antibiotique, est-elle tirée ?",
-      "answer": "champignon",
-      "accept": [
-        "un champignon",
-        "moisissure",
-        "champignons"
-      ],
-      "choices": [
-        "bactérie",
-        "plante",
-        "algue"
-      ],
-      "explanation": "Alexander Fleming l'a découverte par hasard en 1928, en rentrant de vacances, dans une boîte envahie de moisissure.",
-      "wikipedia": "Pénicilline"
-    },
-    {
-      "id": "nature-c071",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on la partie supérieure d'un champignon ?",
-      "answer": "chapeau",
-      "accept": [],
-      "choices": [
-        "couronne",
-        "ombrelle",
-        "casque"
-      ],
-      "explanation": "Sous le chapeau, les lamelles libèrent des millions de spores, l'équivalent des graines.",
-      "wikipedia": "Champignon"
-    },
-    {
-      "id": "nature-c072",
+      "id": "nature-c068",
       "difficulty": 1,
       "question": "Quelle forêt d'Amérique du Sud est surnommée « le poumon de la planète » ?",
       "answer": "Amazonie",
@@ -1084,7 +1020,7 @@
       "wikipedia": "Forêt amazonienne"
     },
     {
-      "id": "nature-c073",
+      "id": "nature-c069",
       "difficulty": 2,
       "question": "Quelle forêt proche de Paris est célèbre pour ses rochers d'escalade ?",
       "answer": "Fontainebleau",
@@ -1100,7 +1036,7 @@
       "wikipedia": "Forêt de Fontainebleau"
     },
     {
-      "id": "nature-c074",
+      "id": "nature-c070",
       "difficulty": 2,
       "question": "Comment appelle-t-on l'immense forêt de conifères de Sibérie et du Canada ?",
       "answer": "taïga",
@@ -1116,7 +1052,7 @@
       "wikipedia": "Taïga"
     },
     {
-      "id": "nature-c075",
+      "id": "nature-c071",
       "difficulty": 1,
       "question": "Quel pigment donne leur couleur verte aux feuilles ?",
       "answer": "chlorophylle",
@@ -1126,11 +1062,11 @@
         "carotène",
         "hémoglobine"
       ],
-      "explanation": "En automne, elle disparaît et laisse voir les jaunes et les orangés cachés dans la feuille.",
+      "explanation": "C'est elle qui capte la lumière du soleil et permet à la plante de fabriquer sa nourriture.",
       "wikipedia": "Chlorophylle"
     },
     {
-      "id": "nature-c076",
+      "id": "nature-c072",
       "difficulty": 1,
       "question": "Comment appelle-t-on le liquide qui circule dans les plantes ?",
       "answer": "sève",
@@ -1144,7 +1080,7 @@
       "wikipedia": "Sève"
     },
     {
-      "id": "nature-c077",
+      "id": "nature-c073",
       "difficulty": 2,
       "question": "Quelle pierre dorée des bijoux est en réalité de la résine fossile ?",
       "answer": "ambre",
@@ -1158,7 +1094,7 @@
       "wikipedia": "Ambre"
     },
     {
-      "id": "nature-c078",
+      "id": "nature-c074",
       "difficulty": 1,
       "question": "En quel mois le printemps commence-t-il ?",
       "answer": "mars",
@@ -1172,7 +1108,7 @@
       "wikipedia": "Printemps"
     },
     {
-      "id": "nature-c079",
+      "id": "nature-c075",
       "difficulty": 2,
       "question": "Comment appelle-t-on un retour de beau temps chaud en plein automne ?",
       "answer": "été indien",
@@ -1188,7 +1124,7 @@
       "wikipedia": "Été indien"
     },
     {
-      "id": "nature-c080",
+      "id": "nature-c076",
       "difficulty": 1,
       "question": "Combien de couleurs compte traditionnellement l'arc-en-ciel ?",
       "answer": "sept",
@@ -1200,11 +1136,11 @@
         "cinq",
         "neuf"
       ],
-      "explanation": "C'est Isaac Newton qui a fixé ce nombre à sept.",
+      "explanation": "C'est Isaac Newton qui s'est efforcé de distinguer sept couleurs dans la lumière.",
       "wikipedia": "Arc-en-ciel"
     },
     {
-      "id": "nature-c081",
+      "id": "nature-c077",
       "difficulty": 3,
       "question": "Quelle échelle mesure la force du vent ?",
       "answer": "Beaufort",
@@ -1220,7 +1156,7 @@
       "wikipedia": "Échelle de Beaufort"
     },
     {
-      "id": "nature-c082",
+      "id": "nature-c078",
       "difficulty": 3,
       "question": "Quel volcan de l'île de La Réunion est l'un des plus actifs du monde ?",
       "answer": "piton de la Fournaise",
@@ -1233,11 +1169,11 @@
         "montagne Pelée",
         "Soufrière"
       ],
-      "explanation": "Il entre en éruption presque chaque année, le plus souvent sans danger pour les habitants.",
+      "explanation": "Il entre en éruption plus d'une fois par an en moyenne.",
       "wikipedia": "Piton de la Fournaise"
     },
     {
-      "id": "nature-c083",
+      "id": "nature-c079",
       "difficulty": 1,
       "question": "Comment appelle-t-on une source qui projette de l'eau chaude vers le ciel ?",
       "answer": "geyser",
@@ -1251,7 +1187,7 @@
       "wikipedia": "Geyser"
     },
     {
-      "id": "nature-c084",
+      "id": "nature-c080",
       "difficulty": 1,
       "question": "Comment appelle-t-on les billes de glace qui tombent pendant un orage ?",
       "answer": "grêle",
@@ -1264,11 +1200,11 @@
         "verglas",
         "neige"
       ],
-      "explanation": "Les plus gros grêlons jamais ramassés dépassaient la taille d'un pamplemousse.",
+      "explanation": "Les plus gros grêlons peuvent atteindre une vingtaine de centimètres de diamètre.",
       "wikipedia": "Grêle"
     },
     {
-      "id": "nature-c085",
+      "id": "nature-c081",
       "difficulty": 1,
       "question": "Comment appelle-t-on les gouttelettes qui couvrent l'herbe au petit matin ?",
       "answer": "rosée",
@@ -1282,7 +1218,7 @@
       "wikipedia": "Rosée"
     },
     {
-      "id": "nature-c086",
+      "id": "nature-c082",
       "difficulty": 2,
       "question": "Quel vent chaud venu du Sahara souffle sur la Méditerranée ?",
       "answer": "sirocco",
@@ -1294,39 +1230,11 @@
         "tramontane",
         "alizé"
       ],
-      "explanation": "Il apporte parfois jusqu'en France du sable qui teinte le ciel et les voitures en orange.",
+      "explanation": "Il transporte parfois jusqu'en Europe de la poussière du désert, qui se dépose un peu partout.",
       "wikipedia": "Sirocco"
     },
     {
-      "id": "nature-c087",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on le tourbillon de vent en forme d'entonnoir qui dévaste tout ?",
-      "answer": "tornade",
-      "accept": [],
-      "choices": [
-        "cyclone",
-        "typhon",
-        "mousson"
-      ],
-      "explanation": "Les États-Unis en subissent plus que tout autre pays, surtout dans leurs grandes plaines centrales.",
-      "wikipedia": "Tornade"
-    },
-    {
-      "id": "nature-c088",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on une masse de neige qui dévale la montagne ?",
-      "answer": "avalanche",
-      "accept": [],
-      "choices": [
-        "éboulement",
-        "congère",
-        "glacier"
-      ],
-      "explanation": "Les chiens d'avalanche retrouvent grâce à leur flair les personnes ensevelies.",
-      "wikipedia": "Avalanche"
-    },
-    {
-      "id": "nature-c089",
+      "id": "nature-c083",
       "difficulty": 2,
       "question": "Quel nom porte la zone calme au centre d'un cyclone ?",
       "answer": "œil",
@@ -1340,11 +1248,11 @@
         "noyau",
         "nombril"
       ],
-      "explanation": "Dans l'œil, le vent tombe et le ciel se dégage, avant que la tempête ne reprende de plus belle.",
+      "explanation": "Dans l'œil, le vent tombe et le temps devient clément, avant que la tempête ne reprenne de plus belle.",
       "wikipedia": "Œil (cyclone)"
     },
     {
-      "id": "nature-c090",
+      "id": "nature-c084",
       "difficulty": 2,
       "question": "Comment appelle-t-on les colonnes de calcaire qui pendent du plafond des grottes ?",
       "answer": "stalactites",
@@ -1360,7 +1268,7 @@
       "wikipedia": "Stalactite"
     },
     {
-      "id": "nature-c091",
+      "id": "nature-c085",
       "difficulty": 1,
       "question": "De quelle couleur est l'émeraude ?",
       "answer": "vert",
@@ -1376,7 +1284,7 @@
       "wikipedia": "Émeraude"
     },
     {
-      "id": "nature-c092",
+      "id": "nature-c086",
       "difficulty": 1,
       "question": "Quelle pierre précieuse est célèbre pour son bleu profond ?",
       "answer": "saphir",
@@ -1390,7 +1298,7 @@
       "wikipedia": "Saphir"
     },
     {
-      "id": "nature-c093",
+      "id": "nature-c087",
       "difficulty": 2,
       "question": "De quelle couleur est l'améthyste ?",
       "answer": "violet",
@@ -1407,7 +1315,7 @@
       "wikipedia": "Améthyste"
     },
     {
-      "id": "nature-c094",
+      "id": "nature-c088",
       "difficulty": 1,
       "question": "Quelle unité sert à peser les diamants ?",
       "answer": "carat",
@@ -1420,10 +1328,10 @@
         "grain"
       ],
       "explanation": "Un carat vaut 0,2 gramme ; le mot vient de la graine de caroubier, qui servait jadis de poids.",
-      "wikipedia": "Carat"
+      "wikipedia": "Carat (gemmologie)"
     },
     {
-      "id": "nature-c095",
+      "id": "nature-c089",
       "difficulty": 2,
       "question": "Quelle pierre verte est la plus précieuse aux yeux des Chinois ?",
       "answer": "jade",
@@ -1433,11 +1341,11 @@
         "turquoise",
         "malachite"
       ],
-      "explanation": "En Chine, on la sculpte depuis des millénaires.",
+      "explanation": "Les Chinois y sculptaient déjà, il y a des millénaires, des disques rituels appelés bi.",
       "wikipedia": "Jade"
     },
     {
-      "id": "nature-c096",
+      "id": "nature-c090",
       "difficulty": 1,
       "question": "Quelle pierre les hommes préhistoriques taillaient-ils pour faire leurs outils ?",
       "answer": "silex",
@@ -1451,7 +1359,7 @@
       "wikipedia": "Silex"
     },
     {
-      "id": "nature-c097",
+      "id": "nature-c091",
       "difficulty": 1,
       "question": "Quelle roche gris foncé couvre les toits de Bretagne ?",
       "answer": "ardoise",
@@ -1465,7 +1373,7 @@
       "wikipedia": "Ardoise"
     },
     {
-      "id": "nature-c098",
+      "id": "nature-c092",
       "difficulty": 1,
       "question": "Comment appelle-t-on les restes d'animaux ou de plantes conservés dans la roche ?",
       "answer": "fossiles",
@@ -1481,7 +1389,7 @@
       "wikipedia": "Fossile"
     },
     {
-      "id": "nature-c099",
+      "id": "nature-c093",
       "difficulty": 1,
       "question": "Quel gaz rejeté par les voitures et les usines est le principal responsable du réchauffement climatique ?",
       "answer": "CO2",
@@ -1498,7 +1406,7 @@
       "wikipedia": "Dioxyde de carbone"
     },
     {
-      "id": "nature-c100",
+      "id": "nature-c094",
       "difficulty": 1,
       "question": "Quel phénomène, au nom de jardinier, retient la chaleur du Soleil autour de la Terre ?",
       "answer": "effet de serre",
@@ -1512,21 +1420,7 @@
       "wikipedia": "Effet de serre"
     },
     {
-      "id": "nature-c101",
-      "difficulty": 1,
-      "question": "De quelle couleur est en général la poubelle des emballages à recycler ?",
-      "answer": "jaune",
-      "accept": [],
-      "choices": [
-        "verte",
-        "bleue",
-        "marron"
-      ],
-      "explanation": "Une bouteille en plastique recyclée peut devenir un pull en laine polaire.",
-      "wikipedia": "Tri des déchets"
-    },
-    {
-      "id": "nature-c102",
+      "id": "nature-c095",
       "difficulty": 1,
       "question": "Quelle énergie renouvelable utilise la force du vent ?",
       "answer": "éolienne",
@@ -1543,7 +1437,7 @@
       "wikipedia": "Énergie éolienne"
     },
     {
-      "id": "nature-c103",
+      "id": "nature-c096",
       "difficulty": 2,
       "question": "Quelle énergie utilise la chaleur du sous-sol ?",
       "answer": "géothermie",
@@ -1556,11 +1450,11 @@
         "hydraulique",
         "solaire"
       ],
-      "explanation": "L'Islande s'en sert pour chauffer la plupart de ses maisons.",
+      "explanation": "En Islande, elle chauffe notamment des serres où l'on fait pousser des légumes.",
       "wikipedia": "Géothermie"
     },
     {
-      "id": "nature-c104",
+      "id": "nature-c097",
       "difficulty": 2,
       "question": "Quelle ville a accueilli la COP21, où fut signé un accord mondial sur le climat ?",
       "answer": "Paris",
@@ -1574,7 +1468,7 @@
       "wikipedia": "Accord de Paris sur le climat"
     },
     {
-      "id": "nature-c105",
+      "id": "nature-c098",
       "difficulty": 1,
       "question": "Quelle jeune Suédoise a lancé les grèves de l'école pour le climat ?",
       "answer": "Greta Thunberg",
@@ -1591,7 +1485,7 @@
       "wikipedia": "Greta Thunberg"
     },
     {
-      "id": "nature-c106",
+      "id": "nature-c099",
       "difficulty": 1,
       "question": "Quel commandant au bonnet rouge a fait découvrir les océans à bord de la Calypso ?",
       "answer": "Cousteau",
@@ -1608,7 +1502,7 @@
       "wikipedia": "Jacques-Yves Cousteau"
     },
     {
-      "id": "nature-c107",
+      "id": "nature-c100",
       "difficulty": 1,
       "question": "Comment appelle-t-on l'engrais obtenu en laissant pourrir épluchures et déchets du jardin ?",
       "answer": "compost",
@@ -1618,11 +1512,11 @@
         "terreau",
         "paillis"
       ],
-      "explanation": "Les vers de terre font une bonne partie du travail.",
+      "explanation": "De petits vers rouges, les vers de compost, se chargent de terminer le travail.",
       "wikipedia": "Compostage (biologie)"
     },
     {
-      "id": "nature-c108",
+      "id": "nature-c101",
       "difficulty": 1,
       "question": "De quelle matière est fait le « septième continent » qui flotte dans le Pacifique ?",
       "answer": "plastique",
@@ -1638,7 +1532,7 @@
       "wikipedia": "Vortex de déchets du Pacifique nord"
     },
     {
-      "id": "nature-c109",
+      "id": "nature-c102",
       "difficulty": 1,
       "question": "Comment appelle-t-on la pollution d'une côte par le pétrole d'un navire ?",
       "answer": "marée noire",
@@ -1652,7 +1546,7 @@
       "wikipedia": "Marée noire"
     },
     {
-      "id": "nature-c110",
+      "id": "nature-c103",
       "difficulty": 1,
       "question": "Que signifient les lettres AB sur les étiquettes des aliments ?",
       "answer": "agriculture biologique",
@@ -1666,23 +1560,23 @@
       "wikipedia": "Label Agriculture biologique"
     },
     {
-      "id": "nature-c111",
+      "id": "nature-c104",
       "difficulty": 2,
-      "question": "À quel règne du vivant le corail appartient-il ?",
+      "question": "Le corail ressemble à une plante ou à une pierre, mais qu'est-ce en réalité ?",
       "answer": "animal",
       "accept": [
         "un animal"
       ],
       "choices": [
-        "végétal",
-        "minéral",
-        "champignon"
+        "algue",
+        "champignon",
+        "minéral"
       ],
       "explanation": "Un récif est bâti par des milliards de minuscules animaux, les polypes, cousins des méduses.",
       "wikipedia": "Corail"
     },
     {
-      "id": "nature-c112",
+      "id": "nature-c105",
       "difficulty": 1,
       "question": "Comment appelle-t-on la couche de glace qui flotte sur la mer aux pôles ?",
       "answer": "banquise",
@@ -1696,7 +1590,7 @@
       "wikipedia": "Banquise"
     },
     {
-      "id": "nature-c113",
+      "id": "nature-c106",
       "difficulty": 3,
       "question": "Quel parc américain, célèbre pour ses geysers, fut le premier parc national du monde ?",
       "answer": "Yellowstone",
@@ -1707,26 +1601,10 @@
         "Everglades"
       ],
       "explanation": "Créé en 1872, il abrite bisons, grizzlis et loups.",
-      "wikipedia": "Parc national de Yellowstone"
+      "wikipedia": "Parc national"
     },
     {
-      "id": "nature-c114",
-      "difficulty": 1,
-      "question": "Quel mot désigne la destruction des forêts par l'homme ?",
-      "answer": "déforestation",
-      "accept": [
-        "déboisement"
-      ],
-      "choices": [
-        "désertification",
-        "érosion",
-        "reboisement"
-      ],
-      "explanation": "À l'inverse, planter des arbres pour recréer une forêt s'appelle le reboisement.",
-      "wikipedia": "Déforestation"
-    },
-    {
-      "id": "nature-c115",
+      "id": "nature-c107",
       "difficulty": 2,
       "question": "Quel mot désigne la variété des espèces vivantes sur Terre ?",
       "answer": "biodiversité",
@@ -1740,7 +1618,7 @@
       "wikipedia": "Biodiversité"
     },
     {
-      "id": "nature-c116",
+      "id": "nature-c108",
       "difficulty": 2,
       "question": "De quelle couleur sont les algues qui envahissent certaines plages bretonnes ?",
       "answer": "vertes",
@@ -1757,7 +1635,7 @@
       "wikipedia": "Marée verte"
     },
     {
-      "id": "nature-c117",
+      "id": "nature-c109",
       "difficulty": 1,
       "question": "Comment appelle-t-on la science des plantes ?",
       "answer": "botanique",
@@ -1771,7 +1649,7 @@
       "wikipedia": "Botanique"
     },
     {
-      "id": "nature-c118",
+      "id": "nature-c110",
       "difficulty": 1,
       "question": "Comment appelle-t-on une collection de plantes séchées entre des feuilles de papier ?",
       "answer": "herbier",
@@ -1781,11 +1659,11 @@
         "terrarium",
         "arboretum"
       ],
-      "explanation": "Celui du Muséum de Paris est l'un des plus grands du monde, avec des millions de plantes.",
+      "explanation": "Celui du Muséum de Paris, avec environ dix millions d'échantillons, est le plus important du monde.",
       "wikipedia": "Herbier"
     },
     {
-      "id": "nature-c119",
+      "id": "nature-c111",
       "difficulty": 2,
       "question": "Quel jardinier de Louis XIV a dessiné les jardins de Versailles ?",
       "answer": "Le Nôtre",
@@ -1799,11 +1677,11 @@
         "Le Vau",
         "Le Brun"
       ],
-      "explanation": "Il avait auparavant dessiné ceux de Vaux-le-Vicomte, qui rendirent le roi jaloux.",
+      "explanation": "On lui doit aussi les jardins de Vaux-le-Vicomte, de Chantilly et de Sceaux.",
       "wikipedia": "André Le Nôtre"
     },
     {
-      "id": "nature-c120",
+      "id": "nature-c112",
       "difficulty": 1,
       "question": "Quelle huile des pâtes à tartiner est accusée de détruire les forêts d'Indonésie ?",
       "answer": "huile de palme",
@@ -1819,7 +1697,7 @@
       "wikipedia": "Huile de palme"
     },
     {
-      "id": "nature-c121",
+      "id": "nature-c113",
       "difficulty": 3,
       "question": "De quelle racine tropicale tire-t-on le tapioca ?",
       "answer": "manioc",
@@ -1833,7 +1711,7 @@
       "wikipedia": "Manioc"
     },
     {
-      "id": "nature-c122",
+      "id": "nature-c114",
       "difficulty": 3,
       "question": "Comment appelle-t-on les vents réguliers des tropiques, chers aux navigateurs ?",
       "answer": "alizés",
@@ -1845,11 +1723,11 @@
         "siroccos",
         "zéphyrs"
       ],
-      "explanation": "Ce sont eux qui ont poussé les caravelles de Christophe Colomb vers l'Amérique.",
+      "explanation": "Dès le XVe siècle, les navigateurs portugais s'en sont servis pour partir au long cours.",
       "wikipedia": "Alizé"
     },
     {
-      "id": "nature-c123",
+      "id": "nature-c115",
       "difficulty": 2,
       "question": "Quelle roche la ville italienne de Carrare a-t-elle rendue célèbre ?",
       "answer": "marbre",
@@ -1859,11 +1737,11 @@
         "ardoise",
         "grès"
       ],
-      "explanation": "Michel-Ange venait y choisir lui-même les blocs de ses statues.",
+      "explanation": "Michel-Ange venait y choisir lui-même les blocs de ses sculptures.",
       "wikipedia": "Marbre de Carrare"
     },
     {
-      "id": "nature-c124",
+      "id": "nature-c116",
       "difficulty": 2,
       "question": "Quelle pierre bleu-vert a donné son nom à une couleur ?",
       "answer": "turquoise",
@@ -1873,11 +1751,11 @@
         "jade",
         "saphir"
       ],
-      "explanation": "Son nom signifie « pierre turque » : elle arrivait en Europe par la Turquie.",
+      "explanation": "Son nom vient de « pierre turque » : un malentendu, car elle ne faisait que transiter par la Turquie.",
       "wikipedia": "Turquoise (minéral)"
     },
     {
-      "id": "nature-c125",
+      "id": "nature-c117",
       "difficulty": 2,
       "question": "Quelle plante colore les champs en jaune vif au printemps et donne une huile ?",
       "answer": "colza",
@@ -1891,7 +1769,7 @@
       "wikipedia": "Colza"
     },
     {
-      "id": "nature-c126",
+      "id": "nature-c118",
       "difficulty": 3,
       "question": "Quelle céréale fournit le malt de la bière et du whisky ?",
       "answer": "orge",
@@ -1905,7 +1783,7 @@
       "wikipedia": "Malt"
     },
     {
-      "id": "nature-c127",
+      "id": "nature-c119",
       "difficulty": 1,
       "question": "Quel mot désigne une période de très forte chaleur en été ?",
       "answer": "canicule",
@@ -1919,7 +1797,7 @@
       "wikipedia": "Canicule"
     },
     {
-      "id": "nature-c128",
+      "id": "nature-c120",
       "difficulty": 2,
       "question": "Quelle plante sucrée des Antilles sert à fabriquer le rhum ?",
       "answer": "canne à sucre",
@@ -1935,7 +1813,7 @@
       "wikipedia": "Canne à sucre"
     },
     {
-      "id": "nature-c129",
+      "id": "nature-c121",
       "difficulty": 2,
       "question": "Quel arbuste aromatique couronnait les généraux romains victorieux ?",
       "answer": "laurier",
