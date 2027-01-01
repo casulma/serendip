@@ -1,37 +1,35 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { loadBank, proportions, ROOT, type Issue } from "./bank.js";
-import { normalizeTitle, rawPages } from "./lib/mediawiki.js";
 import { normalize } from "./normalize.js";
 import type { PackQuestion } from "./schema.js";
+import { isDisambiguation, rawPage, redirectTarget } from "./wikipedia.js";
 
-// Questions are written by Claude: each must be backed by its Wikipédia article.
-// The check is mechanical: the answer (or an accepted variant) must appear in
-// the article's text. It catches invented answers and wrong articles; it does
-// not prove the question is right, so failures are reviewed by hand.
+// Each question must be backed by its Wikipédia article: the article exists
+// under the cited title and contains the answer (or an accepted variant).
+// The check is mechanical: it catches invented answers and wrong articles, not
+// every possible error, which is what the jury is for.
 
-export type Verdict = "ok" | "article introuvable" | "réponse absente de l'article";
+export type Verdict = "ok" | "article introuvable" | "page d'homonymie" | "redirection" | "réponse absente de l'article";
 
 export async function verify(questions: PackQuestion[]): Promise<Map<string, Verdict>> {
-  const pages = await rawPages(
-    questions.map((q) => q.wikipedia),
-    (done, total) => console.log(`[verify] articles ${done}/${total}`),
-  );
-  const normalized = new Map<string, string>();
   const out = new Map<string, Verdict>();
+  const normalized = new Map<string, string>();
+  let done = 0;
   for (const q of questions) {
-    const page = pages.get(normalizeTitle(q.wikipedia));
-    if (!page) {
-      out.set(q.id, "article introuvable");
-      continue;
+    const text = await rawPage(q.wikipedia);
+    if (++done % 250 === 0) console.log(`[verify] ${done}/${questions.length}`);
+    if (!text) out.set(q.id, "article introuvable");
+    else if (redirectTarget(text)) out.set(q.id, "redirection");
+    else if (isDisambiguation(text)) out.set(q.id, "page d'homonymie");
+    else {
+      let hay = normalized.get(q.wikipedia);
+      if (hay === undefined) {
+        hay = ` ${normalize(text)} `;
+        normalized.set(q.wikipedia, hay);
+      }
+      out.set(q.id, [q.answer, ...q.accept].some((a) => hay!.includes(` ${normalize(a)} `)) ? "ok" : "réponse absente de l'article");
     }
-    let text = normalized.get(page.title);
-    if (text === undefined) {
-      text = ` ${normalize(page.text)} `;
-      normalized.set(page.title, text);
-    }
-    const found = [q.answer, ...q.accept].some((a) => text!.includes(` ${normalize(a)} `));
-    out.set(q.id, found ? "ok" : "réponse absente de l'article");
   }
   return out;
 }
@@ -50,10 +48,10 @@ function report(questions: PackQuestion[], issues: Issue[], verdicts: Map<string
   const lines = ["# Rapport — banque de questions", ""];
   const ok = questions.filter((q) => verdicts.get(q.id) === "ok").length;
   lines.push(`- Questions : **${questions.length}**`, `- Vérifiées contre Wikipédia : **${ok}**`, "");
-  lines.push("## Par catégorie", "", "| Catégorie | Questions | Objectif | Niv. 1 / 2 / 3 | Vérifiées |", "|---|---:|---:|---|---:|");
+  lines.push("## Par thème", "", "| Thème | Questions | Facile / Moyen / Corsé | Vérifiées |", "|---|---:|---|---:|");
   for (const c of proportions(questions)) {
     const v = questions.filter((q) => q.category === c.id && verdicts.get(q.id) === "ok").length;
-    lines.push(`| ${c.label} | ${c.count} | ${c.target} | ${c.byDifficulty.join(" / ")} | ${v} |`);
+    lines.push(`| ${c.label} | ${c.count} | ${c.byDifficulty.join(" / ")} | ${v} |`);
   }
   const errors = issues.filter((i) => i.level === "erreur");
   const warnings = issues.filter((i) => i.level === "alerte");

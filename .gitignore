@@ -3,7 +3,7 @@ dist/
 *.log
 .DS_Store
 
-# Raw API responses: local, rebuildable, never committed.
+# Downloaded Wikipédia pages: local, rebuildable, never committed.
 content/cache/
 
 # Pipeline outputs: only the final pack, its assets and the reports are versioned.

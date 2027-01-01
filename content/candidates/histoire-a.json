@@ -82,21 +82,7 @@
     },
     {
       "id": "histoire-a006",
-      "difficulty": 1,
-      "question": "Quelle découverte a permis aux hommes préhistoriques de se chauffer et de cuire leurs aliments ?",
-      "answer": "feu",
-      "accept": [],
-      "choices": [
-        "roue",
-        "poterie",
-        "agriculture"
-      ],
-      "explanation": "Les plus anciens foyers connus ont environ 400 000 ans.",
-      "wikipedia": "Domestication du feu"
-    },
-    {
-      "id": "histoire-a007",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "Quel homme préhistorique porte le nom d'une vallée allemande ?",
       "answer": "Néandertal",
       "accept": [
@@ -113,7 +99,7 @@
       "wikipedia": "Homme de Néandertal"
     },
     {
-      "id": "histoire-a008",
+      "id": "histoire-a007",
       "difficulty": 2,
       "question": "Quelle invention marque, pour les historiens, la fin de la Préhistoire ?",
       "answer": "écriture",
@@ -127,23 +113,7 @@
       "wikipedia": "Préhistoire"
     },
     {
-      "id": "histoire-a009",
-      "difficulty": 2,
-      "question": "Quelle activité les hommes ont-ils inventée au Néolithique pour ne plus dépendre de la chasse ?",
-      "answer": "agriculture",
-      "accept": [
-        "élevage"
-      ],
-      "choices": [
-        "pêche",
-        "commerce",
-        "cueillette"
-      ],
-      "explanation": "L'agriculture est née il y a environ 10 000 ans au Proche-Orient, avec le blé et l'orge.",
-      "wikipedia": "Néolithique"
-    },
-    {
-      "id": "histoire-a010",
+      "id": "histoire-a008",
       "difficulty": 1,
       "question": "Quel titre portaient les rois de l'Égypte ancienne ?",
       "answer": "pharaon",
@@ -159,7 +129,7 @@
       "wikipedia": "Pharaon"
     },
     {
-      "id": "histoire-a011",
+      "id": "histoire-a009",
       "difficulty": 1,
       "question": "Quelle reine d'Égypte est restée célèbre pour son nez ?",
       "answer": "Cléopâtre",
@@ -173,7 +143,7 @@
       "wikipedia": "Cléopâtre VII"
     },
     {
-      "id": "histoire-a012",
+      "id": "histoire-a010",
       "difficulty": 2,
       "question": "Quel jeune pharaon a vu son tombeau découvert presque intact en 1922 ?",
       "answer": "Toutânkhamon",
@@ -186,10 +156,10 @@
         "Akhenaton"
       ],
       "explanation": "Son tombeau a été découvert par l'Anglais Howard Carter, après des années de fouilles.",
-      "wikipedia": "Toutânkhamon"
+      "wikipedia": "Tombeau de Toutânkhamon"
     },
     {
-      "id": "histoire-a013",
+      "id": "histoire-a011",
       "difficulty": 2,
       "question": "Dans quelle vallée d'Égypte étaient enterrés les pharaons comme Toutânkhamon ?",
       "answer": "Vallée des Rois",
@@ -205,7 +175,7 @@
       "wikipedia": "Vallée des Rois"
     },
     {
-      "id": "histoire-a014",
+      "id": "histoire-a012",
       "difficulty": 1,
       "question": "Comment appelle-t-on l'écriture des anciens Égyptiens ?",
       "answer": "hiéroglyphes",
@@ -221,7 +191,7 @@
       "wikipedia": "Écriture hiéroglyphique égyptienne"
     },
     {
-      "id": "histoire-a015",
+      "id": "histoire-a013",
       "difficulty": 2,
       "question": "Quelle pierre gravée a permis à Champollion de déchiffrer les hiéroglyphes ?",
       "answer": "pierre de Rosette",
@@ -237,7 +207,7 @@
       "wikipedia": "Pierre de Rosette"
     },
     {
-      "id": "histoire-a016",
+      "id": "histoire-a014",
       "difficulty": 1,
       "question": "Comment appelle-t-on un corps embaumé et entouré de bandelettes dans l'Égypte ancienne ?",
       "answer": "momie",
@@ -253,7 +223,7 @@
       "wikipedia": "Momie"
     },
     {
-      "id": "histoire-a017",
+      "id": "histoire-a015",
       "difficulty": 2,
       "question": "Quelle est la seule des sept merveilles du monde antique encore debout ?",
       "answer": "pyramide de Khéops",
@@ -271,12 +241,12 @@
         "colosse de Rhodes",
         "jardins de Babylone"
       ],
-      "explanation": "Elle est restée le plus haut monument du monde pendant près de 4 000 ans.",
+      "explanation": "Pendant des millénaires, elle est restée la plus haute construction jamais bâtie par l'homme.",
       "wikipedia": "Pyramide de Khéops"
     },
     {
-      "id": "histoire-a018",
-      "difficulty": 2,
+      "id": "histoire-a016",
+      "difficulty": 1,
       "question": "Sur quelle plante des bords du Nil les Égyptiens écrivaient-ils ?",
       "answer": "papyrus",
       "accept": [],
@@ -289,7 +259,7 @@
       "wikipedia": "Papyrus (papier)"
     },
     {
-      "id": "histoire-a019",
+      "id": "histoire-a017",
       "difficulty": 3,
       "question": "Quel pharaon, grand bâtisseur, a fait construire les temples d'Abou Simbel ?",
       "answer": "Ramsès II",
@@ -306,7 +276,7 @@
       "wikipedia": "Ramsès II"
     },
     {
-      "id": "histoire-a020",
+      "id": "histoire-a018",
       "difficulty": 2,
       "question": "Dans quelle ville d'Égypte se dressait le phare classé parmi les sept merveilles du monde ?",
       "answer": "Alexandrie",
@@ -320,23 +290,7 @@
       "wikipedia": "Phare d'Alexandrie"
     },
     {
-      "id": "histoire-a021",
-      "difficulty": 1,
-      "question": "Combien de merveilles du monde les Anciens comptaient-ils ?",
-      "answer": "sept",
-      "accept": [
-        "7"
-      ],
-      "choices": [
-        "cinq",
-        "dix",
-        "douze"
-      ],
-      "explanation": "La liste comprend notamment le phare d'Alexandrie, le colosse de Rhodes et les jardins suspendus de Babylone.",
-      "wikipedia": "Sept Merveilles du monde"
-    },
-    {
-      "id": "histoire-a022",
+      "id": "histoire-a019",
       "difficulty": 2,
       "question": "Dans quelle ville antique se trouvaient les célèbres jardins suspendus ?",
       "answer": "Babylone",
@@ -350,9 +304,9 @@
       "wikipedia": "Jardins suspendus de Babylone"
     },
     {
-      "id": "histoire-a023",
+      "id": "histoire-a020",
       "difficulty": 2,
-      "question": "En quelle matière sont faits les milliers de soldats qui gardent le tombeau du premier empereur de Chine ?",
+      "question": "En quelle matière sont faits les soldats de l'armée enterrée du premier empereur de Chine ?",
       "answer": "terre cuite",
       "accept": [
         "argile",
@@ -363,25 +317,11 @@
         "jade",
         "porcelaine"
       ],
-      "explanation": "Plus de 8 000 soldats grandeur nature, tous différents, gardent le tombeau du premier empereur de Chine.",
+      "explanation": "Plus de 8 000 soldats grandeur nature, tous différents, ont été découverts en 1974 par des paysans qui creusaient un puits.",
       "wikipedia": "Mausolée de l'empereur Qin"
     },
     {
-      "id": "histoire-a024",
-      "difficulty": 2,
-      "question": "Dans quel pays ont été inventées la boussole et la poudre à canon ?",
-      "answer": "Chine",
-      "accept": [],
-      "choices": [
-        "Inde",
-        "Japon",
-        "Égypte"
-      ],
-      "explanation": "Avec le papier et l'imprimerie, on les appelle les « quatre grandes inventions » de la Chine ancienne.",
-      "wikipedia": "Quatre grandes inventions"
-    },
-    {
-      "id": "histoire-a025",
+      "id": "histoire-a021",
       "difficulty": 2,
       "question": "Sur quelle colline d'Athènes se dresse le Parthénon ?",
       "answer": "Acropole",
@@ -395,8 +335,8 @@
       "wikipedia": "Acropole d'Athènes"
     },
     {
-      "id": "histoire-a026",
-      "difficulty": 2,
+      "id": "histoire-a022",
+      "difficulty": 1,
       "question": "Dans quelle cité grecque la démocratie est-elle née ?",
       "answer": "Athènes",
       "accept": [],
@@ -409,7 +349,7 @@
       "wikipedia": "Démocratie athénienne"
     },
     {
-      "id": "histoire-a027",
+      "id": "histoire-a023",
       "difficulty": 2,
       "question": "Dans quelle ville grecque se déroulaient les Jeux olympiques de l'Antiquité ?",
       "answer": "Olympie",
@@ -423,7 +363,7 @@
       "wikipedia": "Jeux olympiques antiques"
     },
     {
-      "id": "histoire-a028",
+      "id": "histoire-a024",
       "difficulty": 1,
       "question": "Tous les combien d'années avaient lieu les Jeux olympiques de l'Antiquité ?",
       "answer": "quatre",
@@ -441,8 +381,8 @@
       "wikipedia": "Olympiade"
     },
     {
-      "id": "histoire-a029",
-      "difficulty": 2,
+      "id": "histoire-a025",
+      "difficulty": 1,
       "question": "Quelle cité grecque était réputée pour l'éducation très dure de ses guerriers ?",
       "answer": "Sparte",
       "accept": [],
@@ -455,7 +395,7 @@
       "wikipedia": "Sparte"
     },
     {
-      "id": "histoire-a030",
+      "id": "histoire-a026",
       "difficulty": 2,
       "question": "Combien de Spartiates le roi Léonidas a-t-il menés à la bataille des Thermopyles ?",
       "answer": "trois cents",
@@ -471,7 +411,7 @@
       "wikipedia": "Bataille des Thermopyles"
     },
     {
-      "id": "histoire-a031",
+      "id": "histoire-a027",
       "difficulty": 1,
       "question": "Quel animal en bois les Grecs ont-ils utilisé pour entrer dans Troie ?",
       "answer": "cheval",
@@ -487,8 +427,8 @@
       "wikipedia": "Cheval de Troie"
     },
     {
-      "id": "histoire-a032",
-      "difficulty": 2,
+      "id": "histoire-a028",
+      "difficulty": 3,
       "question": "Quel philosophe grec a été condamné à boire la ciguë ?",
       "answer": "Socrate",
       "accept": [],
@@ -501,7 +441,7 @@
       "wikipedia": "Socrate"
     },
     {
-      "id": "histoire-a033",
+      "id": "histoire-a029",
       "difficulty": 3,
       "question": "Quel philosophe grec vivait, dit-on, dans un tonneau ?",
       "answer": "Diogène",
@@ -515,7 +455,7 @@
       "wikipedia": "Diogène de Sinope"
     },
     {
-      "id": "histoire-a034",
+      "id": "histoire-a030",
       "difficulty": 2,
       "question": "Quel conquérant de l'Antiquité montait un cheval nommé Bucéphale ?",
       "answer": "Alexandre le Grand",
@@ -531,7 +471,7 @@
       "wikipedia": "Bucéphale"
     },
     {
-      "id": "histoire-a035",
+      "id": "histoire-a031",
       "difficulty": 3,
       "question": "Quel philosophe grec fut le précepteur d'Alexandre le Grand ?",
       "answer": "Aristote",
@@ -545,7 +485,7 @@
       "wikipedia": "Aristote"
     },
     {
-      "id": "histoire-a036",
+      "id": "histoire-a032",
       "difficulty": 1,
       "question": "Quelle course à pied doit son nom à une bataille entre Grecs et Perses ?",
       "answer": "marathon",
@@ -559,21 +499,7 @@
       "wikipedia": "Marathon (sport)"
     },
     {
-      "id": "histoire-a037",
-      "difficulty": 2,
-      "question": "Quel médecin grec a donné son nom au serment que prêtent les médecins ?",
-      "answer": "Hippocrate",
-      "accept": [],
-      "choices": [
-        "Socrate",
-        "Aristote",
-        "Pythagore"
-      ],
-      "explanation": "Les futurs médecins prêtent encore ce serment aujourd'hui, avant d'exercer.",
-      "wikipedia": "Serment d'Hippocrate"
-    },
-    {
-      "id": "histoire-a038",
+      "id": "histoire-a033",
       "difficulty": 2,
       "question": "Quelle ville française a été fondée par des Grecs vers 600 avant J.-C. ?",
       "answer": "Marseille",
@@ -587,7 +513,7 @@
       "wikipedia": "Marseille"
     },
     {
-      "id": "histoire-a039",
+      "id": "histoire-a034",
       "difficulty": 1,
       "question": "Quel général romain a prononcé « Veni, vidi, vici » ?",
       "answer": "Jules César",
@@ -603,7 +529,7 @@
       "wikipedia": "Veni, vidi, vici"
     },
     {
-      "id": "histoire-a040",
+      "id": "histoire-a035",
       "difficulty": 2,
       "question": "Quel mois de l'année doit son nom à Jules César ?",
       "answer": "juillet",
@@ -617,7 +543,7 @@
       "wikipedia": "Juillet"
     },
     {
-      "id": "histoire-a041",
+      "id": "histoire-a036",
       "difficulty": 1,
       "question": "Selon la légende, quel animal a allaité Romulus et Rémus ?",
       "answer": "louve",
@@ -633,7 +559,7 @@
       "wikipedia": "Romulus et Rémus"
     },
     {
-      "id": "histoire-a042",
+      "id": "histoire-a037",
       "difficulty": 1,
       "question": "Dans quel monument de Rome combattaient les gladiateurs ?",
       "answer": "Colisée",
@@ -647,7 +573,7 @@
       "wikipedia": "Colisée"
     },
     {
-      "id": "histoire-a043",
+      "id": "histoire-a038",
       "difficulty": 2,
       "question": "Quel empereur romain est accusé d'avoir incendié Rome ?",
       "answer": "Néron",
@@ -661,7 +587,7 @@
       "wikipedia": "Néron"
     },
     {
-      "id": "histoire-a044",
+      "id": "histoire-a039",
       "difficulty": 2,
       "question": "Quel général carthaginois a franchi les Alpes avec des éléphants ?",
       "answer": "Hannibal",
@@ -675,7 +601,7 @@
       "wikipedia": "Hannibal Barca"
     },
     {
-      "id": "histoire-a045",
+      "id": "histoire-a040",
       "difficulty": 2,
       "question": "Dans quel pays actuel se trouvent les ruines de Carthage ?",
       "answer": "Tunisie",
@@ -689,7 +615,7 @@
       "wikipedia": "Carthage"
     },
     {
-      "id": "histoire-a046",
+      "id": "histoire-a041",
       "difficulty": 2,
       "question": "Quel gladiateur a mené une grande révolte d'esclaves contre Rome ?",
       "answer": "Spartacus",
@@ -703,23 +629,7 @@
       "wikipedia": "Spartacus"
     },
     {
-      "id": "histoire-a047",
-      "difficulty": 2,
-      "question": "Comment appelait-on la grande unité de l'armée romaine, forte d'environ 5 000 soldats ?",
-      "answer": "légion",
-      "accept": [
-        "légions"
-      ],
-      "choices": [
-        "cohorte",
-        "phalange",
-        "centurie"
-      ],
-      "explanation": "Chaque légion avait pour emblème un aigle, qu'il était déshonorant de perdre au combat.",
-      "wikipedia": "Légion romaine"
-    },
-    {
-      "id": "histoire-a048",
+      "id": "histoire-a042",
       "difficulty": 1,
       "question": "Quelle langue parlaient les Romains de l'Antiquité ?",
       "answer": "latin",
@@ -733,23 +643,7 @@
       "wikipedia": "Latin"
     },
     {
-      "id": "histoire-a049",
-      "difficulty": 2,
-      "question": "Combien vaut la lettre C en chiffres romains ?",
-      "answer": "cent",
-      "accept": [
-        "100"
-      ],
-      "choices": [
-        "cinquante",
-        "cinq cents",
-        "mille"
-      ],
-      "explanation": "C est l'initiale de « centum », cent en latin ; M, pour « mille », vaut 1 000.",
-      "wikipedia": "Numération romaine"
-    },
-    {
-      "id": "histoire-a050",
+      "id": "histoire-a043",
       "difficulty": 2,
       "question": "Comment appelle-t-on un pont romain bâti pour transporter l'eau, comme le pont du Gard ?",
       "answer": "aqueduc",
@@ -765,7 +659,7 @@
       "wikipedia": "Pont du Gard"
     },
     {
-      "id": "histoire-a051",
+      "id": "histoire-a044",
       "difficulty": 2,
       "question": "Sous quel nom connaît-on aujourd'hui la ville de Constantinople ?",
       "answer": "Istanbul",
@@ -781,23 +675,7 @@
       "wikipedia": "Istanbul"
     },
     {
-      "id": "histoire-a052",
-      "difficulty": 3,
-      "question": "Quel empereur romain fut le premier à se convertir au christianisme ?",
-      "answer": "Constantin",
-      "accept": [
-        "Constantin Ier"
-      ],
-      "choices": [
-        "Auguste",
-        "Néron",
-        "Marc Aurèle"
-      ],
-      "explanation": "C'est lui qui a donné son nom à Constantinople, sa nouvelle capitale.",
-      "wikipedia": "Constantin Ier (empereur romain)"
-    },
-    {
-      "id": "histoire-a053",
+      "id": "histoire-a045",
       "difficulty": 3,
       "question": "Qui fut le premier empereur romain ?",
       "answer": "Auguste",
@@ -813,7 +691,7 @@
       "wikipedia": "Auguste"
     },
     {
-      "id": "histoire-a054",
+      "id": "histoire-a046",
       "difficulty": 3,
       "question": "Quel empereur romain aurait voulu nommer son cheval consul ?",
       "answer": "Caligula",
@@ -827,21 +705,7 @@
       "wikipedia": "Caligula"
     },
     {
-      "id": "histoire-a055",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on le grand vêtement drapé que portaient les citoyens romains ?",
-      "answer": "toge",
-      "accept": [],
-      "choices": [
-        "cape",
-        "sari",
-        "kimono"
-      ],
-      "explanation": "Seuls les citoyens romains avaient le droit de porter la toge.",
-      "wikipedia": "Toge"
-    },
-    {
-      "id": "histoire-a056",
+      "id": "histoire-a047",
       "difficulty": 2,
       "question": "Quelle mer les Romains appelaient-ils « Mare Nostrum » ?",
       "answer": "Méditerranée",
@@ -857,7 +721,7 @@
       "wikipedia": "Mare nostrum"
     },
     {
-      "id": "histoire-a057",
+      "id": "histoire-a048",
       "difficulty": 3,
       "question": "Quels oiseaux auraient sauvé Rome en donnant l'alerte sur le Capitole ?",
       "answer": "oies",
@@ -873,8 +737,8 @@
       "wikipedia": "Oies du Capitole"
     },
     {
-      "id": "histoire-a058",
-      "difficulty": 2,
+      "id": "histoire-a049",
+      "difficulty": 1,
       "question": "Complétez la formule sur le peuple romain : « Du pain et des… » ?",
       "answer": "jeux",
       "accept": [
@@ -889,7 +753,7 @@
       "wikipedia": "Panem et circenses"
     },
     {
-      "id": "histoire-a059",
+      "id": "histoire-a050",
       "difficulty": 2,
       "question": "Comment appelle-t-on les galeries souterraines où les premiers chrétiens de Rome enterraient leurs morts ?",
       "answer": "catacombes",
@@ -905,7 +769,7 @@
       "wikipedia": "Catacombes de Rome"
     },
     {
-      "id": "histoire-a060",
+      "id": "histoire-a051",
       "difficulty": 2,
       "question": "Quel chef des Huns était surnommé « le fléau de Dieu » ?",
       "answer": "Attila",
@@ -919,8 +783,8 @@
       "wikipedia": "Attila"
     },
     {
-      "id": "histoire-a061",
-      "difficulty": 2,
+      "id": "histoire-a052",
+      "difficulty": 1,
       "question": "Quel peuple germanique a donné son nom à la France ?",
       "answer": "Francs",
       "accept": [
@@ -935,7 +799,7 @@
       "wikipedia": "Francs"
     },
     {
-      "id": "histoire-a062",
+      "id": "histoire-a053",
       "difficulty": 1,
       "question": "Comment s'appelait le territoire de la France à l'époque romaine ?",
       "answer": "Gaule",
@@ -951,7 +815,7 @@
       "wikipedia": "Gaule"
     },
     {
-      "id": "histoire-a063",
+      "id": "histoire-a054",
       "difficulty": 1,
       "question": "Quel chef gaulois s'est rendu aux Romains après le siège d'Alésia ?",
       "answer": "Vercingétorix",
@@ -965,8 +829,8 @@
       "wikipedia": "Vercingétorix"
     },
     {
-      "id": "histoire-a064",
-      "difficulty": 2,
+      "id": "histoire-a055",
+      "difficulty": 1,
       "question": "Comment s'appelait Paris à l'époque gallo-romaine ?",
       "answer": "Lutèce",
       "accept": [],
@@ -979,7 +843,7 @@
       "wikipedia": "Lutèce"
     },
     {
-      "id": "histoire-a065",
+      "id": "histoire-a056",
       "difficulty": 2,
       "question": "Quelle ville française s'appelait Lugdunum à l'époque romaine ?",
       "answer": "Lyon",
@@ -993,7 +857,7 @@
       "wikipedia": "Lyon pendant l'Antiquité"
     },
     {
-      "id": "histoire-a066",
+      "id": "histoire-a057",
       "difficulty": 1,
       "question": "Comment s'appelaient les prêtres des Gaulois ?",
       "answer": "druides",
@@ -1009,7 +873,7 @@
       "wikipedia": "Druide"
     },
     {
-      "id": "histoire-a067",
+      "id": "histoire-a058",
       "difficulty": 1,
       "question": "Quelle plante les druides cueillaient-ils sur les chênes ?",
       "answer": "gui",
@@ -1023,7 +887,7 @@
       "wikipedia": "Gui (plante)"
     },
     {
-      "id": "histoire-a068",
+      "id": "histoire-a059",
       "difficulty": 1,
       "question": "Quel oiseau se dit « gallus » en latin, tout comme le mot « Gaulois » ?",
       "answer": "coq",
@@ -1037,7 +901,7 @@
       "wikipedia": "Coq gaulois"
     },
     {
-      "id": "histoire-a069",
+      "id": "histoire-a060",
       "difficulty": 2,
       "question": "Comment appelait-on la bière des Gaulois ?",
       "answer": "cervoise",
@@ -1051,9 +915,9 @@
       "wikipedia": "Cervoise"
     },
     {
-      "id": "histoire-a070",
-      "difficulty": 2,
-      "question": "Quelle invention gauloise en bois a remplacé l'amphore pour transporter le vin ?",
+      "id": "histoire-a061",
+      "difficulty": 3,
+      "question": "Quel récipient en bois, attribué aux Gaulois, a remplacé l'amphore pour transporter le vin ?",
       "answer": "tonneau",
       "accept": [
         "tonneaux",
@@ -1069,7 +933,7 @@
       "wikipedia": "Tonneau (récipient)"
     },
     {
-      "id": "histoire-a071",
+      "id": "histoire-a062",
       "difficulty": 2,
       "question": "Quel roi des Francs s'est fait baptiser avec des milliers de ses guerriers ?",
       "answer": "Clovis",
@@ -1085,7 +949,7 @@
       "wikipedia": "Clovis Ier"
     },
     {
-      "id": "histoire-a072",
+      "id": "histoire-a063",
       "difficulty": 2,
       "question": "De quelle ville vient le célèbre vase brisé par un soldat de Clovis ?",
       "answer": "Soissons",
@@ -1099,7 +963,7 @@
       "wikipedia": "Vase de Soissons"
     },
     {
-      "id": "histoire-a073",
+      "id": "histoire-a064",
       "difficulty": 1,
       "question": "Quel roi, selon la chanson, avait mis sa culotte à l'envers ?",
       "answer": "Dagobert",
@@ -1115,7 +979,7 @@
       "wikipedia": "Le Bon Roi Dagobert"
     },
     {
-      "id": "histoire-a074",
+      "id": "histoire-a065",
       "difficulty": 1,
       "question": "Selon la chanson, quel empereur « a eu cette idée folle » d'inventer l'école ?",
       "answer": "Charlemagne",
@@ -1129,7 +993,7 @@
       "wikipedia": "Charlemagne"
     },
     {
-      "id": "histoire-a075",
+      "id": "histoire-a066",
       "difficulty": 2,
       "question": "En quelle année Charlemagne a-t-il été couronné empereur ?",
       "answer": "800",
@@ -1146,7 +1010,7 @@
       "wikipedia": "Charlemagne"
     },
     {
-      "id": "histoire-a076",
+      "id": "histoire-a067",
       "difficulty": 2,
       "question": "Quel chef franc a arrêté une armée arabe à Poitiers en 732 ?",
       "answer": "Charles Martel",
@@ -1162,8 +1026,8 @@
       "wikipedia": "Charles Martel"
     },
     {
-      "id": "histoire-a077",
-      "difficulty": 2,
+      "id": "histoire-a068",
+      "difficulty": 3,
       "question": "Quel neveu de Charlemagne meurt à Roncevaux dans une célèbre chanson de geste ?",
       "answer": "Roland",
       "accept": [],
@@ -1172,11 +1036,11 @@
         "Arthur",
         "Tristan"
       ],
-      "explanation": "Avant de mourir, Roland sonne si fort de son cor, l'olifant, que ses tempes éclatent.",
+      "explanation": "Roland sonne du cor trop tard pour appeler Charlemagne à l'aide : cet instrument s'appelle l'olifant.",
       "wikipedia": "Chanson de Roland"
     },
     {
-      "id": "histoire-a078",
+      "id": "histoire-a069",
       "difficulty": 2,
       "question": "Quel roi, sacré en 987, a donné son nom à la dynastie des Capétiens ?",
       "answer": "Hugues Capet",
@@ -1192,7 +1056,7 @@
       "wikipedia": "Hugues Capet"
     },
     {
-      "id": "histoire-a079",
+      "id": "histoire-a070",
       "difficulty": 1,
       "question": "Quel peuple venu du Nord naviguait sur des drakkars ?",
       "answer": "Vikings",
@@ -1209,7 +1073,7 @@
       "wikipedia": "Bateau viking"
     },
     {
-      "id": "histoire-a080",
+      "id": "histoire-a071",
       "difficulty": 1,
       "question": "Quel ornement prête-t-on à tort aux casques des Vikings ?",
       "answer": "cornes",
@@ -1225,7 +1089,7 @@
       "wikipedia": "Vikings"
     },
     {
-      "id": "histoire-a081",
+      "id": "histoire-a072",
       "difficulty": 2,
       "question": "Quelle grande île les Vikings ont-ils baptisée « terre verte » ?",
       "answer": "Groenland",
@@ -1239,8 +1103,8 @@
       "wikipedia": "Groenland"
     },
     {
-      "id": "histoire-a082",
-      "difficulty": 2,
+      "id": "histoire-a073",
+      "difficulty": 1,
       "question": "Quelle région française doit son nom aux « hommes du Nord » ?",
       "answer": "Normandie",
       "accept": [],
@@ -1253,7 +1117,7 @@
       "wikipedia": "Duché de Normandie"
     },
     {
-      "id": "histoire-a083",
+      "id": "histoire-a074",
       "difficulty": 2,
       "question": "Quel duc de Normandie est devenu roi d'Angleterre après la bataille d'Hastings ?",
       "answer": "Guillaume le Conquérant",
@@ -1269,8 +1133,8 @@
       "wikipedia": "Guillaume le Conquérant"
     },
     {
-      "id": "histoire-a084",
-      "difficulty": 2,
+      "id": "histoire-a075",
+      "difficulty": 3,
       "question": "Dans quelle ville normande peut-on voir la tapisserie qui raconte la conquête de l'Angleterre ?",
       "answer": "Bayeux",
       "accept": [],
@@ -1283,7 +1147,7 @@
       "wikipedia": "Tapisserie de Bayeux"
     },
     {
-      "id": "histoire-a085",
+      "id": "histoire-a076",
       "difficulty": 1,
       "question": "Comment appelle-t-on la tour principale d'un château fort ?",
       "answer": "donjon",
@@ -1297,7 +1161,7 @@
       "wikipedia": "Donjon"
     },
     {
-      "id": "histoire-a086",
+      "id": "histoire-a077",
       "difficulty": 1,
       "question": "Comment appelle-t-on le pont mobile qui se relève à l'entrée d'un château fort ?",
       "answer": "pont-levis",
@@ -1313,8 +1177,8 @@
       "wikipedia": "Pont-levis"
     },
     {
-      "id": "histoire-a087",
-      "difficulty": 1,
+      "id": "histoire-a078",
+      "difficulty": 2,
       "question": "Comment appelle-t-on les fossés remplis d'eau qui entourent un château fort ?",
       "answer": "douves",
       "accept": [
@@ -1329,7 +1193,7 @@
       "wikipedia": "Douve (fossé)"
     },
     {
-      "id": "histoire-a088",
+      "id": "histoire-a079",
       "difficulty": 2,
       "question": "Comment appelait-on le jeune noble qui portait le bouclier d'un chevalier ?",
       "answer": "écuyer",
@@ -1340,24 +1204,10 @@
         "troubadour"
       ],
       "explanation": "Écuyer vient de « écu », le bouclier : il portait celui de son maître.",
-      "wikipedia": "Écuyer"
+      "wikipedia": "Écuyer (gentilhomme)"
     },
     {
-      "id": "histoire-a089",
-      "difficulty": 3,
-      "question": "Comment appelle-t-on la cérémonie qui faisait d'un jeune noble un chevalier ?",
-      "answer": "adoubement",
-      "accept": [],
-      "choices": [
-        "sacre",
-        "couronnement",
-        "baptême"
-      ],
-      "explanation": "Le futur chevalier recevait un coup sur la nuque ou l'épaule : la colée.",
-      "wikipedia": "Adoubement"
-    },
-    {
-      "id": "histoire-a090",
+      "id": "histoire-a080",
       "difficulty": 1,
       "question": "Lors de quelle fête médiévale les chevaliers s'affrontaient-ils à la lance pour le spectacle ?",
       "answer": "tournoi",
@@ -1375,24 +1225,8 @@
       "wikipedia": "Tournoi (Moyen Âge)"
     },
     {
-      "id": "histoire-a091",
-      "difficulty": 2,
-      "question": "Comment appelait-on les paysans non libres, attachés à la terre de leur seigneur ?",
-      "answer": "serfs",
-      "accept": [
-        "serf"
-      ],
-      "choices": [
-        "vassaux",
-        "vilains",
-        "écuyers"
-      ],
-      "explanation": "Un serf ne pouvait ni quitter sa terre ni se marier sans l'accord de son seigneur.",
-      "wikipedia": "Servage"
-    },
-    {
-      "id": "histoire-a092",
-      "difficulty": 2,
+      "id": "histoire-a081",
+      "difficulty": 1,
       "question": "Comment appelait-on les poètes musiciens qui chantaient l'amour au Moyen Âge ?",
       "answer": "troubadours",
       "accept": [
@@ -1409,7 +1243,7 @@
       "wikipedia": "Troubadour"
     },
     {
-      "id": "histoire-a093",
+      "id": "histoire-a082",
       "difficulty": 1,
       "question": "Quel personnage était chargé de faire rire le roi à la cour ?",
       "answer": "bouffon",
@@ -1426,24 +1260,7 @@
       "wikipedia": "Bouffon"
     },
     {
-      "id": "histoire-a094",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on l'emblème peint sur le bouclier d'un chevalier ?",
-      "answer": "blason",
-      "accept": [
-        "armoiries",
-        "armes"
-      ],
-      "choices": [
-        "étendard",
-        "sceau",
-        "écusson"
-      ],
-      "explanation": "Sous son casque, un chevalier était méconnaissable : le blason permettait de savoir qui il était.",
-      "wikipedia": "Blason"
-    },
-    {
-      "id": "histoire-a095",
+      "id": "histoire-a083",
       "difficulty": 2,
       "question": "Quelle arme médiévale tire des projectiles appelés carreaux ?",
       "answer": "arbalète",
@@ -1454,27 +1271,10 @@
         "catapulte"
       ],
       "explanation": "L'Église a tenté de l'interdire entre chrétiens en 1139, tant elle était meurtrière.",
-      "wikipedia": "Arbalète (arme)"
+      "wikipedia": "Arbalète"
     },
     {
-      "id": "histoire-a096",
-      "difficulty": 1,
-      "question": "Quelle machine de guerre lançait de grosses pierres contre les murailles ?",
-      "answer": "catapulte",
-      "accept": [
-        "trébuchet",
-        "catapultes"
-      ],
-      "choices": [
-        "arbalète",
-        "bélier",
-        "hallebarde"
-      ],
-      "explanation": "Les catapultes servaient aussi à lancer des projectiles enflammés par-dessus les remparts.",
-      "wikipedia": "Catapulte"
-    },
-    {
-      "id": "histoire-a097",
+      "id": "histoire-a084",
       "difficulty": 1,
       "question": "Quelle ville sainte les croisés voulaient-ils reprendre ?",
       "answer": "Jérusalem",
@@ -1488,7 +1288,7 @@
       "wikipedia": "Croisade"
     },
     {
-      "id": "histoire-a098",
+      "id": "histoire-a085",
       "difficulty": 3,
       "question": "Quel sultan a repris Jérusalem aux croisés en 1187 ?",
       "answer": "Saladin",
@@ -1498,11 +1298,11 @@
         "Aladin",
         "Haroun al-Rachid"
       ],
-      "explanation": "Sa générosité envers ses adversaires lui a valu l'admiration des chrétiens eux-mêmes.",
+      "explanation": "Bien qu'adversaire des croisés, Saladin a gagné jusqu'en Europe une réputation de souverain chevaleresque.",
       "wikipedia": "Saladin"
     },
     {
-      "id": "histoire-a099",
+      "id": "histoire-a086",
       "difficulty": 2,
       "question": "Sous quel arbre le roi Saint Louis rendait-il la justice ?",
       "answer": "chêne",
@@ -1512,11 +1312,11 @@
         "olivier",
         "platane"
       ],
-      "explanation": "C'est son ami et biographe Joinville qui a raconté cette scène, située à Vincennes.",
+      "explanation": "C'est son ami Joinville qui a raconté cette scène, située dans le bois de Vincennes.",
       "wikipedia": "Louis IX"
     },
     {
-      "id": "histoire-a100",
+      "id": "histoire-a087",
       "difficulty": 1,
       "question": "Quel roi d'Angleterre était surnommé « Cœur de Lion » ?",
       "answer": "Richard",
@@ -1528,41 +1328,25 @@
         "Henri VIII",
         "Guillaume"
       ],
-      "explanation": "Roi d'Angleterre, il a passé l'essentiel de son règne en croisade et en France.",
+      "explanation": "En dix ans de règne, il n'a pas passé plus d'une année en Angleterre.",
       "wikipedia": "Richard Cœur de Lion"
     },
     {
-      "id": "histoire-a101",
+      "id": "histoire-a088",
       "difficulty": 1,
       "question": "Quel hors-la-loi anglais légendaire volait aux riches pour donner aux pauvres ?",
       "answer": "Robin des Bois",
       "accept": [],
       "choices": [
-        "Guillaume Tell",
         "Ivanhoé",
-        "Lancelot"
+        "Lancelot",
+        "Zorro"
       ],
-      "explanation": "En anglais, il s'appelle Robin Hood : « hood » désigne son capuchon, et non un bois.",
+      "explanation": "Il vivait caché dans la forêt de Sherwood, entouré de ses compagnons.",
       "wikipedia": "Robin des Bois"
     },
     {
-      "id": "histoire-a102",
-      "difficulty": 2,
-      "question": "Quel héros suisse aurait tiré à l'arbalète sur une pomme posée sur la tête de son fils ?",
-      "answer": "Guillaume Tell",
-      "accept": [
-        "Tell"
-      ],
-      "choices": [
-        "Robin des Bois",
-        "Ivanhoé",
-        "Heidi"
-      ],
-      "explanation": "Guillaume Tell est le héros national de la Suisse, même si rien ne prouve qu'il ait existé.",
-      "wikipedia": "Guillaume Tell"
-    },
-    {
-      "id": "histoire-a103",
+      "id": "histoire-a089",
       "difficulty": 2,
       "question": "Quel ordre de moines-soldats a été anéanti par le roi Philippe le Bel ?",
       "answer": "Templiers",
@@ -1579,7 +1363,7 @@
       "wikipedia": "Ordre du Temple"
     },
     {
-      "id": "histoire-a104",
+      "id": "histoire-a090",
       "difficulty": 1,
       "question": "Quelle jeune Lorraine disait entendre des voix lui ordonnant de sauver la France ?",
       "answer": "Jeanne d'Arc",
@@ -1593,7 +1377,7 @@
       "wikipedia": "Jeanne d'Arc"
     },
     {
-      "id": "histoire-a105",
+      "id": "histoire-a091",
       "difficulty": 1,
       "question": "De quelle ville Jeanne d'Arc est-elle surnommée « la Pucelle » ?",
       "answer": "Orléans",
@@ -1607,7 +1391,7 @@
       "wikipedia": "Jeanne d'Arc"
     },
     {
-      "id": "histoire-a106",
+      "id": "histoire-a092",
       "difficulty": 2,
       "question": "Dans quelle ville Jeanne d'Arc a-t-elle été brûlée ?",
       "answer": "Rouen",
@@ -1621,8 +1405,8 @@
       "wikipedia": "Jeanne d'Arc"
     },
     {
-      "id": "histoire-a107",
-      "difficulty": 2,
+      "id": "histoire-a093",
+      "difficulty": 1,
       "question": "Quelle longue guerre a opposé la France et l'Angleterre à la fin du Moyen Âge ?",
       "answer": "guerre de Cent Ans",
       "accept": [
@@ -1637,8 +1421,8 @@
       "wikipedia": "Guerre de Cent Ans"
     },
     {
-      "id": "histoire-a108",
-      "difficulty": 2,
+      "id": "histoire-a094",
+      "difficulty": 1,
       "question": "Quelle épidémie a tué près d'un tiers des Européens au XIVe siècle ?",
       "answer": "peste",
       "accept": [
@@ -1653,7 +1437,7 @@
       "wikipedia": "Peste noire"
     },
     {
-      "id": "histoire-a109",
+      "id": "histoire-a095",
       "difficulty": 2,
       "question": "Quelle maladie obligeait les malades du Moyen Âge à agiter une crécelle sur leur passage ?",
       "answer": "lèpre",
@@ -1667,7 +1451,7 @@
       "wikipedia": "Lèpre"
     },
     {
-      "id": "histoire-a110",
+      "id": "histoire-a096",
       "difficulty": 1,
       "question": "Quel marchand vénitien a raconté son voyage en Chine dans le Livre des merveilles ?",
       "answer": "Marco Polo",
@@ -1681,7 +1465,7 @@
       "wikipedia": "Marco Polo"
     },
     {
-      "id": "histoire-a111",
+      "id": "histoire-a097",
       "difficulty": 2,
       "question": "Quel conquérant mongol a fondé au XIIIe siècle un immense empire ?",
       "answer": "Gengis Khan",
@@ -1695,23 +1479,7 @@
       "wikipedia": "Gengis Khan"
     },
     {
-      "id": "histoire-a112",
-      "difficulty": 2,
-      "question": "Sur quelle île de Paris a été bâtie la cathédrale Notre-Dame ?",
-      "answer": "île de la Cité",
-      "accept": [
-        "Cité"
-      ],
-      "choices": [
-        "île Saint-Louis",
-        "île aux Cygnes",
-        "île Seguin"
-      ],
-      "explanation": "C'est le berceau historique de Paris ; le palais des premiers rois s'y trouvait aussi.",
-      "wikipedia": "Île de la Cité"
-    },
-    {
-      "id": "histoire-a113",
+      "id": "histoire-a098",
       "difficulty": 2,
       "question": "Quel style d'architecture, celui des grandes cathédrales, a succédé à l'art roman ?",
       "answer": "gothique",
@@ -1727,7 +1495,7 @@
       "wikipedia": "Architecture gothique"
     },
     {
-      "id": "histoire-a114",
+      "id": "histoire-a099",
       "difficulty": 2,
       "question": "Dans quelle ville les rois de France étaient-ils sacrés ?",
       "answer": "Reims",
@@ -1741,7 +1509,7 @@
       "wikipedia": "Cathédrale Notre-Dame de Reims"
     },
     {
-      "id": "histoire-a115",
+      "id": "histoire-a100",
       "difficulty": 3,
       "question": "Quelle duchesse d'Aquitaine fut reine de France, puis reine d'Angleterre ?",
       "answer": "Aliénor",
@@ -1759,7 +1527,7 @@
       "wikipedia": "Aliénor d'Aquitaine"
     },
     {
-      "id": "histoire-a116",
+      "id": "histoire-a101",
       "difficulty": 1,
       "question": "Quelle fleur était l'emblème des rois de France ?",
       "answer": "lys",
@@ -1777,21 +1545,7 @@
       "wikipedia": "Fleur de lys"
     },
     {
-      "id": "histoire-a117",
-      "difficulty": 2,
-      "question": "Quelle cité fortifiée de l'Aude est célèbre pour ses remparts médiévaux ?",
-      "answer": "Carcassonne",
-      "accept": [],
-      "choices": [
-        "Aigues-Mortes",
-        "Albi",
-        "Avignon"
-      ],
-      "explanation": "La cité compte 52 tours et deux enceintes ; elle a été restaurée au XIXe siècle par Viollet-le-Duc.",
-      "wikipedia": "Cité de Carcassonne"
-    },
-    {
-      "id": "histoire-a118",
+      "id": "histoire-a102",
       "difficulty": 2,
       "question": "Dans quelle ville de Provence les papes ont-ils résidé au XIVe siècle ?",
       "answer": "Avignon",
@@ -1805,7 +1559,7 @@
       "wikipedia": "Papauté d'Avignon"
     },
     {
-      "id": "histoire-a119",
+      "id": "histoire-a103",
       "difficulty": 1,
       "question": "Quelle université parisienne doit son nom à Robert de Sorbon, son fondateur au XIIIe siècle ?",
       "answer": "Sorbonne",
@@ -1819,7 +1573,7 @@
       "wikipedia": "Sorbonne"
     },
     {
-      "id": "histoire-a120",
+      "id": "histoire-a104",
       "difficulty": 2,
       "question": "Quel célèbre musée parisien était à l'origine un château fort ?",
       "answer": "Louvre",
@@ -1835,7 +1589,7 @@
       "wikipedia": "Palais du Louvre"
     },
     {
-      "id": "histoire-a121",
+      "id": "histoire-a105",
       "difficulty": 1,
       "question": "En quel métal les alchimistes rêvaient-ils de transformer le plomb ?",
       "answer": "or",
@@ -1849,7 +1603,7 @@
       "wikipedia": "Alchimie"
     },
     {
-      "id": "histoire-a122",
+      "id": "histoire-a106",
       "difficulty": 2,
       "question": "Comment appelle-t-on les chiffres de 0 à 9, arrivés en Europe au Moyen Âge ?",
       "answer": "chiffres arabes",
@@ -1866,25 +1620,7 @@
       "wikipedia": "Chiffres arabes"
     },
     {
-      "id": "histoire-a123",
-      "difficulty": 1,
-      "question": "Comment appelait-on les guerriers japonais armés d'un sabre, au service d'un seigneur ?",
-      "answer": "samouraïs",
-      "accept": [
-        "samouraï",
-        "samurai",
-        "samurais"
-      ],
-      "choices": [
-        "ninjas",
-        "shoguns",
-        "sumos"
-      ],
-      "explanation": "Le samouraï suivait un code d'honneur strict, le bushido, « la voie du guerrier ».",
-      "wikipedia": "Samouraï"
-    },
-    {
-      "id": "histoire-a124",
+      "id": "histoire-a107",
       "difficulty": 3,
       "question": "Quel palais de Grenade a été bâti par les rois musulmans d'Espagne ?",
       "answer": "Alhambra",
@@ -1895,10 +1631,10 @@
         "Prado"
       ],
       "explanation": "Son nom vient de l'arabe et signifie « la rouge », couleur de ses murailles.",
-      "wikipedia": "Alhambra"
+      "wikipedia": "Alhambra (Grenade)"
     },
     {
-      "id": "histoire-a125",
+      "id": "histoire-a108",
       "difficulty": 1,
       "question": "Quel objet sacré recherchaient les chevaliers de la Table ronde ?",
       "answer": "Graal",

@@ -86,7 +86,8 @@ Une seule phrase, 32 mots au plus : un détail qu'on a envie de répéter à tab
    `node /home/user/serendip/content/tools/wikicheck.cjs <lot> --fix`
    L'outil télécharge chaque article (lentement, pour ne pas saturer Wikipédia : lance-le une seule fois à la fois, et laisse-le finir), corrige les titres qui sont des redirections, et signale les articles absents, les pages d'homonymie et les réponses introuvables. Il réécrit ton fichier avec `--fix` : si tu génères ton fichier par un script, reporte les titres corrigés dans ta source. Chaque article est mis en cache sous forme de fichier texte (le chemin est affiché) : sers-t'en avec `grep` pour vérifier les faits de tes explications.
 5. **Relecture finale, la plus importante.** Relis tes questions une par une en te mettant dans le canapé, devant la télé. Applique le test en quatre points. Supprime ou réécris sans pitié tout ce qui est pointu, long ou ambigu, puis renumérote et revalide.
-6. N'écris que ton fichier. Ne touche à aucun autre fichier du dépôt, ne fais pas de commit. Pour arrêter un de tes processus, utilise son PID, jamais `pkill -f`.
+6. Tes fichiers de travail (brouillons, scripts) vont dans ton propre dossier `/tmp/claude-0/s/966676747385/scratchpad/lots/<lot>/`, jamais à la racine du scratchpad : d'autres rédacteurs y travaillent en même temps.
+7. Dans le dépôt, n'écris que ton fichier. Ne touche à aucun autre fichier du dépôt, ne fais pas de commit. Pour arrêter un de tes processus, utilise son PID, jamais `pkill -f`.
 
 ## Compte rendu final (8 lignes au plus)
 

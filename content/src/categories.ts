@@ -1,17 +1,17 @@
-// The 12 question categories, with the share of the question bank each should hold.
+// The 12 themes of the question bank.
 export const CATEGORIES = [
-  { id: "histoire", label: "Histoire", target: 745 },
-  { id: "geographie", label: "Géographie", target: 800 },
-  { id: "sciences", label: "Sciences & techniques", target: 560 },
-  { id: "nature", label: "Nature & animaux", target: 500 },
-  { id: "arts-litterature", label: "Arts & littérature", target: 610 },
-  { id: "musique", label: "Musique", target: 410 },
-  { id: "cinema-tv", label: "Cinéma & télévision", target: 422 },
-  { id: "sport", label: "Sport & jeux", target: 432 },
-  { id: "langue", label: "Langue & expressions", target: 390 },
-  { id: "mythologie", label: "Mythologies & religions", target: 310 },
-  { id: "gastronomie", label: "Gastronomie & vie quotidienne", target: 300 },
-  { id: "societe", label: "Société, politique & économie", target: 275 },
+  { id: "histoire", label: "Histoire" },
+  { id: "geographie", label: "Géographie" },
+  { id: "sciences", label: "Sciences & techniques" },
+  { id: "nature", label: "Nature & animaux" },
+  { id: "arts-litterature", label: "Arts & littérature" },
+  { id: "musique", label: "Musique" },
+  { id: "cinema-tv", label: "Cinéma & télévision" },
+  { id: "sport", label: "Sport & jeux" },
+  { id: "langue", label: "Langue & expressions" },
+  { id: "mythologie", label: "Mythes & religions" },
+  { id: "gastronomie", label: "Cuisine & vie quotidienne" },
+  { id: "societe", label: "Société & économie" },
 ] as const;
 
 export type CategoryId = (typeof CATEGORIES)[number]["id"];

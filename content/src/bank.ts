@@ -21,7 +21,8 @@ export function checkQuestion(q: PackQuestion): Issue[] {
 
   if (!q.id.startsWith(`${q.category}-`)) err("identifiant hors catégorie");
   if (/en quelle ann[ée]e (est|fut) n[ée]/i.test(q.question)) err("date de naissance (interdit par la charte)");
-  if (q.answer.split(/\s+/).length > 4) warn("réponse de plus de 4 mots");
+  if (q.answer.split(/\s+/).length > 4) err("réponse de plus de 4 mots");
+  if (q.question.trim().split(/\s+/).length > 22) err("question de plus de 22 mots");
 
   const good = [q.answer, ...q.accept].map(normalize);
   const choices = q.choices.map(normalize);
@@ -48,8 +49,7 @@ export async function loadBank(): Promise<{ questions: PackQuestion[]; issues: I
       issues.push({ id: f, level: "erreur", message: `fichier invalide : ${parsed.error.issues.slice(0, 3).map((i) => `${i.path.join(".")} ${i.message}`).join(" ; ")}` });
       continue;
     }
-    // One or more files per category: histoire.json, histoire-2.json…
-    if (!new RegExp(`^${parsed.data.category}(-\\d+)?\\.json$`).test(f)) issues.push({ id: f, level: "erreur", message: "nom de fichier ≠ catégorie" });
+    if (f !== `${parsed.data.category}.json`) issues.push({ id: f, level: "erreur", message: "nom de fichier ≠ catégorie" });
     for (const q of parsed.data.questions) questions.push({ ...q, category: parsed.data.category });
   }
 

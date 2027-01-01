@@ -89,21 +89,7 @@
     },
     {
       "id": "sciences-b007",
-      "difficulty": 2,
-      "question": "Quelle est la planète la plus éloignée du Soleil ?",
-      "answer": "Neptune",
-      "accept": [],
-      "choices": [
-        "Uranus",
-        "Saturne",
-        "Jupiter"
-      ],
-      "explanation": "Neptune met près de 165 ans pour faire un seul tour du Soleil.",
-      "wikipedia": "Neptune (planète)"
-    },
-    {
-      "id": "sciences-b008",
-      "difficulty": 2,
+      "difficulty": 3,
       "question": "Quelle planète est surnommée l'étoile du Berger ?",
       "answer": "Vénus",
       "accept": [],
@@ -116,21 +102,7 @@
       "wikipedia": "Vénus (planète)"
     },
     {
-      "id": "sciences-b009",
-      "difficulty": 1,
-      "question": "Quelle planète est surnommée la planète bleue ?",
-      "answer": "Terre",
-      "accept": [],
-      "choices": [
-        "Neptune",
-        "Uranus",
-        "Vénus"
-      ],
-      "explanation": "Vue de l'espace, elle paraît bleue car les océans couvrent environ 71 % de sa surface.",
-      "wikipedia": "Terre"
-    },
-    {
-      "id": "sciences-b010",
+      "id": "sciences-b008",
       "difficulty": 1,
       "question": "Quel astronaute a été le premier homme à marcher sur la Lune ?",
       "answer": "Neil Armstrong",
@@ -146,7 +118,7 @@
       "wikipedia": "Neil Armstrong"
     },
     {
-      "id": "sciences-b011",
+      "id": "sciences-b009",
       "difficulty": 2,
       "question": "Quel Soviétique a été le premier homme dans l'espace ?",
       "answer": "Youri Gagarine",
@@ -163,7 +135,7 @@
       "wikipedia": "Youri Gagarine"
     },
     {
-      "id": "sciences-b012",
+      "id": "sciences-b010",
       "difficulty": 1,
       "question": "Quel astronaute français, né à Rouen, a photographié la Terre depuis la Station spatiale internationale ?",
       "answer": "Thomas Pesquet",
@@ -179,8 +151,8 @@
       "wikipedia": "Thomas Pesquet"
     },
     {
-      "id": "sciences-b013",
-      "difficulty": 2,
+      "id": "sciences-b011",
+      "difficulty": 3,
       "question": "Quelle chienne fut le premier être vivant envoyé en orbite autour de la Terre ?",
       "answer": "Laïka",
       "accept": [
@@ -195,9 +167,9 @@
       "wikipedia": "Laïka"
     },
     {
-      "id": "sciences-b014",
+      "id": "sciences-b012",
       "difficulty": 2,
-      "question": "Quel premier satellite artificiel a été lancé par l'URSS en 1957 ?",
+      "question": "Quel nom portait le premier satellite artificiel, lancé par l'URSS en 1957 ?",
       "answer": "Spoutnik",
       "accept": [
         "Sputnik",
@@ -212,8 +184,8 @@
       "wikipedia": "Spoutnik 1"
     },
     {
-      "id": "sciences-b015",
-      "difficulty": 2,
+      "id": "sciences-b013",
+      "difficulty": 1,
       "question": "Quel programme spatial américain a envoyé des hommes sur la Lune ?",
       "answer": "Apollo",
       "accept": [
@@ -229,7 +201,7 @@
       "wikipedia": "Programme Apollo"
     },
     {
-      "id": "sciences-b016",
+      "id": "sciences-b014",
       "difficulty": 2,
       "question": "À quelle ville texane les astronautes s'adressent-ils en disant « on a un problème » ?",
       "answer": "Houston",
@@ -243,7 +215,7 @@
       "wikipedia": "Apollo 13"
     },
     {
-      "id": "sciences-b017",
+      "id": "sciences-b015",
       "difficulty": 3,
       "question": "Quelle navette spatiale américaine a explosé en plein décollage en 1986 ?",
       "answer": "Challenger",
@@ -257,7 +229,7 @@
       "wikipedia": "Accident de la navette spatiale Challenger"
     },
     {
-      "id": "sciences-b018",
+      "id": "sciences-b016",
       "difficulty": 1,
       "question": "Quel sigle désigne l'agence spatiale américaine ?",
       "answer": "NASA",
@@ -271,8 +243,8 @@
       "wikipedia": "National Aeronautics and Space Administration"
     },
     {
-      "id": "sciences-b019",
-      "difficulty": 2,
+      "id": "sciences-b017",
+      "difficulty": 1,
       "question": "Quelle fusée européenne décolle de Kourou, en Guyane ?",
       "answer": "Ariane",
       "accept": [
@@ -288,23 +260,7 @@
       "wikipedia": "Ariane (fusée)"
     },
     {
-      "id": "sciences-b020",
-      "difficulty": 1,
-      "question": "Quel milliardaire a fondé l'entreprise spatiale SpaceX ?",
-      "answer": "Elon Musk",
-      "accept": [
-        "Musk"
-      ],
-      "choices": [
-        "Jeff Bezos",
-        "Richard Branson",
-        "Bill Gates"
-      ],
-      "explanation": "Né en Afrique du Sud, Elon Musk rêve d'installer un jour une colonie humaine sur Mars.",
-      "wikipedia": "Elon Musk"
-    },
-    {
-      "id": "sciences-b021",
+      "id": "sciences-b018",
       "difficulty": 3,
       "question": "Quel télescope spatial lancé en 1990 porte le nom d'un astronome américain ?",
       "answer": "Hubble",
@@ -318,7 +274,7 @@
       "wikipedia": "Hubble (télescope spatial)"
     },
     {
-      "id": "sciences-b022",
+      "id": "sciences-b019",
       "difficulty": 1,
       "question": "Comment s'appelle notre galaxie ?",
       "answer": "Voie lactée",
@@ -332,7 +288,7 @@
       "wikipedia": "Voie lactée"
     },
     {
-      "id": "sciences-b023",
+      "id": "sciences-b020",
       "difficulty": 1,
       "question": "Quelle étoile est la plus proche de la Terre ?",
       "answer": "Soleil",
@@ -346,7 +302,7 @@
       "wikipedia": "Soleil"
     },
     {
-      "id": "sciences-b024",
+      "id": "sciences-b021",
       "difficulty": 3,
       "question": "Quel gaz constitue l'essentiel du Soleil ?",
       "answer": "hydrogène",
@@ -360,7 +316,7 @@
       "wikipedia": "Soleil"
     },
     {
-      "id": "sciences-b025",
+      "id": "sciences-b022",
       "difficulty": 1,
       "question": "Comment appelle-t-on le phénomène où la Lune cache le Soleil ?",
       "answer": "éclipse",
@@ -377,7 +333,7 @@
       "wikipedia": "Éclipse solaire"
     },
     {
-      "id": "sciences-b026",
+      "id": "sciences-b023",
       "difficulty": 2,
       "question": "Quel astre est le principal responsable des marées ?",
       "answer": "Lune",
@@ -387,25 +343,11 @@
         "Mars",
         "Vénus"
       ],
-      "explanation": "Le Soleil joue aussi un rôle, mais son effet est environ deux fois plus faible que celui de la Lune.",
+      "explanation": "Quand le Soleil s'aligne avec la Lune, leurs effets s'additionnent : ce sont les grandes marées.",
       "wikipedia": "Marée"
     },
     {
-      "id": "sciences-b027",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on la Lune quand sa face visible est entièrement éclairée ?",
-      "answer": "pleine lune",
-      "accept": [],
-      "choices": [
-        "nouvelle lune",
-        "premier quartier",
-        "lune rousse"
-      ],
-      "explanation": "Il s'écoule environ 29 jours et demi entre deux pleines lunes.",
-      "wikipedia": "Pleine lune"
-    },
-    {
-      "id": "sciences-b028",
+      "id": "sciences-b024",
       "difficulty": 1,
       "question": "Quel jour de la semaine doit son nom à la Lune ?",
       "answer": "lundi",
@@ -419,7 +361,7 @@
       "wikipedia": "Lundi"
     },
     {
-      "id": "sciences-b029",
+      "id": "sciences-b025",
       "difficulty": 3,
       "question": "Comment appelle-t-on une étoile qui explose à la fin de sa vie ?",
       "answer": "supernova",
@@ -433,8 +375,8 @@
       "wikipedia": "Supernova"
     },
     {
-      "id": "sciences-b030",
-      "difficulty": 2,
+      "id": "sciences-b026",
+      "difficulty": 1,
       "question": "Quel objet céleste est si dense que même la lumière ne peut s'en échapper ?",
       "answer": "trou noir",
       "accept": [],
@@ -447,8 +389,8 @@
       "wikipedia": "Trou noir"
     },
     {
-      "id": "sciences-b031",
-      "difficulty": 1,
+      "id": "sciences-b027",
+      "difficulty": 2,
       "question": "Quelle étoile indique la direction du nord dans le ciel ?",
       "answer": "étoile Polaire",
       "accept": [
@@ -465,7 +407,7 @@
       "wikipedia": "Étoile polaire"
     },
     {
-      "id": "sciences-b032",
+      "id": "sciences-b028",
       "difficulty": 2,
       "question": "Quelle constellation est surnommée la Grande Casserole ?",
       "answer": "Grande Ourse",
@@ -479,21 +421,7 @@
       "wikipedia": "Grande Ourse"
     },
     {
-      "id": "sciences-b033",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on un groupe d'étoiles qui dessine une figure dans le ciel ?",
-      "answer": "constellation",
-      "accept": [],
-      "choices": [
-        "galaxie",
-        "nébuleuse",
-        "comète"
-      ],
-      "explanation": "Le ciel est officiellement découpé en 88 constellations.",
-      "wikipedia": "Constellation"
-    },
-    {
-      "id": "sciences-b034",
+      "id": "sciences-b029",
       "difficulty": 3,
       "question": "Quelle comète célèbre repasse près de la Terre tous les 76 ans environ ?",
       "answer": "Halley",
@@ -505,26 +433,12 @@
         "Tchouri",
         "Encke"
       ],
-      "explanation": "Son dernier passage date de 1986 et le prochain est attendu en 2061.",
+      "explanation": "C'est l'astronome anglais Edmond Halley qui a compris qu'il s'agissait toujours de la même comète, et qui a prédit son retour.",
       "wikipedia": "Comète de Halley"
     },
     {
-      "id": "sciences-b035",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on un caillou venu de l'espace et retrouvé sur le sol terrestre ?",
-      "answer": "météorite",
-      "accept": [],
-      "choices": [
-        "astéroïde",
-        "comète",
-        "étoile filante"
-      ],
-      "explanation": "Tant qu'il traverse le ciel en brûlant, on parle de météore, ou plus joliment d'étoile filante.",
-      "wikipedia": "Météorite"
-    },
-    {
-      "id": "sciences-b036",
-      "difficulty": 2,
+      "id": "sciences-b030",
+      "difficulty": 1,
       "question": "Quelle théorie décrit la naissance de l'Univers il y a près de 14 milliards d'années ?",
       "answer": "Big Bang",
       "accept": [],
@@ -537,7 +451,7 @@
       "wikipedia": "Big Bang"
     },
     {
-      "id": "sciences-b037",
+      "id": "sciences-b031",
       "difficulty": 2,
       "question": "Qu'est-ce qui se déplace à près de 300 000 kilomètres par seconde ?",
       "answer": "lumière",
@@ -551,8 +465,8 @@
       "wikipedia": "Vitesse de la lumière"
     },
     {
-      "id": "sciences-b038",
-      "difficulty": 2,
+      "id": "sciences-b032",
+      "difficulty": 3,
       "question": "Que mesure une année-lumière ?",
       "answer": "distance",
       "accept": [
@@ -565,11 +479,11 @@
         "vitesse",
         "luminosité"
       ],
-      "explanation": "Une année-lumière représente environ 9 500 milliards de kilomètres.",
+      "explanation": "Une année-lumière représente près de 10 000 milliards de kilomètres.",
       "wikipedia": "Année-lumière"
     },
     {
-      "id": "sciences-b039",
+      "id": "sciences-b033",
       "difficulty": 1,
       "question": "Comment appelle-t-on la science qui étudie les astres ?",
       "answer": "astronomie",
@@ -583,24 +497,7 @@
       "wikipedia": "Astronomie"
     },
     {
-      "id": "sciences-b040",
-      "difficulty": 1,
-      "question": "Quel instrument sert à observer les étoiles ?",
-      "answer": "télescope",
-      "accept": [
-        "lunette astronomique",
-        "lunette"
-      ],
-      "choices": [
-        "microscope",
-        "périscope",
-        "kaléidoscope"
-      ],
-      "explanation": "Le premier télescope à miroir a été construit par Isaac Newton.",
-      "wikipedia": "Télescope"
-    },
-    {
-      "id": "sciences-b041",
+      "id": "sciences-b034",
       "difficulty": 2,
       "question": "Quel savant italien a été condamné pour avoir affirmé que la Terre tourne autour du Soleil ?",
       "answer": "Galilée",
@@ -614,7 +511,7 @@
       "wikipedia": "Galilée (savant)"
     },
     {
-      "id": "sciences-b042",
+      "id": "sciences-b035",
       "difficulty": 1,
       "question": "Selon la légende, quel fruit tombé d'un arbre a inspiré la gravitation à Newton ?",
       "answer": "pomme",
@@ -624,11 +521,11 @@
         "noix",
         "orange"
       ],
-      "explanation": "En France, c'est Voltaire qui a rendu célèbre l'histoire de la pomme de Newton.",
+      "explanation": "Newton a lui-même raconté cette histoire à son ami et biographe, à la fin de sa vie.",
       "wikipedia": "Isaac Newton"
     },
     {
-      "id": "sciences-b043",
+      "id": "sciences-b036",
       "difficulty": 1,
       "question": "Quel physicien est l'auteur de la formule E = mc² ?",
       "answer": "Einstein",
@@ -644,7 +541,7 @@
       "wikipedia": "Albert Einstein"
     },
     {
-      "id": "sciences-b044",
+      "id": "sciences-b037",
       "difficulty": 2,
       "question": "Quel astrophysicien britannique en fauteuil roulant a écrit « Une brève histoire du temps » ?",
       "answer": "Stephen Hawking",
@@ -654,29 +551,13 @@
       "choices": [
         "Albert Einstein",
         "Isaac Newton",
-        "Hubert Reeves"
+        "Neil Armstrong"
       ],
       "explanation": "Paralysé par la maladie, Stephen Hawking s'exprimait grâce à un ordinateur et une voix de synthèse.",
       "wikipedia": "Stephen Hawking"
     },
     {
-      "id": "sciences-b045",
-      "difficulty": 3,
-      "question": "Quel astrophysicien québécois à la barbe blanche a fait aimer les étoiles aux Français ?",
-      "answer": "Hubert Reeves",
-      "accept": [
-        "Reeves"
-      ],
-      "choices": [
-        "Haroun Tazieff",
-        "Albert Jacquard",
-        "Jacques-Yves Cousteau"
-      ],
-      "explanation": "Né à Montréal, Hubert Reeves aimait rappeler que nous sommes tous des « poussières d'étoiles ».",
-      "wikipedia": "Hubert Reeves"
-    },
-    {
-      "id": "sciences-b046",
+      "id": "sciences-b038",
       "difficulty": 1,
       "question": "Quelle force nous maintient les pieds sur terre ?",
       "answer": "gravité",
@@ -695,27 +576,7 @@
       "wikipedia": "Pesanteur"
     },
     {
-      "id": "sciences-b047",
-      "difficulty": 1,
-      "question": "Combien de temps la Terre met-elle pour faire un tour sur elle-même ?",
-      "answer": "24 heures",
-      "accept": [
-        "un jour",
-        "24 h",
-        "24h",
-        "24",
-        "une journée"
-      ],
-      "choices": [
-        "12 heures",
-        "365 jours",
-        "un mois"
-      ],
-      "explanation": "Notre planète tourne vite : à l'équateur, le sol file à près de 1 700 km/h.",
-      "wikipedia": "Rotation de la Terre"
-    },
-    {
-      "id": "sciences-b048",
+      "id": "sciences-b039",
       "difficulty": 1,
       "question": "Combien de jours la Terre met-elle pour faire le tour du Soleil ?",
       "answer": "365",
@@ -733,7 +594,7 @@
       "wikipedia": "Année (calendrier)"
     },
     {
-      "id": "sciences-b049",
+      "id": "sciences-b040",
       "difficulty": 1,
       "question": "Quel mois gagne un jour les années bissextiles ?",
       "answer": "février",
@@ -747,7 +608,7 @@
       "wikipedia": "Année bissextile"
     },
     {
-      "id": "sciences-b050",
+      "id": "sciences-b041",
       "difficulty": 2,
       "question": "Quelle saison commence en décembre dans l'hémisphère Sud ?",
       "answer": "été",
@@ -761,7 +622,7 @@
       "wikipedia": "Saison"
     },
     {
-      "id": "sciences-b051",
+      "id": "sciences-b042",
       "difficulty": 1,
       "question": "Dans quelle direction le Soleil se lève-t-il ?",
       "answer": "est",
@@ -778,9 +639,9 @@
       "wikipedia": "Lever de soleil"
     },
     {
-      "id": "sciences-b052",
+      "id": "sciences-b043",
       "difficulty": 1,
-      "question": "Quelle ligne imaginaire sépare la Terre entre hémisphère Nord et hémisphère Sud ?",
+      "question": "Quelle ligne imaginaire sépare la Terre en deux hémisphères, Nord et Sud ?",
       "answer": "équateur",
       "accept": [],
       "choices": [
@@ -789,26 +650,27 @@
         "cercle polaire"
       ],
       "explanation": "L'équateur fait le tour de la Terre sur environ 40 000 kilomètres.",
-      "wikipedia": "Équateur céleste"
+      "wikipedia": "Équateur terrestre"
     },
     {
-      "id": "sciences-b053",
+      "id": "sciences-b044",
       "difficulty": 2,
-      "question": "Comment appelle-t-on le jour le plus long de l'année ?",
+      "question": "Quel nom porte le jour le plus long de l'année, autour du 21 juin ?",
       "answer": "solstice d'été",
       "accept": [
-        "solstice"
+        "solstice",
+        "solstice de juin"
       ],
       "choices": [
         "équinoxe de printemps",
         "solstice d'hiver",
         "équinoxe d'automne"
       ],
-      "explanation": "Il tombe le 20 ou le 21 juin, au moment où la France célèbre la Fête de la musique.",
+      "explanation": "Ce jour-là, la France célèbre aussi la Fête de la musique.",
       "wikipedia": "Solstice"
     },
     {
-      "id": "sciences-b054",
+      "id": "sciences-b045",
       "difficulty": 1,
       "question": "Quel continent glacé entoure le pôle Sud ?",
       "answer": "Antarctique",
@@ -822,7 +684,7 @@
       "wikipedia": "Antarctique"
     },
     {
-      "id": "sciences-b055",
+      "id": "sciences-b046",
       "difficulty": 2,
       "question": "Comment appelle-t-on la partie centrale de la Terre ?",
       "answer": "noyau",
@@ -836,7 +698,7 @@
       "wikipedia": "Structure interne de la Terre"
     },
     {
-      "id": "sciences-b056",
+      "id": "sciences-b047",
       "difficulty": 1,
       "question": "Comment appelle-t-on les voiles de lumière colorée visibles dans le ciel près du pôle Nord ?",
       "answer": "aurores boréales",
@@ -854,7 +716,7 @@
       "wikipedia": "Aurore polaire"
     },
     {
-      "id": "sciences-b057",
+      "id": "sciences-b048",
       "difficulty": 2,
       "question": "Quel volcan de Sicile est le plus haut volcan actif d'Europe ?",
       "answer": "Etna",
@@ -868,7 +730,7 @@
       "wikipedia": "Etna"
     },
     {
-      "id": "sciences-b058",
+      "id": "sciences-b049",
       "difficulty": 2,
       "question": "Quel volcan a enseveli la ville de Pompéi en l'an 79 ?",
       "answer": "Vésuve",
@@ -878,11 +740,11 @@
         "Stromboli",
         "Santorin"
       ],
-      "explanation": "Ensevelie sous les cendres, Pompéi n'a été redécouverte qu'au XVIIIe siècle.",
+      "explanation": "Ensevelie sous les cendres, la ville est restée oubliée pendant plus de quinze siècles.",
       "wikipedia": "Vésuve"
     },
     {
-      "id": "sciences-b059",
+      "id": "sciences-b050",
       "difficulty": 1,
       "question": "Comment appelle-t-on la roche en fusion qui s'écoule d'un volcan ?",
       "answer": "lave",
@@ -896,37 +758,7 @@
       "wikipedia": "Lave"
     },
     {
-      "id": "sciences-b060",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on l'ouverture au sommet d'un volcan ?",
-      "answer": "cratère",
-      "accept": [],
-      "choices": [
-        "cheminée",
-        "faille",
-        "geyser"
-      ],
-      "explanation": "Les creux laissés par la chute des météorites, sur la Lune par exemple, portent le même nom.",
-      "wikipedia": "Cratère volcanique"
-    },
-    {
-      "id": "sciences-b061",
-      "difficulty": 1,
-      "question": "Comment appelle-t-on le scientifique qui étudie les volcans ?",
-      "answer": "volcanologue",
-      "accept": [
-        "vulcanologue"
-      ],
-      "choices": [
-        "sismologue",
-        "géologue",
-        "spéléologue"
-      ],
-      "explanation": "Le mot volcan vient de Vulcain, le dieu romain du feu.",
-      "wikipedia": "Volcanologie"
-    },
-    {
-      "id": "sciences-b062",
+      "id": "sciences-b051",
       "difficulty": 2,
       "question": "Quelle roche volcanique est si légère qu'elle flotte sur l'eau ?",
       "answer": "pierre ponce",
@@ -938,12 +770,12 @@
         "granit",
         "ardoise"
       ],
-      "explanation": "On la trouve souvent dans la salle de bains : elle sert à adoucir la peau des pieds.",
+      "explanation": "Cette roche est criblée de bulles de gaz, emprisonnées quand la lave a refroidi très vite.",
       "wikipedia": "Ponce"
     },
     {
-      "id": "sciences-b063",
-      "difficulty": 2,
+      "id": "sciences-b052",
+      "difficulty": 1,
       "question": "Quelle échelle mesure la magnitude des séismes ?",
       "answer": "Richter",
       "accept": [
@@ -958,7 +790,7 @@
       "wikipedia": "Échelle de Richter"
     },
     {
-      "id": "sciences-b064",
+      "id": "sciences-b053",
       "difficulty": 1,
       "question": "Comment appelle-t-on une vague géante provoquée par un séisme sous-marin ?",
       "answer": "tsunami",
@@ -975,51 +807,7 @@
       "wikipedia": "Tsunami"
     },
     {
-      "id": "sciences-b065",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on le point de la surface situé juste au-dessus du foyer d'un séisme ?",
-      "answer": "épicentre",
-      "accept": [],
-      "choices": [
-        "hypocentre",
-        "cratère",
-        "faille"
-      ],
-      "explanation": "Le point de départ réel du séisme, en profondeur, s'appelle le foyer ou hypocentre.",
-      "wikipedia": "Épicentre"
-    },
-    {
-      "id": "sciences-b066",
-      "difficulty": 3,
-      "question": "Quelle échelle mesure la force du vent ?",
-      "answer": "Beaufort",
-      "accept": [
-        "échelle de Beaufort"
-      ],
-      "choices": [
-        "Richter",
-        "Celsius",
-        "Fahrenheit"
-      ],
-      "explanation": "Imaginée par un amiral britannique, elle va de 0, le calme plat, à 12, l'ouragan.",
-      "wikipedia": "Échelle de Beaufort"
-    },
-    {
-      "id": "sciences-b067",
-      "difficulty": 1,
-      "question": "Quel instrument mesure la température ?",
-      "answer": "thermomètre",
-      "accept": [],
-      "choices": [
-        "baromètre",
-        "chronomètre",
-        "altimètre"
-      ],
-      "explanation": "« Thermo » vient d'un mot grec qui signifie « chaud ».",
-      "wikipedia": "Thermomètre"
-    },
-    {
-      "id": "sciences-b068",
+      "id": "sciences-b054",
       "difficulty": 2,
       "question": "Quel instrument mesure la pression atmosphérique ?",
       "answer": "baromètre",
@@ -1033,7 +821,7 @@
       "wikipedia": "Baromètre"
     },
     {
-      "id": "sciences-b069",
+      "id": "sciences-b055",
       "difficulty": 1,
       "question": "Quel objet placé sur les toits indique la direction du vent ?",
       "answer": "girouette",
@@ -1047,7 +835,7 @@
       "wikipedia": "Girouette"
     },
     {
-      "id": "sciences-b070",
+      "id": "sciences-b056",
       "difficulty": 3,
       "question": "Quel Américain, père fondateur des États-Unis, a inventé le paratonnerre ?",
       "answer": "Benjamin Franklin",
@@ -1059,11 +847,11 @@
         "Graham Bell",
         "George Washington"
       ],
-      "explanation": "Son portrait figure sur le billet de 100 dollars.",
+      "explanation": "Pour prouver que la foudre est de l'électricité, il a imaginé de faire voler un cerf-volant sous un nuage d'orage.",
       "wikipedia": "Benjamin Franklin"
     },
     {
-      "id": "sciences-b071",
+      "id": "sciences-b057",
       "difficulty": 1,
       "question": "Comment appelle-t-on le bruit qui accompagne l'éclair ?",
       "answer": "tonnerre",
@@ -1077,42 +865,8 @@
       "wikipedia": "Tonnerre"
     },
     {
-      "id": "sciences-b072",
+      "id": "sciences-b058",
       "difficulty": 1,
-      "question": "Comment appelle-t-on la science qui prévoit le temps qu'il fera ?",
-      "answer": "météorologie",
-      "accept": [
-        "météo"
-      ],
-      "choices": [
-        "climatologie",
-        "astrologie",
-        "géologie"
-      ],
-      "explanation": "Le mot vient du grec « meteôros », qui signifie « élevé dans les airs ».",
-      "wikipedia": "Météorologie"
-    },
-    {
-      "id": "sciences-b073",
-      "difficulty": 1,
-      "question": "De quoi les nuages sont-ils principalement faits ?",
-      "answer": "eau",
-      "accept": [
-        "gouttelettes d'eau",
-        "gouttes d'eau",
-        "vapeur d'eau"
-      ],
-      "choices": [
-        "fumée",
-        "gaz carbonique",
-        "poussière"
-      ],
-      "explanation": "Un nuage est fait de minuscules gouttelettes d'eau ou de cristaux de glace, si légers qu'ils flottent dans l'air.",
-      "wikipedia": "Nuage"
-    },
-    {
-      "id": "sciences-b074",
-      "difficulty": 2,
       "question": "Combien de couleurs compte-t-on traditionnellement dans l'arc-en-ciel ?",
       "answer": "7",
       "accept": [
@@ -1127,7 +881,7 @@
       "wikipedia": "Arc-en-ciel"
     },
     {
-      "id": "sciences-b075",
+      "id": "sciences-b059",
       "difficulty": 3,
       "question": "Combien de branches possède un flocon de neige ?",
       "answer": "6",
@@ -1139,11 +893,11 @@
         "8",
         "4"
       ],
-      "explanation": "Les cristaux de neige ont toujours six branches, mais on dit qu'il n'en existe pas deux identiques.",
+      "explanation": "Les cristaux de glace ont une structure hexagonale : voilà pourquoi les flocons en étoile ont toujours six branches.",
       "wikipedia": "Flocon de neige"
     },
     {
-      "id": "sciences-b076",
+      "id": "sciences-b060",
       "difficulty": 2,
       "question": "Comment appelle-t-on un ouragan en Asie de l'Est ?",
       "answer": "typhon",
@@ -1157,7 +911,7 @@
       "wikipedia": "Cyclone tropical"
     },
     {
-      "id": "sciences-b077",
+      "id": "sciences-b061",
       "difficulty": 2,
       "question": "Quel nom porte la saison des pluies en Inde ?",
       "answer": "mousson",
@@ -1171,8 +925,8 @@
       "wikipedia": "Mousson"
     },
     {
-      "id": "sciences-b078",
-      "difficulty": 2,
+      "id": "sciences-b062",
+      "difficulty": 1,
       "question": "Quel vent froid et violent souffle dans la vallée du Rhône ?",
       "answer": "mistral",
       "accept": [],
@@ -1181,11 +935,11 @@
         "sirocco",
         "bise"
       ],
-      "explanation": "En chassant les nuages, le mistral offre à la Provence son ciel très bleu.",
+      "explanation": "En chassant les nuages, le mistral rend l'air limpide et offre à la Provence un ciel d'un bleu éclatant.",
       "wikipedia": "Mistral (vent)"
     },
     {
-      "id": "sciences-b079",
+      "id": "sciences-b063",
       "difficulty": 2,
       "question": "Quel gaz de la haute atmosphère nous protège des rayons ultraviolets du Soleil ?",
       "answer": "ozone",
@@ -1199,7 +953,7 @@
       "wikipedia": "Couche d'ozone"
     },
     {
-      "id": "sciences-b080",
+      "id": "sciences-b064",
       "difficulty": 3,
       "question": "Quel est le gaz le plus abondant dans l'air que nous respirons ?",
       "answer": "azote",
@@ -1215,7 +969,7 @@
       "wikipedia": "Atmosphère terrestre"
     },
     {
-      "id": "sciences-b081",
+      "id": "sciences-b065",
       "difficulty": 1,
       "question": "Quel gaz de l'air est indispensable à notre respiration ?",
       "answer": "oxygène",
@@ -1231,7 +985,7 @@
       "wikipedia": "Oxygène"
     },
     {
-      "id": "sciences-b082",
+      "id": "sciences-b066",
       "difficulty": 2,
       "question": "Quel gaz est le principal accusé du réchauffement climatique ?",
       "answer": "dioxyde de carbone",
@@ -1248,8 +1002,8 @@
       "wikipedia": "Dioxyde de carbone"
     },
     {
-      "id": "sciences-b083",
-      "difficulty": 2,
+      "id": "sciences-b067",
+      "difficulty": 1,
       "question": "Quel gaz fait s'envoler les ballons de fête et rend la voix aiguë ?",
       "answer": "hélium",
       "accept": [],
@@ -1262,8 +1016,8 @@
       "wikipedia": "Hélium"
     },
     {
-      "id": "sciences-b084",
-      "difficulty": 2,
+      "id": "sciences-b068",
+      "difficulty": 1,
       "question": "Quel gaz a donné son nom aux enseignes lumineuses des bars et des casinos ?",
       "answer": "néon",
       "accept": [],
@@ -1276,7 +1030,7 @@
       "wikipedia": "Néon"
     },
     {
-      "id": "sciences-b085",
+      "id": "sciences-b069",
       "difficulty": 1,
       "question": "À quelle température l'eau gèle-t-elle, en degrés Celsius ?",
       "answer": "0",
@@ -1294,7 +1048,7 @@
       "wikipedia": "Degré Celsius"
     },
     {
-      "id": "sciences-b086",
+      "id": "sciences-b070",
       "difficulty": 1,
       "question": "À quelle température l'eau bout-elle, en degrés Celsius ?",
       "answer": "100",
@@ -1308,11 +1062,11 @@
         "80",
         "120"
       ],
-      "explanation": "En altitude, l'eau bout plus tôt : au sommet de l'Everest, environ 70 degrés suffisent.",
+      "explanation": "En montagne, où la pression de l'air est plus faible, l'eau bout avant d'atteindre 100 degrés.",
       "wikipedia": "Ébullition"
     },
     {
-      "id": "sciences-b087",
+      "id": "sciences-b071",
       "difficulty": 1,
       "question": "Quelle est la formule chimique de l'eau ?",
       "answer": "H2O",
@@ -1328,42 +1082,8 @@
       "wikipedia": "Eau"
     },
     {
-      "id": "sciences-b088",
+      "id": "sciences-b072",
       "difficulty": 1,
-      "question": "Dans quel état se trouve l'eau sous forme de vapeur ?",
-      "answer": "gazeux",
-      "accept": [
-        "gaz",
-        "état gazeux"
-      ],
-      "choices": [
-        "liquide",
-        "solide",
-        "plasma"
-      ],
-      "explanation": "La vraie vapeur d'eau est invisible : le panache blanc d'une casserole est déjà fait de gouttelettes.",
-      "wikipedia": "Vapeur d'eau"
-    },
-    {
-      "id": "sciences-b089",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on le passage de l'eau de l'état liquide à l'état gazeux ?",
-      "answer": "évaporation",
-      "accept": [
-        "vaporisation",
-        "ébullition"
-      ],
-      "choices": [
-        "condensation",
-        "fusion",
-        "solidification"
-      ],
-      "explanation": "C'est l'évaporation de l'eau des océans qui alimente les nuages, puis la pluie.",
-      "wikipedia": "Évaporation"
-    },
-    {
-      "id": "sciences-b090",
-      "difficulty": 2,
       "question": "Combien pèse un litre d'eau ?",
       "answer": "un kilo",
       "accept": [
@@ -1383,23 +1103,7 @@
       "wikipedia": "Kilogramme"
     },
     {
-      "id": "sciences-b091",
-      "difficulty": 3,
-      "question": "Quel est le nom chimique du sel de table ?",
-      "answer": "chlorure de sodium",
-      "accept": [
-        "NaCl"
-      ],
-      "choices": [
-        "bicarbonate de soude",
-        "sulfate de cuivre",
-        "carbonate de calcium"
-      ],
-      "explanation": "Les chimistes l'écrivent NaCl : Na pour le sodium, Cl pour le chlore.",
-      "wikipedia": "Chlorure de sodium"
-    },
-    {
-      "id": "sciences-b092",
+      "id": "sciences-b073",
       "difficulty": 2,
       "question": "Quel métal est liquide à température ambiante ?",
       "answer": "mercure",
@@ -1413,7 +1117,7 @@
       "wikipedia": "Mercure (chimie)"
     },
     {
-      "id": "sciences-b093",
+      "id": "sciences-b074",
       "difficulty": 2,
       "question": "Quel métal précieux a pour symbole chimique Au ?",
       "answer": "or",
@@ -1427,7 +1131,7 @@
       "wikipedia": "Or"
     },
     {
-      "id": "sciences-b094",
+      "id": "sciences-b075",
       "difficulty": 2,
       "question": "En quelle unité exprime-t-on la pureté de l'or ?",
       "answer": "carat",
@@ -1440,24 +1144,10 @@
         "lingot"
       ],
       "explanation": "L'or pur titre 24 carats ; un bijou en or 18 carats contient 75 % d'or.",
-      "wikipedia": "Carat"
+      "wikipedia": "Carat (pureté)"
     },
     {
-      "id": "sciences-b095",
-      "difficulty": 1,
-      "question": "Quel métal rouille au contact de l'air humide ?",
-      "answer": "fer",
-      "accept": [],
-      "choices": [
-        "cuivre",
-        "or",
-        "aluminium"
-      ],
-      "explanation": "Pour protéger son fer de la rouille, la tour Eiffel est entièrement repeinte tous les sept ans environ.",
-      "wikipedia": "Rouille (oxyde)"
-    },
-    {
-      "id": "sciences-b096",
+      "id": "sciences-b076",
       "difficulty": 1,
       "question": "Quel métal rougeâtre sert à fabriquer les fils électriques ?",
       "answer": "cuivre",
@@ -1471,7 +1161,7 @@
       "wikipedia": "Cuivre"
     },
     {
-      "id": "sciences-b097",
+      "id": "sciences-b077",
       "difficulty": 1,
       "question": "Quel métal léger compose le papier argenté qui emballe les aliments ?",
       "answer": "aluminium",
@@ -1483,11 +1173,11 @@
         "argent",
         "zinc"
       ],
-      "explanation": "L'aluminium est tiré d'un minerai, la bauxite, qui doit son nom au village des Baux-de-Provence.",
+      "explanation": "L'aluminium n'existe pas à l'état pur dans la nature : on le tire d'un minerai appelé bauxite.",
       "wikipedia": "Aluminium"
     },
     {
-      "id": "sciences-b098",
+      "id": "sciences-b078",
       "difficulty": 2,
       "question": "Quel métal lourd et toxique a longtemps servi à fabriquer les tuyaux d'eau ?",
       "answer": "plomb",
@@ -1497,11 +1187,11 @@
         "étain",
         "mercure"
       ],
-      "explanation": "C'est de ce métal que vient le mot « plombier ».",
+      "explanation": "L'intoxication au plomb s'appelle le saturnisme, car les alchimistes associaient ce métal à la planète Saturne.",
       "wikipedia": "Plomb"
     },
     {
-      "id": "sciences-b099",
+      "id": "sciences-b079",
       "difficulty": 3,
       "question": "Quel alliage obtient-on en mélangeant du cuivre et de l'étain ?",
       "answer": "bronze",
@@ -1515,7 +1205,7 @@
       "wikipedia": "Bronze"
     },
     {
-      "id": "sciences-b100",
+      "id": "sciences-b080",
       "difficulty": 2,
       "question": "Quel métal radioactif sert de combustible aux centrales nucléaires ?",
       "answer": "uranium",
@@ -1529,7 +1219,7 @@
       "wikipedia": "Uranium"
     },
     {
-      "id": "sciences-b101",
+      "id": "sciences-b081",
       "difficulty": 1,
       "question": "Quelle pierre précieuse est la plus dure des matières naturelles ?",
       "answer": "diamant",
@@ -1539,11 +1229,11 @@
         "émeraude",
         "saphir"
       ],
-      "explanation": "Seul un diamant peut rayer un autre diamant.",
+      "explanation": "Son nom vient du grec « adamas », qui signifie « indomptable ».",
       "wikipedia": "Diamant"
     },
     {
-      "id": "sciences-b102",
+      "id": "sciences-b082",
       "difficulty": 3,
       "question": "De quel élément chimique le diamant est-il constitué ?",
       "answer": "carbone",
@@ -1557,7 +1247,7 @@
       "wikipedia": "Diamant"
     },
     {
-      "id": "sciences-b103",
+      "id": "sciences-b083",
       "difficulty": 2,
       "question": "Quelle matière première, très présente sur les plages, sert à fabriquer le verre ?",
       "answer": "sable",
@@ -1573,23 +1263,7 @@
       "wikipedia": "Verre"
     },
     {
-      "id": "sciences-b104",
-      "difficulty": 1,
-      "question": "Quel combustible noir extrayait-on autrefois des mines du Nord de la France ?",
-      "answer": "charbon",
-      "accept": [
-        "houille"
-      ],
-      "choices": [
-        "pétrole",
-        "fer",
-        "ardoise"
-      ],
-      "explanation": "Les mineurs qui descendaient chercher le charbon étaient surnommés les « gueules noires ».",
-      "wikipedia": "Bassin minier du Nord-Pas-de-Calais"
-    },
-    {
-      "id": "sciences-b105",
+      "id": "sciences-b084",
       "difficulty": 1,
       "question": "De quel liquide noir tire-t-on l'essence et le gazole ?",
       "answer": "pétrole",
@@ -1603,25 +1277,7 @@
       "wikipedia": "Pétrole"
     },
     {
-      "id": "sciences-b106",
-      "difficulty": 1,
-      "question": "Quelle énergie les panneaux photovoltaïques transforment-ils en électricité ?",
-      "answer": "solaire",
-      "accept": [
-        "énergie solaire",
-        "soleil",
-        "lumière"
-      ],
-      "choices": [
-        "éolienne",
-        "nucléaire",
-        "hydraulique"
-      ],
-      "explanation": "« Photo » vient du grec et signifie « lumière », comme dans photographie.",
-      "wikipedia": "Énergie solaire photovoltaïque"
-    },
-    {
-      "id": "sciences-b107",
+      "id": "sciences-b085",
       "difficulty": 2,
       "question": "Quelle unité mesure la tension électrique ?",
       "answer": "volt",
@@ -1637,37 +1293,7 @@
       "wikipedia": "Volt"
     },
     {
-      "id": "sciences-b108",
-      "difficulty": 2,
-      "question": "Quelle unité mesure la puissance d'une ampoule ?",
-      "answer": "watt",
-      "accept": [
-        "watts"
-      ],
-      "choices": [
-        "volt",
-        "ampère",
-        "joule"
-      ],
-      "explanation": "Cette unité porte le nom de l'Écossais James Watt, qui a perfectionné la machine à vapeur.",
-      "wikipedia": "Watt"
-    },
-    {
-      "id": "sciences-b109",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on un matériau qui ne laisse pas passer le courant électrique ?",
-      "answer": "isolant",
-      "accept": [],
-      "choices": [
-        "conducteur",
-        "aimant",
-        "résistant"
-      ],
-      "explanation": "Le plastique qui gaine les fils électriques est un isolant, tout comme le verre ou le caoutchouc.",
-      "wikipedia": "Isolant électrique"
-    },
-    {
-      "id": "sciences-b110",
+      "id": "sciences-b086",
       "difficulty": 1,
       "question": "Quel objet attire le fer grâce à ses deux pôles, nord et sud ?",
       "answer": "aimant",
@@ -1681,7 +1307,7 @@
       "wikipedia": "Aimant"
     },
     {
-      "id": "sciences-b111",
+      "id": "sciences-b087",
       "difficulty": 1,
       "question": "Quel instrument indique le nord grâce à une aiguille aimantée ?",
       "answer": "boussole",
@@ -1697,7 +1323,7 @@
       "wikipedia": "Boussole"
     },
     {
-      "id": "sciences-b112",
+      "id": "sciences-b088",
       "difficulty": 1,
       "question": "Quel « mur » un avion supersonique franchit-il ?",
       "answer": "mur du son",
@@ -1713,7 +1339,7 @@
       "wikipedia": "Mur du son"
     },
     {
-      "id": "sciences-b113",
+      "id": "sciences-b089",
       "difficulty": 2,
       "question": "Quelle unité mesure le niveau sonore ?",
       "answer": "décibel",
@@ -1730,7 +1356,7 @@
       "wikipedia": "Décibel"
     },
     {
-      "id": "sciences-b114",
+      "id": "sciences-b090",
       "difficulty": 2,
       "question": "Quelle unité de vitesse utilisent les marins ?",
       "answer": "nœud",
@@ -1748,24 +1374,7 @@
       "wikipedia": "Nœud (unité)"
     },
     {
-      "id": "sciences-b115",
-      "difficulty": 2,
-      "question": "Quelle unité de longueur anglo-saxonne vaut environ 1,6 kilomètre ?",
-      "answer": "mile",
-      "accept": [
-        "mille",
-        "miles"
-      ],
-      "choices": [
-        "yard",
-        "pied",
-        "lieue"
-      ],
-      "explanation": "Le mile terrestre vaut 1 609 mètres ; le mille marin, lui, en mesure 1 852.",
-      "wikipedia": "Mile"
-    },
-    {
-      "id": "sciences-b116",
+      "id": "sciences-b091",
       "difficulty": 2,
       "question": "Dans quelle unité les Américains mesurent-ils la température ?",
       "answer": "Fahrenheit",
@@ -1782,8 +1391,8 @@
       "wikipedia": "Degré Fahrenheit"
     },
     {
-      "id": "sciences-b117",
-      "difficulty": 2,
+      "id": "sciences-b092",
+      "difficulty": 3,
       "question": "Quel savant suédois a donné son nom à nos degrés de température ?",
       "answer": "Celsius",
       "accept": [
@@ -1798,7 +1407,7 @@
       "wikipedia": "Anders Celsius"
     },
     {
-      "id": "sciences-b118",
+      "id": "sciences-b093",
       "difficulty": 1,
       "question": "Combien de kilogrammes compte une tonne ?",
       "answer": "1000",
@@ -1815,7 +1424,7 @@
       "wikipedia": "Tonne"
     },
     {
-      "id": "sciences-b119",
+      "id": "sciences-b094",
       "difficulty": 2,
       "question": "Combien de secondes compte une heure ?",
       "answer": "3600",
@@ -1832,23 +1441,7 @@
       "wikipedia": "Heure"
     },
     {
-      "id": "sciences-b120",
-      "difficulty": 1,
-      "question": "Combien d'années compte une décennie ?",
-      "answer": "10",
-      "accept": [
-        "dix"
-      ],
-      "choices": [
-        "100",
-        "5",
-        "12"
-      ],
-      "explanation": "À ne pas confondre avec la décade, qui désigne en principe une période de dix jours.",
-      "wikipedia": "Décennie"
-    },
-    {
-      "id": "sciences-b121",
+      "id": "sciences-b095",
       "difficulty": 1,
       "question": "Quelle figure géométrique sert de surnom à la France métropolitaine ?",
       "answer": "hexagone",
@@ -1862,7 +1455,7 @@
       "wikipedia": "Hexagone"
     },
     {
-      "id": "sciences-b122",
+      "id": "sciences-b096",
       "difficulty": 1,
       "question": "Combien de côtés possède un pentagone ?",
       "answer": "5",
@@ -1878,7 +1471,7 @@
       "wikipedia": "Pentagone"
     },
     {
-      "id": "sciences-b123",
+      "id": "sciences-b097",
       "difficulty": 2,
       "question": "Quelle forme géométrique a le panneau Stop ?",
       "answer": "octogone",
@@ -1895,7 +1488,7 @@
       "wikipedia": "Panneau stop"
     },
     {
-      "id": "sciences-b124",
+      "id": "sciences-b098",
       "difficulty": 1,
       "question": "Quelle figure géométrique a quatre côtés égaux et quatre angles droits ?",
       "answer": "carré",
@@ -1909,7 +1502,7 @@
       "wikipedia": "Carré"
     },
     {
-      "id": "sciences-b125",
+      "id": "sciences-b099",
       "difficulty": 1,
       "question": "Quel solide possède six faces carrées ?",
       "answer": "cube",
@@ -1923,7 +1516,7 @@
       "wikipedia": "Cube"
     },
     {
-      "id": "sciences-b126",
+      "id": "sciences-b100",
       "difficulty": 1,
       "question": "Combien de degrés mesure un angle droit ?",
       "answer": "90",
@@ -1940,7 +1533,7 @@
       "wikipedia": "Angle droit"
     },
     {
-      "id": "sciences-b127",
+      "id": "sciences-b101",
       "difficulty": 2,
       "question": "Combien de degrés vaut la somme des angles d'un triangle ?",
       "answer": "180",
@@ -1957,7 +1550,7 @@
       "wikipedia": "Triangle"
     },
     {
-      "id": "sciences-b128",
+      "id": "sciences-b102",
       "difficulty": 2,
       "question": "Comment appelle-t-on un triangle dont les trois côtés sont égaux ?",
       "answer": "équilatéral",
@@ -1973,7 +1566,7 @@
       "wikipedia": "Triangle équilatéral"
     },
     {
-      "id": "sciences-b129",
+      "id": "sciences-b103",
       "difficulty": 2,
       "question": "Comment appelle-t-on la distance entre le centre d'un cercle et son bord ?",
       "answer": "rayon",
@@ -1987,7 +1580,7 @@
       "wikipedia": "Rayon (géométrie)"
     },
     {
-      "id": "sciences-b130",
+      "id": "sciences-b104",
       "difficulty": 1,
       "question": "Quelle lettre grecque désigne le nombre 3,14 ?",
       "answer": "pi",
@@ -2003,8 +1596,8 @@
       "wikipedia": "Pi"
     },
     {
-      "id": "sciences-b131",
-      "difficulty": 2,
+      "id": "sciences-b105",
+      "difficulty": 1,
       "question": "Quel mathématicien grec a donné son nom au théorème sur le triangle rectangle ?",
       "answer": "Pythagore",
       "accept": [],
@@ -2017,7 +1610,7 @@
       "wikipedia": "Théorème de Pythagore"
     },
     {
-      "id": "sciences-b132",
+      "id": "sciences-b106",
       "difficulty": 2,
       "question": "Quel savant grec se serait écrié « Eurêka ! » dans son bain ?",
       "answer": "Archimède",
@@ -2031,7 +1624,7 @@
       "wikipedia": "Archimède"
     },
     {
-      "id": "sciences-b133",
+      "id": "sciences-b107",
       "difficulty": 2,
       "question": "Comment appelle-t-on un nombre divisible seulement par 1 et par lui-même ?",
       "answer": "nombre premier",
@@ -2047,7 +1640,7 @@
       "wikipedia": "Nombre premier"
     },
     {
-      "id": "sciences-b134",
+      "id": "sciences-b108",
       "difficulty": 1,
       "question": "Combien font 7 fois 8 ?",
       "answer": "56",
@@ -2063,8 +1656,8 @@
       "wikipedia": "Table de multiplication"
     },
     {
-      "id": "sciences-b135",
-      "difficulty": 2,
+      "id": "sciences-b109",
+      "difficulty": 3,
       "question": "Combien de zéros faut-il pour écrire un milliard ?",
       "answer": "9",
       "accept": [
@@ -2079,7 +1672,7 @@
       "wikipedia": "Milliard"
     },
     {
-      "id": "sciences-b136",
+      "id": "sciences-b110",
       "difficulty": 3,
       "question": "Quel nombre la lettre L représente-t-elle en chiffres romains ?",
       "answer": "50",
@@ -2093,37 +1686,6 @@
       ],
       "explanation": "La série complète : I vaut 1, V 5, X 10, L 50, C 100, D 500 et M 1 000.",
       "wikipedia": "Numération romaine"
-    },
-    {
-      "id": "sciences-b137",
-      "difficulty": 2,
-      "question": "Comment appelle-t-on le résultat d'une multiplication ?",
-      "answer": "produit",
-      "accept": [],
-      "choices": [
-        "somme",
-        "quotient",
-        "différence"
-      ],
-      "explanation": "L'addition donne une somme, la soustraction une différence et la division un quotient.",
-      "wikipedia": "Multiplication"
-    },
-    {
-      "id": "sciences-b138",
-      "difficulty": 1,
-      "question": "Quelle fraction correspond à 25 % ?",
-      "answer": "un quart",
-      "accept": [
-        "quart",
-        "1/4"
-      ],
-      "choices": [
-        "un tiers",
-        "un cinquième",
-        "un demi"
-      ],
-      "explanation": "Un quart peut aussi s'écrire 0,25 en nombre décimal.",
-      "wikipedia": "Pourcentage"
     }
   ]
 }

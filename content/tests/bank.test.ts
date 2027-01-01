@@ -4,7 +4,7 @@ import { normalize } from "../src/normalize.js";
 import type { PackQuestion } from "../src/schema.js";
 
 const q = (over: Partial<PackQuestion> = {}): PackQuestion => ({
-  id: "histoire-001",
+  id: "histoire-a001",
   category: "histoire",
   difficulty: 1,
   question: "Quel roi de France fut surnommé le Roi-Soleil ?",
@@ -33,12 +33,12 @@ describe("checkQuestion", () => {
     );
     expect(checkQuestion(q({ choices: ["Louis 14", "Louis XV", "Henri IV"] }))[0]!.message).toBe("une proposition est une bonne réponse");
     expect(checkQuestion(q({ choices: ["Louis XV", "louis xv", "Henri IV"] }))[0]!.message).toBe("propositions en double");
-    expect(checkQuestion(q({ id: "geographie-001" }))[0]!.message).toBe("identifiant hors catégorie");
+    expect(checkQuestion(q({ id: "geographie-a001" }))[0]!.message).toBe("identifiant hors catégorie");
   });
 
   it("warns when the answer leaks into the question", () => {
     const issues = checkQuestion(q({ question: "Quel roi, Louis XIV, fut surnommé le Roi-Soleil ?", answer: "Louis XIV" }));
-    expect(issues).toEqual([{ id: "histoire-001", level: "alerte", message: "la question contient la réponse (« louis xiv »)" }]);
+    expect(issues).toEqual([{ id: "histoire-a001", level: "alerte", message: "la question contient la réponse (« louis xiv »)" }]);
     // A shared generic word is not a giveaway.
     expect(checkQuestion(q({ question: "Quelle guerre opposa la Russie à la France de 1853 à 1856 ?", answer: "guerre de Crimée", accept: [] }))).toEqual([]);
   });

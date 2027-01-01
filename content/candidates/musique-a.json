@@ -33,14 +33,14 @@
     },
     {
       "id": "musique-a003",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Pour quel champion de boxe Édith Piaf a-t-elle écrit « Hymne à l'amour » ?",
       "answer": "Marcel Cerdan",
       "accept": [],
       "choices": [
         "Georges Carpentier",
-        "Jean-Claude Bouttier",
-        "Yves Montand"
+        "Rocky Marciano",
+        "Jean-Claude Bouttier"
       ],
       "explanation": "Marcel Cerdan est mort en 1949 dans un accident d'avion, alors qu'il partait rejoindre Piaf à New York.",
       "wikipedia": "Hymne à l'amour"
@@ -135,7 +135,7 @@
         "Jacques Brel"
       ],
       "explanation": "Aznavour a chanté sur scène jusqu'à plus de quatre-vingt-dix ans et enregistré dans plusieurs langues.",
-      "wikipedia": "Emmenez-moi"
+      "wikipedia": "Emmenez-moi (chanson)"
     },
     {
       "id": "musique-a010",
@@ -272,13 +272,13 @@
         "Johnny Hallyday",
         "Michel Fugain"
       ],
-      "explanation": "Sortie en 1981, la chanson est devenue un classique des mariages et des fins de soirée.",
-      "wikipedia": "Les Lacs du Connemara"
+      "explanation": "Sortie en 1981, la chanson est devenue l'un des plus grands succès de Michel Sardou, reprise en chœur dans les fêtes.",
+      "wikipedia": "Les Lacs du Connemara (chanson)"
     },
     {
       "id": "musique-a019",
-      "difficulty": 2,
-      "question": "Dans quel pays se trouve le Connemara chanté par Michel Sardou ?",
+      "difficulty": 1,
+      "question": "Dans quel pays se trouvent les lacs du Connemara ?",
       "answer": "Irlande",
       "accept": [],
       "choices": [
@@ -352,7 +352,7 @@
     {
       "id": "musique-a024",
       "difficulty": 2,
-      "question": "Quel chanteur interprète « Le Chanteur », qui commence par « Je m'présente, je m'appelle Henri » ?",
+      "question": "Qui chante « Je m'présente, je m'appelle Henri » ?",
       "answer": "Daniel Balavoine",
       "accept": [],
       "choices": [
@@ -431,7 +431,7 @@
     {
       "id": "musique-a029",
       "difficulty": 2,
-      "question": "Dans la chanson de Renaud, qu'est-ce qu'un « Mistral gagnant » ?",
+      "question": "Dans une célèbre chanson, qu'est-ce qu'un « Mistral gagnant » ?",
       "answer": "bonbon",
       "accept": [
         "un bonbon",
@@ -444,7 +444,7 @@
         "jouet",
         "manège"
       ],
-      "explanation": "C'était une poudre sucrée vendue en sachet : certains sachets, « gagnants », donnaient droit à un autre gratuit.",
+      "explanation": "Renaud y énumère les confiseries de son enfance : Mistral gagnant, roudoudou, Coco Boer, car en sac…",
       "wikipedia": "Mistral gagnant (chanson)"
     },
     {
@@ -478,7 +478,7 @@
     {
       "id": "musique-a032",
       "difficulty": 3,
-      "question": "Quel mot complète ces paroles de Mylène Farmer : « Je, je suis libertine, je suis une… » ?",
+      "question": "Quel mot complète ces paroles de Mylène Farmer : « Je suis libertine, je suis une… » ?",
       "answer": "catin",
       "accept": [
         "une catin"
@@ -815,7 +815,7 @@
     {
       "id": "musique-a054",
       "difficulty": 2,
-      "question": "Quel chanteur a partagé la vie de Françoise Hardy et l'a épousée ?",
+      "question": "Quel chanteur a épousé Françoise Hardy ?",
       "answer": "Jacques Dutronc",
       "accept": [],
       "choices": [
@@ -872,7 +872,7 @@
     },
     {
       "id": "musique-a058",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Qui a composé la musique de l'opéra rock « Starmania » ?",
       "answer": "Michel Berger",
       "accept": [],
@@ -948,7 +948,7 @@
     {
       "id": "musique-a063",
       "difficulty": 2,
-      "question": "Quel héros de romans d'aventures Indochine chante-t-il dans « L'Aventurier » ?",
+      "question": "Quel héros de romans d'aventures est chanté dans « L'Aventurier » ?",
       "answer": "Bob Morane",
       "accept": [
         "Morane"
@@ -958,7 +958,7 @@
         "Tintin",
         "Corto Maltese"
       ],
-      "explanation": "Bob Morane a été créé par le romancier belge Henri Vernes, qui lui a consacré plus de deux cents aventures.",
+      "explanation": "Bob Morane a été créé par le romancier belge Henri Vernes ; la chanson cite aussi son ennemi, l'Ombre jaune.",
       "wikipedia": "L'Aventurier (chanson)"
     },
     {
@@ -993,7 +993,7 @@
     },
     {
       "id": "musique-a066",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Quel chanteur a popularisé « Santiano » et son refrain « Hisse et ho » ?",
       "answer": "Hugues Aufray",
       "accept": [
@@ -1102,7 +1102,7 @@
     },
     {
       "id": "musique-a073",
-      "difficulty": 1,
+      "difficulty": 2,
       "question": "De quel pays vient la chanteuse Nana Mouskouri ?",
       "answer": "Grèce",
       "accept": [
@@ -1134,7 +1134,7 @@
     },
     {
       "id": "musique-a075",
-      "difficulty": 3,
+      "difficulty": 2,
       "question": "Qui chante « Fais comme l'oiseau » ?",
       "answer": "Michel Fugain",
       "accept": [
@@ -1487,9 +1487,9 @@
         "Enfoires"
       ],
       "choices": [
+        "Les Inconnus",
         "Les Copains d'abord",
-        "Les Insoumis",
-        "Les Bienfaiteurs"
+        "Les Charlots"
       ],
       "explanation": "« Enfoirés » était l'insulte affectueuse que Coluche lançait à son public.",
       "wikipedia": "Les Enfoirés"
@@ -1527,7 +1527,7 @@
     {
       "id": "musique-a100",
       "difficulty": 2,
-      "question": "Quelle chanteuse, révélée par « The Voice », tient le rôle principal de « La Famille Bélier » ?",
+      "question": "Quelle chanteuse révélée par « The Voice » joue dans « La Famille Bélier » ?",
       "answer": "Louane",
       "accept": [
         "Louane Emera"
@@ -1560,7 +1560,7 @@
     {
       "id": "musique-a102",
       "difficulty": 2,
-      "question": "Qui chante « Je veux », avec sa voix éraillée et son air de jazz manouche ?",
+      "question": "Quelle chanteuse à la voix éraillée interprète « Je veux » ?",
       "answer": "Zaz",
       "accept": [],
       "choices": [
@@ -1667,7 +1667,7 @@
         "poulets",
         "dindons"
       ],
-      "explanation": "« La Danse des canards » est l'un des 45 tours les plus vendus de l'histoire en France.",
+      "explanation": "« La Danse des canards » s'est vendue à plus de deux millions d'exemplaires et figure au livre Guinness des records.",
       "wikipedia": "La Danse des canards"
     },
     {
